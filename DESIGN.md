@@ -46,8 +46,12 @@ regional replacement.
 ### Ground
 
 Every desert ground type, including its transition/edge frames, gets a themed counterpart. The full
-list comes from the tile inventory (in progress); each counterpart is added here once the author
+list is in `docs/research/tile_inventory.md`; each counterpart is added here once the author
 picks it.
+
+| Stock | Byzantine theme | Source texture | Status |
+|---|---|---|---|
+| Thick Scrub | Leafy grass | `leafy_grass_4k.blend` (author download, source/license to record) | Confirmed 2026-09-27 |
 
 ### Creatures
 
