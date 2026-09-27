@@ -1,5 +1,10 @@
 # Landscape themes plugin - changelog
 
+## 0.1.1 - 2026-09-27
+
+- Real Byzantine art for Earth, Earth and Stones, Scrub, Thick Scrub, Oasis Grass (760 frames),
+  installed from `build/themes/byzantine/` instead of the debug frames. No code change.
+
 ## 0.1.0 - 2026-09-27 (proof of concept, not tested in game)
 
 - Map Editor button "Theme: Desert" / "Theme: Byzantine" (code-built Noesis button on

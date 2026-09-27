@@ -19,7 +19,7 @@ namespace LandscapeThemes
     {
         public const string Guid = "LandscapeThemes";
         public const string Name = "Landscape themes";
-        public const string Version = "0.1.0";
+        public const string Version = "0.1.1";
         private const string ScriptExtenderGuid = "000shcdese";
 
         // The game destroys the plugin's own object during startup, so everything the plugin
