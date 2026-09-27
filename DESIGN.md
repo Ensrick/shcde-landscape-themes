@@ -54,7 +54,10 @@ picks it.
 | Earth | Withered grass, with a dry recolour of the medium grass scattered on it | `withered_grass_4k.blend` + `grass_medium_*` recoloured | Confirmed 2026-09-27 |
 | Scrub (light scrub) | Sparse grassy path | `grass_path_2_4k.blend` | Confirmed 2026-09-27 |
 | Thick Scrub | Leafy grass with medium grass scattered on it | `leafy_grass_4k.blend` + `grass_medium_01/02_4k.blend` | Confirmed 2026-09-27 |
-| Oasis Grass (the only farm-fertile ground) | Lusher grass ground | texture to be named | Confirmed 2026-09-27 |
+| Oasis Grass (the only farm-fertile ground) | Leafy grass with the heavier grass on top | `leafy_grass_4k.blend` + heavier grass | Confirmed 2026-09-27 |
+| Rocks (bumpy, cover a full tile, `tile_rocks8`) | New rocky surface | to find | Confirmed 2026-09-27 |
+| Stone deposits (quarry), iron | Keep stock | - | Confirmed 2026-09-27 |
+| Gravel | Keep stock | - | Confirmed 2026-09-27 |
 
 All textures above are author downloads; source and license to record in `CREDITS.md`.
 
