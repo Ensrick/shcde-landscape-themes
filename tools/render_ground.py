@@ -44,23 +44,28 @@ def gm(name, variants):
 
 GRASS_ALL = ["large_a", "large_b", "large_c", "mid_a", "mid_b", "mid_c", "small_a", "small_b",
              "tall_a", "tall_b", "tall_c", "tiny_a"]
+TUFTS = ["mid_b", "mid_c", "small_a", "small_b", "tiny_a"]
 CONFIG = {
-    # base: ground texture set; clumps: per-tile count range, scale range, dry recolour
-    "oasis": dict(base="leafy_grass", block=456, tint=(0.36, 0.5, 0.2), tex_m=1.5, contrast=-0.3,
-                  clumps=gm("grass_medium_01", GRASS_ALL) + gm("grass_medium_02", GRASS_ALL),
-                  count=(240, 280), scale=(0.9, 1.4), dead=0.0, hsv=(0.52, 1.5, 2.6), squash=(0.4, 0.6), stones=0),
+    # base: ground texture set; clumps: tuft variants, per-tile count range, scale range;
+    # dead: dry recolour amount; hsv: grass tint; stones: per-tile count range (0 = none).
+    # Author feedback 2026-09-27: grass is sparse, small individual tufts with the base ground
+    # showing through; stones few, large and warm.
+    "oasis": dict(base="leafy_grass", block=456, tint=(0.8, 1.05, 0.6), tex_m=1.5, contrast=0.0, dome_k=0.6,
+                  clumps=gm("grass_medium_01", TUFTS) + gm("grass_medium_02", TUFTS),
+                  count=(8, 12), scale=(0.9, 1.3), dead=0.0, hsv=(0.52, 1.4, 3.0), squash=(0.6, 0.85), stones=0),
     "earth": dict(base="withered_grass", block=304, tint=(1.06, 0.98, 0.84), tex_m=1.0, contrast=0.45,
-                  clumps=gm("grass_medium_01", GRASS_ALL[3:]) + gm("grass_medium_02", GRASS_ALL[3:]),
-                  count=(26, 36), scale=(1.1, 1.8), dead=1.0, hsv=(0.5, 1.15, 2.3), squash=(0.5, 0.75), stones=0),
-    "thick_scrub": dict(base="leafy_grass", block=1192, tint=(0.75, 0.8, 0.55), tex_m=1.5, contrast=0.1, dome_k=0.7,
-                        clumps=gm("grass_medium_01", GRASS_ALL) + gm("grass_medium_02", GRASS_ALL),
-                        count=(70, 100), scale=(0.9, 1.5), dead=0.25, hsv=(0.52, 1.4, 2.4), squash=(0.45, 0.65), stones=0),
+                  clumps=gm("grass_medium_01", TUFTS) + gm("grass_medium_02", TUFTS),
+                  count=(4, 7), scale=(1.1, 1.5), dead=1.0, hsv=(0.5, 1.15, 2.8), squash=(0.6, 0.85), stones=0),
+    "thick_scrub": dict(base="leafy_grass", block=1192, tint=(0.95, 0.97, 0.8), tex_m=1.5, contrast=0.1, dome_k=0.5,
+                        clumps=gm("grass_medium_01", TUFTS) + gm("grass_medium_02", TUFTS),
+                        count=(5, 8), scale=(0.9, 1.3), dead=0.25, hsv=(0.52, 1.3, 2.3), squash=(0.6, 0.85), stones=0),
     "scrub": dict(base="grass_path_2", block=760, tint=(1.04, 1.0, 0.9), tex_m=1.5, contrast=0.2, dome_k=0.25,
-                  clumps=gm("grass_medium_01", GRASS_ALL[3:]) + gm("grass_medium_02", GRASS_ALL[3:]),
-                  count=(6, 10), scale=(0.9, 1.4), dead=0.6, hsv=(0.5, 1.1, 2.0), squash=(0.5, 0.75), stones=0),
+                  clumps=gm("grass_medium_01", TUFTS) + gm("grass_medium_02", TUFTS),
+                  count=(2, 4), scale=(1.1, 1.5), dead=0.6, hsv=(0.5, 1.1, 2.0), squash=(0.6, 0.85), stones=0),
     "earth_stones": dict(base="withered_grass", block=152, tint=(1.06, 0.98, 0.84), tex_m=1.0, contrast=0.45,
-                         clumps=gm("grass_medium_01", GRASS_ALL[3:]) + gm("grass_medium_02", GRASS_ALL[3:]),
-                         count=(14, 22), scale=(1.0, 1.6), dead=1.0, hsv=(0.5, 1.15, 2.3), squash=(0.5, 0.75), stones=(3, 7)),
+                         clumps=gm("grass_medium_01", TUFTS) + gm("grass_medium_02", TUFTS),
+                         count=(3, 5), scale=(1.1, 1.5), dead=1.0, hsv=(0.5, 1.15, 2.8), squash=(0.6, 0.85),
+                         stones=(0, 1), stone_scale=(0.4, 0.6)),
 }
 CFG = CONFIG[TYPE]
 if arg("--count"):
@@ -173,9 +178,9 @@ def load_stones():
         warm.inputs["Factor"].default_value = 1.0; warm.inputs[7].default_value = (1.45, 1.3, 1.05, 1.0)
         nt.links.new(alb.outputs["Color"], warm.inputs[6])
         cream = nt.nodes.new("ShaderNodeMix"); cream.data_type = "RGBA"
-        cream.inputs["Factor"].default_value = 0.6; cream.inputs[7].default_value = (0.78, 0.7, 0.55, 1.0)
+        cream.inputs["Factor"].default_value = 0.85; cream.inputs[7].default_value = (0.42, 0.24, 0.09, 1.0)
         nt.links.new(warm.outputs[2], cream.inputs[6])
-        nt.links.new(cream.outputs[2], bs.inputs["Base Color"])  # pale warm limestone
+        nt.links.new(cream.outputs[2], bs.inputs["Base Color"])  # warm tan limestone (linear RGB)
         nim = nt.nodes.new("ShaderNodeTexImage")
         nim.image = bpy.data.images.load(os.path.join(A, "stones", "textures", key + "_normal.png"))
         nim.image.colorspace_settings.name = "Non-Color"
@@ -380,7 +385,7 @@ def main():
             cnt = rng.randint(*CFG["count"])
             objs = scatter(rng, gx, gy, r, c, H, h, protos, cnt, CFG["scale"], squash=CFG["squash"])
             if CFG["stones"]:
-                objs += scatter(rng, gx, gy, r, c, H, h, stones, rng.randint(*CFG["stones"]), (0.13, 0.30), is_stone=True)
+                objs += scatter(rng, gx, gy, r, c, H, h, stones, rng.randint(*CFG["stones"]), CFG["stone_scale"], is_stone=True)
             print("TILE", sid, "h", h, "dome %.3f" % H, "placed", len(objs), "of", cnt, flush=True)
             tiles.append((sid, r, c, h, g, objs))
         allobs = [t[4] for t in tiles] + [o for t in tiles for o in t[5]]

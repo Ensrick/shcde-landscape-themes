@@ -51,6 +51,17 @@ Scatter is rooted inside the tile. Grass taller than the stock frame is flattene
 then clipped at the frame top (full flattening left a pale spot at every apex). Overhang pixels are
 pulled to the frame's ground colour and thinned, which removed the pale fringe along back edges.
 
+## Author feedback round 1 (2026-09-27)
+
+1. Brightness: flat macros are brought to the stock mean luminance x1.03 per type with a gain of at
+   most 1.15 plus a gamma lift. The 36 singles get their own gain to their own stock mean x1.03.
+2. Grass: sparse, small single tufts (mid/small/tiny variants, 2-12 per tile by type), with the base
+   ground showing through.
+3. Earth and Stones: 0-1 stone per tile, 0.4-0.6 m, warm tan limestone.
+4. Flat-field correction: macro-frame rims came out about 4 % brighter than the interior, which drew a
+   faint diamond grid. Each block's average diamond pattern is divided out. Isolated near-black
+   pixels are refilled from their neighbours.
+
 ## Known gaps
 
 - Stock macro corner frames carry vertical "flaps" (for example 360, 364, 369, 402, 406); their purpose is
