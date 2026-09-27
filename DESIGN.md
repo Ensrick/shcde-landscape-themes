@@ -53,6 +53,10 @@ picks it.
 |---|---|---|---|
 | Thick Scrub | Leafy grass | `leafy_grass_4k.blend` (author download, source/license to record) | Confirmed 2026-09-27 |
 
+**3D grass scattered on the ground textures** (author, 2026-09-27): grass models
+(`grass_medium_01_4k.blend`, `grass_medium_02_4k.blend`) are spread over the `grass_path_2` and
+`leafy_grass` surfaces.
+
 ### Creatures
 
 Each stock creature that needs it gets a themed look on the same behaviour. Picks to come from the
