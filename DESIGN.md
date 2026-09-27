@@ -51,11 +51,15 @@ picks it.
 
 | Stock | Byzantine theme | Source texture | Status |
 |---|---|---|---|
-| Thick Scrub | Leafy grass | `leafy_grass_4k.blend` (author download, source/license to record) | Confirmed 2026-09-27 |
+| Earth | Withered grass, with a dry recolour of the medium grass scattered on it | `withered_grass_4k.blend` + `grass_medium_*` recoloured | Confirmed 2026-09-27 |
+| Scrub (light scrub) | Sparse grassy path | `grass_path_2_4k.blend` | Confirmed 2026-09-27 |
+| Thick Scrub | Leafy grass with medium grass scattered on it | `leafy_grass_4k.blend` + `grass_medium_01/02_4k.blend` | Confirmed 2026-09-27 |
+| Oasis Grass (the only farm-fertile ground) | Lusher grass ground | texture to be named | Confirmed 2026-09-27 |
+
+All textures above are author downloads; source and license to record in `CREDITS.md`.
 
 **3D grass scattered on the ground textures** (author, 2026-09-27): grass models
-(`grass_medium_01_4k.blend`, `grass_medium_02_4k.blend`) are spread over the `grass_path_2` and
-`leafy_grass` surfaces.
+(`grass_medium_01_4k.blend`, `grass_medium_02_4k.blend`) are spread over the ground surfaces.
 
 ### Creatures
 
