@@ -57,7 +57,7 @@ picks it.
 | Oasis Grass (the only farm-fertile ground) | Leafy grass with the heavier grass on top | `leafy_grass_4k.blend` + heavier grass | Confirmed 2026-09-27 |
 | Rocks (bumpy, cover a full tile, `tile_rocks8`) | New rocky surface | to find | Confirmed 2026-09-27 |
 | Stone deposits (quarry), iron | Keep stock | - | Confirmed 2026-09-27 |
-| Gravel | Keep stock | - | Confirmed 2026-09-27 |
+| Gravel (the small stones, not Earth and Stones) | Keep stock | - | Confirmed 2026-09-27 |
 
 All textures above are author downloads; source and license to record in `CREDITS.md`.
 
