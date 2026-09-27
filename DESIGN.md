@@ -1,0 +1,55 @@
+# Landscape themes for Stronghold Crusader: Definitive Edition - design
+
+Only decisions the author has confirmed go in this file. Suggestions stay in conversation until the
+author picks them.
+
+## Goal
+
+- **A landscape theme switch** (author, 2026-09-26): in the Map Editor, one button flips a map from
+  the stock Desert look to another theme. Same landscape, same map data, same game logic: the change
+  is cosmetic only. Works on custom maps and on existing maps. Meant to be a reusable framework for
+  more themes later.
+- **First theme: eastern Byzantine / north Mediterranean** (author, 2026-09-26/27): less desert,
+  still dry. Regions of eastern Byzantium and places where the Arab conflicts of 1181-1308 were
+  still relevant, for example Cyprus and Malta.
+
+## Rules
+
+- **Mechanics are preserved 1:1** (author, 2026-09-27): every desert ground type gets one themed
+  counterpart that keeps its exact role. Fertile ground stays fertile: the counterparts of oasis
+  grass and thick scrub must remain the farm-suitable ground.
+- **Full new ground tileset** (author, 2026-09-27): the stock scrub, grass and rocks are all
+  desert-themed, so every ground type needs new art, not a remap to other stock tiles.
+- **Trees and objects are 3D models** rendered to the game's sprite frames (author, 2026-09-27).
+- **Creatures:** one themed variant per existing creature, as needed, functionally the same as the
+  original (author, 2026-09-26).
+- **No Firefly art is shipped, modified or not.** Firefly refused permission (support ticket
+  #47882, 2026-09-24). Stock art may be used as reference for scale, frame counts and layout.
+
+## Replacements
+
+### Flora
+
+| Stock | Byzantine theme | Status |
+|---|---|---|
+| Olive tree | Keep stock | Confirmed 2026-09-27 |
+| Date palm | Keep stock | Confirmed 2026-09-27 |
+| Shrubs | Keep stock | Confirmed 2026-09-27 |
+| Coconut palm | Aleppo pine | Confirmed 2026-09-27 |
+| Slender palm (tree type 4, "Cherry" in the SE headers) | Mediterranean cypress | Confirmed 2026-09-27 |
+| Fruit bush (apple / "Big Bush", flower and fruit stages) | Pomegranate | Confirmed 2026-09-27 |
+| Cacti | Spiny broom or juniper (author to pick) | Confirmed 2026-09-27 |
+
+Rule behind the table (author, 2026-09-27): every tree that is not an olive or date palm gets a
+regional replacement.
+
+### Ground
+
+Every desert ground type, including its transition/edge frames, gets a themed counterpart. The full
+list comes from the tile inventory (in progress); each counterpart is added here once the author
+picks it.
+
+### Creatures
+
+Each stock creature that needs it gets a themed look on the same behaviour. Picks to come from the
+author.
