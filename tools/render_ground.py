@@ -52,15 +52,15 @@ CONFIG = {
     "earth": dict(base="withered_grass", block=304, tint=(1.06, 0.98, 0.84), tex_m=1.0, contrast=0.45,
                   clumps=gm("grass_medium_01", GRASS_ALL[3:]) + gm("grass_medium_02", GRASS_ALL[3:]),
                   count=(26, 36), scale=(1.1, 1.8), dead=1.0, hsv=(0.5, 1.15, 2.3), squash=(0.5, 0.75), stones=0),
-    "thick_scrub": dict(base="leafy_grass", block=1192, tint=(1.0, 1.0, 1.0), tex_m=2.0,
+    "thick_scrub": dict(base="leafy_grass", block=1192, tint=(0.75, 0.8, 0.55), tex_m=1.5, contrast=0.1, dome_k=0.7,
                         clumps=gm("grass_medium_01", GRASS_ALL) + gm("grass_medium_02", GRASS_ALL),
-                        count=(12, 20), scale=(1.0, 1.5), dead=0.25, hsv=(0.52, 1.4, 2.4), squash=(0.45, 0.65), stones=0),
-    "scrub": dict(base="grass_path_2", block=760, tint=(1.0, 1.0, 1.0), tex_m=2.0,
+                        count=(70, 100), scale=(0.9, 1.5), dead=0.25, hsv=(0.52, 1.4, 2.4), squash=(0.45, 0.65), stones=0),
+    "scrub": dict(base="grass_path_2", block=760, tint=(1.04, 1.0, 0.9), tex_m=1.5, contrast=0.2, dome_k=0.25,
                   clumps=gm("grass_medium_01", GRASS_ALL[3:]) + gm("grass_medium_02", GRASS_ALL[3:]),
-                  count=(2, 5), scale=(0.8, 1.2), dead=0.6, hsv=(0.5, 1.0, 1.4), squash=(0.5, 0.75), stones=0),
-    "earth_stones": dict(base="withered_grass", block=152, tint=(1.0, 1.0, 1.0), tex_m=2.0,
+                  count=(6, 10), scale=(0.9, 1.4), dead=0.6, hsv=(0.5, 1.1, 2.0), squash=(0.5, 0.75), stones=0),
+    "earth_stones": dict(base="withered_grass", block=152, tint=(1.06, 0.98, 0.84), tex_m=1.0, contrast=0.45,
                          clumps=gm("grass_medium_01", GRASS_ALL[3:]) + gm("grass_medium_02", GRASS_ALL[3:]),
-                         count=(3, 7), scale=(0.9, 1.3), dead=1.0, hsv=(0.5, 1.0, 1.25), squash=(0.5, 0.75), stones=(2, 5)),
+                         count=(14, 22), scale=(1.0, 1.6), dead=1.0, hsv=(0.5, 1.15, 2.3), squash=(0.5, 0.75), stones=(3, 7)),
 }
 CFG = CONFIG[TYPE]
 if arg("--count"):
@@ -169,7 +169,13 @@ def load_stones():
         nt = mat.node_tree; bs = nt.nodes["Principled BSDF"]
         alb = nt.nodes.new("ShaderNodeTexImage")
         alb.image = bpy.data.images.load(os.path.join(A, "stones", "textures", key + "_albedo.png"))
-        nt.links.new(alb.outputs["Color"], bs.inputs["Base Color"])
+        warm = nt.nodes.new("ShaderNodeMix"); warm.data_type = "RGBA"; warm.blend_type = "MULTIPLY"
+        warm.inputs["Factor"].default_value = 1.0; warm.inputs[7].default_value = (1.45, 1.3, 1.05, 1.0)
+        nt.links.new(alb.outputs["Color"], warm.inputs[6])
+        cream = nt.nodes.new("ShaderNodeMix"); cream.data_type = "RGBA"
+        cream.inputs["Factor"].default_value = 0.6; cream.inputs[7].default_value = (0.78, 0.7, 0.55, 1.0)
+        nt.links.new(warm.outputs[2], cream.inputs[6])
+        nt.links.new(cream.outputs[2], bs.inputs["Base Color"])  # pale warm limestone
         nim = nt.nodes.new("ShaderNodeTexImage")
         nim.image = bpy.data.images.load(os.path.join(A, "stones", "textures", key + "_normal.png"))
         nim.image.colorspace_settings.name = "Non-Color"
@@ -311,9 +317,12 @@ def frame_px(ob_corners, gx, gy, r, c):
 def scatter(rng, gx, gy, r, c, H, h, protos, count, scale_rng, kind_scale=1.0, is_stone=False, squash=(1.0, 1.0)):
     obs = []
     for _ in range(count):
-        a, b = rng.random(), rng.random()
         proto = rng.choice(protos)
         s = rng.uniform(*scale_rng) * kind_scale
+        # stones stay fully inside the tile: a stone crossing an edge shows its buried,
+        # shadowed underside where the neighbour's ground is not drawn
+        edge = (0.4 * s / S + 0.01) if is_stone else 0.0
+        a, b = rng.uniform(edge, 1 - edge), rng.uniform(edge, 1 - edge)
         rot = rng.uniform(0, 2 * math.pi)
         sq = rng.uniform(*squash)
         base = tile_world(gx, gy, r, c, a, b); base.z = bump(a, b, H) - (0.01 if not is_stone else 0.25 * s)
@@ -365,12 +374,13 @@ def main():
         tiles = []
         for o, r, c in pieces:
             sid = BLOCK + 1 + o; h = SPECS[str(sid)]["h"]
-            H = solve_dome(h - 4.0) if kind == "single" else 0.0
+            # dome_k < 1 leaves part of the stock frame's height to the grass on top of the dome
+            H = solve_dome(32 + CFG.get("dome_k", 1.0) * (h - 4.0 - 32)) if kind == "single" else 0.0
             g = make_ground("g%d" % sid, gx, gy, r, c, H, gmat)
             cnt = rng.randint(*CFG["count"])
             objs = scatter(rng, gx, gy, r, c, H, h, protos, cnt, CFG["scale"], squash=CFG["squash"])
             if CFG["stones"]:
-                objs += scatter(rng, gx, gy, r, c, H, h, stones, rng.randint(*CFG["stones"]), (0.07, 0.16), is_stone=True)
+                objs += scatter(rng, gx, gy, r, c, H, h, stones, rng.randint(*CFG["stones"]), (0.13, 0.30), is_stone=True)
             print("TILE", sid, "h", h, "dome %.3f" % H, "placed", len(objs), "of", cnt, flush=True)
             tiles.append((sid, r, c, h, g, objs))
         allobs = [t[4] for t in tiles] + [o for t in tiles for o in t[5]]

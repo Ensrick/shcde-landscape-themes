@@ -31,7 +31,9 @@ Types: `oasis` (457-608), `earth` (305-456), `thick_scrub` (1193-1344), `scrub` 
 | 20-35 | shade-2 singles (20-27 edge, 28-35 interior) | raised dome |
 | 36-51, 52-87, 88-151 | 2x2, 3x3, 4x4 macros, 4 patterns each | one continuous patch per pattern, cut per tile |
 
-Dome height is solved per frame so the dome top sits 4 px under the stock frame top. Domes use
+Dome height is solved per frame so the dome top sits 4 px under the stock frame top, scaled by the
+type's `dome_k` (scrub 0.25, thick scrub 0.7, others 1.0) so sparse types do not turn into bare
+cones. Domes use
 upward normals so they shade like flat ground (a tuft, not a lit hill).
 
 Macro pieces are numbered in draw order: sorted by (row + col, row), with the table row for the
@@ -53,4 +55,7 @@ pulled to the frame's ground colour and thinned, which removed the pale fringe a
 
 - Stock macro corner frames carry vertical "flaps" (for example 360, 364, 369, 402, 406); their purpose is
   unknown and they are not reproduced.
-- The field view still shows faint light specks at some tile apexes on oasis.
+- The field view still shows faint light specks at some tile apexes on oasis, and faint diagonal
+  tile-edge lines on scrub and earth-and-stones.
+- Stones (earth and stones) are kept fully inside their tile. A stone that crosses a back edge shows
+  its buried, shadowed underside, because the neighbour's ground is not drawn in that frame.
