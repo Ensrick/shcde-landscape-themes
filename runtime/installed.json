@@ -1,0 +1,59 @@
+{
+  "schema": "landscape_themes_installed/1",
+  "installed": true,
+  "name": "Landscape themes",
+  "version": "0.1.0",
+  "installedAt": "2026-09-27T17:05:56-05:00",
+  "game": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Stronghold Crusader Definitive Edition",
+  "scriptExtender": "2.10.4",
+  "sourceCommit": "bf6bf6505e24caade1b909d1fc6fce9a6ea5ee11",
+  "uncommittedSourceChanges": [
+    "?? runtime/"
+  ],
+  "pluginFolder": "BepInEx\\plugins\\LandscapeThemes",
+  "theme": {
+    "name": "byzantine",
+    "art": "debug",
+    "source": "C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\runtime\\out\\debug-themes\\byzantine",
+    "frames": 760,
+    "notInstalledGroups": []
+  },
+  "files": [
+    {
+      "path": "themes\\byzantine\\frames.tsv",
+      "sha256": "276BD34C51ECC04225C9928E08AE3138F7FF60F9D590FB21F44CFF4B7D78A4DA",
+      "bytes": 54064
+    },
+    {
+      "path": "themes\\byzantine\\manifest.json",
+      "sha256": "5ACCBAEC47094A891FC189A9AF00D0CF8907D7ECE9C7BA012753548A1AAA799A",
+      "bytes": 105737
+    },
+    {
+      "path": "LandscapeThemes.dll",
+      "sha256": "FCEC4D3E33096C27285E7F13C870F9F5338F816C56D180A96F0CB79688FB9A73",
+      "bytes": 25600
+    },
+    {
+      "path": "info.json",
+      "sha256": "4022030CCC2E71D7812FF9D4086142D6378BFE34FB02A145A4C5EC486F92D6B3",
+      "bytes": 263
+    }
+  ],
+  "frameFiles": {
+    "count": 760,
+    "bytes": 558647.0
+  },
+  "config": {
+    "path": "BepInEx\\config\\LandscapeThemes.cfg",
+    "existedBeforePlugin": false
+  },
+  "backup": "runtime\\backups\\20260927-170550-install",
+  "replacedEarlierInstall": false,
+  "validation": {
+    "build": "0 warnings, 0 errors (--no-incremental)",
+    "otherFilesCompared": 648,
+    "otherFilesChanged": []
+  },
+  "gameStarted": false
+}

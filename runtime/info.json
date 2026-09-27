@@ -1,0 +1,8 @@
+{
+  "GUID": "LandscapeThemes",
+  "Author": "Ensrick",
+  "Name": "Landscape themes",
+  "Description": "Map Editor button that switches the ground between stock Desert and the Byzantine theme. Cosmetic only; saved per map.",
+  "Version": "0.1.0",
+  "Manifest": 1
+}

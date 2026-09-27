@@ -1,0 +1,6 @@
+# Build output, debug frames and install backups stay local.
+out/
+bin/
+obj/
+backups/
+*.log
