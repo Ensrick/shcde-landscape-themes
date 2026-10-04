@@ -379,8 +379,10 @@ def main():
         tiles = []
         for o, r, c in pieces:
             sid = BLOCK + 1 + o; h = SPECS[str(sid)]["h"]
-            # dome_k < 1 leaves part of the stock frame's height to the grass on top of the dome
-            H = solve_dome(32 + CFG.get("dome_k", 1.0) * (h - 4.0 - 32)) if kind == "single" else 0.0
+            # Author, 2026-10-04: no raised shingle/dome treatment, no bent
+            # tile planes. Native taller frame padding is available for grass
+            # and stones; it is not a target height for the ground surface.
+            H = 0.0
             g = make_ground("g%d" % sid, gx, gy, r, c, H, gmat)
             cnt = rng.randint(*CFG["count"])
             objs = scatter(rng, gx, gy, r, c, H, h, protos, cnt, CFG["scale"], squash=CFG["squash"])
