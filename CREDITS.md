@@ -6,6 +6,9 @@ need the author's source pages; until then the material stays local.
 
 | Texture or model | Author | Page | Licence | What we use it for | SHA-256 of the download | Status |
 |---|---|---|---|---|---|---|
+| Grass Medium 01 | Rico Cilliers; Rob Tuytel | https://polyhaven.com/a/grass_medium_01 | CC0 1.0; https://polyhaven.com/license | sparse ground tuft prototype | 58943C416437DB58413530E7E07F81576BD6BECE1EFB8A897C34A6A5D0D9F3D6 (local blend) | VERIFIED official asset page 2026-10-04; ignored assets_src/grass_medium_01_4k/ |
+| Grass Medium 02 | Rico Cilliers | https://polyhaven.com/a/grass_medium_02 | CC0 1.0; https://polyhaven.com/license | sparse ground tuft prototype | D7B57FC7D77D963D84968D65E1A0F3EDEB921B864C94893DCD71154250C22763 (local blend) | VERIFIED official asset page 2026-10-04; ignored assets_src/grass_medium_02_4k/ |
+| Withered Grass | Charlotte Baglioni | https://polyhaven.com/a/withered_grass | CC0 1.0; https://polyhaven.com/license | custom Earth base material | 8D437775931F5BBBBB29AB270142AA9138CFEBBC1C5206F9B8F69D21B69D3C2E (local blend) | VERIFIED official asset page 2026-10-04; ignored assets_src/withered_grass_4k/ |
 | Custom 3D ground textures (DESIGN.md lines 72-73) | TO FILL | TO FILL | TO FILL | ground renders | TO FILL | UNVERIFIED, local only |
 | Tree models (purchased; the only copies are in Downloads) | TO FILL (see art/trees/README.md) | TO FILL | purchased licence, clause on redistributing renders TO FILL | tree sprites | TO FILL | UNVERIFIED, local only; copy the purchase files out of Downloads into an ignored assets_src/ folder |
 | Native and SH1 DE frames recoloured (DESIGN.md) | Firefly | n/a | Firefly's own; not redistributable | installed locally for comparison | n/a | never ships (DESIGN.md Firefly rule) |
