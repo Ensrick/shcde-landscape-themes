@@ -1,7 +1,11 @@
 # Wider grass spacing — R7, 2026-10-04
 
-State: PROPOSED, not installed. Author: "They're a little to densely packed,
-spread ou thte grass."
+State: PROPOSED, not installed. **Author approved the spacing preview on
+2026-10-04: "I like it"**, against candidate commit `cb05f10`. Preserve R7 as
+the visual baseline for the remaining terrain work. This is preview approval;
+installation and in-game acceptance are still pending.
+
+Request: "They're a little to densely packed, spread ou thte grass."
 
 R6 remains intact. This candidate retains its short dry brown source meshes,
 materials, flat ground, camera, native sizes and pivots. No painted grass cover,
@@ -32,7 +36,9 @@ least a 20% coverage reduction, CV below 10%, and max/min below 1.35.
 
 The inspected comparison shows more open soil between the short dry clumps.
 Left is R6, right is R7. Top fields use native sprites; bottom details use the
-original 4x Cycles renders at identical scale. Author acceptance remains pending.
+original 4x Cycles renders at identical scale. The author approved this comparison;
+in-game acceptance remains pending. Preserve `work/custom_grass_sparse_r7/`
+and its comparison as the evidence for this approval.
 
 ## Reproduce
 
