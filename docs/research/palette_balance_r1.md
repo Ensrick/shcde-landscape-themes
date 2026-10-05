@@ -61,5 +61,15 @@ Ignored outputs: `work/palette_balance_r1/` contains `oasis_comparison.png`,
 `tree_checks.json`, and front/reverse comparisons. Downloads review copies:
 `Byzantine Palette Balance R1`.
 
-Pending: author preview decision, selected-tree full lifecycle render, terrain
+Pending: grass preview decision, selected-tree full lifecycle render, terrain
 joins, installation from a committed package, and author in-game acceptance.
+
+## Tree preview verdict — 2026-10-04
+
+Author: "The trees are good too." This approves the tree brightness previews
+from candidate `7cae16d`: about 6% dimmer pine and 15% dimmer cypress, with
+foliage contrast retained. Preserve these lighting settings and the comparison
+images as the baseline for the full forest export. This is preview approval;
+the corrected tree set is not installed and in-game acceptance remains pending.
+The later Oasis corrections are tracked separately in oasis_harmony_r2.md and
+grass_additions_r2.md; they do not revoke this tree approval.
