@@ -1,5 +1,10 @@
 # Claude hand-off: landscape and seven houses, 2026-10-05
 
+**Installation completed:** 613 art files hash-verified from commit `25be738`.
+All 1,351 other-plugin/config fingerprints are unchanged; the plugin DLL is
+unchanged. Backup: `runtime/backups/20261005-005820-pause-art` (from repo root).
+No game launch. The author still needs to review this checkpoint in game.
+
 The author paused refinement because usage is nearly exhausted and requested
 installation of the current work, including provisional results. Resume only
 when the author asks. Do not launch the game or control the desktop.

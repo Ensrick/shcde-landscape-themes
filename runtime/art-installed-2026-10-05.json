@@ -1,0 +1,3705 @@
+{
+  "schema": "landscape_art_checkpoint/1",
+  "installed": true,
+  "state": "INSTALLED",
+  "revision": "pause-review-2026-10-05",
+  "pluginVersion": "0.2.6",
+  "sourceCommit": "25be7382eeec80ffab32eb0f2007873fb3ccf1d9",
+  "installedAt": "2026-10-05T00:58:33.3132305-05:00",
+  "backup": "runtime\\backups\\20261005-005820-pause-art",
+  "pluginDllSha256": "C54937A38FADB83E88027B65512301FB210EABDA9806CFE0126B01F5AF63EEFC",
+  "gameStarted": false,
+  "patchManifestSha256": "F531C267FC376F66EEE9AADDE1D4793C272DF0C1D06BE781AE8A5B54D0F7EC18",
+  "files": [
+    {
+      "path": "buildings/frames.tsv",
+      "sha256": "d22b530ff7fbe20b4d9d0dac39ffa1e4326e43eb83746e3a44c66b9fc25bddbd",
+      "previouslyExisted": true,
+      "previousSha256": "C066FE17D37B8F1E05EDA50CA94F9054617D947A63AF291F773EB897CA66CED5"
+    },
+    {
+      "path": "buildings/manifest.json",
+      "sha256": "83736be44fe54bffd6babc5e438223651e2ca205c72ee788237d4d5fb6f76738",
+      "previouslyExisted": true,
+      "previousSha256": "0A920801FF5E2685A022C3B9BD51D82D0CA485F2453A01751766F129A0460A3C"
+    },
+    {
+      "path": "buildings/tile_buildings2/0765.png",
+      "sha256": "377c3d11d0d311618dde7f2065082d20bcc1355f7a8d2915f0949d26418f4d70",
+      "previouslyExisted": true,
+      "previousSha256": "68B65181C3EEE287B41ACDFE1160B2257D5C4E4F77FD98EA8F705B713F19CB1C"
+    },
+    {
+      "path": "buildings/tile_buildings2/0766.png",
+      "sha256": "81a118da2c3737311f836bb11bf98683d3d0bc91ea06bb00c08c84a6c585d469",
+      "previouslyExisted": true,
+      "previousSha256": "89F828CDD140D58494245BC402D051C7CC4311F2891E2AB902EB4A8B42203DFE"
+    },
+    {
+      "path": "buildings/tile_buildings2/0767.png",
+      "sha256": "8a3d355d2940140d132ed126542008a2b3e81f38b10400cf19b71211a5a149ec",
+      "previouslyExisted": true,
+      "previousSha256": "69004E59D36AF28ED45036CE074D1C2BEEDE1FE36A18D2A62C134F1BBAA934BF"
+    },
+    {
+      "path": "buildings/tile_buildings2/0768.png",
+      "sha256": "dcfe6dbd7b7a21a66e896e7cfa298e84a365559809919fac98e87db6095e10ce",
+      "previouslyExisted": true,
+      "previousSha256": "202CE926ACD4450551CC11799E01AFAF0E7A261EDB043DB8EC0FBDB06961D5EB"
+    },
+    {
+      "path": "buildings/tile_buildings2/0769.png",
+      "sha256": "3c55e3142d59a7b038cc41e2359e7f6eb9d4e1543ccf6c8326cba06256d492cf",
+      "previouslyExisted": true,
+      "previousSha256": "7DB493DCF1E58E1D2B7760E9DD43A7D933002657A6BADD4026BB3C9ABE42AC54"
+    },
+    {
+      "path": "buildings/tile_buildings2/0770.png",
+      "sha256": "09a9c074af73a839e2087e6e186702f5781dad30a786deb52117070c149794e1",
+      "previouslyExisted": true,
+      "previousSha256": "E705961D465A8BCC4D3BCCCB30EEC48A7E7BCB7FB1F58E3D22B1C2BC268A3E9C"
+    },
+    {
+      "path": "buildings/tile_buildings2/0771.png",
+      "sha256": "f72bf0db1ca070bf8185466068fbcc118d99891f7d4f21be795acb691a82444e",
+      "previouslyExisted": true,
+      "previousSha256": "23C31B842FC7D3C3D7221516718212063FEBFBCAF77A497A83B00843C5CA4516"
+    },
+    {
+      "path": "buildings/tile_buildings2/0772.png",
+      "sha256": "33856e6c8f595f6ef76bfdc51533d3eb1a1161e00924f12bba61d46d7481f9eb",
+      "previouslyExisted": true,
+      "previousSha256": "2AA69EDD018DE8CDA7F55DB4F6864D48F9A148665F85BF1EBAC57A10269DC1C7"
+    },
+    {
+      "path": "buildings/tile_buildings2/0773.png",
+      "sha256": "cf732418bf0e691e922e6b17ccaed2b91827efff99ac7522c5634be63566322a",
+      "previouslyExisted": true,
+      "previousSha256": "141FA2882DA408FB9B55621A711513D9EF808575DE2F1DA5CBCDB85B210F357F"
+    },
+    {
+      "path": "buildings/tile_buildings2/0774.png",
+      "sha256": "229d954a26e10e2d624fb2dbbe50ed5c054baec1ecb0ac06dcaf91994a557aae",
+      "previouslyExisted": true,
+      "previousSha256": "D7E95215B58F520AB34369479B64C83A9A5D5A4169489893006D06FAEEFE693B"
+    },
+    {
+      "path": "buildings/tile_buildings2/0775.png",
+      "sha256": "5421bade4420b73a3444d8b95e77e5fd7a99251dafa91672f263454d9a472278",
+      "previouslyExisted": true,
+      "previousSha256": "57A59C1FAB20E24322BBF6A2192B312E5D3B1E2A5E7AD212DC45694803EF9EFE"
+    },
+    {
+      "path": "buildings/tile_buildings2/0776.png",
+      "sha256": "85afa432ef12fe65a17b15046156f3a5758bb1b8aad112cd064ad6f9072073bd",
+      "previouslyExisted": true,
+      "previousSha256": "75C9BAD00B53F7F290DEB1F53F6CDCC5D69946DEF628D84C88E591EB10E423F5"
+    },
+    {
+      "path": "buildings/tile_buildings2/0777.png",
+      "sha256": "338672b61cfe730cb58e72ae1ade599991f3b8543057a433398c1e6dcd61fc08",
+      "previouslyExisted": true,
+      "previousSha256": "B73EFBCA8F2652603F73CC190C523A4886D4D1EF99509A4F28B52D3712130EF5"
+    },
+    {
+      "path": "buildings/tile_buildings2/0778.png",
+      "sha256": "4c4b9e6c03b204177df9c1367f741acee6fd2e525ccead4e6489023b653083d5",
+      "previouslyExisted": true,
+      "previousSha256": "FAB98D6D4D15BCD02A22CEEE54AC95E3F7BBE79160F872C0EDA6A77D869A4EB2"
+    },
+    {
+      "path": "buildings/tile_buildings2/0779.png",
+      "sha256": "77eccf538cefb23e037f545281db322b5d4df982f93cf5f796f1feaa8e6bfe00",
+      "previouslyExisted": true,
+      "previousSha256": "99E82B64F238F316DB24A7662158D5657BB62EA9C7AE13B0C2D685F52084340C"
+    },
+    {
+      "path": "buildings/tile_buildings2/0780.png",
+      "sha256": "995911bb10d77d4e48a1ac0c0b2a26745f95741107678eac986d74ba16fb8000",
+      "previouslyExisted": true,
+      "previousSha256": "2FDE8C62E7010E8AD256A87CD05638BC65CCBA6AABB89D133A42AAEB759D92FF"
+    },
+    {
+      "path": "buildings/tile_buildings2/0781.png",
+      "sha256": "e0ac2830566b4caf6ed21f5652a2880aca5bb7b41303367666c58b1b86c3cb5a",
+      "previouslyExisted": true,
+      "previousSha256": "2F59D7A8C23802A5E5C74E5A23F4CFBEFAA6B1E499CCF9E6B95D046FEC0FEABE"
+    },
+    {
+      "path": "buildings/tile_buildings2/0782.png",
+      "sha256": "a8b10ded93e351650c3a8a6983e44ff99d104e5388c68a65c480c36678c95a90",
+      "previouslyExisted": true,
+      "previousSha256": "14ACE8BCFB8E4171BF6378E8C62C5BE99A493C5A1E0EEDBBDC4471BB68F85CCF"
+    },
+    {
+      "path": "buildings/tile_buildings2/0783.png",
+      "sha256": "c4c817068f3a4c6d7878d42d4a3e0a5b05b826a4a7c5926c4d05adb77e8e48f9",
+      "previouslyExisted": true,
+      "previousSha256": "C298408C2520BC5AB2401C5502F1FEAFF059A5A3DBD3D41DB1A51CB839624914"
+    },
+    {
+      "path": "buildings/tile_buildings2/0784.png",
+      "sha256": "0a22799777f667c42cc9e3800cd144371d65fae68e3b8ab4824c8218799bb442",
+      "previouslyExisted": true,
+      "previousSha256": "6A1266248A9C230731DA56B32E2667C5E34791806C5B86FC1B2466A9E01F7AA5"
+    },
+    {
+      "path": "buildings/tile_buildings2/0785.png",
+      "sha256": "5103da4863550d3e0cefb96b2832a5d336c3125becb37e8df5760fb5f94e2c7c",
+      "previouslyExisted": true,
+      "previousSha256": "0798F83D2F617F0C0CB208C25EDE58D3FD2DD49C486D64DED1C543AD0E00CC38"
+    },
+    {
+      "path": "buildings/tile_buildings2/0786.png",
+      "sha256": "884f24a3942a84b91b4125f26a7bd56e09a3a6c698cd0a6200bc483896797da0",
+      "previouslyExisted": true,
+      "previousSha256": "DAFE7AB5AE618E2A5310462C4150D09C0790E40FC8FDF61332FE19A9D0318A29"
+    },
+    {
+      "path": "buildings/tile_buildings2/0787.png",
+      "sha256": "ba4ab41187eff0ea4720af9324e27d591cb04de8c2e804a075a77640ca24ed50",
+      "previouslyExisted": true,
+      "previousSha256": "43A23C2EEC0B9E4C6AC55E92E7683661BA189AD80AFB244F77A2714F9A2FEE47"
+    },
+    {
+      "path": "buildings/tile_buildings2/0788.png",
+      "sha256": "354b9ab30efc8614021d6ba2e0bc59853d91e38598de78da40ea817fc0e834ff",
+      "previouslyExisted": true,
+      "previousSha256": "8A8F550C432AABA5ACC3945E2B762D19BFD8E557FB76553B36340363F01847E1"
+    },
+    {
+      "path": "buildings/tile_buildings2/0789.png",
+      "sha256": "05f60a08aba4b4dc3e958297001ccdbf5b0564ddf439ff272ab91983268e9d6e",
+      "previouslyExisted": true,
+      "previousSha256": "2BE0B71151A7585B0F12CB88869D7B4AE1B9D6074DD388F2884DED9D0ADA0568"
+    },
+    {
+      "path": "buildings/tile_buildings2/0790.png",
+      "sha256": "a8722fd683b312c84b4925d04b6837387e34bf846fe29669518bc26e0680b8e1",
+      "previouslyExisted": true,
+      "previousSha256": "5D75EF8DB52AF25752F843A463CF993EA26771C239A4AA9D847FDFB4FCD026D3"
+    },
+    {
+      "path": "buildings/tile_buildings2/0791.png",
+      "sha256": "bcc15be7cca2cae222412be81afd543d06113b88f250001166ba479faf5c5c92",
+      "previouslyExisted": true,
+      "previousSha256": "3677B19371BAF0AE7C01A811A6CBA06333DC2BCCF563DDCA84796D541AB8469E"
+    },
+    {
+      "path": "buildings/tile_buildings2/0792.png",
+      "sha256": "06cc71e2518054ce553f7165f7a8ddf97245a9a4ac96c4ce10454619baf6711b",
+      "previouslyExisted": true,
+      "previousSha256": "EC3263775AC1171613F12D3AD8544086617777E5BCCD8D8B97575A48C788AC5B"
+    },
+    {
+      "path": "buildings/tile_buildings2/0793.png",
+      "sha256": "77288993b40b0799b5971745e8ec84834785dfdb9f6f9ec65911c7a62f924757",
+      "previouslyExisted": true,
+      "previousSha256": "FC31BE7A73A44835398B77773927D06B94AC3D4F3C434EF8257BD5196670421C"
+    },
+    {
+      "path": "buildings/tile_buildings2/0794.png",
+      "sha256": "17ce73cc28777edb692a22bc9bb3c80d56ce0897def17445acbbe0d83671a077",
+      "previouslyExisted": true,
+      "previousSha256": "46ABF678562DA63EEE7421B2D36AE1F3D5BE2D1F25CF67F1A4383A8DB799390B"
+    },
+    {
+      "path": "buildings/tile_buildings2/0795.png",
+      "sha256": "eb5afe75473cb06a6e8325f27af0804cc1e0dc10fe3344f08324e23950c91c83",
+      "previouslyExisted": true,
+      "previousSha256": "718BF7C5C51309D5C99E0E276EA1725C3887F71D30D29C7403A39468DE892A8A"
+    },
+    {
+      "path": "buildings/tile_buildings2/0796.png",
+      "sha256": "cf4d9d57a45eee5f16f02573bacb695ac5c1abe4594c338b0d90d8a124298db6",
+      "previouslyExisted": true,
+      "previousSha256": "74812A1A7EE4812EBD804924C22613F2F6A8DF3B613580DB787265279A067A19"
+    },
+    {
+      "path": "buildings/tile_buildings2/0797.png",
+      "sha256": "42423c7bc0f0ed7c306f4f9de0e63f74f74fd4605867f73a3b7f57b239b998f2",
+      "previouslyExisted": true,
+      "previousSha256": "8F55718526AE269ECA30BAF8F9993F7D27C3B2E23E332DAF50C6E012FDB5156A"
+    },
+    {
+      "path": "buildings/tile_buildings2/0798.png",
+      "sha256": "f018d4a8b41c094b1fd21a7f08dcd2d0c9581d5112f9f254f9c85c7125a7a6a2",
+      "previouslyExisted": true,
+      "previousSha256": "4EE7DED6763643D770194A18262125C9A7940858EC6383D93824B67D3C50B1CB"
+    },
+    {
+      "path": "buildings/tile_buildings2/0799.png",
+      "sha256": "b7925311cda659953511f8312433ddcc6d7aa655d3dab02004ddc6f932a5a962",
+      "previouslyExisted": true,
+      "previousSha256": "F278C57F896263BAF15AB6EC52931991692AFB51C62814867E42DFB07EEAC236"
+    },
+    {
+      "path": "buildings/tile_buildings2/0800.png",
+      "sha256": "b17d3d2f1a321a7160774fa0386077610639e1fab69fd8d710ea66eea50c7321",
+      "previouslyExisted": true,
+      "previousSha256": "2B2ED2740B4D53CC926302646188DB66C7658330A9A9A905EA04A59EDDC3A329"
+    },
+    {
+      "path": "buildings/tile_buildings2/0801.png",
+      "sha256": "7bfe1ba73fa9e82f1d83263f70ea61a6731fa6b97b3e9e23608c45aea5ee572d",
+      "previouslyExisted": true,
+      "previousSha256": "4318C9170134F120A43D4AC80EBAC502DAA3231E32BFDF02DE1155559DD750C4"
+    },
+    {
+      "path": "buildings/tile_buildings2/0802.png",
+      "sha256": "36413cf7eee95d87b971728d36b44c025af5efe009a29b11a1960ed822ffda17",
+      "previouslyExisted": true,
+      "previousSha256": "49D10332872C79EB3ED16C231A7327CEB0EFE30542DE58749B0F2421A0EDCB14"
+    },
+    {
+      "path": "buildings/tile_buildings2/0803.png",
+      "sha256": "043287421ac8e24e7b8c57a414c9d5faac7e249d4856a9e10c694ce3a258c76f",
+      "previouslyExisted": true,
+      "previousSha256": "1A5F9F794F9D5342A6623B5AEB3DEC8F212F6FDA84592DAC05DDAC121C0E5A24"
+    },
+    {
+      "path": "buildings/tile_buildings2/0804.png",
+      "sha256": "c96e84367f87c98084f69a1290e60b77a3f8456d9e60ae6b23c72e31336bf3fc",
+      "previouslyExisted": true,
+      "previousSha256": "7DB44D80C51E9ED0E84E5657FA41B99198A1D26301EFBAE5688152164BCEC8EA"
+    },
+    {
+      "path": "buildings/tile_buildings2/0805.png",
+      "sha256": "68d81892a580e0529c48983831d4a63cf5dd873ff8a16f25c4e16a6022355e44",
+      "previouslyExisted": true,
+      "previousSha256": "F13610A412A7A4EC405900C5A76B670880FB27FC81F0428C305E1CE56187E972"
+    },
+    {
+      "path": "buildings/tile_buildings2/0806.png",
+      "sha256": "27d7ebe0f6d21a2e34221fc62fce744a228bf4800add2297755ab8024772d319",
+      "previouslyExisted": true,
+      "previousSha256": "1F1CFAFAAEAAE64813D1CC22E8CC13B567BD6366B4A424AA9174AB6ABDE2DA96"
+    },
+    {
+      "path": "buildings/tile_buildings2/0807.png",
+      "sha256": "d3c8b1262d8fc1d12af532a5fe6913cb6ae402d1abfdac73b7ff9f2a07967838",
+      "previouslyExisted": true,
+      "previousSha256": "BE6CF9F8858276460F739E4AF2E3240B633EC2D37AD161A1993FA2E33838D7BC"
+    },
+    {
+      "path": "buildings/tile_buildings2/0808.png",
+      "sha256": "4ebcf7ff0d03a09384c166d7538ea5b5b0f7df3821d7b075c49cc81c0fe0601e",
+      "previouslyExisted": true,
+      "previousSha256": "DB298496F59330E98C0CF053775CB11539FA8EAFC6EDA53DD706E6BE4F6D06EA"
+    },
+    {
+      "path": "buildings/tile_buildings2/0809.png",
+      "sha256": "991ddf61e2cfd9fbb1c8e4c104d86c9ab3a4650746fa888230ab9cda5efd7ae9",
+      "previouslyExisted": true,
+      "previousSha256": "57E88B0B601D31AF8A5404EAF09EB54FB745C584566FCDAD15FE5CF71824F7A1"
+    },
+    {
+      "path": "buildings/tile_buildings2/0810.png",
+      "sha256": "d82487bb369dbae340b031bd68276e5c651829e76471e3d308fa83b8a4d651e7",
+      "previouslyExisted": true,
+      "previousSha256": "03A8C0F3EA2B19FDE0179F59FAF459CCE4AA9E15FDF42EE8B38A502D5CF79905"
+    },
+    {
+      "path": "buildings/tile_buildings2/0811.png",
+      "sha256": "fdaf0af3d9c59968b605baebfb7859ffe8e601743f86cac78b592b954223a294",
+      "previouslyExisted": true,
+      "previousSha256": "4AD772EF637F759D1ADD21994874A55FB928A0AE4F034C1ACB2BD3ED0DFF0AE0"
+    },
+    {
+      "path": "buildings/tile_buildings2/0812.png",
+      "sha256": "ec89715aed1d1c64b2dc34aee4e47f495c178748ba9521f106ba743ac49832f7",
+      "previouslyExisted": true,
+      "previousSha256": "21854974B717D4908AEB7EB89D891BDF4EC5237D6F1B134041346BF85590440F"
+    },
+    {
+      "path": "buildings/tile_buildings2/0813.png",
+      "sha256": "82e47a73701bfed97877121fb6efc34479e30af5d45eadc25d8c9446dda531ed",
+      "previouslyExisted": true,
+      "previousSha256": "2B2DC58AB014E7B0D6FB5FF8EBBF134BD864848E7F3DDEA57364ADA9A42C4AC1"
+    },
+    {
+      "path": "buildings/tile_buildings2/0814.png",
+      "sha256": "94b94bca8ae8a3261a6dfbca11d5bbd5bc3584fa4e594209259cbfa59feae62d",
+      "previouslyExisted": true,
+      "previousSha256": "0056471B0AE4704A7BF0796A0D4A7E7E9B0D2DE1E7E97A59567F90DC872C0388"
+    },
+    {
+      "path": "buildings/tile_buildings2/0815.png",
+      "sha256": "8d2cab719fa9cbe1d2834bbacd000d96aebc629e8d8e523aebeb6b0783da368c",
+      "previouslyExisted": true,
+      "previousSha256": "5E37B25BB574DF54B105A84FEBD8BE3837A212F148FFAAB1BCF4126E02F357A0"
+    },
+    {
+      "path": "buildings/tile_buildings2/0816.png",
+      "sha256": "cb19fe0edf9f67c77d94bab047b1d69b92e0e8748ea379761b0da1ca37dff5cf",
+      "previouslyExisted": true,
+      "previousSha256": "A3BB1C5BF195F95D2281D500B9FB7920AAC6B585363D31EEFA32721AF38FDBEB"
+    },
+    {
+      "path": "buildings/tile_buildings2/0817.png",
+      "sha256": "0a17c65d5066598cf0c81a8b1ad3b2d46217ebfca67db8aec4c3e35e36481401",
+      "previouslyExisted": true,
+      "previousSha256": "0F36069A8EB6CAFF79F4EFD531E247C04769761F80B0E70D304B708B1BC26AA9"
+    },
+    {
+      "path": "buildings/tile_buildings2/0818.png",
+      "sha256": "6c1ae38f2ffcf71cf372240d12d4ade82aba71811cb14ad68c5e5ff066dc5a47",
+      "previouslyExisted": true,
+      "previousSha256": "E11A09585F2466CADE168FD5862259A711C6D1F27B8CB99652CDC50AB9B6EDD5"
+    },
+    {
+      "path": "buildings/tile_buildings2/0819.png",
+      "sha256": "81c361f87ed5a647095f82a806a3e02038f08cc2dfa5bf3eadba912933f56265",
+      "previouslyExisted": true,
+      "previousSha256": "CD7E1AAC7C8A494C6A13436CD9020C6664FD0D267685C3F39C8A45E2306774DF"
+    },
+    {
+      "path": "buildings/tile_buildings2/0820.png",
+      "sha256": "35d696ab21b9b1884a7cc08a55b29c165bc9485ea6e4b324c82cbaea0b2b354b",
+      "previouslyExisted": true,
+      "previousSha256": "7292F29DC3E6D0829C3AA5EF213EC821DA6A1B2F2BAE764C91921E0381678992"
+    },
+    {
+      "path": "buildings/tile_buildings2/0821.png",
+      "sha256": "7776052b71cb063bda9cabfdf309d7e638cab0e01e482d779842aa12ea64c06c",
+      "previouslyExisted": true,
+      "previousSha256": "0B86B3D17EF451FA1DE59B1033EFD8A4B5E4D3087C31A6F34F572708E9372229"
+    },
+    {
+      "path": "buildings/tile_buildings2/0822.png",
+      "sha256": "8ba157a0db69205979c235548d4c60690e0e37076efbcabecc5ad0aea22e457e",
+      "previouslyExisted": true,
+      "previousSha256": "D4D4624793C6B0CBF04AF3E1B4862E394D5535FBA48A074C53477867449AC28D"
+    },
+    {
+      "path": "buildings/tile_buildings2/0823.png",
+      "sha256": "31cc0a385302087386e10eedadeee24e33099b1b6b01fb97ef3bc5f9977dd08e",
+      "previouslyExisted": true,
+      "previousSha256": "960FC1DC31DFCEBF54D0736CA40887B06E5016EBB43A40203A24731F120AA594"
+    },
+    {
+      "path": "buildings/tile_buildings2/0824.png",
+      "sha256": "6d0ff4c7fa7be8d9740ea1d4b1dc0e739eb033ef7e9a7b3f7e4dfec85d9db588",
+      "previouslyExisted": true,
+      "previousSha256": "54E4FC81798F7053B065EB0C03363CC5C72CD4FE7C16D5710B57AC8149475C2E"
+    },
+    {
+      "path": "buildings/tile_buildings2/0825.png",
+      "sha256": "fc0d0ca2b5ba81a75f54ccf1558277efba24d1805f5dc341576c9e2dd3b92cee",
+      "previouslyExisted": true,
+      "previousSha256": "08A9E6F4057FA7A2C120F48478714DFE532FF371466C79568181F9D23C3AC352"
+    },
+    {
+      "path": "buildings/tile_buildings2/0826.png",
+      "sha256": "f10281b77fb5af83b214d98153ae1e108a1c22fa01bec51805f815a143175ec1",
+      "previouslyExisted": true,
+      "previousSha256": "5EDFC088DB6FED66C3F13D8C5442BAE81F6C85AEEF9E69FFE384C13FF184EE9E"
+    },
+    {
+      "path": "buildings/tile_buildings2/0827.png",
+      "sha256": "8bf19e913f449526565d96286ead531ea317699cc85795631f8c231213cc709f",
+      "previouslyExisted": true,
+      "previousSha256": "4C7CFFA874AEC21081A3D41F3ED78F02EC27DF2CE56000CBE5A9E425BED9DB17"
+    },
+    {
+      "path": "buildings/tile_buildings2/0828.png",
+      "sha256": "5bed6565072a2f3c2a52ecf608f064a46ac2650b1bca5147c8c9aef083b023ba",
+      "previouslyExisted": true,
+      "previousSha256": "93C815B72B6E0ED14605419EBBE152779E36B828C71828B1C17C470EE9FAC1ED"
+    },
+    {
+      "path": "buildings/tile_buildings2/1192.png",
+      "sha256": "f131b19cebbc6c77cd4b06c018d6cc3355a7fd4a2e603d036d1d66965811110f",
+      "previouslyExisted": true,
+      "previousSha256": "86E5CB635C1A962B50FF10CD7EB09653427F9B34C195D8B0A2B8D7FDC0C6E633"
+    },
+    {
+      "path": "buildings/tile_buildings2/1193.png",
+      "sha256": "fbae9baf4f1dcee367b4e41154d3d95b9141d5879904666400c59236ec8a8171",
+      "previouslyExisted": true,
+      "previousSha256": "133DD84DE3642EA767A032445A893A1997449F60B62E723D52CCF1A3439E4683"
+    },
+    {
+      "path": "buildings/tile_buildings2/1194.png",
+      "sha256": "88d6d86352090795893ff1ed47e256ff16a937f724592a2be712245b088f7898",
+      "previouslyExisted": true,
+      "previousSha256": "BC67794D412AE1F78787955BE706330DC5BCE9B5A75FAEE9D176B2762F27BCC9"
+    },
+    {
+      "path": "buildings/tile_buildings2/1195.png",
+      "sha256": "64915b9d5fee2d8f0adbc7efe2fb46ff562028fd15a840673534a37f38a46a0d",
+      "previouslyExisted": true,
+      "previousSha256": "8E48A1FFDD1C9842AD861D8B40F7CA448F24CDA94E1217A9E82992A3A23F6563"
+    },
+    {
+      "path": "buildings/tile_buildings2/1196.png",
+      "sha256": "2259f0e7e4036848efe4a7e863261a7ab5c660a4685ee163177bbfa47dcee8da",
+      "previouslyExisted": true,
+      "previousSha256": "81C8168655A10649079AF58C3D4C9E6A0815DFFEFF6B7FBFCE94C042C8015B8D"
+    },
+    {
+      "path": "buildings/tile_buildings2/1197.png",
+      "sha256": "9b13fd38db5afa0923d9e1e43e4392ea5c66dd4ea48da1db5532a965c23d75ec",
+      "previouslyExisted": true,
+      "previousSha256": "17D0C43D78514FD46C43BDED5C5B2FB5091EAC5AB36AC64ABDDACD8D7F48CEF7"
+    },
+    {
+      "path": "buildings/tile_buildings2/1198.png",
+      "sha256": "948e63b36066798a576fbf9c94ccd767609e1298bcb66fc1f7dae8bfba34b705",
+      "previouslyExisted": true,
+      "previousSha256": "809E50AC013D620CCD00FBF7309815A8EF51E8C59B1BA33D69DDD59439512953"
+    },
+    {
+      "path": "buildings/tile_buildings2/1199.png",
+      "sha256": "9b7603dfcdc939cb110c65e01998a0027a0823a5b353254a0826bcf0ee056405",
+      "previouslyExisted": true,
+      "previousSha256": "BE905A6367BF72B8C4118274E30E6C6ABFC1A2EADF9503D9B0579974F9D6CF16"
+    },
+    {
+      "path": "buildings/tile_buildings2/1200.png",
+      "sha256": "e8cfc3af1c6fe4576eebdbc81bf97c1b30dcdeec3125dd69c9fe31f52b0a30d3",
+      "previouslyExisted": true,
+      "previousSha256": "7F6EC578D7558E9A5C212EA5B1F2C6FB75E907F13DB09140C4FE0D2689956FD2"
+    },
+    {
+      "path": "buildings/tile_buildings2/1201.png",
+      "sha256": "dd5cecd04933a1229d69e285a7cbc8b96e0775be1fd918dc0d9216b739593344",
+      "previouslyExisted": true,
+      "previousSha256": "6C94AF1812B9F3C924937ED7D45FD71C6E52D700E9A7445C2879F56BBB24EEDC"
+    },
+    {
+      "path": "buildings/tile_buildings2/1202.png",
+      "sha256": "647191dc708ad0489d9b51678e9112202439c6a8325fe1a7fb87ad0d016a0d1f",
+      "previouslyExisted": true,
+      "previousSha256": "50CC4D364EF405A42B75746681904BE96302216A783E0D359B40682FB8FB907C"
+    },
+    {
+      "path": "buildings/tile_buildings2/1203.png",
+      "sha256": "6e4954eca1ddcdeae368b9631bd4b75f8f2a9d3f77168c4d15f799819f1dbf33",
+      "previouslyExisted": true,
+      "previousSha256": "33DF46E754AA7EC8D6C94113298B53E731DE53686B8604C5D391C091E1682EEC"
+    },
+    {
+      "path": "buildings/tile_buildings2/1204.png",
+      "sha256": "6f8c5afb0fa4a162fdf68713b1813ed88d2e84e1a6c75c611318fd2f0c311b43",
+      "previouslyExisted": true,
+      "previousSha256": "167B282D41D31CE25BD4880E0019489FD04406F162A1E8D2A2EC5CED45EB8778"
+    },
+    {
+      "path": "buildings/tile_buildings2/1205.png",
+      "sha256": "3312b493a41b1f9bdf49dc77561e95871e938f6c5f003d36d699c397c5d9836a",
+      "previouslyExisted": true,
+      "previousSha256": "C5DC08DD44A00538BA52B236E0DCD58E6E3B5D82D5D44BE4B94762D3C242735E"
+    },
+    {
+      "path": "buildings/tile_buildings2/1206.png",
+      "sha256": "bf825dbcb78f8bb91b3373d1ed889ab4a7fc824ce50fc62ba84cf2b248f47d33",
+      "previouslyExisted": true,
+      "previousSha256": "62632A416C90C4C2AFEFF0EE23BB67A0B3961CE939892AF909995B44C239DACC"
+    },
+    {
+      "path": "buildings/tile_buildings2/1207.png",
+      "sha256": "03a01d71ed4ed825a291992bb6689e68ffc55255ffb21e55ca4e6b068c86b22f",
+      "previouslyExisted": true,
+      "previousSha256": "9B586E7A9E281CC29F857AF8213228374C4074E58A3159991388E9B85E0D8A3E"
+    },
+    {
+      "path": "buildings/tile_buildings2/1208.png",
+      "sha256": "fea7fa3a1e296e3cc1f09a2f58784184da7b4863b751edfebc6f2aa0ca80d40c",
+      "previouslyExisted": true,
+      "previousSha256": "A8A4A8B35FF7DEE8739BACD2D9117416EB13B89C7B8EBF64C15FBD9FC8998808"
+    },
+    {
+      "path": "buildings/tile_buildings2/1209.png",
+      "sha256": "1b271abe62ce3f5574f60244537f22610ab47cbee6cdcad65911eb8f6ada2b4f",
+      "previouslyExisted": true,
+      "previousSha256": "D6288269D7CAC040D09DA618CE9D4F45680E7B9F473B2E3BFEDEB81057E37722"
+    },
+    {
+      "path": "buildings/tile_buildings2/1210.png",
+      "sha256": "321747aca8ef01d57555277a23b42cc4eba478fd0d1c1ffbd2eae59157e5ecb5",
+      "previouslyExisted": true,
+      "previousSha256": "6478362587E0AFB7F838D74F62D21507AFC9D432105312E0006C27AF10BD674C"
+    },
+    {
+      "path": "buildings/tile_buildings2/1211.png",
+      "sha256": "ec71520d631348a7affbc3cfe2c4f17bab00d35d7c4aa33f0c83db2086152b45",
+      "previouslyExisted": true,
+      "previousSha256": "6A3D96701C10625B57ADE579DC8C7646FB6729DE404D15A5CAF7AD75F545B88E"
+    },
+    {
+      "path": "buildings/tile_buildings2/1212.png",
+      "sha256": "4ee69524f340615f9a7dc7c5898a09f43754678c49dc93b701fea11f06923fb4",
+      "previouslyExisted": true,
+      "previousSha256": "359E52041678FF796E4202C4F0DD017BF32C532B778672D8C4FB17D7688A726E"
+    },
+    {
+      "path": "buildings/tile_buildings2/1213.png",
+      "sha256": "269a69ff5a716097c34f7d05e70c6dda12e297dd7b75390492b9c22513acad3f",
+      "previouslyExisted": true,
+      "previousSha256": "DAAA1FF37BB3861D8FD70BAD8040CDD49A5245928362292DC8392B4A4A537D75"
+    },
+    {
+      "path": "buildings/tile_buildings2/1214.png",
+      "sha256": "870f21e30e0ee84d2bcb0a7edeb7dc9a5b165138797b276749bfb91912f59b4d",
+      "previouslyExisted": true,
+      "previousSha256": "E604B576A27E28476EBD24587C3C4F1D97C7CEC0A70B398B0D1565C390E5ED8D"
+    },
+    {
+      "path": "buildings/tile_buildings2/1215.png",
+      "sha256": "b0066ca6e878e2086d25221b0c417b8dbfe5226663b8b12ae8af46c5c23cf714",
+      "previouslyExisted": true,
+      "previousSha256": "DCF200A46CDF6419E231B59306B0505C72AE7EE070DB83724A1A89B1EE64B2D9"
+    },
+    {
+      "path": "buildings/tile_buildings2/1216.png",
+      "sha256": "127ed5f64926a3cc303d4164224958cd0b30410600dbaaa57f71adb2c2fe160e",
+      "previouslyExisted": true,
+      "previousSha256": "7B6FAF0A4558D12F26F877F33EDAD8158E7FE20F63068C587BB34380F4174EEB"
+    },
+    {
+      "path": "buildings/tile_buildings2/1217.png",
+      "sha256": "198a58032c028810bf1dd9471e1e264ad5b15c7d32e6188a33552c881a083a2a",
+      "previouslyExisted": true,
+      "previousSha256": "1EC9E0C827AD2BE42DFC255D4A02745849476799CB3F75D44A5ED8CF8D1D7AD9"
+    },
+    {
+      "path": "buildings/tile_buildings2/1218.png",
+      "sha256": "ace0336744c1f43b073f67e704267006e5c4e47e6feb6e1681635955405c2b72",
+      "previouslyExisted": true,
+      "previousSha256": "450237F9900EA5888E0C262082D68FFCE9453D9AD45322A33D0D4E8C898D4275"
+    },
+    {
+      "path": "buildings/tile_buildings2/1219.png",
+      "sha256": "ca2b84490c2bd4b889d38875c6521347fd47c70309c6510d0733c700d475ad4d",
+      "previouslyExisted": true,
+      "previousSha256": "FECC949AE7E165BA5E2AD6A55C58BE644C5031CC94D5112A6839C8E44EC649A6"
+    },
+    {
+      "path": "buildings/tile_buildings2/1220.png",
+      "sha256": "9e5285728ba12e056c2e22d67fdb7ca0bf962c9a3129a8b5fbe8724a871a2947",
+      "previouslyExisted": true,
+      "previousSha256": "91BACEE5A1A81AC94E9956F486E733C15057C0482B37A913CA1A892578089258"
+    },
+    {
+      "path": "buildings/tile_buildings2/1221.png",
+      "sha256": "af735ee07877417a876252af434bf2a1961995530d7171b49b6feb27cf7d4ca7",
+      "previouslyExisted": true,
+      "previousSha256": "19A98D2FC3DB86B4D733F03D7B106291B884003821983216E4272BBECF5F16AF"
+    },
+    {
+      "path": "buildings/tile_buildings2/1222.png",
+      "sha256": "19c322ee510bac14000848b7ccd556106330ebf2be3309edb1b946c85f3e1911",
+      "previouslyExisted": true,
+      "previousSha256": "F57EE2EAC0F9C62B6804E2CE6377FC090B67DF3BABF7B866A912D4D6BDEC8C73"
+    },
+    {
+      "path": "buildings/tile_buildings2/1223.png",
+      "sha256": "4165175edd3e1c7d2854911a2ad50e1450e949125b9a24f39053ccecf25a1691",
+      "previouslyExisted": true,
+      "previousSha256": "8CE999C7F8CC8153C121CA3ED788ACBED0EF277F6EBBF637DF30CD026B7DADDC"
+    },
+    {
+      "path": "buildings/tile_buildings2/1224.png",
+      "sha256": "61e0db129d23809949f70ca31940d9621705a9fc7ccbd8dbc902064af57a7818",
+      "previouslyExisted": true,
+      "previousSha256": "3E403EA2201CBA92280E231A0F0BD71FD6DE37677C5108631CF9D9FC558B30FD"
+    },
+    {
+      "path": "buildings/tile_buildings2/1225.png",
+      "sha256": "375ccea73634aa72c05586e749b8468c0fdede8c8170bc9b3b84be54deeb9091",
+      "previouslyExisted": true,
+      "previousSha256": "F6CF500962D8F477813C0D9FD953296D9F514824999C2AF8AF00F2984CBE6DBE"
+    },
+    {
+      "path": "buildings/tile_buildings2/1226.png",
+      "sha256": "07892277bec6fad4edb88acb90cfe4d3ce3e37d6c54ae29017f55b090fa50d8c",
+      "previouslyExisted": true,
+      "previousSha256": "3E2191B0E7779502E04267CA88DD7F436B97742D9475616AF546669F233F5070"
+    },
+    {
+      "path": "buildings/tile_buildings2/1227.png",
+      "sha256": "a9d3f290bda6eb32e1f2e9b9143897ca8d8d8ec2f36570dee96f5eef23ca8e8b",
+      "previouslyExisted": true,
+      "previousSha256": "9ED24B1D47566F65F344C0B263234A29D0E9E0CD25C480CFC20CC408B4265D62"
+    },
+    {
+      "path": "buildings/tile_buildings2/1228.png",
+      "sha256": "34a30c24915fffdccbcab357162f36aa5536ee965b4d3955192182456b7f6c05",
+      "previouslyExisted": true,
+      "previousSha256": "54B88BD57B0D520592959D91C2AEA573E8E36D36A2A6A32CF77D61093D1A23A1"
+    },
+    {
+      "path": "buildings/tile_buildings2/1229.png",
+      "sha256": "853577face524e4c0239b4412c3dc1e39e1c97d113a4a47c25763f29434aeaa6",
+      "previouslyExisted": true,
+      "previousSha256": "95AC4E9EF9CBAFA79381F54C732746065F70B92747E8D146A6E45D08CD2F23B3"
+    },
+    {
+      "path": "buildings/tile_buildings2/1230.png",
+      "sha256": "cf0be76d101e6fe94129905bc21f9e690d1da13ddc85b3c90aed5147c3610284",
+      "previouslyExisted": true,
+      "previousSha256": "70EDF17B3B524C6CC987989AAFD9781712F5F419BC963EB5B6368B94E6D7B339"
+    },
+    {
+      "path": "buildings/tile_buildings2/1231.png",
+      "sha256": "c2d29d702365538748d3f4f5c1358bb043d8880944773d908773bfc79f879711",
+      "previouslyExisted": true,
+      "previousSha256": "5AC2F7D1CC60412FBB249F45809F7A2475F954CD441345CC2A2BF115A6A67A6D"
+    },
+    {
+      "path": "buildings/tile_buildings2/1232.png",
+      "sha256": "03e9c9d7fa88839aa1a8b6395f7b856af1a33dc8873bb431ae1892274e4fd548",
+      "previouslyExisted": true,
+      "previousSha256": "F023A9E1EE81631AEC56B2CCFA9AFDC19B4A87BE06FB52134093EC5FF0FA87E3"
+    },
+    {
+      "path": "buildings/tile_buildings2/1233.png",
+      "sha256": "f4a47f44e0044497780749236778df109f032d132295ea09b17ab3a5f1bc365b",
+      "previouslyExisted": true,
+      "previousSha256": "2CE5363DD518F6DCC7F27324C10151167A955C6C7CFAC2EE01B074991029BB18"
+    },
+    {
+      "path": "buildings/tile_buildings2/1234.png",
+      "sha256": "5aba8e9b923567b740570d776cd45904b98d323f1d41c8ce340e4d27d8debdbc",
+      "previouslyExisted": true,
+      "previousSha256": "4DBF28BED39C50E9203385DD3CD255AF96DDD087A44FEBCBA97F04752C7A5019"
+    },
+    {
+      "path": "buildings/tile_buildings2/1235.png",
+      "sha256": "a22e7419725aabbf872c3946d783d2f1a62a6d894ba3e143f45235b6fb8b4a3e",
+      "previouslyExisted": true,
+      "previousSha256": "C62C7C8E06C04685C201DF7E6A887D4FB9DD2852C748ED287BDD0CB86E03C4F5"
+    },
+    {
+      "path": "buildings/tile_buildings2/1236.png",
+      "sha256": "7c73408bba9f8a30f24976ae21e272d9ba1f78daff57506f013a9179d9966dff",
+      "previouslyExisted": true,
+      "previousSha256": "CBD43EED62C540BDA1BB426273A389AD370F9D8338B427E30FA23D1F59DC5422"
+    },
+    {
+      "path": "buildings/tile_buildings2/1237.png",
+      "sha256": "631b33ac4677752f50a26c4ee8d185f87a91246d8a17d8bb91cfbe795fa2974c",
+      "previouslyExisted": true,
+      "previousSha256": "8E19DFCD7AB24543097C5C022B3EC9B15259F717A4BDD39111BE1D462021E392"
+    },
+    {
+      "path": "buildings/tile_buildings2/1238.png",
+      "sha256": "8720578d7e782aed2af6ab7454f7c8ea84bb19d64f214b9b544f6943c174b960",
+      "previouslyExisted": true,
+      "previousSha256": "2FF1F0C4ED90B103D714703C054377B2E867FDA664E9B50745E11B844C6AB8A1"
+    },
+    {
+      "path": "buildings/tile_buildings2/1239.png",
+      "sha256": "5eb37387799a3d1eac733a25fe7d47dd4df76f6bcd7149743b1f8eabeb9f331a",
+      "previouslyExisted": true,
+      "previousSha256": "118B134E6DF382AA0608C608AF3463A03D9A9AD23E3765D8E2D3D45100F496E9"
+    },
+    {
+      "path": "frames.tsv",
+      "sha256": "e75252e64b68ee781165b304ad8eea848897a014294272b196dc0d4fd5b98f4c",
+      "previouslyExisted": true,
+      "previousSha256": "CA046BBC3F731A9D3A87582867850FE20005C1600D582F1036E926C1237C536E"
+    },
+    {
+      "path": "terrain/frames.tsv",
+      "sha256": "1e28b5a860c3a702b71bec07c8a355092260b211e9803e476e46489199c987be",
+      "previouslyExisted": true,
+      "previousSha256": "07A390694F9B01E29C3AAD15AE443CAB1186247FF505D53DABCFF257328EF50F"
+    },
+    {
+      "path": "terrain/manifest.json",
+      "sha256": "807de1a6d3bbcdac0bb71009822b811a250d4c5b4837c57fa3aede3d988aec5d",
+      "previouslyExisted": true,
+      "previousSha256": "982E3F2A9C13E227B0A485C9FC5F6F6C9B2AEDAB1E5166EA7B45E246EFBF3421"
+    },
+    {
+      "path": "terrain/tile_land_macros/0393.png",
+      "sha256": "6d65451bd3cbbe6640c00a18deabd47bf5cdaa798bc59bbda3e959a7e7e40d75",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0394.png",
+      "sha256": "f2b3a7a65da0d71341afc152631e9c695248857092ba76006f3ceec8214823eb",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0395.png",
+      "sha256": "5fd7a297d5f26d2c653f9867d8f0d62f8a622512d26015a7a6397a41aef3b75b",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0396.png",
+      "sha256": "4b24a384cd233c4d1c00183fbc270b54f1a94b74de4a92448144c2d4dafb7c5d",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0397.png",
+      "sha256": "a3fb60112c69ddcedfecea84dd497d28ab2fd9087356e0768e1399d2563a1f83",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0398.png",
+      "sha256": "c8801dcf9ca97d9d08e2d265edfb358de7d58b608fbb95d0698ee0abc2a95f89",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0399.png",
+      "sha256": "f3a1be9e9778f8e519f39787cd402bba759321b610f93ac1fcae199ba6b2667d",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0400.png",
+      "sha256": "f6f3358097b6daa5b134ebea04458947705e92798f77a832e13416adbedd1369",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0401.png",
+      "sha256": "882f4d88309e67b1f68a7fa755789081a5e842806bdc848dc7075bd2750dae28",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0402.png",
+      "sha256": "579fb127cbc8a1816ad9bcb89d0d39e5206d6d4877f40b5191b2ada232d0a356",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0403.png",
+      "sha256": "13f9e983e421d5c64edf3c68752f96ba564c67c57c78ff37dc6cf15e400e9656",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0404.png",
+      "sha256": "d6025ed38d2f84286e91dcd7860de4ef0873f9097736e82d1924de02f32e6099",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0405.png",
+      "sha256": "bca499c5e72cfc541d8afde73e3a827e999368bc1451d35d1ffc2229a1de6979",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0406.png",
+      "sha256": "6b2f9c12af0935f1a76a740c3e9d6dcbf134636c642b1c6f63d797974415c897",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0407.png",
+      "sha256": "fbf7b4ba1a1f336989abd3b412a5bcbe4afe3ddae7f84a752501dcad6067efe4",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0408.png",
+      "sha256": "2c6dedb27ba62ac2c33a98b691f3608bc366e665bd9feefb2c06da2a8ee9a95b",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0409.png",
+      "sha256": "270210074c9b10d9fff6a76aff335e76f141874c60897b78a1c06dcc0bebc36a",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0410.png",
+      "sha256": "25dbd4520351a11c94e76753147b215d701bab14f59c1871d09ae110f01cc3e4",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0411.png",
+      "sha256": "588525a94a7c8ebbbcc202dea6c0a67f91be3ffa09cbd22d311e4335d890498f",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0412.png",
+      "sha256": "fd6af2f6bd853abb709b37f7822e8a2ee537ef7ed3a192796f062b774085abf0",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0413.png",
+      "sha256": "d06dd259e57a7fb57c2654ef5be9b1355d358d2d2a7c8521afa016332809cb27",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0414.png",
+      "sha256": "51c17242a2d89778985a32467f4f5a4c0eebad79bf8a1b7bb7f977cdb28de2f4",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0415.png",
+      "sha256": "e443383978d5e60668e9dca953dcad05fd6c87366d0cbcfe0246dfbbb5bfd0fc",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0416.png",
+      "sha256": "2dff18394de06b430f43b38c266eedcd142ad55b4675da1f1fbf9999eb43b044",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0417.png",
+      "sha256": "8bf452c233d1932462ba7ad19c66bfee569c35542b4691ed757854e9110346a0",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0418.png",
+      "sha256": "cdac26bc7ec931addcdc9aa74e5f2414bb09b0ac957a86271e4c1f8cfebc06a3",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0419.png",
+      "sha256": "4dbb7954af75266c9d92bccc1412254cd2c513be903baa5576cca91814393ab2",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0420.png",
+      "sha256": "2fef7db99ec3ec7a4d2faf068bc33a1f3803571156dced3142098ffec7af1654",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0421.png",
+      "sha256": "12e56c2136773ab8b86f7ff35d9394043499adf20180b4f1f3ce05f8abdb7a64",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0422.png",
+      "sha256": "4006b354e4e441f2a815f7dcc9b4e07a898a265af8faaec3d23f43af746ad156",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0423.png",
+      "sha256": "f8dc21a7f7cc7aff4ebd0bc6f98dc170602ab4dfc4ea4b237ca8ef120a531958",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0424.png",
+      "sha256": "5e79bec6d286ac9cc8e2b18994e82b2420d7370a0f8bcba298aa6236a3527ae0",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0425.png",
+      "sha256": "8365e43002b7d64fea34dfa55cc6bf1c1c85a15b8cad8a9ee94222a5c0eb17c7",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0426.png",
+      "sha256": "cf91e5600e92b54dcc4b1961d8739b8b045801c5ba39a02a2af4781fd68df1b0",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0427.png",
+      "sha256": "110e9ba00fc50746e2b49a46e3f3556c7806a455f640414295e3b764d3534e15",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0428.png",
+      "sha256": "18d6d64946bf5c8d577126a9b2c1931bf55e87cc1a8d69023671fa0ad1a9c985",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0429.png",
+      "sha256": "767b9ded383eb5330f26c1d57f4d75a0b1ab40f596dad22b44c9539d222993dd",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0430.png",
+      "sha256": "966718f9de6e6fef2abdbac0c2168168010ef6ef0dcc53edeb0c324044857578",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0431.png",
+      "sha256": "e7bcdf580813ec2c57771e5d1b7459513d926fb1dfb9c4ef1a535380429e4f8a",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0432.png",
+      "sha256": "984f68073cc64fcd4f700b936dc3f1ca6300ace01fc9302573e2b1a33851610b",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0433.png",
+      "sha256": "274848ddc8ab507569e6c838974fedd5c2cd8e174d4a1d7145733ee0572902bb",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0434.png",
+      "sha256": "7cb83225d68f8e579919ab867bb85e4e21c6e0c3336a3da069d2dcdc3d469123",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0435.png",
+      "sha256": "1abd1ceb24192c245dc1e49845a220fc0dccd2fdce10eaa1b23dac4d4fee6723",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0436.png",
+      "sha256": "6bc7f82a8f4abccf6d399200ad5fa41b9cd7549f79957087a64c378c41ae1670",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0437.png",
+      "sha256": "5ba017123e9d96b34ef9182f4080c92cbed3b385048565ee26b5fbed06316e17",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0438.png",
+      "sha256": "f9f4a1c85ad877fc50067cdf3018d1d4ef6144dd438d9d214e956f1583d446bd",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0439.png",
+      "sha256": "bfeac32faf9f8cddab487dba506ae50824703a3c4a1a14fea95ee36ebdd34789",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0440.png",
+      "sha256": "76117d7c1ba3a227acb033f97e0049ebbad131fd74d02e262bd01984c3c9525e",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0441.png",
+      "sha256": "a87922aaf4a12a3a8dee81aec2732ce045e2a94bdb640fdb82005b61b06fbf6b",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0442.png",
+      "sha256": "3c3637c4e6d58e1c542dbfdb1727cf79c920183f42921a25afce190f7bb24515",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0443.png",
+      "sha256": "90488bd53f74da3ea0fa4a9f8c66daf6d239a2a023256f9950d942640e2416d2",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0444.png",
+      "sha256": "a95dab95e301ab33d8db0c89d796f2cd2ea03feecb8c44114c3134a3287a232c",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0445.png",
+      "sha256": "6c756abd0138e105af3a7d0bfeb49d3a867a7d0a7ed5bec77f281514057b8e96",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0446.png",
+      "sha256": "6280d317a6b702478e37606aae86746679f830d7ab987cfd94c153774e9286c5",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0447.png",
+      "sha256": "fb583ba461c8aef8cc21ab79168aa231c39e815936a8b016f3635a4739e0b2fb",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0448.png",
+      "sha256": "ed95270d80541002bbc20f69d3c19d79d1561077ed78e413c112637a7e814bb9",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0449.png",
+      "sha256": "8af59f2a8d0f4fb4d3e2608bdfe7df2927c0c857bcbec1d3fcd6f635ab303dd6",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0450.png",
+      "sha256": "6013657074dfea2d79cf761a45a8ce6ce255e1ce12ed04a74551cd1793990dd7",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0451.png",
+      "sha256": "11189d5cc2477f780a20fa18b56ab86cef7b3146b23145f8198b8ab04e235fc1",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0452.png",
+      "sha256": "22945f86befdc0d64067ddd39293884e4da581dee873b8b9ed8b4f49354577cd",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0453.png",
+      "sha256": "34e7309f1770e22ff32fef4b9ee0f8d3405cf5a06646c9ba301ab7130d075736",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0454.png",
+      "sha256": "0cd78a57c34475ae551d772b9de0c945cf5036a68d27793860f4fd6e9b3ce03a",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0455.png",
+      "sha256": "3f0e1d9431063aaf356720454fcdd0c34ab5a6001856938eea86896da7244ea4",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0456.png",
+      "sha256": "fcd731b6bd6a8b1abd000441ba24b2fc7af1198349a70dbc1c80b0f074fa7812",
+      "previouslyExisted": false,
+      "previousSha256": null
+    },
+    {
+      "path": "terrain/tile_land_macros/0457.png",
+      "sha256": "c5d84bb2cd554d34e9601c54d429bf4b998d0e6b6a49d1caddc31de49cd81266",
+      "previouslyExisted": true,
+      "previousSha256": "048ACE5D95763B29AD123C595208451EFB3FAF0AA6A439732372005C96E869D4"
+    },
+    {
+      "path": "terrain/tile_land_macros/0458.png",
+      "sha256": "92af46c6bdb1bce6d89dae737fbf654b019bb0f5f0e7cce36277eb7bd877058d",
+      "previouslyExisted": true,
+      "previousSha256": "D2628CDCE853D36B3D46452CE3DE331BD7DDC8925AE381ED303B9594EA1B49EC"
+    },
+    {
+      "path": "terrain/tile_land_macros/0459.png",
+      "sha256": "0a77ff58cc9338771836889cf7061699ac03e54816954609f304c835292f42d9",
+      "previouslyExisted": true,
+      "previousSha256": "DF56E0807C5ED8EC4B26EDD6618EBBE7800CD1CF14EB25F5C4E4899D85CD57AF"
+    },
+    {
+      "path": "terrain/tile_land_macros/0460.png",
+      "sha256": "c720ba05d7c221826bfd462b5f43505ef641d675643ba10a9569ffbdaf29bced",
+      "previouslyExisted": true,
+      "previousSha256": "91A1551B2555E1B454D2598F904FED0C2232431CF53FDCEB73B339B98CD9C931"
+    },
+    {
+      "path": "terrain/tile_land_macros/0461.png",
+      "sha256": "4eaea187906bfa0fc54de162ae6f734a9289ae872dadd54973c7a05628a7476a",
+      "previouslyExisted": true,
+      "previousSha256": "FB538BDF5D7AB83B3B229B951EBD38B995502555530C875D5BA77490FB94197C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0462.png",
+      "sha256": "c4efd71469928df6c073d6ff0d4d63ef009c3f95b3b1f29427ad303f491ba9c0",
+      "previouslyExisted": true,
+      "previousSha256": "AE53CF5D7A69CC4F50BDFA92FD1D376BC5C7D2C3D2911206CDD93340D821ECC5"
+    },
+    {
+      "path": "terrain/tile_land_macros/0463.png",
+      "sha256": "b996da8c37f7a5d182bbb8192adee9e6e8ac49dc442222618ffc24fdcb84d271",
+      "previouslyExisted": true,
+      "previousSha256": "C4F0551F39FCC6F77826A462DA393D276974D451AED73C52D83F842454012C9A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0464.png",
+      "sha256": "383546cdc6adad7ede0087cb96a74003e2fe6958782a3443594f856418895d02",
+      "previouslyExisted": true,
+      "previousSha256": "20092F3F2C79FB0A333560704D1244710B3FA5C1937B8C8112D573DC6C63FD66"
+    },
+    {
+      "path": "terrain/tile_land_macros/0465.png",
+      "sha256": "438391b39a2f18d4adbd9f5704283fd623b04c00b1d5069ab7c23d010c6483e0",
+      "previouslyExisted": true,
+      "previousSha256": "732C86200294210E1DBE63A96EE8E65249488799F74336D4920AD9F5E7FBEF3B"
+    },
+    {
+      "path": "terrain/tile_land_macros/0466.png",
+      "sha256": "f8d5c1c2b366addd06fc8a87d705e8d16856731ee7b97ad773794dece419c549",
+      "previouslyExisted": true,
+      "previousSha256": "96E6CDAB1695C3F3EBF825F93BD8E04225769C5281B640ECF1C348814EE78B42"
+    },
+    {
+      "path": "terrain/tile_land_macros/0467.png",
+      "sha256": "eacc66409bd8ca7d8d824523b6db26995f496f52686bf2e664b61aeecaf2c09e",
+      "previouslyExisted": true,
+      "previousSha256": "F0E7CFE81F959567821AB7CC44B67575201F0919709D17B12B83C2EE4FD19AC0"
+    },
+    {
+      "path": "terrain/tile_land_macros/0468.png",
+      "sha256": "b7c8d22c5edff470f3c541c21f742866013b958bd679ab649f91b25352997896",
+      "previouslyExisted": true,
+      "previousSha256": "49D63DD1D6BEA8A4B1CC2202DFE29A90E81CF6B0E0B203DA97953BCFC5561781"
+    },
+    {
+      "path": "terrain/tile_land_macros/0469.png",
+      "sha256": "05b7ad4a03f25b7a1d2a5cb302b49c00e18186b85c253ea13979edd78d2089db",
+      "previouslyExisted": true,
+      "previousSha256": "F0667B6C1038904D74DC76DFC0B519EC7D69D8D937B9D4748C83929D6DA01921"
+    },
+    {
+      "path": "terrain/tile_land_macros/0470.png",
+      "sha256": "b43cee6672f9747c80fa717fb629c318727251f3d68ccc46705337a5fc310a46",
+      "previouslyExisted": true,
+      "previousSha256": "E189ACB3A2ED4B5CAB4A57AE05DA6E2139A18E519572A2EB806707C186653B74"
+    },
+    {
+      "path": "terrain/tile_land_macros/0471.png",
+      "sha256": "ef91fd9ed7141804d63c0211cc559fa9ed8a1138ec928bbd318c883d55323c35",
+      "previouslyExisted": true,
+      "previousSha256": "56628BD455346559F866079441FAF884939BB56AA0AA4FC9754569A639CB02DE"
+    },
+    {
+      "path": "terrain/tile_land_macros/0472.png",
+      "sha256": "89696ed80fd4063c21f4a7908017c0e09a0699fa02cb98a55f234aeeff8dca16",
+      "previouslyExisted": true,
+      "previousSha256": "A5BF7715231A97A23B52CE780EDEDF92A0C58E3CFA39991CBDB7843E4C26EC54"
+    },
+    {
+      "path": "terrain/tile_land_macros/0473.png",
+      "sha256": "a90530e40ca11114e27187ada6f2a0bad4ace2405c54ed38f246f80526c286fb",
+      "previouslyExisted": true,
+      "previousSha256": "AE5414343377BE8F88D2596094AFAA74D6EA9D700619568B4D5FD13BEAA6612C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0474.png",
+      "sha256": "c32e5339b1e729f0491ccdc3a863e8a956017e7c051c13121b70264a66181950",
+      "previouslyExisted": true,
+      "previousSha256": "FE944DFD91D6F276B92085518687E009603609FDA871C638ACB3638DD854BD6D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0475.png",
+      "sha256": "ebe77f8dcf06200b8ed6b02810472208d8aabb05f5354401995079b525a17aae",
+      "previouslyExisted": true,
+      "previousSha256": "6BD5CF5D9B3E70497CC17A6FCCE077BC8F5489F0B1E7B6C1EEB6C1E09E443A5A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0476.png",
+      "sha256": "3152adb4b6c4864790948b34454062c2cd8409243607caf087fa51e8e735650e",
+      "previouslyExisted": true,
+      "previousSha256": "9B805241D7D4CB005068D642AEB545114C579B1531DC404D3B4953947B216C1C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0477.png",
+      "sha256": "031b50b97c5713ab8e91faaadcca7bc2771a2554a1fc462462ac664f098f43bb",
+      "previouslyExisted": true,
+      "previousSha256": "A69273CFDFC2810AEA3E4C3A4A996FB5F694F6CD7BEEC949EDF8B8F3A254EE8F"
+    },
+    {
+      "path": "terrain/tile_land_macros/0478.png",
+      "sha256": "284d2cffa9ff21693fb5c33c10c0fce9d92aa291a96591503e2c50d86566fa9f",
+      "previouslyExisted": true,
+      "previousSha256": "876FE1200AAFFA6935536693CDD9596E721796C72CE9998BFAE6BE618A9AF3D6"
+    },
+    {
+      "path": "terrain/tile_land_macros/0479.png",
+      "sha256": "de2e06c868959eaf59fafb70abe840e3145175fa98f9e4f2eb55c9f7675bf419",
+      "previouslyExisted": true,
+      "previousSha256": "8141598596D5EFCB89ED23D283271C8F6E0E9EB12759FC9673C980104E7BDA9F"
+    },
+    {
+      "path": "terrain/tile_land_macros/0480.png",
+      "sha256": "9ac09eba87556a2cf3cdb424202cb99f94e6a5a567b78aee979aa9f86f980a5c",
+      "previouslyExisted": true,
+      "previousSha256": "E8B53F352C50925051DDD47AAD24B3EDBE4D41D1319D577DAD22E51E5D67B8A9"
+    },
+    {
+      "path": "terrain/tile_land_macros/0481.png",
+      "sha256": "9873c6f62e1089836cd9fd22281c32d2e5759cbda64fa535b23124c4d7765d96",
+      "previouslyExisted": true,
+      "previousSha256": "CF29B1655CD43A22056D8428DE801EF635495748CF145EB345ECC5A611236C6D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0482.png",
+      "sha256": "87127edc3ed8f2409d9430247f23a6fecc48aa4446ab959022996e4f6d23a60d",
+      "previouslyExisted": true,
+      "previousSha256": "9B68ECFA7D053BD6F57C90708FFBD994D10BC7491D814408B1D83C0225F2A108"
+    },
+    {
+      "path": "terrain/tile_land_macros/0483.png",
+      "sha256": "134a1af6acbf2ec22b5a265d5c401137d7e012dd649bb9e2ba9a97f4f4bb6d25",
+      "previouslyExisted": true,
+      "previousSha256": "6C7B96A1D46FA4D3AE3568A2FC032B79D24F5DFA87CF84ED884B471B0195FE79"
+    },
+    {
+      "path": "terrain/tile_land_macros/0484.png",
+      "sha256": "38aea8eef51b35cb5d86c03f392b36d26e491de8bfe7d0111e837b1cb4889795",
+      "previouslyExisted": true,
+      "previousSha256": "4B33236674BFA18C96BBADBF8C2A584502F31DA5E5504435DB6A0584EA45E0AB"
+    },
+    {
+      "path": "terrain/tile_land_macros/0485.png",
+      "sha256": "28a2473fe58e8345e01d77f7c08e0262b23085a35d45ea17f78699da443330bb",
+      "previouslyExisted": true,
+      "previousSha256": "E3035A1FED3B63059E5EEE728BC9F30346A61440FF93D0B3F3B5FD40AE0A16A1"
+    },
+    {
+      "path": "terrain/tile_land_macros/0486.png",
+      "sha256": "b29839193c931170458392b4e9ad82e4861f4dc520393fa2760a9859159e012d",
+      "previouslyExisted": true,
+      "previousSha256": "F28C838C1FD0B39B5BD8C1694516CFAE513E9BEC3FD742974972FAFF9214A685"
+    },
+    {
+      "path": "terrain/tile_land_macros/0487.png",
+      "sha256": "9f386e48b7998677176a3923ca955255f11afec4f7bada98c5bba2ba7eb36648",
+      "previouslyExisted": true,
+      "previousSha256": "606E3EC9A6A48D9E8BEB70B0A003EA17FFDD89279B52D0FF9D37729A31B689F2"
+    },
+    {
+      "path": "terrain/tile_land_macros/0488.png",
+      "sha256": "1778704019a9c65a4babde5278e6c9b7371e6b5998c3c538851734b7ecf5eb54",
+      "previouslyExisted": true,
+      "previousSha256": "89450605347FD0059BCD6D30B2447CA8699A922DF3C4082504264C5EE9286F53"
+    },
+    {
+      "path": "terrain/tile_land_macros/0489.png",
+      "sha256": "a9ac0a07c399a228885a871a23bbc03c0806b0f2bd63c2ea8d3c9ea5ff524e1e",
+      "previouslyExisted": true,
+      "previousSha256": "2434CCA799A4196DF3F26DF23A916A6E61D34F122DFD644A0980509F05D9292D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0490.png",
+      "sha256": "cb7a879964c77dedb083e4f7e451978629807e492e161f8c2dbdb86802172746",
+      "previouslyExisted": true,
+      "previousSha256": "72BD54052A7600244976D1CCA8E23065B704C3FD223C0D1784609A0DAAE35D04"
+    },
+    {
+      "path": "terrain/tile_land_macros/0491.png",
+      "sha256": "99b1112b04b8d9a1538431891f56f251adb11197eb7bb964d3adb15350abe13b",
+      "previouslyExisted": true,
+      "previousSha256": "25C645A4485CE0DA947D65F2195B74AB7B058C702C5A0DED4530CD4AA3F48EB6"
+    },
+    {
+      "path": "terrain/tile_land_macros/0492.png",
+      "sha256": "0bcc0bace6456bc43f2342be1f2bf0fc10ea684a0fbff13a9b4b8d060148c4ac",
+      "previouslyExisted": true,
+      "previousSha256": "D8EC5F87101883B58F0CEB0D9B606DDE97574B5489784DD2D77AEB117EB98E53"
+    },
+    {
+      "path": "terrain/tile_land_macros/0493.png",
+      "sha256": "cde1f04a5ce25474ac9e7c3c11b3579d6e466ef6b893c37008effe59b02fca58",
+      "previouslyExisted": true,
+      "previousSha256": "CF3EA0C3C5E9F43EDEAAE374907559140CFE3599FBA3FFBDA2BD0CB975FF5923"
+    },
+    {
+      "path": "terrain/tile_land_macros/0494.png",
+      "sha256": "7fc5570bc6fa1a5efbc43bcdeda3f8317ec2a39ae45c9de7984efaac00746f6c",
+      "previouslyExisted": true,
+      "previousSha256": "62077E4F8C8C59DF45180A16F3223F32189D9EDBB15DD4900BE89C70F2309152"
+    },
+    {
+      "path": "terrain/tile_land_macros/0495.png",
+      "sha256": "ba350ce70e7b4eb9a5d4c29016dbb8468dff53b0d855f9d388621671e05fd37f",
+      "previouslyExisted": true,
+      "previousSha256": "AA5649203EA36DEE0B927B0F0BEB2C017727796AC3854862089A2577446ACA2E"
+    },
+    {
+      "path": "terrain/tile_land_macros/0496.png",
+      "sha256": "5a5a4a1516afb2671c764bd80f73d611ec3155beb014deb3224dacffba43abb7",
+      "previouslyExisted": true,
+      "previousSha256": "04C07E6BE3551640FA14637895B2F864DAD04C1B130E283CD146E400328869AF"
+    },
+    {
+      "path": "terrain/tile_land_macros/0497.png",
+      "sha256": "e86f350b0b8aae4aebbb441f0c0b6682166330a474305eebd8733bd4fc24bd48",
+      "previouslyExisted": true,
+      "previousSha256": "BF48409BDE3FD0227324CE554B9776F02583DB1F64F7603D80EEA350483E956D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0498.png",
+      "sha256": "d112b646d4a8f36d95ffccb04f7699bd8d77d6ea3a8a9d905de379662e8c4e56",
+      "previouslyExisted": true,
+      "previousSha256": "6AFFD2DC8919EB2C825E68B35096581D9188CA65364BE12A2F13EFEC63CEDCA4"
+    },
+    {
+      "path": "terrain/tile_land_macros/0499.png",
+      "sha256": "df12019e8cbfd49bf4e29381042ac96941ac044c7395780dffd720a7ca8c05e3",
+      "previouslyExisted": true,
+      "previousSha256": "CEA7B6AEECFEDEF6ABF42B84DDA7AE0A792E5CD60CF033704262AC977908EABE"
+    },
+    {
+      "path": "terrain/tile_land_macros/0500.png",
+      "sha256": "d2011fdfbc038a610ffb528d6253d76c4b92d802bc34561fd2fba8c3cab07697",
+      "previouslyExisted": true,
+      "previousSha256": "0A8F0EFDD44BEE93E95815424366ABAC76665D8694C101935C631A5038529AA2"
+    },
+    {
+      "path": "terrain/tile_land_macros/0501.png",
+      "sha256": "85f03ab5bba73b34437b3f02fdb01008cf5fcb4b10a16cddeae834dbdaacb039",
+      "previouslyExisted": true,
+      "previousSha256": "5A1C08370D6F29B3676BE7065C82E19F3C4B788216BBD72E9549ED239B6F7F0C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0502.png",
+      "sha256": "ab1e23a6644e75d73f533395e2edc9e5663e88760ef05d67fa6f172fc40172a5",
+      "previouslyExisted": true,
+      "previousSha256": "E2503B12F9563130AC74EB8E4C4CF24F7FF85D557DB5A98DF52F3708D53F511D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0503.png",
+      "sha256": "c6a222ba5836f25c4b709f078cd294f014613c7606a5251b749cd8b4e05fb385",
+      "previouslyExisted": true,
+      "previousSha256": "BD6A365F2988ED6F134FC3004635BB2FD5BCC5177E78386C696647E546A30613"
+    },
+    {
+      "path": "terrain/tile_land_macros/0504.png",
+      "sha256": "02256368a076362854d25affa4b065556e17a46de8a5ae8da2d7f49173b7f57e",
+      "previouslyExisted": true,
+      "previousSha256": "EB9AB370E73F5D2AF739F55EAB1B1A7439E407F1B6C6B1333253C9081D742ECC"
+    },
+    {
+      "path": "terrain/tile_land_macros/0505.png",
+      "sha256": "82367c986271201878b23ba3c4b0edee20ed47ff13dfdf54a5b2e78f49f2d7a7",
+      "previouslyExisted": true,
+      "previousSha256": "33D02EE6A4068F778282AED6FEFCEF8A3AE7221A7AFB88228BCAFAB3146B54DF"
+    },
+    {
+      "path": "terrain/tile_land_macros/0506.png",
+      "sha256": "1af7f95f086a06edb2dd2aec9faab719e05f04f9de3d1f256b1f5a8995dee39c",
+      "previouslyExisted": true,
+      "previousSha256": "DCCCC556E50371E028411DAF110644AE310705F4A2219728C86509B840876742"
+    },
+    {
+      "path": "terrain/tile_land_macros/0507.png",
+      "sha256": "6d95fcc25e58521e361696e654355c9ae00c758c280bcd36dcc9c22f5bdc6bb4",
+      "previouslyExisted": true,
+      "previousSha256": "C9E03067A3BA65AB903FCDBF578372D034C532A74322EA5B5DAEC473FE7E2245"
+    },
+    {
+      "path": "terrain/tile_land_macros/0508.png",
+      "sha256": "e8e314121eda2b51ab5812340fee00e6870ca691f450548410a69067d504d82f",
+      "previouslyExisted": true,
+      "previousSha256": "789ECE88A1EB1A01E48F5B6D12675E7FD1EE816A862A5C0C7EDBDD68561D0DB9"
+    },
+    {
+      "path": "terrain/tile_land_macros/0509.png",
+      "sha256": "318e0ad06c9f1cc4a4487e0ccba1ccefbe58ec46656cc19b17bfe70413c00ba3",
+      "previouslyExisted": true,
+      "previousSha256": "52AF8B53483FAAB4ACA58B067F43B6DF0D32A7188B717514E75F4C19B467CB04"
+    },
+    {
+      "path": "terrain/tile_land_macros/0510.png",
+      "sha256": "96d0c77c7786e159506e6332d9481c3a4249daa4ddf67ab4ecc3e0eaccaec335",
+      "previouslyExisted": true,
+      "previousSha256": "6ADD2BAB6DE163C90283BB8583D25661A736E9816D0AA556680A69E4AED8FE5F"
+    },
+    {
+      "path": "terrain/tile_land_macros/0511.png",
+      "sha256": "501fbfde74b7ec509a9dd122ff4fbaaf089cab4e4b7391733abea23e0e27daea",
+      "previouslyExisted": true,
+      "previousSha256": "2066747DD3B0AF3778FD0338CCAE401A58C572380C544764803369A3E5095CAA"
+    },
+    {
+      "path": "terrain/tile_land_macros/0512.png",
+      "sha256": "2b65f042733dcc89fd0af59bf127dccdc64dcd131b08d23c0297e01f332591cd",
+      "previouslyExisted": true,
+      "previousSha256": "3EAA29E07872432CB86C5CA28E42E02C5C1AAB9A5A31928B4161178923E53959"
+    },
+    {
+      "path": "terrain/tile_land_macros/0513.png",
+      "sha256": "987134756e53efd1cac26bd364943bbab0c1c8bc884644219bc26d2238911901",
+      "previouslyExisted": true,
+      "previousSha256": "3B256D6B632AFFB8560072E5A01EBF664161645E1C13858CA9D0A3CBD914D373"
+    },
+    {
+      "path": "terrain/tile_land_macros/0514.png",
+      "sha256": "383db7963804c708f8e7a7744de30cf1863210456c5bd8c2fe315877ad7f2b62",
+      "previouslyExisted": true,
+      "previousSha256": "2DECC959600524B7A8F19DEE2DA06E2C588D6068BE7ACB7AF0017952D9CAE4EF"
+    },
+    {
+      "path": "terrain/tile_land_macros/0515.png",
+      "sha256": "7951497676c806a24c48f66e29ec15e15a6f5f986a08bcf8137c8a2575e971e5",
+      "previouslyExisted": true,
+      "previousSha256": "8D8C354E1740B11E9869BD69EC25DFA475B4641F4B3611CEBF43E3EAE4B4A771"
+    },
+    {
+      "path": "terrain/tile_land_macros/0516.png",
+      "sha256": "0b0d63142e532f935f2a96f140c6e4934cfa0075d5fab5154dfc60efa4130513",
+      "previouslyExisted": true,
+      "previousSha256": "7DFDD8BBB768AEA22B7019634F3DDA0B7C4A594B1E68F8AD136AF104B2D0DB9A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0517.png",
+      "sha256": "8a5cffd25ad43d7a2301d25986d81c3822c3454e0edd96657bd4327ca47e5763",
+      "previouslyExisted": true,
+      "previousSha256": "BE4438BB5E4F7DB29C7EDC9C4E79C07FA442401DA6E2CA449F0A9875DB0D0F3A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0518.png",
+      "sha256": "c05ea130cd2aefd2330b923bfe46aa8e9da902ba41c7a435c58d01ec287083ad",
+      "previouslyExisted": true,
+      "previousSha256": "2DCE0AD992053948F0DE6C801918701E4669543763E685C78D947B9A8C9B9B80"
+    },
+    {
+      "path": "terrain/tile_land_macros/0519.png",
+      "sha256": "dcf85051913f1118aae5693109294c55eac9f2e3a478bc1e79d93e5ad357d40a",
+      "previouslyExisted": true,
+      "previousSha256": "4D52854C873924A92B824858A41CDF4E9FC7245C08DF14EEDC790E917E323B2F"
+    },
+    {
+      "path": "terrain/tile_land_macros/0520.png",
+      "sha256": "4b87bcbca985d4a165f539bcd4d7cfbcf3e40c30cdba050fb05d747c6a38ce77",
+      "previouslyExisted": true,
+      "previousSha256": "8C9822DF1B38800150EED7029E424B3A9EB1F652BDF697022EE7783344914812"
+    },
+    {
+      "path": "terrain/tile_land_macros/0521.png",
+      "sha256": "fb410ecbf575718f0a0e2abb41b65616bc2f18a135fd3b328bddf17aaaf851f8",
+      "previouslyExisted": true,
+      "previousSha256": "1BDC990B336151C7FE227E4AD1EBEA55957987B5A5785691EB5550A9CABAAC33"
+    },
+    {
+      "path": "terrain/tile_land_macros/0522.png",
+      "sha256": "6933d87d0d1525221d3176db124706784d67049fa2e529b59160b865a1935a9b",
+      "previouslyExisted": true,
+      "previousSha256": "B8619AB6739BF0A13F3A7C0D5A063B0163EF8227746BC54816DDBB7444006EBA"
+    },
+    {
+      "path": "terrain/tile_land_macros/0523.png",
+      "sha256": "db50547f51c79279cae66bb29dc1741929adf53a77cdbda93fb475a5e6792fbb",
+      "previouslyExisted": true,
+      "previousSha256": "49E7C3F636AAD36D533BBEF0D2748D2E86B992E23395B6DC6BCD1157E4FB493B"
+    },
+    {
+      "path": "terrain/tile_land_macros/0524.png",
+      "sha256": "37e9f169523eb0b541b66f0cdc9a9de0ff8983404c294813916c991aa9a5f776",
+      "previouslyExisted": true,
+      "previousSha256": "C268FFF539D23B99FE4F821C6E01B4DA37BE4AD39ABEB2479C5DE5722E273160"
+    },
+    {
+      "path": "terrain/tile_land_macros/0525.png",
+      "sha256": "3162f6d6b4b651b5b2b4f49b462d54e6a30669c930297919677244f920084d60",
+      "previouslyExisted": true,
+      "previousSha256": "121EB690740FB3B443D316D2D60158F8EA41E7F987F816138A1AF042A75B7824"
+    },
+    {
+      "path": "terrain/tile_land_macros/0526.png",
+      "sha256": "90f2a7a426f40c1cf4467064451e73a807307703dda3977b3c988e978783d576",
+      "previouslyExisted": true,
+      "previousSha256": "B818561E15BEF4183507FAEA009D0750FB8807433B219D7D0E0D9657D59027B0"
+    },
+    {
+      "path": "terrain/tile_land_macros/0527.png",
+      "sha256": "ac6eec69a0d3eec5901486b0ee89b952c54938455e4bc8d1a44df4947f96e57a",
+      "previouslyExisted": true,
+      "previousSha256": "ED30EF80697BC9F74C54B554CBCC45E16A03A3379BFEF6BC54FF224C3BC346D1"
+    },
+    {
+      "path": "terrain/tile_land_macros/0528.png",
+      "sha256": "cb8e6e265b0ef73d62fba457893b0bba7372ff7a57c2d2cda3ccc3a29c921333",
+      "previouslyExisted": true,
+      "previousSha256": "C1F8A2FF7FC0886D8429E00ECF0ACB342D98C695B2CAA5CAA2B2CDB9B930E4F5"
+    },
+    {
+      "path": "terrain/tile_land_macros/0529.png",
+      "sha256": "b22a4462c0c88c133e157ee9dc51358fa91ed4857578c545599165291e262e55",
+      "previouslyExisted": true,
+      "previousSha256": "2856F88E08C2EE9438637DF6BF7B56F0F307731477E606F78702E70A1ABC1B62"
+    },
+    {
+      "path": "terrain/tile_land_macros/0530.png",
+      "sha256": "b7ce97eb3065d51310cf639ec19b3a75a167a2db092bbd119607a7281310129a",
+      "previouslyExisted": true,
+      "previousSha256": "A569469FB67E012C6D7ECC71BE87EF3E157FBC5B384689A8080DED7B375FB676"
+    },
+    {
+      "path": "terrain/tile_land_macros/0531.png",
+      "sha256": "22d7b2029c6538883cea6b2a973d159d00b23fd4356a2d9bc7458ff838a60598",
+      "previouslyExisted": true,
+      "previousSha256": "4232FC0C82BDE7B90B978ED531B1D62462C464F19D63FBE0E6A270D07BEFED4D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0532.png",
+      "sha256": "42f6c09df7382cfdca79485635dfbaf0007132ae318dc4d20c66adf2b757f393",
+      "previouslyExisted": true,
+      "previousSha256": "6CD3B1AA634CAA76E3C0CF6E5EC4E261023F5485E808F4167DE48B7D0AE785FD"
+    },
+    {
+      "path": "terrain/tile_land_macros/0533.png",
+      "sha256": "f52e43c2b1797f13c203879539709735a91f2a0ab3c0210667c83dcf370da755",
+      "previouslyExisted": true,
+      "previousSha256": "6CA1F358B892B058471836F926E0AEDFEBE7CFE46B6F43F3D1F9F161A59C64B8"
+    },
+    {
+      "path": "terrain/tile_land_macros/0534.png",
+      "sha256": "5119b4e047ba5d2b8fbc6e81980e0d88592a29739181220ba79ce104326db318",
+      "previouslyExisted": true,
+      "previousSha256": "AB7434511E55177E867C23D0383A5B4C1E40C34022F95512D0AE15E25D2A478F"
+    },
+    {
+      "path": "terrain/tile_land_macros/0535.png",
+      "sha256": "08218441ca0579cf6b30f50208191e41bcf3c65c503de1cccb99745c7b3c49f2",
+      "previouslyExisted": true,
+      "previousSha256": "74D055BDE4D4389657D871FCED2B91752FC7FCAC03A8DA40ACF6BED58FAE8819"
+    },
+    {
+      "path": "terrain/tile_land_macros/0536.png",
+      "sha256": "2110710344d62cc4fb88b2adf27ad16b4cd6752bcec394ef5d57740463c4ac46",
+      "previouslyExisted": true,
+      "previousSha256": "F2BBEC27FF4DEA0DE9A9E2F5B1346CD380776365624DD748F9718DC13B44ED04"
+    },
+    {
+      "path": "terrain/tile_land_macros/0537.png",
+      "sha256": "441a1797cd14a3ee7dd15be8e75e21fa394936f6e526946a39bb1183e506c160",
+      "previouslyExisted": true,
+      "previousSha256": "13107FED670B94DC48EB6E274C37203514C83A2DC21D7D859FFD4E3318EBC883"
+    },
+    {
+      "path": "terrain/tile_land_macros/0538.png",
+      "sha256": "5fe2ae77f44b627ea2ef3a4c63d17ec47a02ef0bca3e38b874edf509a1be3898",
+      "previouslyExisted": true,
+      "previousSha256": "4BDBD8BAE63D514D572F384ABB5045EA788231059D3AE30BD1DF3C14ED00F27B"
+    },
+    {
+      "path": "terrain/tile_land_macros/0539.png",
+      "sha256": "6478fa9dcc9dfc455ed69bbb436d365addd1b293945255cc14e24a4f877e2ffb",
+      "previouslyExisted": true,
+      "previousSha256": "5F76324B582EFA7408DA612DACEC6360F11467DDFFE874FE4F86835E178FD268"
+    },
+    {
+      "path": "terrain/tile_land_macros/0540.png",
+      "sha256": "e9388d4c2b518e9fadf1f4516e3bcaf60f7ddebf2e18da2e8cef9704c5cd48b0",
+      "previouslyExisted": true,
+      "previousSha256": "3C86ECFD3DE7DD6E44F716B3524D1FFB0779B7ED33364527EECF1EA558BBA6DA"
+    },
+    {
+      "path": "terrain/tile_land_macros/0541.png",
+      "sha256": "d8460e09097bf86791bf9b6e1fd6c7f26d645251bd91f80d01776b5547b05cf1",
+      "previouslyExisted": true,
+      "previousSha256": "D2B60BDEE44182C669CC1246472A38CC9FB6C7482DC04C618344111A8CC8E6C6"
+    },
+    {
+      "path": "terrain/tile_land_macros/0542.png",
+      "sha256": "0af0fb5191acd164c5301b3b71550b7582973d42b2fb986b974c1f744dff0068",
+      "previouslyExisted": true,
+      "previousSha256": "412C835414EDDA60AA94A0DE351948433A252526387C658D3B2573C44965391C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0543.png",
+      "sha256": "a248e3a5fe812c3785ecc7f7677a7b3634a51bff30e6ccbff633564dbf39c54a",
+      "previouslyExisted": true,
+      "previousSha256": "4DD052F0B6B4241AEC59172FBCF8B0E2BEFDAB59E426CBD9A9E8CE68F981EECE"
+    },
+    {
+      "path": "terrain/tile_land_macros/0544.png",
+      "sha256": "1ea53d1673c49a56e062821d1ba1380ee8bb1cf9512f8a13bbc873e471824750",
+      "previouslyExisted": true,
+      "previousSha256": "8997D97AD255394EC2E9D92B27B2FF4D628A78893CA51CE278E188EED98A1F3A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0545.png",
+      "sha256": "dec8dd832bed67071bd8591aeb40f487ba7ee92298fd6a643027cb670a0895cf",
+      "previouslyExisted": true,
+      "previousSha256": "F25A78E13968183B50F7D6F07A0978692092AC11E2D116D3C750F0CD5A2D1EB1"
+    },
+    {
+      "path": "terrain/tile_land_macros/0546.png",
+      "sha256": "03619b33add45e780ab76c23ccd6740e560a2e91b39b4e84ae413455ab1c5fc8",
+      "previouslyExisted": true,
+      "previousSha256": "88D4C86E43F8F99201A0D3E80434B8B4A38CC1386C5C6DE10C074072A5353140"
+    },
+    {
+      "path": "terrain/tile_land_macros/0547.png",
+      "sha256": "126a2f8baba3e3b286249db0836fb222ec5bc5efbc6a9bde429a1c458995cbb0",
+      "previouslyExisted": true,
+      "previousSha256": "399BB5C815F7E2B30CB6369296600548F2C0BCF58F67035D6449FDFD7C64149C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0548.png",
+      "sha256": "618b968d0e80309d430e96508c6924032f3dd67a89558ff7c66647fc7afbf5f3",
+      "previouslyExisted": true,
+      "previousSha256": "DFC55DD033A9E343B405C71B9109D627B9B1680BD0B20DB2EFB2B6B220B46B64"
+    },
+    {
+      "path": "terrain/tile_land_macros/0549.png",
+      "sha256": "0e6f473cad8a070a963c75ae64e56cf154f8ce8f28fb29f06167dd2e1811e34b",
+      "previouslyExisted": true,
+      "previousSha256": "A32984669F4290FDB67F777A70A4CBDC105D7F6E15670BB715F7D0275735B31C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0550.png",
+      "sha256": "924ae3316ee0cef502b825eebb585bedf45de7742ffdeae3691641a2fb841e5f",
+      "previouslyExisted": true,
+      "previousSha256": "6FDD42F053F8294AF49060F7BC8CC28B9BF83E6EFBA550D0AA3D8C3A9E69A016"
+    },
+    {
+      "path": "terrain/tile_land_macros/0551.png",
+      "sha256": "70d88868bc91b42407919942ee452f2f7e19cec7c9f4f96a0e5f55673eb639a7",
+      "previouslyExisted": true,
+      "previousSha256": "4AF66C20753751B5B5F3A1FC469E05FE26AC00E2404D42FFA344250C8F33CAF5"
+    },
+    {
+      "path": "terrain/tile_land_macros/0552.png",
+      "sha256": "6b07a1a38e92c710d232856e3028c695731164ec36d3c61aa5425758ed562bdb",
+      "previouslyExisted": true,
+      "previousSha256": "7BFFBBDAC463DBC76D53E0CAEBEBA0639CA1D984C8E2692745EDCA59FC18D84B"
+    },
+    {
+      "path": "terrain/tile_land_macros/0553.png",
+      "sha256": "d29a6013a18d9e49838993fa2d3bccd150725fef7a1ac7596523a070fcf7c95a",
+      "previouslyExisted": true,
+      "previousSha256": "6DAE530BDDC2E6EFE77B371C25A82E3631DA520123154DE5F1986B334C9055DB"
+    },
+    {
+      "path": "terrain/tile_land_macros/0554.png",
+      "sha256": "6283a34bf0633a424406f6184e914c8604e2bd92645c7023adc40618620145bd",
+      "previouslyExisted": true,
+      "previousSha256": "B9314A67306E9196C063B2DB0E8E8182E726FE3ED7C6A3CB91A5EF78BE4594EC"
+    },
+    {
+      "path": "terrain/tile_land_macros/0555.png",
+      "sha256": "8a1bbc5ea848ce231ab658b6ac4448d5de2e8772d027330f2b7a91fdd2180925",
+      "previouslyExisted": true,
+      "previousSha256": "187B22DF9E011530A4F9696769A0C7DF1E61ABFA8BBE4125641E81403B151289"
+    },
+    {
+      "path": "terrain/tile_land_macros/0556.png",
+      "sha256": "07db17f8ee44dc7703fdd4d9b3059bf9c9932d5055ce9069c94aa0d5dbe195f8",
+      "previouslyExisted": true,
+      "previousSha256": "66FD1FE94C74FE5807E0C4915D5D95FA7FE9DAD7EC5FA2544000BDB632AC6581"
+    },
+    {
+      "path": "terrain/tile_land_macros/0557.png",
+      "sha256": "462a2effc3e00ef09d2721aa7c27a62ff84c4a18d47ec00e2483ac468e32c452",
+      "previouslyExisted": true,
+      "previousSha256": "A8E517B595AF75069D6C2CA594425DD3DA03F3D13D61DB678A23B1E0B40F6729"
+    },
+    {
+      "path": "terrain/tile_land_macros/0558.png",
+      "sha256": "1bd75db97183a1aeff24ac80b6ed4e7f6bfda374b6212cdf632c135902b3a511",
+      "previouslyExisted": true,
+      "previousSha256": "42EF81C6145ED33955576D5EC259E86F90D178B84313C25006B7FCCECF8FAE4A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0559.png",
+      "sha256": "f0b3104c620d1c3737df731bdc99d9941c3f3f95e3a1c1eb88afcce5bfc40273",
+      "previouslyExisted": true,
+      "previousSha256": "057FEF5E8793D1E6EEAB69B95910B49EDB7393F1C39553D9394906777C99BC66"
+    },
+    {
+      "path": "terrain/tile_land_macros/0560.png",
+      "sha256": "dd9701b78bdf680865c88f04a8eec988b7c09b64e0c6a22f4d77cac93bcf0690",
+      "previouslyExisted": true,
+      "previousSha256": "E0BC1B63A6937B7A80921AFEE577D771A719B0F1F4450CFAB5FF688691FAFD47"
+    },
+    {
+      "path": "terrain/tile_land_macros/0561.png",
+      "sha256": "9a9149031b627d5e3d2773617eb89c3aff315233e296166f395de87e4bcc8b8e",
+      "previouslyExisted": true,
+      "previousSha256": "93C40B332C70D29D34D427354E7854DB9EF82B57D57AD721EFD01CD28AF1CA3A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0562.png",
+      "sha256": "fa008746a4926b4a4f2d909a57b61392c83dbc50c37df9e54a9782c0065bce16",
+      "previouslyExisted": true,
+      "previousSha256": "D006AD23631BEE70ADD70872DE82481759DE3516DAF2380972875643B924FDCD"
+    },
+    {
+      "path": "terrain/tile_land_macros/0563.png",
+      "sha256": "412acba2e57bb17d389165a11e15c8adad1411d6f46fb145ff0c034e96109f5f",
+      "previouslyExisted": true,
+      "previousSha256": "25CB68DC2C2456AB2B3B19903AF2FA20EF9A730E5E8AEE27F15B6A39FD6E1E01"
+    },
+    {
+      "path": "terrain/tile_land_macros/0564.png",
+      "sha256": "c167014039e3cdd54752c3284afe1628392f49af765af55cba6977dd70a70f78",
+      "previouslyExisted": true,
+      "previousSha256": "D962DCFD6035EE55411AB7FB184579F0117B5020D70EA4F4CA78539ABCD0E83E"
+    },
+    {
+      "path": "terrain/tile_land_macros/0565.png",
+      "sha256": "be00ee0562d9349c64971180f252971c64f21c9ed4f2fe8c3d33768b0fcebaf0",
+      "previouslyExisted": true,
+      "previousSha256": "8ACCCC4825053E9C2E35C72F11BA737A0ADF1FAB79DACB6E300F702A7BF3739D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0566.png",
+      "sha256": "c3c9795298f511f7e0c9946a313c38da46ef9f457d9f8801c16b67d7d8f2c839",
+      "previouslyExisted": true,
+      "previousSha256": "CF35817AE8A2CC849BD950D8ECE540814D00F90F4ACF7329DA9477C534517E42"
+    },
+    {
+      "path": "terrain/tile_land_macros/0567.png",
+      "sha256": "a51bd286307d7f5395a39cbe44abd1a6021b11e3954b45008d93fcdc8e43424c",
+      "previouslyExisted": true,
+      "previousSha256": "BAF740AEF254EA68000470CACB2258972C70738061FFD1AF87A61DBCA6E7CC80"
+    },
+    {
+      "path": "terrain/tile_land_macros/0568.png",
+      "sha256": "6515a96ac288ce3e9a430944ad960c4eea93f930c53abe95a7943184600e51e5",
+      "previouslyExisted": true,
+      "previousSha256": "E297DD535F542B955B9DCC310EA804E4D5A7CD01B9B4816CA4416405EB4F39F7"
+    },
+    {
+      "path": "terrain/tile_land_macros/0569.png",
+      "sha256": "9497bf2d2e6de30633c108c62cdd8c3ac39e7bfc23f18dc0d1d50eebc4b55610",
+      "previouslyExisted": true,
+      "previousSha256": "798D9948B9F87651B5EE7CF8C2198A16059F584843B3BE447C078D6279D06E2A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0570.png",
+      "sha256": "707c63ad9617425cb86cbd48699f1121498689c72a8698935010e93e86f50fe3",
+      "previouslyExisted": true,
+      "previousSha256": "BE939A40C469FE9F70D5BAE3DDBE110CED9F3F687CD572725A62301480BA24BB"
+    },
+    {
+      "path": "terrain/tile_land_macros/0571.png",
+      "sha256": "9dcf9970e21a0104135b26ff3ad7705050690e4213989b9eb90cc493d55e83f5",
+      "previouslyExisted": true,
+      "previousSha256": "7AA938EC9D6EE59A9C84EF42573CE07F8A0BCCF175B1F9FC73AEFBE5524F6BB5"
+    },
+    {
+      "path": "terrain/tile_land_macros/0572.png",
+      "sha256": "5eeb4405fac6d6c432d850517f79051c8d4f6ab177f4c0f10129ccb26beb2970",
+      "previouslyExisted": true,
+      "previousSha256": "B006B040CC2623941EDA9C69FF594635924CD9B9C01F5FA62C530687428AC33C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0573.png",
+      "sha256": "f7a69777d9dc2c24dc09fda53790287d870dbbb4e8e503811200a9cf900073ce",
+      "previouslyExisted": true,
+      "previousSha256": "F489D154059F76BCE82E65620AE88B6E88A4B2FCC961ED5BBD2373634114D767"
+    },
+    {
+      "path": "terrain/tile_land_macros/0574.png",
+      "sha256": "63ecba2309a346bc2fe145be662a2966a268e9b561b01eb7268a2be6df46c781",
+      "previouslyExisted": true,
+      "previousSha256": "BF2EF3244A9903253BC2699B4BA49B0D0F74B1E7A8FB46F1409BCECC611BE777"
+    },
+    {
+      "path": "terrain/tile_land_macros/0575.png",
+      "sha256": "03d01d789b3d713b1709454fc18d78fe7a5379668f6ffb64df7b1f5539434c3f",
+      "previouslyExisted": true,
+      "previousSha256": "B391D5CEBF16E62C63E32CB73F494AB46CF818AB5DC216BC0E0607F3BD3812B0"
+    },
+    {
+      "path": "terrain/tile_land_macros/0576.png",
+      "sha256": "f394e84bf385bc52009868755bf33d888db458ac11ff6d105801ebebc6740a2b",
+      "previouslyExisted": true,
+      "previousSha256": "33748009FC1714DF5244CC1A78830F68189EA8F1416F5B8A7C167E357ACC739C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0577.png",
+      "sha256": "ebb21fcc4a7db2286dabc7783bf5fadff3b0bc78ba5f493e790f2789fd7d3427",
+      "previouslyExisted": true,
+      "previousSha256": "7FFBFE8B53BE17A5CCA1F5C50D01499506EBB9D48DA60C3AF1F20839D9A583B7"
+    },
+    {
+      "path": "terrain/tile_land_macros/0578.png",
+      "sha256": "ce259d331c57196dd0e89caeaafae37fd5244f3d93cadd84a308fcf914c35e35",
+      "previouslyExisted": true,
+      "previousSha256": "7DBBEEB6C435A6A81CB858BDAADF00BCC2F5DA4EC480F804E110DC2DF7E7E26A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0579.png",
+      "sha256": "d347478863d69cc5763ee2b868c71738535308bacd48d8fe8349d5adb99b609e",
+      "previouslyExisted": true,
+      "previousSha256": "837DA76801987C8C1E9C1F2808FB51C9A8D15469906F3064968C63A85C8DCC83"
+    },
+    {
+      "path": "terrain/tile_land_macros/0580.png",
+      "sha256": "9ec08f7777187f11ec3b432ab5aa0bf5839733d700719f7a63fc59c5f102105a",
+      "previouslyExisted": true,
+      "previousSha256": "514A9776E0A8F4E124DBD19027FB9308BE709AF996E5CD2B8696294BCCA8F2E7"
+    },
+    {
+      "path": "terrain/tile_land_macros/0581.png",
+      "sha256": "b9413504d5f299917aea56c7a82ea2a9e1f684f683ac05bc1ff06c7b5021334d",
+      "previouslyExisted": true,
+      "previousSha256": "1CA664A49705DB4012B29D2042425939C379F44377793A6521411A90585FE4C0"
+    },
+    {
+      "path": "terrain/tile_land_macros/0582.png",
+      "sha256": "e16904a7ef844d0e2290e39eb09035e4977c4954a2cdcb80e582915556a689d6",
+      "previouslyExisted": true,
+      "previousSha256": "4851EAA117C641B07FB27B0CA6A9C56F83CE2627733605CB0890922F43D67F3A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0583.png",
+      "sha256": "8d203c5a5a21507b84ce810aa2da7398c11427aefbef07e4b3e48bbab01a0793",
+      "previouslyExisted": true,
+      "previousSha256": "8F04DF0EB51D2384E1126D0BB0B9D44774802C0013AA0EAC91C3AFC39CD20528"
+    },
+    {
+      "path": "terrain/tile_land_macros/0584.png",
+      "sha256": "481b5ec0faa6b903f73e698ba3530e77f57dc9521a6c735dc5db6827c6c6059b",
+      "previouslyExisted": true,
+      "previousSha256": "ADE43A8F16BF39A976773C8BF70FAAEDF700942D3CAC9567D7227776B04B7126"
+    },
+    {
+      "path": "terrain/tile_land_macros/0585.png",
+      "sha256": "ba8ee42397c43c3911df42e97e9d49e734a523c7647fdffcdcbc57a067de13d9",
+      "previouslyExisted": true,
+      "previousSha256": "702D066BBEE53026BF15FC1C81DEF28E35632A2689F0200AC013C6CB0A75AE40"
+    },
+    {
+      "path": "terrain/tile_land_macros/0586.png",
+      "sha256": "cd5276091a39a8ff7bbe3ad47fdd63b6031aa8bea129f62a6a68cf41f55d2f40",
+      "previouslyExisted": true,
+      "previousSha256": "A8D5A8F4EED5210838B95B5BDED1D8C77541E9736999516621AEFE1F5DE9E253"
+    },
+    {
+      "path": "terrain/tile_land_macros/0587.png",
+      "sha256": "cfe04e2be78b3cc0baa844974eed6e481366841b856bf7378706015d6935c2cd",
+      "previouslyExisted": true,
+      "previousSha256": "CCA5483B5C826CE9CABBE5A57A59607FC31A2696AA0B74B239D2C843E6150B5C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0588.png",
+      "sha256": "63977a0632860757bf0e92fafde8b86b470f4690841e6ce58bfe8dfcc69d48e4",
+      "previouslyExisted": true,
+      "previousSha256": "005CD1B15CEAABB15E9E22028D9E5FFEBF13162F2BEF7CA43F1705F233D68CF2"
+    },
+    {
+      "path": "terrain/tile_land_macros/0589.png",
+      "sha256": "22bad39488bcb484140c5d0af0c224ee3c2fb34e51c2dbc356b579d2007d90d8",
+      "previouslyExisted": true,
+      "previousSha256": "C7EC2462DCA41F47156908C2ADFCA59D0B7A9BF99E82A77805FC55F5EA1DC859"
+    },
+    {
+      "path": "terrain/tile_land_macros/0590.png",
+      "sha256": "741e9f9c7a4d45cb379f771cd3668226adef622c4c7e1baef1f4c2a0259c5040",
+      "previouslyExisted": true,
+      "previousSha256": "F3147B9A578C93C201BFAB5C91F9448B6C9A4F8D654C000836FD238B85935C1F"
+    },
+    {
+      "path": "terrain/tile_land_macros/0591.png",
+      "sha256": "67281dd0f73ff2f066189245fdf8537803950ac5ebbc51a3f431562e40fe2cbc",
+      "previouslyExisted": true,
+      "previousSha256": "42A86664BEE1C76550EEA114EC0A33AD1215AAB2394481D0C5A0FD6F9F956AF9"
+    },
+    {
+      "path": "terrain/tile_land_macros/0592.png",
+      "sha256": "27c8d27fb1df9e87efb614cb3c9b6d7b256f642438deeca5dc23783d864548a4",
+      "previouslyExisted": true,
+      "previousSha256": "CBAC5988E2396611C66C57F798889047AFF882663B572BD7BDB5E7DF1667595F"
+    },
+    {
+      "path": "terrain/tile_land_macros/0593.png",
+      "sha256": "b07b5bb6741c267cdc10a6c457bc99b1862f3372307bbcc1a03d2ec05bb29f3d",
+      "previouslyExisted": true,
+      "previousSha256": "968A2053F30D0BB6EEFC9AEB83833DBBBE7C6E2E187633D02855CE4B7FF543AE"
+    },
+    {
+      "path": "terrain/tile_land_macros/0594.png",
+      "sha256": "5bf3b5d773213aaea7f71623080523f621103429640b628755c5679e34d8aa1a",
+      "previouslyExisted": true,
+      "previousSha256": "C7BD53838222F092C273E237B25FEFDE5B22AAB8318D05AACB60AF460DE86896"
+    },
+    {
+      "path": "terrain/tile_land_macros/0595.png",
+      "sha256": "cc2793802a189aa70bc59d43a5092498a324664e3267ddc332cefc1a5f18fe41",
+      "previouslyExisted": true,
+      "previousSha256": "BABE5B19187F0783865E0C8F42E503BB18A6D5B6FC49DBB6C5647BBD12FB5C76"
+    },
+    {
+      "path": "terrain/tile_land_macros/0596.png",
+      "sha256": "f441d9ac87cbb1b6242761cbe0291bfe6be361d7354643dcab78f28e6fbcba98",
+      "previouslyExisted": true,
+      "previousSha256": "15881948AC42ECDA16B2F4A03CBF7E6B1A9201D81A8F4C8C1D18DE5DCCFE541C"
+    },
+    {
+      "path": "terrain/tile_land_macros/0597.png",
+      "sha256": "127f95d1f5c4014e4be11cc0efae26cd52f3a799753a2d603ff413c95cea64ca",
+      "previouslyExisted": true,
+      "previousSha256": "50D7391A3DB05FA47514D5DDC5E225188BFBAB68DDBEA679A1AD168F2C24FD12"
+    },
+    {
+      "path": "terrain/tile_land_macros/0598.png",
+      "sha256": "b591971f430cc408b13b0a98b90fa68d394b3cfe005b20f253fcc6e89cbab64d",
+      "previouslyExisted": true,
+      "previousSha256": "2E8B2B599D2CEB35BBCB889EF321EC189A6D489D1222FF80B936803CACEB2242"
+    },
+    {
+      "path": "terrain/tile_land_macros/0599.png",
+      "sha256": "2f6051041dab5627b23436a7fee08dea567543761c75209a23a0741d68adb15e",
+      "previouslyExisted": true,
+      "previousSha256": "7C42EBE851E14586285E0D928AB924A7E811DEFB4A7A36DEA629EC5897FEEAD6"
+    },
+    {
+      "path": "terrain/tile_land_macros/0600.png",
+      "sha256": "664d7a38c84bfc7c168fb098b7ef92b0ef3cde54b05aefe5c876899f68c65330",
+      "previouslyExisted": true,
+      "previousSha256": "CA21D137FEDF48C2C75813063872DE6F4F1623BE5E802526DF26CADC98F672A8"
+    },
+    {
+      "path": "terrain/tile_land_macros/0601.png",
+      "sha256": "bd8fb963b56ff6bc58b01e43be1043f8046d7413ddb24f6af6cfaa05b845bcc2",
+      "previouslyExisted": true,
+      "previousSha256": "8A0FBFCADC537AB03C6102524A7F171093AD14FA7230F49E9D0C9B2D7D988BFE"
+    },
+    {
+      "path": "terrain/tile_land_macros/0602.png",
+      "sha256": "50869f29ae42c14a7b52802ae6ef71b4608c57ae9957371647cc838a7558516a",
+      "previouslyExisted": true,
+      "previousSha256": "BE528611D8F7310DB92848739FC4273FD9BFAAF34B98D5E56F4894427D89B2EB"
+    },
+    {
+      "path": "terrain/tile_land_macros/0603.png",
+      "sha256": "7135beba09eab5b75bda6fa00e48dda5806afa712cf1b897186d2a871e53c239",
+      "previouslyExisted": true,
+      "previousSha256": "AD08C06C8EB874855E0AE0EE9C5500565D2BB93CA5178B611AF1A8EB64B49E2E"
+    },
+    {
+      "path": "terrain/tile_land_macros/0604.png",
+      "sha256": "d640931a553f30dc967ba0992259d826b07c4ead307fc36d0ea3fd9c145182b5",
+      "previouslyExisted": true,
+      "previousSha256": "25538B0F526852AC2229C89857D31D64C2BBB7605ACDFFE7FA3AA17129E10367"
+    },
+    {
+      "path": "terrain/tile_land_macros/0605.png",
+      "sha256": "44d3e75559e96d4576a54956d9dd83f6d732f6c83a237fa19391f7c3a2929252",
+      "previouslyExisted": true,
+      "previousSha256": "DEFC1F74491A6A8CBA2390DD62CE89D985366EEC9A063FB8FDFA3F20843720E1"
+    },
+    {
+      "path": "terrain/tile_land_macros/0606.png",
+      "sha256": "855bb34eb59418cca2c543ebf876b9517d9f965aa39a3e875cd76d9d79768986",
+      "previouslyExisted": true,
+      "previousSha256": "79E2D975D6D14AECCDB0A2953784819EE762B78A718AFA271397059149B56060"
+    },
+    {
+      "path": "terrain/tile_land_macros/0607.png",
+      "sha256": "4a384f749a09b3e474a7f77f65dd32bd24d329519d63d87badbd056d3c35bc5a",
+      "previouslyExisted": true,
+      "previousSha256": "57736A4537589A7AEA9EF334534CFEDDA39AC5762D32E6F295AA7BE5E384CECF"
+    },
+    {
+      "path": "terrain/tile_land_macros/0608.png",
+      "sha256": "b6c54da5886f3dcc28af744b9af3e455ef13960d5fad3db939a47320a9a59ebb",
+      "previouslyExisted": true,
+      "previousSha256": "18D7CA07B48678651B889B1DCC3C715ECEC1E281E7AAF5CBA21E2681E13C2399"
+    },
+    {
+      "path": "terrain/tile_land_macros/0849.png",
+      "sha256": "ebbbdcc64f9590986341bb028a7475a2e75f943b9b2d2ebfc288b43b3c926af0",
+      "previouslyExisted": true,
+      "previousSha256": "1697FA86B90519F2B5B3811A22911902339E1AE96955CD9BE3B28E59AC6FDE94"
+    },
+    {
+      "path": "terrain/tile_land_macros/0850.png",
+      "sha256": "403d9dc9d84a81dea81fb145494a73978367508f5fc26e37557e47d885e18ae4",
+      "previouslyExisted": true,
+      "previousSha256": "D1E53848EECD0E0682CEAD52C771E4C712BD91DA062355E59DFF25CE0AE0EB83"
+    },
+    {
+      "path": "terrain/tile_land_macros/0851.png",
+      "sha256": "14f4d2a565df3908725ead4fa8a32977ba72f0c3f61c2151fc219a775992169b",
+      "previouslyExisted": true,
+      "previousSha256": "047CC50BF06658C83FCC21C2F2578D79A673489AF3233E5B403881F42341FAF5"
+    },
+    {
+      "path": "terrain/tile_land_macros/0852.png",
+      "sha256": "7a0d120da6e0c5bcf98f62c44aff08030ad147690ff2c223d799c939b3b91d1e",
+      "previouslyExisted": true,
+      "previousSha256": "1DA2223C4ED568F676E0A7454065C402323202334204457230D85277039B53CF"
+    },
+    {
+      "path": "terrain/tile_land_macros/0853.png",
+      "sha256": "3e54c0ee40d50b2fe430635fe36afc2acf31c52c244cf5beaddfe4718174e86c",
+      "previouslyExisted": true,
+      "previousSha256": "F19636141DDA9F7C27BF890CF68170BF6A764813898AB5DDC6B296F286D7E42D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0854.png",
+      "sha256": "0f29875bbd34819e20bb7ad7c4aa4b1f6be263511e992dd42088f5ba624ae117",
+      "previouslyExisted": true,
+      "previousSha256": "EA405FA89B4219F4C86C7D5F020924419BADC9F950C4756A9BC6C8C345870E6B"
+    },
+    {
+      "path": "terrain/tile_land_macros/0855.png",
+      "sha256": "57a64c75c76a999e01e3950589daba97cb149c67f0c1fba012f651ad819b3c03",
+      "previouslyExisted": true,
+      "previousSha256": "48E12F62BBC7AE1870BD3FB47C965BE11D910B68AB2B1D11FBEF0188DD3FF8A9"
+    },
+    {
+      "path": "terrain/tile_land_macros/0856.png",
+      "sha256": "fcfea202d1f537fc8c74fd37f92b9087c33c372df1fa29730894672416bcf8a7",
+      "previouslyExisted": true,
+      "previousSha256": "E52592813431E1880E818AC81E4B8D22609FFC945748DAE121D68F1D3517D305"
+    },
+    {
+      "path": "terrain/tile_land_macros/0857.png",
+      "sha256": "75b937fa7ccd003d17b4b37a642f5a47077fed2b1a9a871602399b3645534b45",
+      "previouslyExisted": true,
+      "previousSha256": "4F897759B815267F9D1553C06247F59535A94A298AC0B15AA2535CC14EB5CCFB"
+    },
+    {
+      "path": "terrain/tile_land_macros/0858.png",
+      "sha256": "eb4fb0a32c6f37a5cab01833c945b53fe950da30bc034f8f626abb4218230ab9",
+      "previouslyExisted": true,
+      "previousSha256": "53DB35D4D2010F7921B685E883E0CC8948CDC61A86B0F7D5F3E76F7347190B07"
+    },
+    {
+      "path": "terrain/tile_land_macros/0859.png",
+      "sha256": "1426acf909c206ffc8bed85e43035b601116c7b023f5930eedffb17db2f47c1c",
+      "previouslyExisted": true,
+      "previousSha256": "89EAF003E19A72C798B72561B1A35DF4F32FF19B5FD4325FC2707FC01C7EC373"
+    },
+    {
+      "path": "terrain/tile_land_macros/0860.png",
+      "sha256": "142d8a5482f15e3e90defa7f25ae2fcb76de48987eedd19599e7065c864ab840",
+      "previouslyExisted": true,
+      "previousSha256": "B66D98910767D7815B300F1CA3288E31F22A6324BA293E180FBAEDDB5E533D06"
+    },
+    {
+      "path": "terrain/tile_land_macros/0861.png",
+      "sha256": "eb33d8fd8ff2b025820699db57d30fd9471898716b8b3e60b20fc1be3acbf1bb",
+      "previouslyExisted": true,
+      "previousSha256": "383A5BF21746E83E2DCC75D30167EADB977A72AF874FD572BCC4266987B6165B"
+    },
+    {
+      "path": "terrain/tile_land_macros/0862.png",
+      "sha256": "c0e97114906e28310edf31ff1849fefab2fa06f0afac1fd8200fe7fe70bb85a2",
+      "previouslyExisted": true,
+      "previousSha256": "95166302A9430AD25DFBE1B5C2FD78903A4F58B1B61EECD407682D40E5B706F4"
+    },
+    {
+      "path": "terrain/tile_land_macros/0863.png",
+      "sha256": "cd1f4756fb443983a9e2696071a8657c8bc604a122789b4f24294c90ba02829c",
+      "previouslyExisted": true,
+      "previousSha256": "2DE952B56042B99B47EBE730EB23022F0397189C9DD12C7FC38CD5E38613AC39"
+    },
+    {
+      "path": "terrain/tile_land_macros/0864.png",
+      "sha256": "2eea8a7f967165b9a92a39d9c35917f021eae6a0fa84aad33e92c970425a34b2",
+      "previouslyExisted": true,
+      "previousSha256": "F9AFFA7FDE63C60E2C888D33B2C7CFA50AF1768727011FBA55C8D89191935FAD"
+    },
+    {
+      "path": "terrain/tile_land_macros/0865.png",
+      "sha256": "01d5be3c7bd4a7dd3e0046085c127cd81005be399a1afb02504bd3afb9a7a51c",
+      "previouslyExisted": true,
+      "previousSha256": "4C6BC60213F5CCBB7634B53DCBAC6C753760C026DB558B9602C471C071A915EA"
+    },
+    {
+      "path": "terrain/tile_land_macros/0866.png",
+      "sha256": "69a6df13def1be25f4a97d75f5de01e3a2ffa25e00f8bbb59c18b06a3d323665",
+      "previouslyExisted": true,
+      "previousSha256": "63817D21C60D845A48453F6B0DE68BF2A0BCC37B5A7D2B51F9F19BC2602C48BD"
+    },
+    {
+      "path": "terrain/tile_land_macros/0867.png",
+      "sha256": "4c4415ed1677d14adc45571adac2b2c048545f3da18fc1b12701026046211b87",
+      "previouslyExisted": true,
+      "previousSha256": "7A190938BB349CAC2F21A1D9D2F830056FA793AE910C36F9524CDBC49CA7A248"
+    },
+    {
+      "path": "terrain/tile_land_macros/0868.png",
+      "sha256": "bb81ddcb286d4eb9edb83a4143cf2d1985551dc981fe6afe76296c3234a67ddb",
+      "previouslyExisted": true,
+      "previousSha256": "39A9237FF04CD42C32D54D30DBACF7CBB6065C042A98DC8FE2FE4A55C023EB39"
+    },
+    {
+      "path": "terrain/tile_land_macros/0869.png",
+      "sha256": "5640e19b66ed0efbb77480bb05a829cdfe50915c1492e8c6d8d54a5bcde31d1a",
+      "previouslyExisted": true,
+      "previousSha256": "95D9EE173C846BE72DA6FFD421CF4440B1D8620EE8CBE5CF057AFCAF07A5A779"
+    },
+    {
+      "path": "terrain/tile_land_macros/0870.png",
+      "sha256": "2e41b0cd6d4f1782cab1ec6490bc709ba15f4a82295c1390e33aa3ad4059d2df",
+      "previouslyExisted": true,
+      "previousSha256": "4582609DE6C5EA86C92C9D4823471448166DFCE15B6C24CABF93B2E3BCC378FD"
+    },
+    {
+      "path": "terrain/tile_land_macros/0871.png",
+      "sha256": "6d8cb407afb9d80f63a99b39a357673030ad2de06014d21fc9d9c34419387a47",
+      "previouslyExisted": true,
+      "previousSha256": "548E9A3E17377F50BB6DD0CD8704D6AE3E3804669B0002D79D1AE3E9B1063834"
+    },
+    {
+      "path": "terrain/tile_land_macros/0872.png",
+      "sha256": "21ddb37b22722191278959d6d17c0274226a58d7e54d2302ea1b8b7d56c6f1cb",
+      "previouslyExisted": true,
+      "previousSha256": "9D3AA613206492A372BA094081F8C6384E3F3B812099B8875C6F64D9E6064864"
+    },
+    {
+      "path": "terrain/tile_land_macros/0873.png",
+      "sha256": "c5fb4db090b628cabc3ae96f128debdb046307e4f18afeb1335e1a736fd313c9",
+      "previouslyExisted": true,
+      "previousSha256": "8971EADCD19C1A642CE7A880CF004EC9ADCA865BEBB02B151B7F8EB74760146B"
+    },
+    {
+      "path": "terrain/tile_land_macros/0874.png",
+      "sha256": "b11e64c7c49e26b1f539c719a9787d82e7c3b12d24e50008e21736731b8f7698",
+      "previouslyExisted": true,
+      "previousSha256": "B6E4EF8E6004A7748904EA3429D8B2435E6458FE81FC1C09B281D95873E954F9"
+    },
+    {
+      "path": "terrain/tile_land_macros/0875.png",
+      "sha256": "ebce1a61773d3884587040e6dfac1415ed7e8fda62aea6f1d36bc935b0b71b93",
+      "previouslyExisted": true,
+      "previousSha256": "9D0DD5971543FC939C0E0989CA3C37005C01D2EE88B4CE56C19873F38E15A972"
+    },
+    {
+      "path": "terrain/tile_land_macros/0876.png",
+      "sha256": "da77020cc72f161f87fc88c1f297461934797d8462f2c68ec1e8d36c99fe1bf9",
+      "previouslyExisted": true,
+      "previousSha256": "1C90491A512148449B5F07F6F23ADFFD609ACB41C9216ADE34EEE243BBF1983D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0877.png",
+      "sha256": "c11431b8af394a464c93ebcd72654668bd090a7cc7cf52931655e8d9aec20ee7",
+      "previouslyExisted": true,
+      "previousSha256": "46F6962F5D71245D5E8A751AA5BD56EC3CC6E929C354C30653064EF349C6F876"
+    },
+    {
+      "path": "terrain/tile_land_macros/0878.png",
+      "sha256": "f2a35cdad10e74d1e13359c291d7df45948422e9e0ea0a4a3a221e75d64dafc8",
+      "previouslyExisted": true,
+      "previousSha256": "9BECC9135FBF74EFBB59E464BD39E17CA14AA21033402DE08A96351677E73050"
+    },
+    {
+      "path": "terrain/tile_land_macros/0879.png",
+      "sha256": "bd148dbdaf5e4a01758086c9c82dc984ce1bc2a9afc1af9fb734ab85a4fbcfef",
+      "previouslyExisted": true,
+      "previousSha256": "94CA149B1F8858593FE0B8B5BD07FA59F26ED1AD7D1EAC59E858A94607EC8842"
+    },
+    {
+      "path": "terrain/tile_land_macros/0880.png",
+      "sha256": "a848d2b395626861c47327419e18b9a4804023e4c9a00c5d3396182f42946745",
+      "previouslyExisted": true,
+      "previousSha256": "55576091DCBA70EC9F4BAD0E48CCED001DB1B619BAB03B8D358AC89AE23221CB"
+    },
+    {
+      "path": "terrain/tile_land_macros/0881.png",
+      "sha256": "151f952561a8ce81af98583e89a2050d474afca3856e307e33ff384d8e00435d",
+      "previouslyExisted": true,
+      "previousSha256": "8DD94D836BAB37E5628AAB432F8A2A08AD05FACA23C0F20ADA1E0B68AB2CC06E"
+    },
+    {
+      "path": "terrain/tile_land_macros/0882.png",
+      "sha256": "b201ea5240f2fa1226cc6cca5cb19bdc1a89406cb02ee0ac7b31127e5a707922",
+      "previouslyExisted": true,
+      "previousSha256": "30BEFC05A8680BADB9F428E1414C615CB9CDD554035F1CFE3628AA5A09C4789D"
+    },
+    {
+      "path": "terrain/tile_land_macros/0883.png",
+      "sha256": "533beba10d5c39c780f54429121ab6dd80261ca65c479a9c2b4277e66f3a18d3",
+      "previouslyExisted": true,
+      "previousSha256": "5FAE8AF32F18E1183E4C5F50E2750381DE48C9EF0A97CE0A2D9A6292DB72FB28"
+    },
+    {
+      "path": "terrain/tile_land_macros/0884.png",
+      "sha256": "52d758d200b9f55dc8a46e2c7c3a28bcce1e15a41bfffa91aab1d6532ba32619",
+      "previouslyExisted": true,
+      "previousSha256": "343D790B58527424189F6037710082D1A749CDB34C5CD351FC6D1D5AC4647D93"
+    },
+    {
+      "path": "terrain/tile_land_macros/0885.png",
+      "sha256": "750f34b600fc6e67229fe7573b5120305761fc45d66c1143f593aee57302bb3e",
+      "previouslyExisted": true,
+      "previousSha256": "23F0BBE35CBD72C20EC55AE6D0E089A6E565E1DF80E6FA0EDD08FD8AAE3D7DBE"
+    },
+    {
+      "path": "terrain/tile_land_macros/0886.png",
+      "sha256": "29df5775c89065a1a2d781064c62c1b53a019c29e4091a6f74c501423b152ff1",
+      "previouslyExisted": true,
+      "previousSha256": "6E64CC4B35E125E59FF1B7F0B8AE5865E954A2BF7C372731294A226A2BFD9803"
+    },
+    {
+      "path": "terrain/tile_land_macros/0887.png",
+      "sha256": "eb364c369aced6cf93594bfbb01ea425f620c43b98eddab69e859dff45a27c5b",
+      "previouslyExisted": true,
+      "previousSha256": "47B8FC5F06894844A4B18AC78F0638FBF9F652B8832699D5E336305B9F45D89A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0888.png",
+      "sha256": "adf6a2c758f931760edc5a50de13c178aeb81bee245c6debf548d2b8e2d8f2e2",
+      "previouslyExisted": true,
+      "previousSha256": "5C34EEF1021E7178956A5C622E54A31B31C4C67DA0C74683F6A451777AE46052"
+    },
+    {
+      "path": "terrain/tile_land_macros/0889.png",
+      "sha256": "31c0c378bf1250ccc74be9c70f76ae58b11c372abc9b137781e7b5a77d3e0a78",
+      "previouslyExisted": true,
+      "previousSha256": "731C4D190815693D5E5564341FAE9BD27EE60B8D4045852BE52D07D5834547B3"
+    },
+    {
+      "path": "terrain/tile_land_macros/0890.png",
+      "sha256": "f5519cd39f7b27c15794310a75b865ab6e5e0cde62ab36376805588668776352",
+      "previouslyExisted": true,
+      "previousSha256": "1EB7254D59469B6FE8ED86A133C31C2FD7811D83B72E483445AD2FC4064EB127"
+    },
+    {
+      "path": "terrain/tile_land_macros/0891.png",
+      "sha256": "de1d6d7f8d6e017de2ac5cfa047b1a7cd42e363fa438cbd3841c8f5357b70eb8",
+      "previouslyExisted": true,
+      "previousSha256": "B0A8293CE1B71921B3E71D81321D4E55D45C2CBDFE1AA4818B0E026E0E9EC7FD"
+    },
+    {
+      "path": "terrain/tile_land_macros/0892.png",
+      "sha256": "774e5f9527da16303d734652514ac5d68d4078a913163eabe719ab1b0375990a",
+      "previouslyExisted": true,
+      "previousSha256": "8C94F664572DAD43BC16CC27B83AF77F67CAE7A17D6B1C3B89F095690F1B9A88"
+    },
+    {
+      "path": "terrain/tile_land_macros/0893.png",
+      "sha256": "cb5c5db4dfb0f759c82e96a81936ce24e332400576a33c9cdc0410a65a9529ac",
+      "previouslyExisted": true,
+      "previousSha256": "D8B4A7BC61F564352CA470BADD3B669D65DE8B871785CCBFDDC22BF7985F06CC"
+    },
+    {
+      "path": "terrain/tile_land_macros/0894.png",
+      "sha256": "c4d7c38ffc99626ee7680ce801a80d21a41e04abfed4105a2517243d471ae0ce",
+      "previouslyExisted": true,
+      "previousSha256": "A42A0D403FF8BD48EC2FAAC4C31617591D7651FA0EE381DC9497544532289220"
+    },
+    {
+      "path": "terrain/tile_land_macros/0895.png",
+      "sha256": "b517d32171bb59e67d40a716ddeb2a818c0963ad7a7ef5f3d3ca14f96f217473",
+      "previouslyExisted": true,
+      "previousSha256": "AFC1AF6C88E18D5BD5CEEBF1BCDCEC29C7CCDDBDE63E729527930DA5584EA3F4"
+    },
+    {
+      "path": "terrain/tile_land_macros/0896.png",
+      "sha256": "484c2e93f0a10756dac0bbe1d5fd535f163d2fb9f5133481ea0f5477d4154589",
+      "previouslyExisted": true,
+      "previousSha256": "12D7543EE16663EB32792FB4A92DC2DC2CC69C85D27F9730CCC95C703702C1D4"
+    },
+    {
+      "path": "terrain/tile_land_macros/0897.png",
+      "sha256": "d673287ad22f124b226835a4c9355797e0efa994f269cbad11b2d97340978d7a",
+      "previouslyExisted": true,
+      "previousSha256": "62ABF485623CDD0869B37B097DF9CF36E8FFB5C70A72ECEB77837850CF46CEA7"
+    },
+    {
+      "path": "terrain/tile_land_macros/0898.png",
+      "sha256": "f382fd7827e3808a4df5440f04f18dfd6c35727ccf50d734e580dd9499206371",
+      "previouslyExisted": true,
+      "previousSha256": "83EE9D8DE3C97A55193F69BD7E59981B7F0C6AB2EC1003C1DD0A47455D6D7C19"
+    },
+    {
+      "path": "terrain/tile_land_macros/0899.png",
+      "sha256": "f44d76d521cef4fcebabfdb54753dbccea2d39d6a7547a696d037b1adc7cd59a",
+      "previouslyExisted": true,
+      "previousSha256": "69D5C4A700B2EE43BB713A2BD9C244133CB61211389D04B85423D1130B84BC36"
+    },
+    {
+      "path": "terrain/tile_land_macros/0900.png",
+      "sha256": "b659a5199e7adf8b6c8163a6ed96ef5e62641ffe21a2b887e070a74884b0ffff",
+      "previouslyExisted": true,
+      "previousSha256": "FA901EC3BF770F1A3088EA6EFAEF6FEC565D58035D01431372076A735B270DAB"
+    },
+    {
+      "path": "terrain/tile_land_macros/0901.png",
+      "sha256": "086743d25f9850102a0bc3156205da6c86a5520dbf6b56eadd2444f00eee9e0e",
+      "previouslyExisted": true,
+      "previousSha256": "62D9A3DDDCF1A169ED99DC6972B118500519FC74409D16377020FAFF1090256A"
+    },
+    {
+      "path": "terrain/tile_land_macros/0902.png",
+      "sha256": "e4f244fcf5698e771dc7aeef3efafe3f2042f2bb2454ff55058ed136b4d562e7",
+      "previouslyExisted": true,
+      "previousSha256": "DF18609874FF2FB09726FF0B70028D0977923AC490C4FDFDC2F73D00CD9C90DD"
+    },
+    {
+      "path": "terrain/tile_land_macros/0903.png",
+      "sha256": "b56a080e36f9b9b7d7ee044b5253618d0d2c07123f40dbf424a0438f5ec11a72",
+      "previouslyExisted": true,
+      "previousSha256": "D80B6F8C5E1D4B0A68676938232747D884CECC7ABA8942F32A76B29169F03367"
+    },
+    {
+      "path": "terrain/tile_land_macros/0904.png",
+      "sha256": "89f0356519d651f2c5a25b171b36fea44179ce7a22a07c2c3c5de8b322b0f265",
+      "previouslyExisted": true,
+      "previousSha256": "99E05958C352C62502CA4BE6B4714A5A199E342F16FCC35F8F7C58117FD20F8B"
+    },
+    {
+      "path": "terrain/tile_land_macros/0905.png",
+      "sha256": "c20aa600d2dca9c1ba351b1752a9237e28de07e7077d5c4cecc7fbfd10dad603",
+      "previouslyExisted": true,
+      "previousSha256": "AA42BD21BE159F8EC950CDFE1ACBCD2FA60CB5CDB808580168750B5414690763"
+    },
+    {
+      "path": "terrain/tile_land_macros/0906.png",
+      "sha256": "79eed307d2bb3c5fca103ae9f0b4e4290d04a43307718c3cf0dbdfafe7189c66",
+      "previouslyExisted": true,
+      "previousSha256": "C1A85D6B706FDEEBF6F756B16FFCB4A8DC755C82D30F658B3FBC60A1F55B1BF5"
+    },
+    {
+      "path": "terrain/tile_land_macros/0907.png",
+      "sha256": "2fe8175f10d82792caa463734199dd15efd3be8d93f634346d75ac85edabf560",
+      "previouslyExisted": true,
+      "previousSha256": "A3325DB385B1A436E13F4F5D09D09E1243F6862DD1707AFF7C25329C35AEBC7E"
+    },
+    {
+      "path": "terrain/tile_land_macros/0908.png",
+      "sha256": "4e2c9fa68dd401a5329989c7c198d5cffaf25394429abb38e6a818a0a0b1cb67",
+      "previouslyExisted": true,
+      "previousSha256": "53D51C638FDBAFA834A14E71AAA3945D41BC076C03F57EFA9040AE9FA3802549"
+    },
+    {
+      "path": "terrain/tile_land_macros/0909.png",
+      "sha256": "be90700dfcd94e0432aefcce3807d2affb5612fff902b2dc8f798a2d7888759b",
+      "previouslyExisted": true,
+      "previousSha256": "8EF7FDBCF2CA5954BF92DB72A905873BA0EA4B2EA3D34D59F4B261D2A866C1EF"
+    },
+    {
+      "path": "terrain/tile_land_macros/0910.png",
+      "sha256": "77799e764a4b4d1ce62e89d0e601962900adb35875c90369eb0d91a2e2dfcf0e",
+      "previouslyExisted": true,
+      "previousSha256": "4668D3C9BED28E4F50F2A227F26CC27EBA7C1307DE4465EFCA628B7FBEBBEB45"
+    },
+    {
+      "path": "terrain/tile_land_macros/0911.png",
+      "sha256": "07e8d33c4c9682e38d582a68ac9ecbff08b4b35f7667d04c18d02eb4e065c577",
+      "previouslyExisted": true,
+      "previousSha256": "B5CE9CD926B53E73D4E12017968AF483241595EB442EE24F79EA2192E39F90AD"
+    },
+    {
+      "path": "terrain/tile_land_macros/0912.png",
+      "sha256": "bf83761e9750a4089a3f366261fd329ab1121297b22e2f12e4e44686302c9329",
+      "previouslyExisted": true,
+      "previousSha256": "24C981B499F41657BC2B3FBDFF525DE4C29A6532EA05C1011014D8203379B4CE"
+    },
+    {
+      "path": "terrain/tile_land_macros/1281.png",
+      "sha256": "56e47c384de78312fe5a8b6e0a1e4d26e39b8e8e4886302fef9ca056cba7e27a",
+      "previouslyExisted": true,
+      "previousSha256": "AA92D24967AEAEB0FB6AF4937F5CACEE9D146E4A1A76C03D9B5E75B8578BDB81"
+    },
+    {
+      "path": "terrain/tile_land_macros/1282.png",
+      "sha256": "d002eabfef90d861c38e6dccb49e48ffd0a17fb050f5626c3e76d041c7ae863d",
+      "previouslyExisted": true,
+      "previousSha256": "23DDB766069BCEDA6D3F93EC563AA44A185052BB795F72B5189F0F2134C66D92"
+    },
+    {
+      "path": "terrain/tile_land_macros/1283.png",
+      "sha256": "d30317e8a973937baac0ef2e88dd32b68c97a6b87f0f82b8bb89b13d09cbcd08",
+      "previouslyExisted": true,
+      "previousSha256": "4FBC5F0FD31807FF2DCF63B7299C146A17F3E20174958D8F7F098626161006AA"
+    },
+    {
+      "path": "terrain/tile_land_macros/1284.png",
+      "sha256": "6d0c88571b39267f5c6848b47d35e57b4778466ed286f053b3a2f5137fab8f6b",
+      "previouslyExisted": true,
+      "previousSha256": "284B4D04D55E8F4892CA6BBFB06B0A191EC5A10D72D22688999885DD750076B2"
+    },
+    {
+      "path": "terrain/tile_land_macros/1285.png",
+      "sha256": "b4b89330a7032abad657fb5ae3230ad3e943f992660fe4657d4289b1d30aaa36",
+      "previouslyExisted": true,
+      "previousSha256": "D1673335CB83E4CD9A0355F0D25FB0CA9A4F6DEE6A881B2134FC4819AF1A1B28"
+    },
+    {
+      "path": "terrain/tile_land_macros/1286.png",
+      "sha256": "a3f50b4d38c035509a96b10e696c25a6a64243bff827b8c9132b1632647dafc9",
+      "previouslyExisted": true,
+      "previousSha256": "29133C88D263C54F0B97A529CA092695CD98732629F34712C7F01D42FAB8BE53"
+    },
+    {
+      "path": "terrain/tile_land_macros/1287.png",
+      "sha256": "81a777c4001e7f02d052b251243a0a57607b9046ad03a746d82da3725bd525d5",
+      "previouslyExisted": true,
+      "previousSha256": "5FF56F226DE840EA431ACD873050CBC6B842C21D2CD128FC9DE817F019EF8052"
+    },
+    {
+      "path": "terrain/tile_land_macros/1288.png",
+      "sha256": "164e82575967582e8b631bb2ac5ebd508ba8b353c33415e52cf055d6045778f6",
+      "previouslyExisted": true,
+      "previousSha256": "15B07A4C4D2EDE728A830CD30798F3ECAC4F12AB2D4DFE99A6731A416FF56AF7"
+    },
+    {
+      "path": "terrain/tile_land_macros/1289.png",
+      "sha256": "8ee70c8fc78e193ad13bfc14af0c362eb1a3e03fd6377bb8c4282bc5000dd7df",
+      "previouslyExisted": true,
+      "previousSha256": "2C5A272E6369CCF71A83282044DFC034539A6222284341F316BF9A10C7593332"
+    },
+    {
+      "path": "terrain/tile_land_macros/1290.png",
+      "sha256": "38439136660a1abd1dd168dd3c64e1a2b3143b67da09e8e76acaa355597a4124",
+      "previouslyExisted": true,
+      "previousSha256": "BBD1B749833F894E403785A4435FEBA87E3EE68F7F036A7C940F2A15B08BA5AE"
+    },
+    {
+      "path": "terrain/tile_land_macros/1291.png",
+      "sha256": "19a3d496028c25182fd9eceeed9f9fb4c8e190ce4ff83e3cf22e44f2f07f0553",
+      "previouslyExisted": true,
+      "previousSha256": "2B10C9FE341031F776D981C62D9DAEBC73B5B4B8522F2B3E3C6EDD04D9B9D2FE"
+    },
+    {
+      "path": "terrain/tile_land_macros/1292.png",
+      "sha256": "393dcead68145529b20354f4ef05580d1c423061784790a2b2cd93eeb01c2ddf",
+      "previouslyExisted": true,
+      "previousSha256": "5F5AC875A05F99FA403D28235C8541965BDCC43ABBBDCB713D24E4B5A0F47344"
+    },
+    {
+      "path": "terrain/tile_land_macros/1293.png",
+      "sha256": "110561f5127d1107d805b405b08b76e9bede946ecaf58f84d944e2c5aaf1ec80",
+      "previouslyExisted": true,
+      "previousSha256": "2AE03C5CDE8DB2D2907257275744EDAE3252E7E478D95466672418A4E6F96D05"
+    },
+    {
+      "path": "terrain/tile_land_macros/1294.png",
+      "sha256": "255cbf8b68312a91ed563ee571939b7fdb8d69116a30ff82873d00a09eff024b",
+      "previouslyExisted": true,
+      "previousSha256": "A41DFFC53B0C47D6C50EF9A7C701C7DE46CB72090A6E5C59FE9A87B0F944AEE8"
+    },
+    {
+      "path": "terrain/tile_land_macros/1295.png",
+      "sha256": "5d75b9a8330bc0348ac3dedc79e144402410d5b653ef6295b1af0bd6e7eb76a7",
+      "previouslyExisted": true,
+      "previousSha256": "7CBB8D173F38A961404B40D827E7B0A1BC701690E5BA904E344D41DEAFFBD3C1"
+    },
+    {
+      "path": "terrain/tile_land_macros/1296.png",
+      "sha256": "62a1c0a074e88848e1b28f0bc07eafc6b54e0a135ae24c2a7fe18fbcd0091940",
+      "previouslyExisted": true,
+      "previousSha256": "AF4F9B3F09B40606A847116BE8EDADF4E4DAFE51051BE48A03CCBAA7DA4342EE"
+    },
+    {
+      "path": "terrain/tile_land_macros/1297.png",
+      "sha256": "2007d895706fe5022dd5e8e951b968d992d20281e7b4d9259edd5f40b1f39adc",
+      "previouslyExisted": true,
+      "previousSha256": "6104B22F1BA250CA2414FE8B5A8A496BC39E0046FB6F022906BC8903E020DDDA"
+    },
+    {
+      "path": "terrain/tile_land_macros/1298.png",
+      "sha256": "20f48ab55e7ffe7f7be572a1a71e654e25c895c927bbdb149025c21ed8e5fb0e",
+      "previouslyExisted": true,
+      "previousSha256": "AD60C746C6C3ADEF87D7A965D0157A2F6D9FDA3FD4387A6C04090C0FCDD1164B"
+    },
+    {
+      "path": "terrain/tile_land_macros/1299.png",
+      "sha256": "7966646a85872cfe038f3ed2efe28e7e4a87a0fc5dd6818693b2680540ec577f",
+      "previouslyExisted": true,
+      "previousSha256": "783CA20D484A7BB1878969C4DF14FAB8C5647B166580EE5235DF4872E529FA5C"
+    },
+    {
+      "path": "terrain/tile_land_macros/1300.png",
+      "sha256": "3679a68163fb2c41a435e954806c2186d93caf6afbda01c4bfc823d3f8629c48",
+      "previouslyExisted": true,
+      "previousSha256": "08491F114410CDA6D28E958049665FE42BBACE87423096C4428FF09CB54D05F7"
+    },
+    {
+      "path": "terrain/tile_land_macros/1301.png",
+      "sha256": "57863a5cac8c74019e6f3ed773ffe915d58ce5b83c9d7f7e24101ce287ef0186",
+      "previouslyExisted": true,
+      "previousSha256": "A5262D6F1FE7D134C472E10BC6D0D14BDFF6C0FCC806388C56C45DC32CD8F8CD"
+    },
+    {
+      "path": "terrain/tile_land_macros/1302.png",
+      "sha256": "9269a5a306415a253631f98c83a0cca55ca87e8a09fd8298f48b2f097ca61cf5",
+      "previouslyExisted": true,
+      "previousSha256": "1516CE9D4F10CB3F39B6FFD761ED0CCAECEAA4CBDEDE26F49BCF921751B04C25"
+    },
+    {
+      "path": "terrain/tile_land_macros/1303.png",
+      "sha256": "f6da2266b0d81d1d555a904fb632bd19f6501d6919676bdaf3d45e37f246d932",
+      "previouslyExisted": true,
+      "previousSha256": "C0BC8DD3DC3491981B50130886534020BFD85F18F99A3786C0F82E9428716B8E"
+    },
+    {
+      "path": "terrain/tile_land_macros/1304.png",
+      "sha256": "015ba6b8758f40848506a3a64c6fcc442b8fa4a89477d78c12fc7564a82618bb",
+      "previouslyExisted": true,
+      "previousSha256": "77ADC0825C9FD95F67B189BF22F9156F0E07F503D75A4650EF2EE9D3A601B6A5"
+    },
+    {
+      "path": "terrain/tile_land_macros/1305.png",
+      "sha256": "b8e15610ee2b08e8a53c5b6412e2c3a131c8459bd80d7e147b92de9761c38e05",
+      "previouslyExisted": true,
+      "previousSha256": "CC35854945B5A38157392743D43AC2C73412DBA987D4407B0E615E779EB0ABEB"
+    },
+    {
+      "path": "terrain/tile_land_macros/1306.png",
+      "sha256": "1d5675615c09ead071dccfca444b256b3e4ff1bcfcf95b7a0a5871be7d5d6477",
+      "previouslyExisted": true,
+      "previousSha256": "8590E322401AB9D5B0122173405986A47E712B3806F6A8EFC479B5FF4D4DBB15"
+    },
+    {
+      "path": "terrain/tile_land_macros/1307.png",
+      "sha256": "f4d42b15e4aa28f89f1e8cce8187d04130abd6f35d2618cbb11209a739cc06ac",
+      "previouslyExisted": true,
+      "previousSha256": "AF48D25F6BC18579D6A6B48753FCF6AF75E0F01D42EABC650ACF11172827FB77"
+    },
+    {
+      "path": "terrain/tile_land_macros/1308.png",
+      "sha256": "336ae8a8e5dc9c91db1dc7561614667358fc7ec7413e9afc271929ae75fed3ed",
+      "previouslyExisted": true,
+      "previousSha256": "5F4CCBE430047123AC0E31BDB41D23A54F444AA5471852CB152FD9F92E85515A"
+    },
+    {
+      "path": "terrain/tile_land_macros/1309.png",
+      "sha256": "b3c4eb20b09ccf2447a6014c10af5fd74dfaa7f878242ac9fc1854db63f4d314",
+      "previouslyExisted": true,
+      "previousSha256": "E7C25CBBAA31D9FC0EE0FD7105809761E6B66CB24B89AEC72783D248B3E682EB"
+    },
+    {
+      "path": "terrain/tile_land_macros/1310.png",
+      "sha256": "3faa1f7565541a343abd75493d833818239ddc841f8d4b12f2d34ae16119dae0",
+      "previouslyExisted": true,
+      "previousSha256": "EDF98BE3AD4F55266674D75C3BAA9C70D4383CD2E4E8BC025DDB753E373DDFC5"
+    },
+    {
+      "path": "terrain/tile_land_macros/1311.png",
+      "sha256": "2216847b432a54d59c35ec3b02977ae262862859fbf3c9c09252ab3a2f86f1f8",
+      "previouslyExisted": true,
+      "previousSha256": "C8EE52533730F6F35DE61E6943BFCCE9FB4E79279E65F86E0BFE7553B33BDB39"
+    },
+    {
+      "path": "terrain/tile_land_macros/1312.png",
+      "sha256": "9154d9977e301f9de90bfe56085e915e6421f9f10e30177c34b3865d2cb94acf",
+      "previouslyExisted": true,
+      "previousSha256": "62E3900FF9F5871253BD4735BC09D8C07F9CA6AE6FE7581FC0F4869479F0FA1C"
+    },
+    {
+      "path": "terrain/tile_land_macros/1313.png",
+      "sha256": "cc3577f1820008e892582ff335ae77467f281ed01675e0c782847492a639388f",
+      "previouslyExisted": true,
+      "previousSha256": "C3BC3A810D8DF09DB7A417836798A678DF9A9D35504069EA875FD8684E59DEA5"
+    },
+    {
+      "path": "terrain/tile_land_macros/1314.png",
+      "sha256": "444a35ae2e57d7c148b8029f8b87e3a98b3683c85cbc3e84c9fb007955d09f16",
+      "previouslyExisted": true,
+      "previousSha256": "72A05BF4FE6E3F861C76440F5DF258FF2EDC1523B3F5AF401F62373D009669EC"
+    },
+    {
+      "path": "terrain/tile_land_macros/1315.png",
+      "sha256": "e982fa173815f3ef2738c240fc65a42c1705f1179b8148a380d3185f4f451b3e",
+      "previouslyExisted": true,
+      "previousSha256": "E9C3C963E9C8418D30F58BABCBD201DD92CE06E8FB2B90A0174914375A020812"
+    },
+    {
+      "path": "terrain/tile_land_macros/1316.png",
+      "sha256": "c6068f1f999a12aedf6172d879b24b29eec92ca8cf6e6c5de3779b1f8b50f82f",
+      "previouslyExisted": true,
+      "previousSha256": "33178DBFCFB9456A48B99276C5B3DE5AEEDD804B9EFFF2580B7A7419EA802DCC"
+    },
+    {
+      "path": "terrain/tile_land_macros/1317.png",
+      "sha256": "291c588e01f1db06e28600357d98bb662bca1863b90022bc993d0e1b37cbe9d6",
+      "previouslyExisted": true,
+      "previousSha256": "9C495665D24B08D069D82F3627A95D0200456F5C61022733583041CEFC006841"
+    },
+    {
+      "path": "terrain/tile_land_macros/1318.png",
+      "sha256": "c59f393277c444ed17ff728fd9af6e55a9166fe0adbdb3d63adf9cff4984d5a7",
+      "previouslyExisted": true,
+      "previousSha256": "B3B95E9C4E1938CCD2DE4CE6205BD4F4FD5D63219653F26770D86E7720D1441E"
+    },
+    {
+      "path": "terrain/tile_land_macros/1319.png",
+      "sha256": "21f0b7ed44c3ead418f3fca1a66c70abe807640c32ec657b185ab98bb3eaae18",
+      "previouslyExisted": true,
+      "previousSha256": "D3FDFD3A0E88E4B985E88314E23E85D49B32DE3E514FAF9EB7DDC8FA66FDAE7D"
+    },
+    {
+      "path": "terrain/tile_land_macros/1320.png",
+      "sha256": "58e64a665661a3be03a9d479b30621049fae1876f7fad3e86892318270493f7c",
+      "previouslyExisted": true,
+      "previousSha256": "8327EBFF2E72D4A0E2750B6E3D55B948EABA4325F4CD5DA18784597D6C84767B"
+    },
+    {
+      "path": "terrain/tile_land_macros/1321.png",
+      "sha256": "7dc1409fa1667963ce37a697c445f6824d3eaf38773c37c3ff37ea86582fe67d",
+      "previouslyExisted": true,
+      "previousSha256": "431EA4FCDAD781A46EBEED13623376469F826EBA995828B3537EC277665D6314"
+    },
+    {
+      "path": "terrain/tile_land_macros/1322.png",
+      "sha256": "36a9767dd81c282c1484182b1c3cbbd2764952c4b40c7e8cc8c1a470b29d7cf3",
+      "previouslyExisted": true,
+      "previousSha256": "D6E158A20C1879596E774B7E23880A4E2E927D8AF473023A7AF08498C8B6F431"
+    },
+    {
+      "path": "terrain/tile_land_macros/1323.png",
+      "sha256": "616cf1c3913243f7f816babec9672ce595c41d67b547db425100ce1ae7074f44",
+      "previouslyExisted": true,
+      "previousSha256": "52BD2CA76D563221BA4566EC3153D1648A10D8819AF77F83926F222E451B5698"
+    },
+    {
+      "path": "terrain/tile_land_macros/1324.png",
+      "sha256": "109c85b7dda5472e991c7903d6b9c40f4aee265b7993c12ef9b6647e8d943492",
+      "previouslyExisted": true,
+      "previousSha256": "B0685B7680939111849167471D7C6FA903FE5778420CECB1C653CCD6D32702C3"
+    },
+    {
+      "path": "terrain/tile_land_macros/1325.png",
+      "sha256": "02dfd4ba81b72a9a4384a832d67a33a51ac00f70f447f9a59a4fdefa3ba2c8b2",
+      "previouslyExisted": true,
+      "previousSha256": "AD2447DBEAF58FAA98164D5466766FE5AC4C8594D3DC58B649BE608040560004"
+    },
+    {
+      "path": "terrain/tile_land_macros/1326.png",
+      "sha256": "4517de316cb4d950d928d348c842b1b2498305f3fb34f3eeaf35d01cbbbb10c9",
+      "previouslyExisted": true,
+      "previousSha256": "CBE3ACF1309C50CEC4C4219F6B1359161D5D4EEE9B0E6BB8922AD8F05D4B301B"
+    },
+    {
+      "path": "terrain/tile_land_macros/1327.png",
+      "sha256": "fd60780a5c68b0638abe4096f43974986e0a81357a2de2b4ff823ee6ed8cbbd2",
+      "previouslyExisted": true,
+      "previousSha256": "6E51B2645F9C59F8CE4190F5B05B5344CDA32EF8A22854C45439F2389076F240"
+    },
+    {
+      "path": "terrain/tile_land_macros/1328.png",
+      "sha256": "bfe58947f23f78e614db533203858602ea4a03e7eddeb59e6d1af5c66449b589",
+      "previouslyExisted": true,
+      "previousSha256": "D92571FA20A540374BE86F2367950E845C19D5702631ABFC94AC866360661185"
+    },
+    {
+      "path": "terrain/tile_land_macros/1329.png",
+      "sha256": "1c9f49cd72a58c59055a453033eb595b9c961b3fa214f6f2dd3bd3bfaea90b9c",
+      "previouslyExisted": true,
+      "previousSha256": "0D1050FD17B78F6E0C6F28B5B52728040DB21065E89874A2D633ADE3D68B68F8"
+    },
+    {
+      "path": "terrain/tile_land_macros/1330.png",
+      "sha256": "f8ab1a0778b1b7c16cddcd31c52fe1d516512e963c5298de72bf9f591a1819a8",
+      "previouslyExisted": true,
+      "previousSha256": "ECE848A052D5A784689AD759FD0F781848EE6981272730A3DDB3226661980BF7"
+    },
+    {
+      "path": "terrain/tile_land_macros/1331.png",
+      "sha256": "0f938d11d810aafde41280beb65c4d43cd6f5e62c7444bd1fd2bb2385ad8d8c8",
+      "previouslyExisted": true,
+      "previousSha256": "F8F22A7B97D47D21DCBDE01CFA4A3F4005845462607D5D5F28F7FFB4802A0E6C"
+    },
+    {
+      "path": "terrain/tile_land_macros/1332.png",
+      "sha256": "f293f90569f467365464c92e4ce9837c563a5ba602ec579c582c8722697f9f64",
+      "previouslyExisted": true,
+      "previousSha256": "D76844EE35DB5F87DAF3BF8E57BD16F0404CA321DAEF1CAE9B739CDA8BB8E87E"
+    },
+    {
+      "path": "terrain/tile_land_macros/1333.png",
+      "sha256": "107ba5495e0683f05da616a9122efd0f95b1e1a62e132fadc054b4667fdc66eb",
+      "previouslyExisted": true,
+      "previousSha256": "23FBD6641B1DA34E97DC3D5C644F22EADC7961B14E8CEFC4B9F421EBC8A36FE2"
+    },
+    {
+      "path": "terrain/tile_land_macros/1334.png",
+      "sha256": "6b1671e8b908708cd874ebbe28506c446a3f01bb21073356e32c0022fa4ff94c",
+      "previouslyExisted": true,
+      "previousSha256": "49ACE1588C7D80A1C29BC6DB44C380834B6BB4ACD9E8B6F7B6225788FE212F1B"
+    },
+    {
+      "path": "terrain/tile_land_macros/1335.png",
+      "sha256": "5e07a6d5c56f88bfbb6a636bb9e4d1bb0becafe17113ae9e797ed134f5329b54",
+      "previouslyExisted": true,
+      "previousSha256": "64695DABF7381DC3E494E7265BDE0DB9A40970F6B40EB3428B5EDFC9C40917BE"
+    },
+    {
+      "path": "terrain/tile_land_macros/1336.png",
+      "sha256": "3c1c660e47f929b61bf3ca4d7337e5641999b587498a5a2b69f291025d9fad54",
+      "previouslyExisted": true,
+      "previousSha256": "77FE7832D90576159D412DECF55433FBBA34A1AFBE2E0BC41727BD590D6DF362"
+    },
+    {
+      "path": "terrain/tile_land_macros/1337.png",
+      "sha256": "21fdbcb97887f2e7a762690c054a915b5058d998aebd2eafac05ecf0629d2f4e",
+      "previouslyExisted": true,
+      "previousSha256": "1859829BF8845872DAD5667A586A3299CEC98CC43A366D266836C6B4844C8EED"
+    },
+    {
+      "path": "terrain/tile_land_macros/1338.png",
+      "sha256": "7285a5cac41d433f02f62414d255122cc92c157c624fea165f8763bea6c60d3b",
+      "previouslyExisted": true,
+      "previousSha256": "00CF73D0617290E55E849E02F62EAA39F7B02CD0844D1A36A39685E25F25D005"
+    },
+    {
+      "path": "terrain/tile_land_macros/1339.png",
+      "sha256": "3a3d240f07d3e57d65eee604d592ea451c242f60766da231971c940e4c751054",
+      "previouslyExisted": true,
+      "previousSha256": "38EF2C1CD338DA396C664DEBBE7CFE0995CB75544667AA8A386158A5D78D3A40"
+    },
+    {
+      "path": "terrain/tile_land_macros/1340.png",
+      "sha256": "148e679b9be1d55efc648da03a8d0adb1bb413f75a192263a47eeede93859a3b",
+      "previouslyExisted": true,
+      "previousSha256": "2DD8DBE04DF8A6A10D1288865C4B4F3A22794BDF1AB602268629695E21CB4583"
+    },
+    {
+      "path": "terrain/tile_land_macros/1341.png",
+      "sha256": "b5b684a0ee987cba93ea53c3b76cc5f0dfd2128e41d433447c1083c029669826",
+      "previouslyExisted": true,
+      "previousSha256": "19D3329DB600BF12BD84B665F1CCA2720831379B53C12EF135DFD3B109775005"
+    },
+    {
+      "path": "terrain/tile_land_macros/1342.png",
+      "sha256": "bb263fb152845c54b1295f469ec4ab91d4ddbfa4e1dc204060d8dc22ecfe7845",
+      "previouslyExisted": true,
+      "previousSha256": "EA6F302EF918E52D0F170AFBE1DC31571E55E41DADFE2F2F52FBF7AB785EE6ED"
+    },
+    {
+      "path": "terrain/tile_land_macros/1343.png",
+      "sha256": "88621b20aa4ca3d17f2a5d04471552937708a667ac7b4c0fa6a5b22152bd23e4",
+      "previouslyExisted": true,
+      "previousSha256": "019FC596EBDD53EBD5CD70B7F3546255D05A27776E3F9EA554ADD3DC70A17053"
+    },
+    {
+      "path": "terrain/tile_land_macros/1344.png",
+      "sha256": "458f5e095b3f8df63dae26389e9869cb2af342704ec295c2f1451546cea3170d",
+      "previouslyExisted": true,
+      "previousSha256": "AA52087D79E3A6AEB371C6FE53FFCD136586A9C929802AC9D97BCA38DE385642"
+    },
+    {
+      "path": "tile_land_macros/305.png",
+      "sha256": "8b1d719918574029be22ca3dcda9353d4d1f2f564ffaf211a909c4a9e90114da",
+      "previouslyExisted": true,
+      "previousSha256": "B5F0B22CDC0039385731B4955D6251D9D4BA8E1BB4D39808B0CB9FEFDE7B22E3"
+    },
+    {
+      "path": "tile_land_macros/306.png",
+      "sha256": "123600983d672e5a167f18207047ac66953531c69eb5122ed0984b721459ec6e",
+      "previouslyExisted": true,
+      "previousSha256": "02412CCCA699AF495420C8FA7C5D25D293D7257ED6A90B667EFA8511B05DFE27"
+    },
+    {
+      "path": "tile_land_macros/307.png",
+      "sha256": "6981cab22f3ed332a1d54d4b6f66f9171a7a0e6c88ab3026e452179c110ebb5e",
+      "previouslyExisted": true,
+      "previousSha256": "C13C074A176740CB4356AE90CF9CDD47D688EBBF58CEA47A2ACAE1045226C96D"
+    },
+    {
+      "path": "tile_land_macros/308.png",
+      "sha256": "1f608d11034f0b91babae4cf18f3e9fe28fbf0746f87e2dfd5f58eb86956d6b2",
+      "previouslyExisted": true,
+      "previousSha256": "6EE750E85287D4FB861F52AF114D32713A28810F82D0E2B213FEB0C0D78BEEF2"
+    },
+    {
+      "path": "tile_land_macros/309.png",
+      "sha256": "a1dffa5e38bc224d77e5de67ba37a8fb1a1f44a4727e787c753e393b7f3527da",
+      "previouslyExisted": true,
+      "previousSha256": "C999F5FFDC0833176DE07789CB4F892F1E2F55DB3DD5C8C86456D74FF83520F8"
+    },
+    {
+      "path": "tile_land_macros/310.png",
+      "sha256": "c211eed63dfc5e19cfd05255949feb695cbd13fd42f5ba76cdc83dbce9d77a4f",
+      "previouslyExisted": true,
+      "previousSha256": "609E39A175A9F877D5F7C9770A13A705237F1436BBC28BD050070D0B9954EF64"
+    },
+    {
+      "path": "tile_land_macros/311.png",
+      "sha256": "e69faef17109b7a0e362fd6939da1ed48151ea02c1b08bfdea570d4f2ba59dd2",
+      "previouslyExisted": true,
+      "previousSha256": "F427A43FFBFA1B579997A49F52B43695705F9E339226AB954268B473A1ECEC38"
+    },
+    {
+      "path": "tile_land_macros/312.png",
+      "sha256": "1c6619f5a67268f669a5076162f2431582cc1a0d0f98d407cf395376e4b40d86",
+      "previouslyExisted": true,
+      "previousSha256": "E717DCCC8676CC402B8F12E5B8A634458E9F9F9017870CEE155E9CE102B65FDD"
+    },
+    {
+      "path": "tile_land_macros/313.png",
+      "sha256": "7f142a436052a0986b73226b35ac25db54bad82da63e9c0ea7b8fef49b314078",
+      "previouslyExisted": true,
+      "previousSha256": "DB90B4017BED0E6831BE01E931DD65B0A1CAB7B15DEA618CBDEE7E2BD39F2511"
+    },
+    {
+      "path": "tile_land_macros/314.png",
+      "sha256": "cda4236c39babacffa06d6ed935b67068624097ceb29875c323b107e37bd4aa2",
+      "previouslyExisted": true,
+      "previousSha256": "A684E10AE8151E1064D670119A097FE17B67815D4D1E51794601CB6A45936CD1"
+    },
+    {
+      "path": "tile_land_macros/315.png",
+      "sha256": "65859812ddac2e78db4b0c1208581f7c44b7b08880f235537bfcebb050742c6a",
+      "previouslyExisted": true,
+      "previousSha256": "CDC580FEEFB6A160C6E98FD1224B0AFF489A04BF25706C072E1903879E452BA6"
+    },
+    {
+      "path": "tile_land_macros/316.png",
+      "sha256": "70159f09740daff26cc7c1d9c7c2c28c25e66ae8cb0d4ecff46a1c510f961652",
+      "previouslyExisted": true,
+      "previousSha256": "E5CD04AB5C0B169D336C66994E0D0DAFFAA81636A06E15B2D77F9520DE08F2D9"
+    },
+    {
+      "path": "tile_land_macros/317.png",
+      "sha256": "57c7ab30019eab48d354347e604788633dccc038ecec7d97112683bb8253b1c9",
+      "previouslyExisted": true,
+      "previousSha256": "69F308393AD6B4D4463FF565D17D03C42E4A6A4039DEC79B32309AC1B4D4EE57"
+    },
+    {
+      "path": "tile_land_macros/318.png",
+      "sha256": "61fb9faead3a2520b12e1f347f4fe9ef1511d81f464b7066e7af406d7e42c230",
+      "previouslyExisted": true,
+      "previousSha256": "368507E26E35D97A9909064EF53C2686FEC9EC3048972393B253A574E09A9DFB"
+    },
+    {
+      "path": "tile_land_macros/319.png",
+      "sha256": "acce2ed5aabcdf5e150d788eca997b6c592698a99601ce19dabc6703013e9abc",
+      "previouslyExisted": true,
+      "previousSha256": "9A6EBCF5E6257C4E5C36CF9D74B1782D3EFE29F377FE14DF44F116B8FA2C83BA"
+    },
+    {
+      "path": "tile_land_macros/320.png",
+      "sha256": "d931fc0ead16d5073afeb2e2cf0d3bf0b3f0544cd0c95b91aee01816ce7b613a",
+      "previouslyExisted": true,
+      "previousSha256": "8B6ED17CCF1EF2591F7A3394DF4EA563E46C2B8CEFB07583DC92C9BA387FDB64"
+    },
+    {
+      "path": "tile_land_macros/321.png",
+      "sha256": "5c24d646cecb599569d83b1072bf5756a5e6a6ee95d025fe2d34dea54b5b3832",
+      "previouslyExisted": true,
+      "previousSha256": "690E5B1CA815D6869BD406D34CEE24A94202DA588E6879550C9C6B7A8427E356"
+    },
+    {
+      "path": "tile_land_macros/322.png",
+      "sha256": "a4100c3741876a0d683b37d4f74408bfcd43db19fa6c50d7b7c594841d82af89",
+      "previouslyExisted": true,
+      "previousSha256": "383360FB95B4E5F42EAB7503B2792ED923E54B3059B72AABBD398060317EF105"
+    },
+    {
+      "path": "tile_land_macros/323.png",
+      "sha256": "7bb64d6c01772749e61360a78348ed9f5adedd7de8c61c3b6805bd28d18fae3b",
+      "previouslyExisted": true,
+      "previousSha256": "2ACE7F91BE74077B08D72F614CE3A64865F5DBBB3A3B02169630D510AE8DDF50"
+    },
+    {
+      "path": "tile_land_macros/324.png",
+      "sha256": "6168308719763e69f3053d307c147c1f905d9dd95c364086961dc5e9f559ae09",
+      "previouslyExisted": true,
+      "previousSha256": "22DA3162DCD656AFF8568320A715E0F6144B4E9A135DD03EEC48D6EFB6B93DD5"
+    },
+    {
+      "path": "tile_land_macros/325.png",
+      "sha256": "2bc955e7af00e6e01d6d905bcbbcd2c28a3c6268a449e53debc6cb53e19abb42",
+      "previouslyExisted": true,
+      "previousSha256": "3FF458ECF3706A4F7FAA88BA1B55CB8751BD1A0B5E11F8C25FDF43521938B8E6"
+    },
+    {
+      "path": "tile_land_macros/326.png",
+      "sha256": "6c598ee414bb22456f88eed744bb80c1f7122512725c91ff965c24fff0404a82",
+      "previouslyExisted": true,
+      "previousSha256": "1C48819AF6A0659D473DF47DA36F55FB4E14585D404683ED1C255268BDC0A645"
+    },
+    {
+      "path": "tile_land_macros/327.png",
+      "sha256": "ca5d276c39994f3d4c0635d3020986f4247097173b4b5895d2adb2ad762e47d9",
+      "previouslyExisted": true,
+      "previousSha256": "D467BEFF3397B91E5A5E06E83026893B693D1E38F7E947D4179B9B70F732A3CD"
+    },
+    {
+      "path": "tile_land_macros/328.png",
+      "sha256": "bd4f498aa33cd5d65782d8e82238f6f2c105dee7b338df388c4451ea04f59a5d",
+      "previouslyExisted": true,
+      "previousSha256": "2BF03EEF479923850A9F787748A37FC4C651E46CF50CCE650F4C6C83E5E953F6"
+    },
+    {
+      "path": "tile_land_macros/329.png",
+      "sha256": "2e29f4762e9cca5dd7565aa4a7a0c7bf2a5bd0b977ab8f550d60e54b0b4f1970",
+      "previouslyExisted": true,
+      "previousSha256": "5B427FB0B6E49B11D5966DADC1DE8B40F4FF7B0AB1B395EADD4A662D1B1D8FE9"
+    },
+    {
+      "path": "tile_land_macros/330.png",
+      "sha256": "9eefad74add6620347324b70e043d4da06263a8af49ac391ee0798d1c4d6b70d",
+      "previouslyExisted": true,
+      "previousSha256": "F9F9352CD4A484E0DD8489BAE578F690CBB179D9E9346856422FB33B9606CF11"
+    },
+    {
+      "path": "tile_land_macros/331.png",
+      "sha256": "6eb6b5b872c75f0c7b57bac01b5dcb5665ed0e861dcfb67d66c14d25b26907db",
+      "previouslyExisted": true,
+      "previousSha256": "EEB52282E35EA0DF63286183AF67015ADECC54DDA0FD371DE00527125CDA7903"
+    },
+    {
+      "path": "tile_land_macros/332.png",
+      "sha256": "b79c5ab97cefd1a041769303a26f946814c17020d1d41fb5be77437325a052ff",
+      "previouslyExisted": true,
+      "previousSha256": "BF1C9DC7A31C5AE0ADB47A7C4356FDEB45BE90AB069BDB0D1ECAE085293ADC3B"
+    },
+    {
+      "path": "tile_land_macros/333.png",
+      "sha256": "5fc593599b50bfc591b4dfba87788816bb4c0a14c31433a599c1f1a785110339",
+      "previouslyExisted": true,
+      "previousSha256": "C351439D8F09ABCD2C34EE460CB7394863182256FE53483B9FE476FD7B837521"
+    },
+    {
+      "path": "tile_land_macros/334.png",
+      "sha256": "7b5a633c2a38bb32520e083c9470b4674b530a612f7c88b5f7ad3d42af2b84ce",
+      "previouslyExisted": true,
+      "previousSha256": "C0A167C82DD1155122CA8B4742ECB7F534F2B53516D41A71D517AEC1E671F7C9"
+    },
+    {
+      "path": "tile_land_macros/335.png",
+      "sha256": "f3a158cff41db5a2cd3aa04144a29fcd8c73610e9ab93c6a2edc84d8b27b843e",
+      "previouslyExisted": true,
+      "previousSha256": "EABF8E311FF7906B06A5475B7AEDD54F8332F693C578FA43D6A39081EF790301"
+    },
+    {
+      "path": "tile_land_macros/336.png",
+      "sha256": "9a3de7b530ebe8fd61d0de1492741370ef33c13a0386a896537fb823f0a93d45",
+      "previouslyExisted": true,
+      "previousSha256": "422E4B2C06DB2F6B706E8483F1C7ED29150BC8AB0A46EDA69DFE993E2CC2606E"
+    },
+    {
+      "path": "tile_land_macros/337.png",
+      "sha256": "a0c7892552284b9345b9e9b9dfbab605fb642a50d5d740b31069eaa9caa9dbf1",
+      "previouslyExisted": true,
+      "previousSha256": "47844EFD41987E221FEE0AE3C782EF09A0487E9C90E9D9A6E61D4484C0443CA2"
+    },
+    {
+      "path": "tile_land_macros/338.png",
+      "sha256": "235b505fe849bc2dbcee2a897188a142294213ebe2d98b2d54300ba0b6565dda",
+      "previouslyExisted": true,
+      "previousSha256": "056B6569D945445A71FCF5403D0250F4A8325034A86F67AF83B903AB08BE8BC3"
+    },
+    {
+      "path": "tile_land_macros/339.png",
+      "sha256": "0ed558e082a9e333bb07b7e3f4a4a2263ab2a0ec4f62eaef8f8371d8cf45b9ab",
+      "previouslyExisted": true,
+      "previousSha256": "4B2F9DECC1B2AE48772EE9E7457CB3651A656D8D18820E2E0126B0CE88EA7A08"
+    },
+    {
+      "path": "tile_land_macros/340.png",
+      "sha256": "3b49ce216311042dbac877058a1389ff86402bff9a6a8e8ba535329fe8ffce2a",
+      "previouslyExisted": true,
+      "previousSha256": "67E1B30010D725DCF480432DCBCF8D75D58219981C1F2E1869B7014AE07CCB30"
+    },
+    {
+      "path": "tile_land_macros/341.png",
+      "sha256": "4d66982ec7d7ec0ff73fdb84b058b74faf6a094ed2a4234e1f3f58519f6ce5cf",
+      "previouslyExisted": true,
+      "previousSha256": "EDAE845361FC472454494D2EBE51854355C18B792D946E6EC70CC5E2A730A95F"
+    },
+    {
+      "path": "tile_land_macros/342.png",
+      "sha256": "b882ad71511e50d970b87c0780a23a2949ee41d11d81b0df470205021e80a961",
+      "previouslyExisted": true,
+      "previousSha256": "ADBC6EA5A1ACBE4391A1DF94B909AF6EA73A5C8D3A566BDD970711411E0F00E6"
+    },
+    {
+      "path": "tile_land_macros/343.png",
+      "sha256": "b973106096da0056a6320015ca42e61cfe338ec93ba5e4e614dadcaf028d38ab",
+      "previouslyExisted": true,
+      "previousSha256": "4A7C5BFB3B4C1997F7F7BD6A3764E8F06D1002A6719B7CA6A931FD004213154E"
+    },
+    {
+      "path": "tile_land_macros/344.png",
+      "sha256": "d6224a33321c97e8ab31c68a91793bb890e57099ab556e6a734231c576ef4a91",
+      "previouslyExisted": true,
+      "previousSha256": "29F7A20609FCB8A4605C75B6E4A8BC697032F8471C9D32AECF8821F5BE07E39C"
+    },
+    {
+      "path": "tile_land_macros/345.png",
+      "sha256": "c8b8436c5e4c56855ee6890a6d1eed577466c0cbd14831e6576ebd7c6df51262",
+      "previouslyExisted": true,
+      "previousSha256": "9A42225BEF79B97A83012CD4121766EB0A7B32BA70530E23D972D626D3250BB5"
+    },
+    {
+      "path": "tile_land_macros/346.png",
+      "sha256": "1cdf245501cc6419db921f4ad620454f08d92e243c5be61935810fb1cf35561c",
+      "previouslyExisted": true,
+      "previousSha256": "39B8F0BB9AF766A046A191319CB0605B5302E161231098825369A4AE96B81E1C"
+    },
+    {
+      "path": "tile_land_macros/347.png",
+      "sha256": "71abb7c239cb01866841d9bc150c008e49715c49f22e2673f5b71c99e366ee1d",
+      "previouslyExisted": true,
+      "previousSha256": "74AAC7123B26691C3D29A1C84D205AF49D81B2D98B1B9681AE37112D955F7FE6"
+    },
+    {
+      "path": "tile_land_macros/348.png",
+      "sha256": "8122e2d98e27c2da21ebc7e6314eed910daadb974b92f573f0bfaa0d139cf7fe",
+      "previouslyExisted": true,
+      "previousSha256": "00737C8E9DDA658DDF92FFC952507B45457884D463EBBD044A9E5A1438DDE84F"
+    },
+    {
+      "path": "tile_land_macros/349.png",
+      "sha256": "77295da8296660537ee4bfd6f4d24d42018ea6925981b3fa2594b591685d44f0",
+      "previouslyExisted": true,
+      "previousSha256": "81CAD8964CB3CF26E59B25B42CA92E124FCF5B6DD5F4AA0D3E745D59ADE4D408"
+    },
+    {
+      "path": "tile_land_macros/350.png",
+      "sha256": "72c4ef2aedb13c0deef09739cab11d5b08e0cd7dc30a7abf4e78432a9d561219",
+      "previouslyExisted": true,
+      "previousSha256": "5B526D1C54C6D8A8CAE3B24AF7A172579C2FAC612CB0E71E8B1F9DC3C804380F"
+    },
+    {
+      "path": "tile_land_macros/351.png",
+      "sha256": "a081062437c17c965a268b7ccf87519a1ce13677926ece85bf84f0469cd7918d",
+      "previouslyExisted": true,
+      "previousSha256": "D47B8F5E437102EF22C04E681ED4D028B4DEB50423823C8ECEEAD703600500CD"
+    },
+    {
+      "path": "tile_land_macros/352.png",
+      "sha256": "d54cd85815c0d95a29c20a2c15af74fb43b75f2bf6cbd62689457d80a74e350d",
+      "previouslyExisted": true,
+      "previousSha256": "4F2C728943FDBD4E4EDF62582F15317365617935390ED8CEB4C09D6DBE6AA553"
+    },
+    {
+      "path": "tile_land_macros/353.png",
+      "sha256": "b93a05b14db36751336e66761814388375bfcb063bf9fab8641bb65edc7e3c7d",
+      "previouslyExisted": true,
+      "previousSha256": "B0E2B6B15FA87D38FE042502FB882DA3C80B8E6E27031DAC3FADAFF82507F077"
+    },
+    {
+      "path": "tile_land_macros/354.png",
+      "sha256": "1d7e8b6e89ed14a5cedaa53cc233e31efe22d1ce5c2d01ca92c64d154fd0583e",
+      "previouslyExisted": true,
+      "previousSha256": "32DF2CA5183A4D3BDFCE2FB3393126D607D2958792268211462B53097F0073E2"
+    },
+    {
+      "path": "tile_land_macros/355.png",
+      "sha256": "7ce67bf09f74df746eef40b01d3381bcaa003757c2e010ba64b1c34c36af4292",
+      "previouslyExisted": true,
+      "previousSha256": "F176C50C5E2B225C7739A84DDBB4CAA28E19E7D89D2675C7D7B9DE362305EF80"
+    },
+    {
+      "path": "tile_land_macros/356.png",
+      "sha256": "cdce539e7348450bb1f353343bd2c6a1c1aa4d42dfc802372315b2313f499f73",
+      "previouslyExisted": true,
+      "previousSha256": "CE97238CF023B9EF2BC298777CB5EF3DD8A1FD252FFC9C2D9A0CF3BB511C38B8"
+    },
+    {
+      "path": "tile_land_macros/357.png",
+      "sha256": "2419cc7f1a63aa2a55f4c2e4382fc6c78408712fbc462d778fe5b090fc5d21a3",
+      "previouslyExisted": true,
+      "previousSha256": "CAF2898E9BBD5BD8BD54E7D328E98F0D9B05B90913202BAE81B54BD088B5EA9C"
+    },
+    {
+      "path": "tile_land_macros/358.png",
+      "sha256": "62542547e970a4794d4943aa2b14daee0e28322b859f29f842b29979a68cb1cc",
+      "previouslyExisted": true,
+      "previousSha256": "A39593F68683B4308E35B8AAE8152C7C5F8AB428BD15A63BFB703FD4B82FA52B"
+    },
+    {
+      "path": "tile_land_macros/359.png",
+      "sha256": "5fd3f46d62352fea12abd15bd5f8bfe1e308b26429041d82a06aff52f30bd046",
+      "previouslyExisted": true,
+      "previousSha256": "E8BA564C84545B015E08BF11C1FA670C8888B15CDF1BD06823E6B85E44927F07"
+    },
+    {
+      "path": "tile_land_macros/360.png",
+      "sha256": "aadb2c7e6130331c18a25efccf7306e0faa5ab1c66f07f83553b9f9166f52453",
+      "previouslyExisted": true,
+      "previousSha256": "81B5DAB99EE6F763C8C11DF76FD793E05A8338E12958289C280AE9585DB8E6B4"
+    },
+    {
+      "path": "tile_land_macros/361.png",
+      "sha256": "f195020dd3458d07cc71c44077676e6c796782d4d1647f47b2ce56b7ddf25597",
+      "previouslyExisted": true,
+      "previousSha256": "1064815F335999462DEE8015F31B3CC3420E03A8A2EECA890AA4335FD6801ECC"
+    },
+    {
+      "path": "tile_land_macros/362.png",
+      "sha256": "d5b5199c44d83e894350df8750b75d47a7024834a8a5279b64b4ca2ced955b02",
+      "previouslyExisted": true,
+      "previousSha256": "53EE34193443BBA128F74A4862C96ACD4ADBF010020E2D458C75D8D8C9AD067E"
+    },
+    {
+      "path": "tile_land_macros/363.png",
+      "sha256": "f102965be14aeb393c12676b99fcd78573c19ab703afcb8c6245aa8c042dd6a5",
+      "previouslyExisted": true,
+      "previousSha256": "2CF8E4FD43FA069CD3E252B17B02695C54E65E724E55F080E9934374F3DEEADC"
+    },
+    {
+      "path": "tile_land_macros/364.png",
+      "sha256": "1508643265fd53fc631ec5ffd391235eff690cf26becb380ad24ae9129c3e978",
+      "previouslyExisted": true,
+      "previousSha256": "FC01702D8D02F241725E3B56076EE7D0A00795CE4F9D676145BD612DC21C98FF"
+    },
+    {
+      "path": "tile_land_macros/365.png",
+      "sha256": "b1ec4454dcf2cbdd16b13587b403a133b8dcf292ddf53a92770504ec6be9f741",
+      "previouslyExisted": true,
+      "previousSha256": "B7610F13E1F79FD3FBAB0CF963F5278C41B11AABEDE80C44459FC3735EE287AE"
+    },
+    {
+      "path": "tile_land_macros/366.png",
+      "sha256": "7926ddbfa7015daa871de2c17ca091ef469962c5c1f6b825ef51497c1b20b6d7",
+      "previouslyExisted": true,
+      "previousSha256": "122F97AFD332705A78F1C021C4EE877C5E98EE14AA0AA3FCD4FEF36FD033BDC6"
+    },
+    {
+      "path": "tile_land_macros/367.png",
+      "sha256": "920c26367064d0b675deabce93e99d30bee6d8e097b9deebea764abd64f6ba4b",
+      "previouslyExisted": true,
+      "previousSha256": "59B2B082ECA88C28A5ED174C97CC64A76A3D86D9A2B118BB8059BC1C37E472B1"
+    },
+    {
+      "path": "tile_land_macros/368.png",
+      "sha256": "155d9c9ec417725f941c085f98bfd14dcd0ecb2140d5f732799568b7b1f94cfb",
+      "previouslyExisted": true,
+      "previousSha256": "972710076E88FB8521047B4A2890BC887E797AB73EF0564347570B32DAC4E907"
+    },
+    {
+      "path": "tile_land_macros/369.png",
+      "sha256": "c883c5ad1d753759a224493063b6541759d735ce153eef18b9016385bf90c46a",
+      "previouslyExisted": true,
+      "previousSha256": "A905BFD03D5BB22C6C330D495A892139332D75590A69E6C62EEDC80865D59A19"
+    },
+    {
+      "path": "tile_land_macros/370.png",
+      "sha256": "18ed329e257a009da8e703c907c5187cd1a0bf24d98db1df619a3fba4d66c962",
+      "previouslyExisted": true,
+      "previousSha256": "204DD21F986ECB0A5E5BF7C77A514FB6AA107B30D59C3B1B10AC9FD796EDB45D"
+    },
+    {
+      "path": "tile_land_macros/371.png",
+      "sha256": "cddc6c8a1fa5fb0f290eae1ae914304a1fc22dce25ae64deaa76f8d6aa998866",
+      "previouslyExisted": true,
+      "previousSha256": "37D575F0D10EEFBD1D3C0591A34E3296D86B48DB1E098D701DFA21C752972245"
+    },
+    {
+      "path": "tile_land_macros/372.png",
+      "sha256": "adb2de9c0411ad269fe36e17aa2fce226ca2e7e449409684db0608073e6182ab",
+      "previouslyExisted": true,
+      "previousSha256": "93CB94B513C3E8735D9BC4694BFCEA63733DFCF53BCC6D4CD7874D0810AB4050"
+    },
+    {
+      "path": "tile_land_macros/373.png",
+      "sha256": "98bc7067075232f1667a3e351ae69c5e629e7110fab0230d94a9aab7669eda9a",
+      "previouslyExisted": true,
+      "previousSha256": "69502BEA33CFB12961B6390A4B709ABE1B7D5AC9A5CF9AB0D0CEB772093C0B60"
+    },
+    {
+      "path": "tile_land_macros/374.png",
+      "sha256": "a2d3cacb8f90c2f9d20599878385f3b9d459feac4074515281be201d5e34ef77",
+      "previouslyExisted": true,
+      "previousSha256": "8DCD53EDF770448BE3B5F48D668E20AFE49C0C8E8491A8B7753FB6A7D7F41A2A"
+    },
+    {
+      "path": "tile_land_macros/375.png",
+      "sha256": "edfb0f1c19e7019c8f85ca7801535d1c7599f93f1cb6765e740221507c306703",
+      "previouslyExisted": true,
+      "previousSha256": "EB4ABFBA125D917F9D5917FB38DB8F3D615D42AAB9DE7B56C28EF59B7768A18B"
+    },
+    {
+      "path": "tile_land_macros/376.png",
+      "sha256": "1bcdd87a22925cd23b8b5131412ccbc0b9e040a6fa84415b5172d6dbd25b7a45",
+      "previouslyExisted": true,
+      "previousSha256": "00BFB18B7CDC6FAEA63F7E50A8C5C0F33F9F0A407875AA855B4C555F14B0C83F"
+    },
+    {
+      "path": "tile_land_macros/377.png",
+      "sha256": "4abcb6f081da54f4d6dcb47efa61245c721b5c807a4dcf51ce36144d3fddb8bc",
+      "previouslyExisted": true,
+      "previousSha256": "B284A179BF60324327CB04D1363CED558C33A851456067711BF17D963BC462F7"
+    },
+    {
+      "path": "tile_land_macros/378.png",
+      "sha256": "f179f81a5f5345a47948f4db12660afa97b8c29b850c8bec2deaccf6e673060f",
+      "previouslyExisted": true,
+      "previousSha256": "25EEC818131128AE51CF19607A0A86411ED0EF3A1B2F869D8BE60319771D95BB"
+    },
+    {
+      "path": "tile_land_macros/379.png",
+      "sha256": "59b4000116234faa71e8451d1b6ecf771f78b0b8755d5f810975df03261c6fcc",
+      "previouslyExisted": true,
+      "previousSha256": "CC8654AF6A791EB9AF424897FF6E1431F0D7B0432238EE18A6B64955413FD48F"
+    },
+    {
+      "path": "tile_land_macros/380.png",
+      "sha256": "85f7ece5015c4aa0cc7ef04cd2335cd6f887d6a2a5fe4a9ca715f57e3dc3393e",
+      "previouslyExisted": true,
+      "previousSha256": "B9B77D9BD4D229952C9665D1877B54BF92892471E5ACF2D4C1C4996D3A2D6DA8"
+    },
+    {
+      "path": "tile_land_macros/381.png",
+      "sha256": "8cedecae8216c7bdc580919dcaffc65abfca402045882fa91eb057f49297f6bd",
+      "previouslyExisted": true,
+      "previousSha256": "AF670C7E9DAEC9F01587E2E5B582122EEDD2466DA26EA28D8B7587A5A577A4D3"
+    },
+    {
+      "path": "tile_land_macros/382.png",
+      "sha256": "14fd1d9b369b2ad46788e908c9ed7ddc72abd7dd668018dd573ca9a033de7f77",
+      "previouslyExisted": true,
+      "previousSha256": "8BA1EDB8E7B8BCA242708F4DD0AA87A5D3FE64938C215A95255A0A8FC3FDBC4F"
+    },
+    {
+      "path": "tile_land_macros/383.png",
+      "sha256": "170830ad8045d35b6b311ba944ebbf46bd62cf77c087ea76bed583c2b57d296c",
+      "previouslyExisted": true,
+      "previousSha256": "C14B138A73227A8498DE568A0255A779B5145A858C41C367C40CD4D137EE5186"
+    },
+    {
+      "path": "tile_land_macros/384.png",
+      "sha256": "e67d9f1203e08794808b9901df3d6bebf9f5d483d036a8e9b583ee808f3e8f1b",
+      "previouslyExisted": true,
+      "previousSha256": "0A45FD47C5006CDE2515C84341FA5BE0853F20A6B225E7605DEF1969C2C92B64"
+    },
+    {
+      "path": "tile_land_macros/385.png",
+      "sha256": "17328202aa3ac4bd8cca41a8be58814d019cc93ce9b14edefe6f76d5428a4a88",
+      "previouslyExisted": true,
+      "previousSha256": "452378232708FB7A8F03F998B29F79BF20EEE32B80F5A344AB176829708275FC"
+    },
+    {
+      "path": "tile_land_macros/386.png",
+      "sha256": "e24acee48db3c0a478df3ee19f213e9723dc79889475d0fc332db350bac777b2",
+      "previouslyExisted": true,
+      "previousSha256": "190B9EC8881117E80710937B0CFD243A03A0C8A7CCE68874127D3B881CF23F33"
+    },
+    {
+      "path": "tile_land_macros/387.png",
+      "sha256": "34ec6966e27a5caa08a2c0ba6f0f98a9e7570e41f1c867028a5486c012ff5b71",
+      "previouslyExisted": true,
+      "previousSha256": "09364081D0FC37F6F664B0300E8D3B9B74FA6506036E13086B283E50B1256735"
+    },
+    {
+      "path": "tile_land_macros/388.png",
+      "sha256": "6c360a946376e1e6ee3cb4a6553bceaa43320ea0ab015b5da93ce06c09482e14",
+      "previouslyExisted": true,
+      "previousSha256": "F9A550BBA59DA33711A4DF1BE42F26834A62C162745BC2FDCDC93FC6F2628018"
+    },
+    {
+      "path": "tile_land_macros/389.png",
+      "sha256": "22a8e5113d04d23047e715a0e5ab366be6b6debd7b89f8ad64e4d1fa088f1f7e",
+      "previouslyExisted": true,
+      "previousSha256": "2749001E70C784634320DAB6FEADA0754E5277C90C230F9CAF8F2E21B8E20A78"
+    },
+    {
+      "path": "tile_land_macros/390.png",
+      "sha256": "c6bf2dba8021bfb72da1f32924703cef58e4947f75ae2c257f00fd5c84265286",
+      "previouslyExisted": true,
+      "previousSha256": "95C34D42C4C3A149A4049C954BBF03E314A35D479DB3547FBEBB83196144D336"
+    },
+    {
+      "path": "tile_land_macros/391.png",
+      "sha256": "f37e256f7430ee346efbd10c6099103cf0a97466884d89b12f742294e367b05d",
+      "previouslyExisted": true,
+      "previousSha256": "8C0C0CCA74BDFACD94517D406DB2F411C068C54CF0C469C3920E6745C5235321"
+    },
+    {
+      "path": "tile_land_macros/392.png",
+      "sha256": "32917a33151015572a992c81086321684bf8863e6c0b7099d604a56bbad29e93",
+      "previouslyExisted": true,
+      "previousSha256": "346F1257BB2541E7E47D9CD40C32E76E89A03537066A191A18883D25DB30140D"
+    },
+    {
+      "path": "tile_land_macros/393.png",
+      "sha256": "cc92274f1d77cd4cc6ea220d30f18a7a736d7871b5a7dc99816a7edb140841f7",
+      "previouslyExisted": true,
+      "previousSha256": "BAB664D438CDD8C78784D99CC19F5F53C8FE8F34E24C99C28948B68EF96148F2"
+    },
+    {
+      "path": "tile_land_macros/394.png",
+      "sha256": "762452a2c71c142c80f7c9df21b2e44dc3b3f2d47234225ff7a4b57b54dca7d8",
+      "previouslyExisted": true,
+      "previousSha256": "6D1C596241D511E94AD5316F0E6461E1FF94E5ACFBB5EC4DF27A1E93EDEA1BC6"
+    },
+    {
+      "path": "tile_land_macros/395.png",
+      "sha256": "ec833dfc13e7967f725e0211b58653a39c506e07ed7a708854a69238027ffd38",
+      "previouslyExisted": true,
+      "previousSha256": "3766B8A7F228C42876296916C84FBCC5E615CA3C36E4341117D5440BC7B02854"
+    },
+    {
+      "path": "tile_land_macros/396.png",
+      "sha256": "8e1f04a75872b72a3572dfb47a839afee9dc18f875e9dbe9f4ad7050c32b4d53",
+      "previouslyExisted": true,
+      "previousSha256": "9D424ABAEB400CCC0002108768A4FF42717232A0FF9EFEBE0EF7E921590FFF1A"
+    },
+    {
+      "path": "tile_land_macros/397.png",
+      "sha256": "ac83f5c5d634530a94abce911ae34281b10bc300a4b19a3bd33374201d0b7416",
+      "previouslyExisted": true,
+      "previousSha256": "8FD8413CE385AF09CEE3A595C3FC1FE26FB1026DDC278873B712E1C642F32B9F"
+    },
+    {
+      "path": "tile_land_macros/398.png",
+      "sha256": "2e7c9f57042e3b03a9505a3a0eeaf2b8cb5aea857367ce31cb4d4bbdeb0cb538",
+      "previouslyExisted": true,
+      "previousSha256": "27EB5DBBCCEA0E8E38900470E1DFA16547A2C086BE196743F3636485ED39BE90"
+    },
+    {
+      "path": "tile_land_macros/399.png",
+      "sha256": "82d08253566cf070876f5075f385754cca9dc6442553ed40d965e40925d2c5ad",
+      "previouslyExisted": true,
+      "previousSha256": "4B9699FED20EA64820A911B53B4AA5CAFC09B58C064916ECD26DF322C2B1004A"
+    },
+    {
+      "path": "tile_land_macros/400.png",
+      "sha256": "410b859d8b0afa586689bf1297c1fb55e1fbc525e9021755752f463930cf07ab",
+      "previouslyExisted": true,
+      "previousSha256": "11543CA1130F28DE4E5040838920342FD8D34BDA40B3EE0E38C2E145E9874859"
+    },
+    {
+      "path": "tile_land_macros/401.png",
+      "sha256": "1dca1330d591de121924b42105a8ae87c090da72622311011ec166d1639153db",
+      "previouslyExisted": true,
+      "previousSha256": "B1EF528740F0B3FF2550A8482193EBFDF1F49A015A1C6E5522F0222EC9909562"
+    },
+    {
+      "path": "tile_land_macros/402.png",
+      "sha256": "011408f5da22b5bc945584ef9d95697d2d2feb4d5f06119b2eaa2e220113fbcc",
+      "previouslyExisted": true,
+      "previousSha256": "06925C3B0516A5F59994255E5A000E5DB4B946F2233EDDB6828060BA75C25477"
+    },
+    {
+      "path": "tile_land_macros/403.png",
+      "sha256": "bcb49608246d95e2a40cdd7221095e9332115fdcdcfbea18434b7daf10393a70",
+      "previouslyExisted": true,
+      "previousSha256": "B6BDD4D0CFA475F9EF060C1B79870343FC58D9BBBB197B005B81E9E2F44E6AB7"
+    },
+    {
+      "path": "tile_land_macros/404.png",
+      "sha256": "82d50b9365ecc9871793ee919fc1a07dcccdc844a2502634c14b7a02efa4f349",
+      "previouslyExisted": true,
+      "previousSha256": "6802649F22349542F5F76F349C923DE8C32FBAD895F0E9AD644C73B40CA84112"
+    },
+    {
+      "path": "tile_land_macros/405.png",
+      "sha256": "d28ed9ab79315a6637093e663b205580233ea32ea1fde495a5756f54ad8b8ae6",
+      "previouslyExisted": true,
+      "previousSha256": "A6C08DFDDCC8CD271EC999F389A96B627189BA7942DB65EA0A533043294E3231"
+    },
+    {
+      "path": "tile_land_macros/406.png",
+      "sha256": "70e9fdec6262a1e6b2daec2297c1c6addf47db5c4cc357d9d87edb81ed5b7219",
+      "previouslyExisted": true,
+      "previousSha256": "888784DAC09544AADE7CA65E2E82D68C182C2CEEE0EC3628C30FC9F670366B60"
+    },
+    {
+      "path": "tile_land_macros/407.png",
+      "sha256": "9c5071e49653c6b0f7ac4104ccda47d73aa19e81969026ff41b59ba6a6637719",
+      "previouslyExisted": true,
+      "previousSha256": "62E9254610595D9CF8CC5D87486392E58B75DE4B2362F327BB2476771B594BF8"
+    },
+    {
+      "path": "tile_land_macros/408.png",
+      "sha256": "fd4ff0de17b22b4a0bb114d07740ed0ab0d646d0c97c25afafbd3f9ccbfc9cba",
+      "previouslyExisted": true,
+      "previousSha256": "2A2108F978AD38FE2F5359C8B22876D1AD6673AC40D82160104A675D44D2BE34"
+    },
+    {
+      "path": "tile_land_macros/409.png",
+      "sha256": "d0dd45662f2f3384a080bad05d21112c7e6b6ca20263951ea252a1e9b1bd1724",
+      "previouslyExisted": true,
+      "previousSha256": "11B5645C12F06DC68DA5BB1F3DB575B2A6C08DF2692E9C055437F195026444A1"
+    },
+    {
+      "path": "tile_land_macros/410.png",
+      "sha256": "e22ada2b821c46747e7d65bfffe687857a2567df90429f7d534ace1918b1f5c4",
+      "previouslyExisted": true,
+      "previousSha256": "E9B7329BAE04E5C12B43299E7664D9AFAE08DB646299F7ED1A2B4F9B111B4414"
+    },
+    {
+      "path": "tile_land_macros/411.png",
+      "sha256": "a7bde4d76743d5c58b40d70caae487c8aaa03813781af265002fc77ff94fc338",
+      "previouslyExisted": true,
+      "previousSha256": "549BB506BB29EDCA9DCBE354831AC49147C8032387A7783FA8EA7E7EAF64438E"
+    },
+    {
+      "path": "tile_land_macros/412.png",
+      "sha256": "bd9e0c17d78050031d25b45a48aef02590f897de64b085b7f93149c237b73be3",
+      "previouslyExisted": true,
+      "previousSha256": "1ADCC89699FC8A1828E297D99061901F4215C7C909BB80F6DC95FDEAA7E61874"
+    },
+    {
+      "path": "tile_land_macros/413.png",
+      "sha256": "18d6647164e1a1164a707a32c4d8bb336ba7aeca4a3f64f9ede3b7cec75527b5",
+      "previouslyExisted": true,
+      "previousSha256": "0A01E46A9412DE2B91C54C01D95DBAFFAB34493824E4B1EFEED10538DEFB0262"
+    },
+    {
+      "path": "tile_land_macros/414.png",
+      "sha256": "30ee63f20eb58a08da126ac75f059fdfec2a878c1bb29b8a268d10a18506d3be",
+      "previouslyExisted": true,
+      "previousSha256": "07B632CFD3F82E58795841258CCA9E5E87D8F204B33FAA58D30F5672A7A371B4"
+    },
+    {
+      "path": "tile_land_macros/415.png",
+      "sha256": "8982ed28c92e143e5e0a417ce42ef97aac46e41874ac058900a291330582c189",
+      "previouslyExisted": true,
+      "previousSha256": "F209CADA081A2CCDC3588D52EC68A95A2BBBB6460E32E923DF5E77233DA7D0FF"
+    },
+    {
+      "path": "tile_land_macros/416.png",
+      "sha256": "b8d0f65edadd8948add74305e3fb2e2d9772e8a57b377139d8bca7b784c70d70",
+      "previouslyExisted": true,
+      "previousSha256": "48DF9E29177692ED6EECD9ACD51C9B0BEF399C864E8A98FEA1103573E8B039E3"
+    },
+    {
+      "path": "tile_land_macros/417.png",
+      "sha256": "48b5edb0498ecebea36a8b81fb812102d59f38b99719441d9196f259bdaaca8b",
+      "previouslyExisted": true,
+      "previousSha256": "4C81C7651A4C412048A9E3661415B336CCF6D49188AC38C8587402A0B441DD54"
+    },
+    {
+      "path": "tile_land_macros/418.png",
+      "sha256": "563dcc4cb60c9301bd23cef6b3a6b067c71055c985b34775c4fa819dec2b7fd7",
+      "previouslyExisted": true,
+      "previousSha256": "AD9079DDDED5ACC69A7D7A54AFFF257FEB77FC1B84FD60A1779DECC56F436CE7"
+    },
+    {
+      "path": "tile_land_macros/419.png",
+      "sha256": "0c7cc0da1139ebce543c5a290554d007e19ffbba48d2c7533375e711c32f7718",
+      "previouslyExisted": true,
+      "previousSha256": "9188C1BF9DA11D1AB2B07BB2CF7FBB2F253B442E55E49653E7CB34EAD9DB09BC"
+    },
+    {
+      "path": "tile_land_macros/420.png",
+      "sha256": "fcccea26051638abdd1b0181c7ad81eeff989755729b109d2de3e4e88f8c80fb",
+      "previouslyExisted": true,
+      "previousSha256": "A24EFAC15EEE9A4064DD598A2735062E50F94384CEB4EB64EF35064665F04458"
+    },
+    {
+      "path": "tile_land_macros/421.png",
+      "sha256": "a73b6401d8fd8a25a1784ae06b6a0f8bc7c36e7e999105c75c03eb45553211d3",
+      "previouslyExisted": true,
+      "previousSha256": "BDCB0398CDB22E48CD74E19B50367ED200CAE4629F88ABAEF9C877E48AA9E083"
+    },
+    {
+      "path": "tile_land_macros/422.png",
+      "sha256": "879ff04dc3e8fb5b8c21d09982eccc5f4787b060098b781aceb8620b44f37ca1",
+      "previouslyExisted": true,
+      "previousSha256": "6F59AE60631997973B1207CD56131D7500E7A59CDC240DE9B07A9333531A897C"
+    },
+    {
+      "path": "tile_land_macros/423.png",
+      "sha256": "849a9b93279492b0787c95faa7f6f63ef6c6c496b8123024c0399cebccd14b5f",
+      "previouslyExisted": true,
+      "previousSha256": "E37C6F55BC3D4259E83B0A51EF156FEC7EE67D6775242990033BECD8EE5C5A48"
+    },
+    {
+      "path": "tile_land_macros/424.png",
+      "sha256": "463efbee65ee1a3e701e82fd517787bd48b3276521e369cd222b830c1432c8d9",
+      "previouslyExisted": true,
+      "previousSha256": "524E061D2C54D3C4CF50F64FC7952057435824950AAB454C1829AE0922163846"
+    },
+    {
+      "path": "tile_land_macros/425.png",
+      "sha256": "21096a0a0bec2c133ab7c29ad2ad5e3a484e8498afb1a9584fd5da57b871cb01",
+      "previouslyExisted": true,
+      "previousSha256": "20302507C9E7339C119F694C204FC1E692C614FE92B3BE39D11B0D531F040722"
+    },
+    {
+      "path": "tile_land_macros/426.png",
+      "sha256": "3b9c721cb5350248b4beb0808ccc92639ad9c6c67992d5fd0721390ecfd818df",
+      "previouslyExisted": true,
+      "previousSha256": "266261D57558325425166B24C8D93500F492E7A338C512250A4BC982689E1FF7"
+    },
+    {
+      "path": "tile_land_macros/427.png",
+      "sha256": "7656097c2f3c791520fcab05a5597a352ab15c216645c6512b83b48ad21d147e",
+      "previouslyExisted": true,
+      "previousSha256": "41E7A1FE212EFDFD7F6B121786F89E82B6611CE6B7CBC01D0321725340529286"
+    },
+    {
+      "path": "tile_land_macros/428.png",
+      "sha256": "469092f4d565dca74fd642ac7af81792325fb12764553946ce018b6658bef81a",
+      "previouslyExisted": true,
+      "previousSha256": "347BBAE69B8E880A333C2222E5E1E83EAE884B0D01D534E42A2DD677EFFF7D26"
+    },
+    {
+      "path": "tile_land_macros/429.png",
+      "sha256": "60087a1fbd2d894abe2c770e5d4c50dc7815da4ca0ce6ec31932fc3486b2773f",
+      "previouslyExisted": true,
+      "previousSha256": "B92CBD56A0D464839238AE72AA1404D6F4B2615678EB04DF87761475C5E1D0C4"
+    },
+    {
+      "path": "tile_land_macros/430.png",
+      "sha256": "c2df89e7c8c5dbacddfe02263f5a543a7afd5658c541a37f813d303d48ee62af",
+      "previouslyExisted": true,
+      "previousSha256": "B10DD1BA613181F825B7CCB281690403A9E93FA233DF649157B2557346C4D117"
+    },
+    {
+      "path": "tile_land_macros/431.png",
+      "sha256": "663243f9598e3729d517d7fcaa75b46dad049a5412b79441b8c6201894a5c7aa",
+      "previouslyExisted": true,
+      "previousSha256": "0A0839BF15794C3D4E2BB218F1C4B6F3267428F862BA27F3D18DCD6E42B78CBC"
+    },
+    {
+      "path": "tile_land_macros/432.png",
+      "sha256": "fe2dafb06e15864a500b141a6b31fa2432111fda230249cda524bd1a4abb243b",
+      "previouslyExisted": true,
+      "previousSha256": "6E45E20BAA53D2F505DB75165352D90536817CDCE000F651AA45DF3C6A466EFB"
+    },
+    {
+      "path": "tile_land_macros/433.png",
+      "sha256": "4c633aef4422d895170e3c455cf9c720772a1f49ce79e4ac691d3a21fd3a0429",
+      "previouslyExisted": true,
+      "previousSha256": "4DD83AACD014CCD963D8165E25CF80A72A6E99FF00598D92B97127D9FB6EBC6A"
+    },
+    {
+      "path": "tile_land_macros/434.png",
+      "sha256": "9c92787368ced2eb9aa94f6633c554bdacad20b6bf3d604f77e8ef26185b1142",
+      "previouslyExisted": true,
+      "previousSha256": "46F141A2DF43F46AC642C39B1C6799D719B3CB4CF4CDC9A932AB8DE4225709CD"
+    },
+    {
+      "path": "tile_land_macros/435.png",
+      "sha256": "1aa624648cd25168d81ace8d6ec39c181e6d496124ab925157c88a641452a356",
+      "previouslyExisted": true,
+      "previousSha256": "FD7219E598E5E5D6719CEA32C71FA68642D8988F31D4E67ACB7E92B2C1988A10"
+    },
+    {
+      "path": "tile_land_macros/436.png",
+      "sha256": "c3670a62f280f54ab8f617b57e5c3a45b5a656029c6c855353ccd3d73db4ed45",
+      "previouslyExisted": true,
+      "previousSha256": "3949D43D9EF14B676C46C36BFAE43E2731481EDB8F61981C1E3A22BEF3592085"
+    },
+    {
+      "path": "tile_land_macros/437.png",
+      "sha256": "5de7e39c7e638e62245e8c4efd4640e2dbdffa39ade7b09e88d7ada979a66d57",
+      "previouslyExisted": true,
+      "previousSha256": "595B8937882CE3B98AA540B95D29C99AF3DB9984AD62DF2F8F32F1F7CD49BA52"
+    },
+    {
+      "path": "tile_land_macros/438.png",
+      "sha256": "0fb250b66c8cff22cc07d67091e64c73d621b946b66807b9b75b195e4d779608",
+      "previouslyExisted": true,
+      "previousSha256": "991C774F12697BD3F0EC9786516DF5227BCF179D54BAAF59C79CFDB369FF3582"
+    },
+    {
+      "path": "tile_land_macros/439.png",
+      "sha256": "fb486797c0e62dcc3af2a8a4fc1c88adeef3c82d9762f00d80375088f6a279eb",
+      "previouslyExisted": true,
+      "previousSha256": "328B7F2C070C6B9CFC093C360EE71AF08DF13A74C1C06ABC8B715C54E3CD9489"
+    },
+    {
+      "path": "tile_land_macros/440.png",
+      "sha256": "b42a4380af67f7407b012396fe2b808447027ae097b6eddae3f62c5ac822a518",
+      "previouslyExisted": true,
+      "previousSha256": "B7497B9F60D7DE45E6B63BF6D0D8181E1527AEF244506E7B6848955AACB024BF"
+    },
+    {
+      "path": "tile_land_macros/441.png",
+      "sha256": "de0fba0681c9d727186213701242ae0c09f168635f1fa5e479bf283a9e19a304",
+      "previouslyExisted": true,
+      "previousSha256": "5737F4A749E4AB4DCAB52FF51FAA9CCD5217E201F0724DCFD02E32125844531F"
+    },
+    {
+      "path": "tile_land_macros/442.png",
+      "sha256": "5e56b5b0a8fb37867d6d30187fb9429a7b0f1d2fdfcd28724c9e55a8388586d4",
+      "previouslyExisted": true,
+      "previousSha256": "CCB9C160C178529D5DA37744A5C82BDA4288C98A3ED015C22D419B1C19717B5B"
+    },
+    {
+      "path": "tile_land_macros/443.png",
+      "sha256": "ce566ee23e44f93eaaa6a33c77bb3e711865280c860f2edc9d6e25b956212466",
+      "previouslyExisted": true,
+      "previousSha256": "AD62A9A69D43ABA8C462B2C40310023EFDFAE88EB0CD63DBBD9AD8A49A2936AB"
+    },
+    {
+      "path": "tile_land_macros/444.png",
+      "sha256": "26282e242f02395534f6f97aea05100392aa1c107d244bf86dfe67ce978fe581",
+      "previouslyExisted": true,
+      "previousSha256": "A755D76D145B47E9306A8325D03B2402B6D63A63F7E88B8100599D81B489BEB5"
+    },
+    {
+      "path": "tile_land_macros/445.png",
+      "sha256": "728e9d500749b1e3b8591f0fe0df0eecb2aa2ef1189afe41f9c3e907f89305cd",
+      "previouslyExisted": true,
+      "previousSha256": "EC8010ED1122CF1F3234F05DF77A3BBE01A8620F0613B4C8009E586C58FA7E16"
+    },
+    {
+      "path": "tile_land_macros/446.png",
+      "sha256": "3febdbfd5ebe00f78d74c45c9c7f7c78246d27224cae5d64c2f144fc99936a64",
+      "previouslyExisted": true,
+      "previousSha256": "4A440343B6C22555FC5780840A800012174A8864F824BB3856317650C4966DCD"
+    },
+    {
+      "path": "tile_land_macros/447.png",
+      "sha256": "be7f19063ce8a96de299a506825df06ec2c30ad63b879e26c78ca567b23e4060",
+      "previouslyExisted": true,
+      "previousSha256": "8A90DB3F7D6EE750440C473232BF4194D58D30AA23889A3E58CF78D0FBDC6483"
+    },
+    {
+      "path": "tile_land_macros/448.png",
+      "sha256": "3fb07ef16e5590df3747dfab7c75ba2c0004c51317cab2b8b7d2f3508728771c",
+      "previouslyExisted": true,
+      "previousSha256": "DC716FD2681A94076F66CA151A25BE0BBDA30C9B71D5B7F68A66894529585E10"
+    },
+    {
+      "path": "tile_land_macros/449.png",
+      "sha256": "91845b50a9209ecfdb996ab6c75f69be2bc1cc76030f1df7306c24ddfa9ec0a8",
+      "previouslyExisted": true,
+      "previousSha256": "2C944319F57EB8C6D9D6CB9D4F450A1C7903DFD9C3A6062733876EA9CB497705"
+    },
+    {
+      "path": "tile_land_macros/450.png",
+      "sha256": "891bdf18ee9e89cc6dc0b7968257c3f787e5941b046fc7fbc0402b2107ae82b2",
+      "previouslyExisted": true,
+      "previousSha256": "9181D26BCE69355BDF41B001D5C5F8E95D2EC46400EC43E693474AD5EF0CA37E"
+    },
+    {
+      "path": "tile_land_macros/451.png",
+      "sha256": "2a89be5bffe81e2e81e4fb030f59caf98d9c9a9ccc0cb47224f4af4310950f16",
+      "previouslyExisted": true,
+      "previousSha256": "2663000AFC7E46900319605904D2A6F47630E6E353F3CE46CA67643683D4223A"
+    },
+    {
+      "path": "tile_land_macros/452.png",
+      "sha256": "ef494d0f7b0df1760dad55c5788a882e4099ed89a05f51ca7c4af98220a1fbfb",
+      "previouslyExisted": true,
+      "previousSha256": "72CE076904B7799A1EAF4B83B539DDF2AB9F3984716CB7D4460E11688ED50A36"
+    },
+    {
+      "path": "tile_land_macros/453.png",
+      "sha256": "368881e58285bf453fb4c4d93c62a0a575c2c279e2e07144be0e2c6c4fa03edf",
+      "previouslyExisted": true,
+      "previousSha256": "C8383F9B4C48433A87C8CD9E6F55BBCC086774E1CB075EE9809CEBD1765E9098"
+    },
+    {
+      "path": "tile_land_macros/454.png",
+      "sha256": "85b657e6bb1ba17c46fc95e84071f42ca60ebfc85c8d0dba6b770b7ee38b37e4",
+      "previouslyExisted": true,
+      "previousSha256": "BD9E8485263B951D6DCB5AF041321996B89A2E0D3838EC94C5C21AC2B59C1C66"
+    },
+    {
+      "path": "tile_land_macros/455.png",
+      "sha256": "f047f53f7b6eb68427ad02f167efa23f1094a629d1fd4a465767f6777950b15b",
+      "previouslyExisted": true,
+      "previousSha256": "FBB986D5C9FF84E4F94C8F17890D4888AF54C66E879B6488F88A5E7972211278"
+    },
+    {
+      "path": "tile_land_macros/456.png",
+      "sha256": "e2e7193fad90b8d97571af5ad5d2086fb758aa89df6fa7b174ada05630bac4b7",
+      "previouslyExisted": true,
+      "previousSha256": "1CCE766EFF2E5E789FAEA092831B19B8647313C26B63D3D170F2014FDBA58056"
+    }
+  ],
+  "validation": {
+    "installedFilesVerified": 613,
+    "otherFilesCompared": 1351,
+    "otherFilesChanged": [],
+    "dllUnchanged": true
+  },
+  "omissions": [
+    "Grey walls/towers: preview only; routing absent",
+    "Dimmer tree lighting: full lifecycle export pending",
+    "Grass: remaining sizes and mixed transitions pending",
+    "Latest AI A03 courtyard edit: guide removal and native calibration pending"
+  ]
+}
