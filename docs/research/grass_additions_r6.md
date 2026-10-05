@@ -4,6 +4,12 @@ State: PROPOSED, not installed. R5 (`a0a3630`) received the author's direction:
 "That's a lto better, make it more sparse. Are all grass tiles the same?"
 R5 height and crisp pixel treatment are retained; density is reduced.
 
+**Author approved this spacing preview on 2026-10-04: "Ok! This is good",**
+against `d22e577`, and requested the same treatment with decreasing density
+on the dry grass types. Preserve this round and its review media. Full-frame
+packaging, installation and in-game acceptance are still pending; the dry
+variants are tracked in grass_gradient_r7.md.
+
 ## Change and variation
 
 96 roots per periodic 4x4 patch instead of 192, averaging **6 clumps per tile
