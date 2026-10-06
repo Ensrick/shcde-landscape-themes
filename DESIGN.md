@@ -98,3 +98,14 @@ separate grass base textures for this new unified-soil candidate, not the
 installed set. Exact palette and density counts await preview approval;
 Crusader terrain/farm eligibility remains unchanged. Candidate details live
 in docs/research/mediterranean_grass_r1.md and backlog L-13.
+
+## Grass coverage correction — author, 2026-10-06
+
+After the R1 preview, the author requested brighter, larger grass and
+corrected the targets: Thin Scrub30–40%, Thick Scrub70–80%, Oasis nearly100%.
+Earth stays almost bare, with "a bit of a blade or plant here and/or there".
+The immediately preceding suggestion of Earth30–40% is explicitly withdrawn.
+These targets replace the earlier R1 count experiment; the common approved
+R5 dirt remains underneath every family. Candidate size, palette and exact
+scatter counts still need visual review, tracked in L-13 and
+`docs/research/mediterranean_grass_r2.md`.

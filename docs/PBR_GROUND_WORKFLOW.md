@@ -30,8 +30,10 @@ Author said R4 "Looks sharp" but wanted more sunny brightness. Original maps
 and all rounds remain unchanged. Author approved the R5 bare-soil appearance
 on 2026-10-06: "Excellent" (candidate `1a2881d`). No native export, installation
 or in-game acceptance. Author now requests existing grass over this dirt at
-three densities, starting with warm green: [density review R1](research/mediterranean_grass_r1.md).
-The exact candidate palette/counts still require preview review before export.
+three densities, starting with warm green. R1 was too dark/small and sparse.
+Corrected targets: Thin Scrub30–40%, Thick Scrub70–80%, Oasis nearly100%,
+Earth almost bare. [Coverage review R2](research/mediterranean_grass_r2.md)
+enlarges/brightens the existing mesh grass; exact appearance awaits review.
 
 ## What already existed, and where we departed
 
