@@ -14,3 +14,15 @@ later, moot). Seeded 2026-10-04 from the audit; the owner (Sol) completes it fro
 | L-07 | Harmonize green Oasis grass with Thin/Thick Scrub | **open** — 2026-10-04: R2 is better but author wants "a bit more yellowed". PROPOSED oasis_harmony_r3: warmer yellow-green, retained rich colour and warm highlights; 152 frames, +1.09% mean luma vs original, unchanged alpha/rect/pivot. Evidence: docs/research/grass_additions_r2.md, work/grass_additions_r2/yellow_green_blades_comparison.png. No installation; author review and in-game acceptance pending. |
 | L-08 | Reduce cypress brightness and slightly reduce Aleppo pine brightness | **open** — Tree previews approved 2026-10-04: "The trees are good too", candidate 7cae16d. Preserve palette_balance_r1 lighting: 12 fresh renders, two views of Pine 02/Cypress 01/03; pine brightness -5.94–5.99%, cypress -14.45–14.85%, alpha/materials/scale/wind unchanged, contrast retained. Evidence and recipe: docs/research/palette_balance_r1.md; work/palette_balance_r1/. No installation; full lifecycle export and in-game acceptance pending. |
 | L-09 | Sparse supplied grass and groundcovers on Oasis/Thin/Thick grass, matching each palette | **open** — Oasis R6 preview approved 2026-10-04: "Ok! This is good", d22e577; preserve six-clump average and sharp pixels. New PROPOSED grass_gradient_r7: 192 dry macro frames; Thick/Thin/Earth average 4/3/2 clumps, added alpha area 20.07/15.31/10.58% versus Oasis 29.32%; local shader palettes, same height/sharpness, continuous cross-tile periodic roots, no canvas cropping, base/anchors verified. Earth has no flat leaf patch; original checkpoints retained. Evidence: docs/research/grass_gradient_r7.md, work/grass_gradient_r7/grass_density_gradient.png and dry_grass_before_after.png. No installation; dry-variant author review, remaining frames, transitions, metadata packaging and in-game acceptance pending. |
+| L-10 | Grassier default ground blending with accepted dry grasses; replace sandy appearance | **staged** — PROPOSED 2026-10-05:64 default macro candidates share accepted Thin Scrub surface, retain brown3D blades. Author preview, remaining shapes, terrain transitions and matching house backing pending. docs/research/terrain_resume_2026-10-05.md |
+| L-11 | Remove raised rocky mound/single tile variants | **staged** — PROPOSED 2026-10-05:36 flat rocky diamonds use unchanged flat-source textures/anchors, no perspective warp. Author preview and donor/seam QA pending; not installed. docs/research/terrain_resume_2026-10-05.md |
+
+### Resume audit supplement — 2026-10-05 (Astra)
+
+The earlier "not installed" wording in L-06/L-07/L-09 predates the pause
+installation and is superseded by runtime/art-installed-2026-10-05.json:
+installed base Earth152, Oasis palette152 and256 grass macro frames.
+Thin/Thick appearance is now author-approved ("The other two grasses look good").
+Oasis plants remain QA/open: only64/152 frames were covered in the installed
+package. New88-frame coverage is rendered and checked, PROPOSED, not installed.
+Keep its appearance change separate from the grassier-default L-10 candidate.
