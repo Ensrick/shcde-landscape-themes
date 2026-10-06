@@ -1,0 +1,152 @@
+# PBR ground workflow — agent entry point
+
+Read this before changing ground art. It consolidates the surviving renderer,
+finisher and dated review notes; it does not certify every old output as good.
+Author direction and current installed receipts take precedence.
+
+## Current scope, 2026-10-06
+
+**Author's tileset foundation:** one common Mediterranean/Greek soil material
+under every ground family, with rocks, grass and other groundcovers layered
+over it. Preserve Crusader's terrain-type/building/fertility logic; do not
+choose ground colour or cover by elevation. Exposed soil and transitions
+share the same underlying material. Retained SH1 DE surfaces are references,
+not final independent bases for the new unified tileset. First approve bare
+soil, then review overlays one family at a time. Existing installed families
+stay untouched while this new baseline is developed.
+
+Earth restart: author's Poly Haven Dirt 4K material, sun-soaked, no grass,
+flat geometry. Houses paused. Preserve approved Thin/Thick Scrub and all
+installed terrain. No game launch or desktop control. Preview before install.
+
+R1 and R2 appearances are rejected. R3 is a **PROPOSED material review**;
+no native sprite package or installation. Do not continue R2 merely because
+its repetition/alpha tests passed. Author: "This one was 4k and now it's
+looking like a scattered mess of pixels."
+
+## What already existed, and where we departed
+
+The method was recorded in pieces, not lost:
+
+- [Original ground pipeline](ground_render.md), `tools/render_ground.py` and
+  `tools/finish_frames.py`: camera, world sampling, two-sample noise-mask
+  anti-tiling, source PBR channels, finishing and macro layout.
+- [Flat-ground review](research/custom_grass_sparse_r7.md): human source
+  meshes, flat planes, approved spacing and native/high-resolution reviews.
+- [Dry grass gradient](research/grass_gradient_r7.md): clean soil render,
+  source palettes, source hashes and vegetation export.
+
+The native-asset recolours used for Thin/Thick Scrub are a separate route from
+the supplied PBR soil. Do not cite those recolours as proof of a PBR recipe.
+Earlier flat Earth deliberately disconnected normals while adding visible
+grass geometry. Do not blindly reuse that decision for a bare-dirt material.
+
+R1 replaced the earlier anti-tiling with one photograph per one-metre tile.
+R2 removed broad source-albedo variation, averaged three overlapping samples
+and reduced normal strength to 0.3. This reduced the visible repeat but also
+flattened useful source detail. Its 4x nearest-neighbour screenshot enlarged
+already-small game pixels; it was not a close-up of the source PBR render.
+Those changes were not justified by the author's approval or a comparison
+against the earlier workflow. Preserve them as rejected probes.
+
+## Material-first review
+
+1. Resolve the **current** target group from runtime routing and the install
+   receipt. Record what is actually installed. Do not label an already
+   installed candidate as proposed, or confuse Driven Sand with Rocky Earth.
+2. Verify the downloaded material's licence and source. Record source hashes
+   and credits before use. Keep the archive, blend and texture files unchanged.
+3. Append or resolve the supplied PBR maps. Inspect image names, dimensions,
+   colour-space flags and node connections. Base colour is colour data;
+   roughness and normal maps must retain their appropriate data colour space.
+   Do not rebuild a photographic albedo as speckle noise or a mostly flat tint.
+4. Render a **single source-sampling baseline first**. Keep diffuse, roughness
+   and normal maps together. Preserve normal-map detail before testing whether
+   reducing it helps. Use a flat quad, no displacement, no dome, no raised
+   shingles. Texture normals do not move vertices.
+5. Keep the established terrain view: orthographic 30-degree elevation,
+   45-degree orientation, 2:1 projection, one game tile represented by one
+   metre, native ground diamond 64x32. Larger material periods enlarge
+   photographic features relative to the game tile; they do not change camera
+   or geometry. The source's physical scale is a starting point, not assurance
+   that its smallest features survive the game's pixel budget.
+6. Test mapping scale before any texture processing. For Dirt, R3 tests 2,4,6 m
+   while holding camera, lighting and source maps fixed. Sun-soaked profile:
+   sun 1.8, Euler X40/Z-72; world strength 1.65, linear RGB 0.78/0.75/0.68;
+   Standard view. The reviewed angle stays fixed. Native mean and grain can
+   still need adjustment after material review; do not assume this lighting is
+   approved for every source.
+7. Show two distinct proofs: actual high-resolution **Cycles render pixels**
+   for material inspection, and a single whole-patch downsample at native
+   scale for game readability. Label them. A nearest-neighbour enlarged
+   native image can diagnose pixel joins, but cannot prove 4K material quality.
+8. Inspect both before sending them. If the source render is detailed but the
+   native proof is muddy, first adjust feature scale and native finishing.
+   Do not remove most colour structure just to obtain a low seam score.
+
+## Anti-tiling comes after material readability
+
+The original renderer samples the same source twice at equal scales, with
+the second rotated 37 degrees and offset 0.31/0.57. A world-space noise mask
+(scale 0.9/material period, detail 2; remap 0.42–0.58) selects between them.
+It does not force every sample to contribute everywhere. R3 includes that
+comparison, without the later high-pass albedo or third-sample averaging.
+
+If rotating texture coordinates, transform normal vectors into the same
+world basis before blending. The earlier raw normal-map blend should not be
+treated as correct lighting evidence without checking this. Use identical
+sampling and blend weights for corresponding PBR channels.
+
+Evaluate the blend against the direct source baseline. Reject it if it
+destroys readable soil structure. Do not hide the source colour under a flat
+per-tile average. A common finer-grained border already failed in R2 by
+drawing a diamond grid; do not repeat it.
+
+## Native tile packaging and finishing
+
+After author review of material scale and appearance:
+
+1. Render whole continuous patches with overscan rather than independently
+   filtering opaque soil against transparent black at every tile edge.
+2. Earth group GM55, IDs305–456:36 singles; four 2x2 patterns; four 3x3;
+   four 4x4. Piece order is `(row+column,row)`. Verify the actual runtime
+   orientation before calling this in-game correct.
+3. Downsample each continuous patch **once**, then cut pieces. Flat native
+   pieces are64x32; their geometric diamond must be fully opaque. No dark
+   holes, edge fringes, raised geometry or cropped overhang. Use metadata for
+   the actual new rect/pivot; do not silently retain raised-sprite anchors.
+4. The original finisher uses a mild alpha-normalized unsharp mask (sigma0.9,
+   gain0.6), shade multipliers and a brightness calibration. These belong to
+   its original input/layout. Do not apply them indiscriminately to a new
+   bare-ground restart: first compare native exports with and without each
+   finish, preserve source structure, and avoid sharpening specks into noise.
+5. Reassemble complete patches and require exact RGB agreement with their
+   cropped source. Then assemble **independent shuffled singles, mixed sizes,
+   repeated macro patterns and four map facings**. A continuous plane proof
+   alone cannot expose mismatched game neighbours.
+6. Compare large-area appearance, seams, one-tile periodicity, colour spread
+   and readable grain. Technical checks complement author review; no low
+   correlation, complete alpha mask or successful load means artistic success.
+7. Review neighbouring terrain families and transitions separately. Do not
+   fix seams by erasing texture detail. Match overall colour/contrast and
+   boundary sampling while preserving approved neighbouring art.
+
+Only then freeze inputs, export and install from a scoped commit with the
+game closed, receipt and rollback. User performs in-game acceptance. Follow
+the shared CONVENTIONS.md; a preview is PROPOSED, never INSTALLED/ACCEPTED.
+
+## Current executable recovery proof
+
+```text
+blender -b --factory-startup --python-exit-code 1 -P tools/render_dirt_pbr_r3.py -- --type earth --samples 64
+python tools/preview_dirt_pbr_r3.py
+```
+
+Inputs: credited `assets_src/dirt_4k/` and original `tools/render_ground.py`.
+Output: ignored `work/dirt_pbr_r3/`, with input hashes, source-node inventory,
+four real source-map renders, native proofs and labelled comparisons. Copies
+are in Downloads under `Byzantine Dirt PBR Recovery R3`.
+
+This script is a material/scale review, not a complete tile exporter. 4m and6m
+show more source structure than R2 locally; neither has author approval or
+random-native-neighbour checks yet. Do not install these images as tiles.

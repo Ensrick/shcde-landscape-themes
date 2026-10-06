@@ -69,3 +69,20 @@ All textures above are author downloads; source and license to record in `CREDIT
 
 Each stock creature that needs it gets a themed look on the same behaviour. Picks to come from the
 author.
+
+## Unified Mediterranean ground foundation — author, 2026-10-06
+
+"My plan is to create a tile set all from one base ground texture."
+"I need a good dirt texture that suits the Greek landscape. Then, we can
+start overlaying basic groundcovers like rocks and grass on that for
+different types of terrain."
+
+Use one shared Mediterranean/Greek soil material underneath the terrain
+families. Rocks, grass, scrub and other groundcovers form the visible variants;
+exposed earth remains consistent so adjacent types fit together. Keep
+Crusader's existing map logic and terrain eligibility: farms and other
+buildings remain restricted to their existing allowed ground types. Elevation
+must not select another ground palette or change the terrain type/fertility.
+The retained SH1 DE terrain art is reference for this new unified tileset,
+not a collection of independent final bases. Approve bare soil first, then
+add groundcover layers. Houses remain paused until terrain is solved.
