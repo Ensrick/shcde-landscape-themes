@@ -51,7 +51,12 @@ roots to preserve cover (measured29.77/59.84/90.12%). All plant shaders, soil
 and camera/light remain. The larger field uses a NumPy scatter helper and
 128-root visibility collections; see the note for reproduction and verified
 local performance/probe preservation. Native/source and R7/R8 comparisons
-are ready; author size/coverage review pending, no tile export/install.
+are preserved. Author said R8 "That's good" and requested more grouping only
+for Thin/Thick. Latest [Grass R9](research/mediterranean_grass_r9.md) keeps
+R8 dimensions/plant shaders and uses smooth periodic weighted patches; measured
+30.41/60.19% cover. Earth/Oasis are explicitly copied, byte-identical R8
+images. Review boards/checks are ready; author patch-distribution review
+pending. No native tile export/install.
 
 ## What already existed, and where we departed
 

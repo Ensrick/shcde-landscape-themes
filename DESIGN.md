@@ -155,3 +155,12 @@ current size while keeping the coverage the same". Scale the current R7 grass
 plants to half-size; increase plant counts as needed to retain Thin/Thick/Oasis
 coverage of about30/60/90. Preserve the colours and common soil. Review evidence
 and reproduction: docs/research/mediterranean_grass_r8.md, backlog L-13.
+
+## Thin/Thick grass grouping — author, 2026-10-06
+
+"That's good, for the thin and thick ones, can you clump them a bit more so
+it's less spread out too thin?" Retain the R8 smaller plants and colours,
+and the30/60/90 coverage direction; group only Thin/Thick more loosely into
+patches. Earth/Oasis stay as R8. Positive preview feedback does not imply
+installed acceptance. Evidence/settings: docs/research/mediterranean_grass_r9.md,
+backlog L-13.
