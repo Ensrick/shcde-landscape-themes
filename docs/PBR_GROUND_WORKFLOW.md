@@ -24,10 +24,10 @@ no native sprite package or installation. Do not continue R2 merely because
 its repetition/alpha tests passed. Author: "This one was 4k and now it's
 looking like a scattered mess of pixels."
 
-Latest candidate: [R4 arid/sharp adjustment](research/dirt_arid_r4.md),
-PROPOSED, same R3 source-map4m baseline with modest material/lighting changes
-and a light compositor sharpening. Original source maps remain unchanged.
-R3 is preserved; neither candidate is installed or author-approved.
+Latest candidate: [R5 sunny brightness](research/dirt_sunny_r5.md), PROPOSED,
+same R3 source-map4m baseline and R4 light sharpening, with stronger lighting.
+Author said R4 "Looks sharp" but wanted more sunny brightness. Original maps
+and all rounds remain unchanged. R5 is not exported, installed or approved.
 
 ## What already existed, and where we departed
 
