@@ -1,5 +1,11 @@
 # Terrain resumed after the pause checkpoint, 2026-10-05
 
+**Superseded by author correction later2026-10-05:** houses are paused. Start
+bare Earth from the downloaded Dirt material, without grass; see dirt_earth_r1.md.
+The rocky comparison below is withdrawn: it mixed terrain categories and
+presented the existing Driven Sand replacement's flat appearance as proposed.
+Keep these candidates as historical references, not current work or acceptance.
+
 State: **PROPOSED**, not installed. No game launched or desktop used.
 Evidence: ignored `work/terrain_resume_2026_10_05/` and
 `work/oasis_all_sizes_r7/`. Frozen installed art is still the pause checkpoint.
