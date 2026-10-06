@@ -147,3 +147,11 @@ grass blades smaller". Revise the preview brightness and blade size; retain
 the existing30/60/90 grass coverage direction and shared approved soil.
 Exact size reduction and appearance remain preview choices for review.
 Settings and evidence: docs/research/mediterranean_grass_r7.md, L-13.
+
+## Half-size grass with unchanged cover — author, 2026-10-06
+
+"The individual grass bits are still too big, try reducing them to 50% their
+current size while keeping the coverage the same". Scale the current R7 grass
+plants to half-size; increase plant counts as needed to retain Thin/Thick/Oasis
+coverage of about30/60/90. Preserve the colours and common soil. Review evidence
+and reproduction: docs/research/mediterranean_grass_r8.md, backlog L-13.

@@ -45,7 +45,13 @@ that preview too dark and requested smaller blades. Latest [Grass R7](research/m
 lifts the dry palette and scales plants uniformly to0.85; alpha-based count
 calibration retains30/60/90 targets (measured29.85/60.05/90.04%). Living-green
 shaders, root prefix/scatter/variant seed, camera/light and soil remain.
-Native/source and R6/R7 comparisons are ready; size/brightness review pending.
+R7 remains preserved. Latest [Grass R8](research/mediterranean_grass_r8.md)
+halves current R7 plant dimensions as requested and uses four times as many
+roots to preserve cover (measured29.77/59.84/90.12%). All plant shaders, soil
+and camera/light remain. The larger field uses a NumPy scatter helper and
+128-root visibility collections; see the note for reproduction and verified
+local performance/probe preservation. Native/source and R7/R8 comparisons
+are ready; author size/coverage review pending, no tile export/install.
 
 ## What already existed, and where we departed
 
