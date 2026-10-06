@@ -1,5 +1,9 @@
 # Bare Dirt Earth reset —2026-10-05
 
+**Rejected appearance, preserved reference:** the author reported repeating
+tiles. The one-metre material repeat was the cause; the alpha checks below did
+not test it. See [R2 correction](dirt_earth_r2.md) for the current preview.
+
 State: **PROPOSED**, not installed. Houses are paused until terrain is solved.
 
 ## Current author direction
