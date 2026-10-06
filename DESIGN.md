@@ -109,3 +109,12 @@ These targets replace the earlier R1 count experiment; the common approved
 R5 dirt remains underneath every family. Candidate size, palette and exact
 scatter counts still need visual review, tracked in L-13 and
 `docs/research/mediterranean_grass_r2.md`.
+
+## Grass target revision — author, 2026-10-06
+
+"Make the oases90% Thick78% thin50%, and make the grass a little brighter
+and warmer." Current coverage targets are now Thin Scrub50%, Thick Scrub78%,
+Oasis90%, superseding the previous30–40/70–80/nearly100% direction. Earth
+still has only occasional tiny plants. Plant size and approved R5 common
+dirt remain as the existing preview. Exact palette and exported tile
+appearance await review; see docs/research/mediterranean_grass_r4.md and L-13.
