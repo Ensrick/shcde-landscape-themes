@@ -31,12 +31,14 @@ and all rounds remain unchanged. Author approved the R5 bare-soil appearance
 on 2026-10-06: "Excellent" (candidate `1a2881d`). No native export, installation
 or in-game acceptance. Author now requests existing grass over this dirt at
 three densities, starting with warm green. R1 was too dark/small and sparse.
-Latest author targets: Thin Scrub50%, Thick Scrub78%, Oasis90%; Earth almost
-bare. This supersedes the earlier30–40/70–80/nearly100% targets. Existing grass
-size stays as R2/R3; [coverage/palette R4](research/mediterranean_grass_r4.md)
-changes density and slightly warms/brightens the copied 3D grass shaders.
-The approved R5 soil stays unchanged. Exact appearance awaits author review;
-no tile export or installation. Earlier candidates remain preserved.
+Latest author targets: Thin Scrub30%, Thick Scrub60%, Oasis90%; Earth almost
+bare. This supersedes the50/78/90% targets. Author said the R4 colours look
+good; retain that base palette and the R2/R3 plant size. [Grass R5](research/mediterranean_grass_r5.md)
+adds subtle per-clump light/dark variation on copied 3D shaders and adjusts
+Thin/Thick density. A gentle native sharpening comparison is separate and
+has not been chosen. The approved R5 soil stays unchanged. Exact coverage,
+variation and finishing await author review; no tile export or installation.
+Earlier candidates remain preserved.
 
 ## What already existed, and where we departed
 

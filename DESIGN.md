@@ -118,3 +118,15 @@ Oasis90%, superseding the previous30–40/70–80/nearly100% direction. Earth
 still has only occasional tiny plants. Plant size and approved R5 common
 dirt remain as the existing preview. Exact palette and exported tile
 appearance await review; see docs/research/mediterranean_grass_r4.md and L-13.
+
+## Grass variation and coverage revision — author, 2026-10-06
+
+"The colors look good, but it's too monotone"; "Some slightly darker and
+some slightly lighter randomly scattered"; "coverage ... about30 60 90".
+Thin Scrub30%, Thick Scrub60%, Oasis90% supersede50/78/90%. Retain the R4
+base palette, existing plant size and approved shared R5 soil; Earth stays
+almost bare. Add modest light/dark tones per 3D plant, not per terrain tile.
+The suggested final sharpening is a separate comparison until chosen.
+Coverage/variation/finishing appearance is still proposed, not installed or
+accepted in game. Reproduction and evidence: docs/research/mediterranean_grass_r5.md;
+backlog L-13.
