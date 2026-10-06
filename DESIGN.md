@@ -86,3 +86,15 @@ must not select another ground palette or change the terrain type/fertility.
 The retained SH1 DE terrain art is reference for this new unified tileset,
 not a collection of independent final bases. Approve bare soil first, then
 add groundcover layers. Houses remain paused until terrain is solved.
+
+## Shared-soil grass coverage — author, 2026-10-06
+
+"use our existing grass and just have it cover more or less"; "Sparse,
+medium and thick for our scrub, thick scrub and oasis ground replacers all
+using this dirt as a base." Preserve existing grass size and the approved
+R5 sunny dirt (author: "Excellent"). Start the preview with bright warm
+green, using the earlier medium grass as a colour reference. This supersedes
+separate grass base textures for this new unified-soil candidate, not the
+installed set. Exact palette and density counts await preview approval;
+Crusader terrain/farm eligibility remains unchanged. Candidate details live
+in docs/research/mediterranean_grass_r1.md and backlog L-13.

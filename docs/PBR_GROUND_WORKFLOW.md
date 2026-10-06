@@ -29,8 +29,9 @@ same R3 source-map4m baseline and R4 light sharpening, with stronger lighting.
 Author said R4 "Looks sharp" but wanted more sunny brightness. Original maps
 and all rounds remain unchanged. Author approved the R5 bare-soil appearance
 on 2026-10-06: "Excellent" (candidate `1a2881d`). No native export, installation
-or in-game acceptance. Grass colour/density is being discussed; do not treat
-a green palette recommendation as a confirmed replacement decision.
+or in-game acceptance. Author now requests existing grass over this dirt at
+three densities, starting with warm green: [density review R1](research/mediterranean_grass_r1.md).
+The exact candidate palette/counts still require preview review before export.
 
 ## What already existed, and where we departed
 
