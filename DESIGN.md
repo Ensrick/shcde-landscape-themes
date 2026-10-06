@@ -130,3 +130,12 @@ The suggested final sharpening is a separate comparison until chosen.
 Coverage/variation/finishing appearance is still proposed, not installed or
 accepted in game. Reproduction and evidence: docs/research/mediterranean_grass_r5.md;
 backlog L-13.
+
+## Lighter and dry grass clumps — author, 2026-10-06
+
+"The lighter clumps will need to be less saturated"; "make some on the thick
+and thin look dark/dead, and do the same for the oasis". Keep the30/60/90
+coverage direction, shared soil and plant size. Desaturate the lighter green
+clumps and add a small scattering of dark/dry plants to all three grass
+families. The exact dry-plant proportion and appearance need preview review.
+Record settings and evidence in docs/research/mediterranean_grass_r6.md, L-13.
