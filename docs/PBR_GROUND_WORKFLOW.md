@@ -33,7 +33,10 @@ or in-game acceptance. Author now requests existing grass over this dirt at
 three densities, starting with warm green. R1 was too dark/small and sparse.
 Corrected targets: Thin Scrub30–40%, Thick Scrub70–80%, Oasis nearly100%,
 Earth almost bare. [Coverage review R2](research/mediterranean_grass_r2.md)
-enlarges/brightens the existing mesh grass; exact appearance awaits review.
+enlarges/brightens the existing mesh grass. Author: "That is pretty good";
+[palette R3](research/mediterranean_grass_r3.md) now slightly yellows and
+brightens the grass only, preserving R2 size/scatter/coverage and R5 soil.
+Exact colour still awaits preview review; no tile export or installation.
 
 ## What already existed, and where we departed
 
