@@ -1,6 +1,10 @@
 # Bare soil R5 — stronger sunny brightness
 
-State: **PROPOSED**, material preview only, not exported or installed.
+State: **PROPOSED** package; author-approved bare-soil material appearance only.
+Author, 2026-10-06: "Excellent." Approval refers to R5 candidate
+`1a2881d57092a9020414f85222ba4332e89955b4`, with evidence in
+`work/dirt_sunny_r5/`. No native export, installation or in-game acceptance.
+
 Author,2026-10-06: "Looks sharp, not sunny enough and bright enough."
 This confirms the R4 sharpening direction, not acceptance of its appearance
 or of the complete tileset. R4 is retained untouched as the before image.
@@ -33,5 +37,6 @@ Evidence: ignored `work/dirt_sunny_r5/`, sunny_raw.png, sunny_sharp.png,
 sunny_before_after.png, sunny_closeup.png, native proof, manifest.json and
 checks.json. Downloads copy: `Byzantine Dirt Sunny R5`. No source texture,
 installed terrain, tree, house, runtime or game file changed. Unified-soil
-workflow remains in ../PBR_GROUND_WORKFLOW.md. Author brightness review and
+workflow remains in ../PBR_GROUND_WORKFLOW.md. Brightness review is approved;
+grass palette/density choices are still under discussion, and
 all native tile/transition export checks remain pending.

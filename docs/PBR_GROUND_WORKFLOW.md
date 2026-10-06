@@ -27,7 +27,10 @@ looking like a scattered mess of pixels."
 Latest candidate: [R5 sunny brightness](research/dirt_sunny_r5.md), PROPOSED,
 same R3 source-map4m baseline and R4 light sharpening, with stronger lighting.
 Author said R4 "Looks sharp" but wanted more sunny brightness. Original maps
-and all rounds remain unchanged. R5 is not exported, installed or approved.
+and all rounds remain unchanged. Author approved the R5 bare-soil appearance
+on 2026-10-06: "Excellent" (candidate `1a2881d`). No native export, installation
+or in-game acceptance. Grass colour/density is being discussed; do not treat
+a green palette recommendation as a confirmed replacement decision.
 
 ## What already existed, and where we departed
 
