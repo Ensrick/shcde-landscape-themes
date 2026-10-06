@@ -139,3 +139,11 @@ coverage direction, shared soil and plant size. Desaturate the lighter green
 clumps and add a small scattering of dark/dry plants to all three grass
 families. The exact dry-plant proportion and appearance need preview review.
 Record settings and evidence in docs/research/mediterranean_grass_r6.md, L-13.
+
+## Grass scale feedback — author, 2026-10-06
+
+After the dry-clump preview: "Too dark I think" and "Also, can you make the
+grass blades smaller". Revise the preview brightness and blade size; retain
+the existing30/60/90 grass coverage direction and shared approved soil.
+Exact size reduction and appearance remain preview choices for review.
+Settings and evidence: docs/research/mediterranean_grass_r7.md, L-13.

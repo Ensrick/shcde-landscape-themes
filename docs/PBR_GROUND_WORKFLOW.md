@@ -39,11 +39,13 @@ Thin/Thick density. A gentle native sharpening comparison is separate and
 has not been chosen. The approved R5 soil stays unchanged. Exact coverage,
 variation and finishing await author review; no tile export or installation.
 Earlier candidates remain preserved.
-Latest correction: [Grass R6](research/mediterranean_grass_r6.md) reduces
-saturation on the lighter clumps and adds a sparse independently seeded dry-brown
-variant to Thin, Thick and Oasis, on copied 3D shaders. Exact R5 size/scatter/
-counts and base palette remain; about8% dry roots is a proposed starting share.
-Native/source and R5/R6 comparisons are ready; author review is pending.
+[Grass R6](research/mediterranean_grass_r6.md) reduced saturation on lighter
+clumps and added about8% independently seeded dry-brown plants. Author found
+that preview too dark and requested smaller blades. Latest [Grass R7](research/mediterranean_grass_r7.md)
+lifts the dry palette and scales plants uniformly to0.85; alpha-based count
+calibration retains30/60/90 targets (measured29.85/60.05/90.04%). Living-green
+shaders, root prefix/scatter/variant seed, camera/light and soil remain.
+Native/source and R6/R7 comparisons are ready; size/brightness review pending.
 
 ## What already existed, and where we departed
 
