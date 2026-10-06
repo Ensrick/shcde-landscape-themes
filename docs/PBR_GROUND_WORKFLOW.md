@@ -24,6 +24,11 @@ no native sprite package or installation. Do not continue R2 merely because
 its repetition/alpha tests passed. Author: "This one was 4k and now it's
 looking like a scattered mess of pixels."
 
+Latest candidate: [R4 arid/sharp adjustment](research/dirt_arid_r4.md),
+PROPOSED, same R3 source-map4m baseline with modest material/lighting changes
+and a light compositor sharpening. Original source maps remain unchanged.
+R3 is preserved; neither candidate is installed or author-approved.
+
 ## What already existed, and where we departed
 
 The method was recorded in pieces, not lost:
