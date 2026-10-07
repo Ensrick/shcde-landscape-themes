@@ -14,3 +14,10 @@ need the author's source pages; until then the material stays local.
 | Tree models (purchased; the only copies are in Downloads) | TO FILL (see art/trees/README.md) | TO FILL | purchased licence, clause on redistributing renders TO FILL | tree sprites | TO FILL | UNVERIFIED, local only; copy the purchase files out of Downloads into an ignored assets_src/ folder |
 | Native and SH1 DE frames recoloured (DESIGN.md) | Firefly | n/a | Firefly's own; not redistributable | installed locally for comparison | n/a | never ships (DESIGN.md Firefly rule) |
 | Dirt | Charlotte Baglioni | https://polyhaven.com/a/dirt | CC0 1.0; https://polyhaven.com/license | new bare Earth baseline, no grass; sun-soaked lighting preview | 03B7A5DA241198472007693F7FB10BD94C8CEB97214C829A6F2B6CCF3AB1B618 (author's dirt_4k.blend.zip) | VERIFIED official asset page and licence 2026-10-05; ignored assets_src/dirt_4k/; preview only |
+| Grass Path 2 | Rob Tuytel | https://polyhaven.com/a/grass_path_2 | CC0 1.0; https://polyhaven.com/license | retained earlier ground reference, not imported by R13 | all source hashes in docs/assets/landscape_assets.json | VERIFIED official product page and licence 2026-10-06 |
+| Legacy stone_small_abc | unknown | CGTrader file ID 3821243; exact product unresolved | UNVERIFIED | retained reference only; excluded from new renders | blend, maps and matching archive hashes in docs/assets/landscape_assets.json | Sep27 download recovered; origin alone does not prove creator/licence. User authorized original replacements |
+| Original Mediterranean limestone | Astra (ChatGPT Codex), for this project | tools/create_mediterranean_stones.py | original project work; public art release licence undecided | five procedural stone shapes and material, sparse grass overlay | generator hash in docs/assets/landscape_assets.json; recipe/placements in R13 manifest | VERIFIED original authoring 2026-10-06; no downloaded stone input |
+
+Ground source-file inventory and mandatory preflight: docs/ASSET_PROVENANCE.md.
+Existing generic TO FILL entries remain unresolved; this ground audit does not
+certify unrelated tree/legacy outputs or change installed files.

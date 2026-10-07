@@ -69,6 +69,20 @@ with half-radius clusters; cover29.99/60.12%. Individual plant size/shaders,
 soil and exact Earth/Oasis images stay as R8. R10/R11 comparison and source
 closeups are ready; distribution review pending, no native export/install.
 
+Current direction supersedes the older brightness protection: the author approved
+R11's small-cluster layout ("Great, I think we have it") and requested brighter
+lighting on **all** new ground types. [R13](research/mediterranean_grass_r13.md)
+re-renders Earth/Thin/Thick/Oasis with one common preset, Sun8 instead of5,
+unchanged ambient, shaders, camera and grass transforms. Use that preset for
+rocky and future overlays too; do not brighten one family independently.
+R13 adds original procedural limestone on all three grasses; the unidentified
+legacy CGTrader stones are excluded. 30/60/90 cover and smaller blades/clusters
+are preserved. R13 is PROPOSED, awaiting brightness/stone review; no native tile
+export/install. Read [asset provenance](ASSET_PROVENANCE.md) and run the preflight
+before importing sources. R13 demonstrates the machine-readable source/hash
+inventory and final gate. Earlier script entry points need this gate added before
+new imported assets are used.
+
 ## What already existed, and where we departed
 
 The method was recorded in pieces, not lost:

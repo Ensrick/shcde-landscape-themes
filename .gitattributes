@@ -1,0 +1,2 @@
+# Original art source is byte-hashed in the asset registry; preserve on Windows.
+tools/create_mediterranean_stones.py text eol=lf

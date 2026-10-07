@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "scope": "All local assets_src ground models/materials plus original R13 stone source. Trees tracked separately in art/trees/README.md; native game assets excluded from distribution.",
+  "assets": [
+    {
+      "id": "dirt",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "Charlotte Baglioni",
+      "source": "https://polyhaven.com/a/dirt",
+      "license": "CC0-1.0",
+      "evidence": [
+        "https://polyhaven.com/a/dirt",
+        "https://polyhaven.com/license"
+      ],
+      "verified_on": "2026-10-05",
+      "use": "R13 active",
+      "files": [
+        {
+          "path": "assets_src/dirt_4k/dirt_4k.blend",
+          "sha256": "cfc1da90977983de73cf007ce313e8703793f14da86a36446bcbc6dc6503bb25",
+          "bytes": 217924
+        },
+        {
+          "path": "assets_src/dirt_4k/textures/dirt_diff_4k.jpg",
+          "sha256": "5368432e1458424c3da3a9962db54941ed75d926eced7527f38f9f63ffad6ae9",
+          "bytes": 12098794
+        },
+        {
+          "path": "assets_src/dirt_4k/textures/dirt_disp_4k.png",
+          "sha256": "2ec821d7990ae11a886acbd279776561ba4cc054ab1a48dca049d0a6e8c6df2e",
+          "bytes": 24852430
+        },
+        {
+          "path": "assets_src/dirt_4k/textures/dirt_nor_gl_4k.exr",
+          "sha256": "8942118281a57427dc334b6790f6048f65fe0ffe3f637c117105a106043cfe10",
+          "bytes": 36004901
+        },
+        {
+          "path": "assets_src/dirt_4k/textures/dirt_rough_4k.exr",
+          "sha256": "db35b15d37432d84693facf9516c836450a502bf16e9afa8902a293ff37e7d34",
+          "bytes": 2678676
+        }
+      ]
+    },
+    {
+      "id": "grass_medium_01",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "Rico Cilliers; Rob Tuytel",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "license": "CC0-1.0",
+      "evidence": [
+        "https://polyhaven.com/a/grass_medium_01",
+        "https://polyhaven.com/license"
+      ],
+      "verified_on": "2026-10-04",
+      "use": "R13 active",
+      "files": [
+        {
+          "path": "assets_src/grass_medium_01_4k/grass_medium_01_4k.blend",
+          "sha256": "58943c416437db58413530e7e07f81576bd6bece1efb8a897c34a6a5d0d9f3d6",
+          "bytes": 1833110
+        },
+        {
+          "path": "assets_src/grass_medium_01_4k/textures/grass_medium_01_alpha_4k.png",
+          "sha256": "edc5063c8431ba01d456220feedfe04527ae350e3618f69bb306cde04aea6b79",
+          "bytes": 3285653
+        },
+        {
+          "path": "assets_src/grass_medium_01_4k/textures/grass_medium_01_diff_4k.jpg",
+          "sha256": "c15c8876a5e2bbee3b2af2d0ad9a0b1db1fb215870e525b56b41a2c82370ab8b",
+          "bytes": 3505106
+        },
+        {
+          "path": "assets_src/grass_medium_01_4k/textures/grass_medium_01_dry_diff_4k.png",
+          "sha256": "749a3362e58f6e20557d251edaf07d43cf89759e91fa66f5a4c08709280d9af5",
+          "bytes": 19119649
+        },
+        {
+          "path": "assets_src/grass_medium_01_4k/textures/grass_medium_01_nor_gl_4k.exr",
+          "sha256": "04c44b2cc78127e84d5e0e92482156367777a3ca7ce96d8e86a04205efca14fd",
+          "bytes": 27076869
+        },
+        {
+          "path": "assets_src/grass_medium_01_4k/textures/grass_medium_01_rough_4k.exr",
+          "sha256": "fc25d68f262ac853bae2b83da73abdb4bd9e8734aaa7405417541d24e684d905",
+          "bytes": 6779215
+        }
+      ]
+    },
+    {
+      "id": "grass_medium_02",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "license": "CC0-1.0",
+      "evidence": [
+        "https://polyhaven.com/a/grass_medium_02",
+        "https://polyhaven.com/license"
+      ],
+      "verified_on": "2026-10-04",
+      "use": "R13 active",
+      "files": [
+        {
+          "path": "assets_src/grass_medium_02_4k/grass_medium_02_4k.blend",
+          "sha256": "d7b57fc7d77d963d84968d65e1a0f3edeb921b864c94893dcd71154250c22763",
+          "bytes": 318884
+        },
+        {
+          "path": "assets_src/grass_medium_02_4k/textures/grass_medium_02_alpha_4k.png",
+          "sha256": "f218f51125b15064ea0bd6064c9aa3439bad127368eca1aeae7f605c89fb8ac8",
+          "bytes": 896528
+        },
+        {
+          "path": "assets_src/grass_medium_02_4k/textures/grass_medium_02_diff_4k.jpg",
+          "sha256": "a74f479fbd87b0b41fe040e2806d3c3118e1680c89f409e6d0bce42979206bf3",
+          "bytes": 1323661
+        },
+        {
+          "path": "assets_src/grass_medium_02_4k/textures/grass_medium_02_dry_diff_4k.png",
+          "sha256": "7fa6c6d8049150a224fd86c92c730e61ebcc1110fe89b6035bef129116c70f8d",
+          "bytes": 45759508
+        },
+        {
+          "path": "assets_src/grass_medium_02_4k/textures/grass_medium_02_nor_gl_4k.exr",
+          "sha256": "9bd37b64c630b1ca5444d228b475679a362bcd107bf3af4eeb1cbb56b1a4a171",
+          "bytes": 1726602
+        },
+        {
+          "path": "assets_src/grass_medium_02_4k/textures/grass_medium_02_rough_4k.exr",
+          "sha256": "4046b7fb753319a8a7c2718294f093abaa49333ff40e9c28b2ebdbdfbbf8822b",
+          "bytes": 3396220
+        }
+      ]
+    },
+    {
+      "id": "withered_grass",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "Charlotte Baglioni",
+      "source": "https://polyhaven.com/a/withered_grass",
+      "license": "CC0-1.0",
+      "evidence": [
+        "https://polyhaven.com/a/withered_grass",
+        "https://polyhaven.com/license"
+      ],
+      "verified_on": "2026-10-04",
+      "use": "retained earlier ground reference; not imported by R13",
+      "files": [
+        {
+          "path": "assets_src/withered_grass_4k/textures/withered_grass_diff_4k.jpg",
+          "sha256": "73fc1aa04a21fc02120d6b4bfa3e3300d8b27942cb4a0648ddb8341d7d02ca2e",
+          "bytes": 17491189
+        },
+        {
+          "path": "assets_src/withered_grass_4k/textures/withered_grass_disp_4k.png",
+          "sha256": "a0b15ce4599c631700c2a219adb89a3c6afd3ce9c31b6e2f4f4f01248eb65907",
+          "bytes": 27779703
+        },
+        {
+          "path": "assets_src/withered_grass_4k/textures/withered_grass_nor_gl_4k.exr",
+          "sha256": "6438bcde3f6e2865538e4cbcf53584b8634d25f9d73ef68829162e5c13bcff08",
+          "bytes": 43809688
+        },
+        {
+          "path": "assets_src/withered_grass_4k/textures/withered_grass_rough_4k.exr",
+          "sha256": "747491a43a30588a29311d86bb359aebefde30a8378e033e2275e2aa0ecaaa0a",
+          "bytes": 13519953
+        },
+        {
+          "path": "assets_src/withered_grass_4k/withered_grass_4k.blend",
+          "sha256": "8d437775931f5bbbbb29ab270142aa9138cfebbc1c5206f9b8f69d21b69d3c2e",
+          "bytes": 237157
+        }
+      ]
+    },
+    {
+      "id": "leafy_grass",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "Charlotte Baglioni",
+      "source": "https://polyhaven.com/a/leafy_grass",
+      "license": "CC0-1.0",
+      "evidence": [
+        "https://polyhaven.com/a/leafy_grass",
+        "https://polyhaven.com/license"
+      ],
+      "verified_on": "2026-10-04",
+      "use": "retained earlier ground reference; not imported by R13",
+      "files": [
+        {
+          "path": "assets_src/leafy_grass_4k/leafy_grass_4k.blend",
+          "sha256": "c34ed05706cc3233162a267b3784f4459fdfe2c3c10069e756422b92fe81055c",
+          "bytes": 231012
+        },
+        {
+          "path": "assets_src/leafy_grass_4k/textures/leafy_grass_diff_4k.jpg",
+          "sha256": "0e57a28949211e2f4a728b094598a4470cce25bc07e138b9bae295f97c5d67f1",
+          "bytes": 18554565
+        },
+        {
+          "path": "assets_src/leafy_grass_4k/textures/leafy_grass_disp_4k.png",
+          "sha256": "dc9d5fd32f78c18a131cb102a142e2cdf5fd9c7b8307841d14d403217fdb01de",
+          "bytes": 26063196
+        },
+        {
+          "path": "assets_src/leafy_grass_4k/textures/leafy_grass_mask_4k.png",
+          "sha256": "129c0eece4b9ee750beae671a15a1a4d477b2e50c8327336b3f18d30dafd8bc3",
+          "bytes": 33065271
+        },
+        {
+          "path": "assets_src/leafy_grass_4k/textures/leafy_grass_nor_gl_4k.exr",
+          "sha256": "1b312055e7ec20f3cc17379cc4f2de86d110ca8014288ad071bd7ae58f7a7285",
+          "bytes": 43621902
+        },
+        {
+          "path": "assets_src/leafy_grass_4k/textures/leafy_grass_rough_4k.exr",
+          "sha256": "7021d63c50fb8c9899dbde72464fa6da5ee2eb70ab855ac4464f0ac0e8610e53",
+          "bytes": 9817112
+        }
+      ]
+    },
+    {
+      "id": "grass_path_2",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/grass_path_2",
+      "license": "CC0-1.0",
+      "evidence": [
+        "https://polyhaven.com/a/grass_path_2",
+        "https://polyhaven.com/license"
+      ],
+      "verified_on": "2026-10-06",
+      "use": "retained earlier ground reference; not imported by R13",
+      "files": [
+        {
+          "path": "assets_src/grass_path_2_4k/grass_path_2_4k.blend",
+          "sha256": "81886890c3bb6af3ecb5f849f7b54e0397f17c8a26a722de58c03ab4de528a8b",
+          "bytes": 275931
+        },
+        {
+          "path": "assets_src/grass_path_2_4k/textures/grass_path_2_diff_4k.jpg",
+          "sha256": "8c813c67796e31b24872d9cc181cc9dd37604ca5324cf09468a662cff48d2d9f",
+          "bytes": 9931730
+        },
+        {
+          "path": "assets_src/grass_path_2_4k/textures/grass_path_2_disp_4k.png",
+          "sha256": "ead4974d15d64b0eb7cc391fcf5fbd1fdf8797c084b54cd143f9601c5008630a",
+          "bytes": 21393262
+        },
+        {
+          "path": "assets_src/grass_path_2_4k/textures/grass_path_2_nor_gl_4k.exr",
+          "sha256": "7ded3dadadeff8ab28433e46c17ca9d4018b7f7cb636ebec2106da4213a436e7",
+          "bytes": 21475982
+        },
+        {
+          "path": "assets_src/grass_path_2_4k/textures/grass_path_2_rough_4k.jpg",
+          "sha256": "792d20f70706cda31256e0a71e2caea936bce5a093d3961d3300edda9746c8e0",
+          "bytes": 4871432
+        }
+      ]
+    },
+    {
+      "id": "legacy_stone_small_abc",
+      "kind": "third_party",
+      "status": "UNVERIFIED",
+      "author": null,
+      "source": {
+        "platform": "CGTrader",
+        "sanitized_file_reference": "secure-files.cgtrader.com/uploads/files/3821243/models_blend.zip",
+        "exact_product_page": null
+      },
+      "license": null,
+      "evidence": [
+        "Local archive filenames and NTFS download origin; neither proves author or licence."
+      ],
+      "verified_on": null,
+      "use": "Retained reference only; excluded from R13 and future renders until verified. User authorized original replacements.",
+      "archives": [
+        {
+          "storage": "downloads",
+          "filename": "models_blend.zip",
+          "sha256": "565e8855731c72d9f27f68d8e3ece445f14a9899f26dd61bab88a4af8dcb34c8",
+          "bytes": 4103652
+        },
+        {
+          "storage": "downloads",
+          "filename": "textures.zip",
+          "sha256": "b7f6df053c3b7a643f2cb16cee34e1ca28576aa11204f54fac143d1ee6c230c5",
+          "bytes": 46932892
+        },
+        {
+          "storage": "downloads",
+          "filename": "models_obj.zip",
+          "sha256": "379f027d09988d58cede98453ceee3ce498a21eb7b762338d92830b12eebabae",
+          "bytes": 4172435
+        }
+      ],
+      "files": [
+        {
+          "path": "assets_src/stones/stone_small_abc.blend",
+          "sha256": "294fd339c18a9821297c6e644e345ffd7779b0ba9b8f540d5d23f6dea992f974",
+          "bytes": 4103476
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_a_albedo.png",
+          "sha256": "d14cc2f472f3294fea67b6cfef087c369a5cb18b7c74e38ab86a1283c89a5ceb",
+          "bytes": 4541995
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_a_ao.png",
+          "sha256": "b037ce908501cc5baff2b5438ef58d04caae392485500eb0718bad469f6f0217",
+          "bytes": 1089061
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_a_normal.png",
+          "sha256": "5ed41b979e4664e551bdbf9c792fb56f9c53e8ab1f36da4349db301ac8a32483",
+          "bytes": 6810959
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_a_roughness.png",
+          "sha256": "5ea506134472c3cf74c8e2f4274eb77440ca8c09d9425a952d03a2e20edb0b16",
+          "bytes": 2229595
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_b_albedo.png",
+          "sha256": "3fc1e7754d9bd705d04e2329830167bab3dfaa0a7ac99dd4d0ecba3aaa53522e",
+          "bytes": 4774633
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_b_ao.png",
+          "sha256": "b5699fc0ae08f6350da05ffebc40730cbc79b79cf928bdd89fa524dbb0094670",
+          "bytes": 1391583
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_b_normal.png",
+          "sha256": "a80b8fba3e8a066c556ab743ea584e4f006f7c75442cf7ba92e26fd0dbeb6e85",
+          "bytes": 7316071
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_b_roughness.png",
+          "sha256": "cdc18e672a8f7840a551f7a87b895726abd4a1a5ea92b403b4e736f927502a40",
+          "bytes": 2746864
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_c_albedo.png",
+          "sha256": "16585dafbdff5aa557bace96116a27d8c50c8eff9c59242f2f1f9e88aaa71c26",
+          "bytes": 4789418
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_c_ao.png",
+          "sha256": "2645b7b03930459bdac35414cd0a33d3f92738f40515c5cc5313d662d0f10091",
+          "bytes": 1313132
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_c_normal.png",
+          "sha256": "10f34827d14bb9e9bdb8310b8a9d799fda4d54178e5273f08e34ae12d50a9194",
+          "bytes": 7255768
+        },
+        {
+          "path": "assets_src/stones/textures/stone_small_c_roughness.png",
+          "sha256": "6fb0679aa7b2da93451848683ac6db673e23ea38cb482acef1ea6dc4af927d8c",
+          "bytes": 2671531
+        }
+      ]
+    },
+    {
+      "id": "original_mediterranean_limestone",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), for this project",
+      "source": "tools/create_mediterranean_stones.py",
+      "license": "Original project work; no third-party asset licence applies. Public art release licence not yet designated.",
+      "evidence": [
+        "Generator creates five bmesh icosphere-derived shapes and a procedural limestone shader; no downloaded model or texture.",
+        "Author instructed: make some yourself if you cannot find the source."
+      ],
+      "verified_on": "2026-10-06",
+      "use": "R13 grass overlay stones",
+      "files": [
+        {
+          "path": "tools/create_mediterranean_stones.py",
+          "sha256": "06097f4b878ce3045f10620c0b9cf9dc70e168df9c5057e86104f98e5fb964ec",
+          "bytes": 5264
+        }
+      ]
+    }
+  ]
+}

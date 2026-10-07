@@ -8,3 +8,13 @@ Here: start with README.md, then DESIGN.md and runtime/READINESS.md. Owner (DRAF
 Record pending work in this repo's ISSUES.md with the main repo's columns and state words, and keep
 one row for this repo in the main backlog. Third-party materials go in this repo's CREDITS.md
 before use (licence verified first). Commit by pathspec with your agent trailer.
+
+For landscape art, read `docs/ASSET_PROVENANCE.md` before importing sources.
+Register models, textures and sounds with creator, exact primary source, licence
+evidence/date and every source file's SHA-256; update CREDITS.md before use.
+Do not use an unverified legacy download. Recover evidence yourself or produce
+an original replacement within the author's scope. Use the provenance preflight
+and final manifest check in `tools/check_asset_provenance.py`; R13 demonstrates
+both. Register external texture maps too. Document original authoring recipes
+without assuming a public art licence. No signed download URLs or personal paths
+in committed records. Other asset families still follow their own release ledger.

@@ -180,3 +180,21 @@ Thin/Thick should have more numerous small groups rather than broad density
 patches. Retain individual blade size, colours, common soil and30/60/90
 cover direction. Earth/Oasis remain unchanged. Evidence/settings:
 docs/research/mediterranean_grass_r11.md, backlog L-13.
+
+## Common ground sunlight and original stones — 2026-10-06 (Astra)
+
+Author approved R11 smaller clusters: "Great, I think we have it." Distribution
+only; brighter lighting must apply to every ground type, not just grass. R13
+uses one shared scene preset for Earth/Thin/Thick/Oasis, preserving their exact
+plant transforms and 30/60/90% grass coverage. Rocky/future families must use
+the same preset; they are not newly exported by this four-family preview.
+
+Author requested sparse stones across grasses, then authorized original ones
+when the old stone source/licence could not be verified. R13 uses five original
+procedural limestone shapes/material, with registered authoring source and full
+placement recipe. The old download remains UNVERIFIED and unused in this round.
+Mandatory import records and checks: docs/ASSET_PROVENANCE.md. Inventory includes
+all current ground source files; its scope does not certify unrelated assets.
+
+R13 PROPOSED: brightness/stone review pending. No native export/install or new
+in-game acceptance. Evidence and exact reproduction: docs/research/mediterranean_grass_r13.md.
