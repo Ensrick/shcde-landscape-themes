@@ -10,9 +10,10 @@
   "preserved": "standing/wind/growth, materials/light, harvested end states and runtime",
   "author_verdict": "R3 preview approved; installed-game placement/save/growth/cut QA pending",
   "staged_package": "Approved R3/native +dense fall exported and installed via0.3.1 overlay; R1 stage historical",
-  "installed": "LandscapeThemes0.3.1; runtime/out/mixed-trees-r2-installed.json",
+  "installed": "LandscapeThemes0.4.0; runtime/out/unified-palettes-r3-installed.json; approved art bytes unchanged from0.3.1",
   "review_frame_budget": "49 dense private visual poses per age/view; native IDs/table unchanged; observed-phase interpolation added to 0.3.1",
   "rendered_release": "art/kermes_oak/release/r3/package",
   "export_checks": "art/kermes_oak/release/r3/export_checks.json",
-  "installation_source_commit": "b4ac1bc3d803599a8fb0339f876b86a077f7b84f"
+  "installation_source_commit": "a5d32c987b2bc637f8c26225c7e0023e188d791b",
+  "art_installation_source_commit": "b4ac1bc3d803599a8fb0339f876b86a077f7b84f"
 }
