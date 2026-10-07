@@ -63,6 +63,11 @@ density equally with uniform density; measured30.14/59.91% cover with
 intermediate local grouping. Plant size/shaders/soil and exact Earth/Oasis
 images are protected. Three-column R8/R10/R9 review is ready; distribution
 review pending, no native export/install.
+Author clarified more numerous smaller clusters, not broad patches. Latest
+[Grass R11](research/mediterranean_grass_r11.md) uses152 non-grid centres
+with half-radius clusters; cover29.99/60.12%. Individual plant size/shaders,
+soil and exact Earth/Oasis images stay as R8. R10/R11 comparison and source
+closeups are ready; distribution review pending, no native export/install.
 
 ## What already existed, and where we departed
 

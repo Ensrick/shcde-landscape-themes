@@ -172,3 +172,11 @@ Thin/Thick distribution between the R8 even spread and R9 patch layout;
 preserve the smaller plant size, colours, common dirt and30/60/90 cover
 direction. Earth/Oasis remain unchanged. Evidence/settings:
 docs/research/mediterranean_grass_r10.md, backlog L-13.
+
+## Smaller, more numerous grass clusters — author, 2026-10-06
+
+"Ok, I was thinking more and smaller clumps rather than large and bigger."
+Thin/Thick should have more numerous small groups rather than broad density
+patches. Retain individual blade size, colours, common soil and30/60/90
+cover direction. Earth/Oasis remain unchanged. Evidence/settings:
+docs/research/mediterranean_grass_r11.md, backlog L-13.
