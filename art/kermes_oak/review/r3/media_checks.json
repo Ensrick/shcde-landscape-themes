@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "gifs": {
+    "felling_all_growth.gif": {
+      "encoded_frames": 47,
+      "total_ms": 2780,
+      "size": [
+        1856,
+        396
+      ]
+    },
+    "felling_before_after.gif": {
+      "encoded_frames": 8,
+      "total_ms": 2780,
+      "size": [
+        932,
+        838
+      ]
+    },
+    "felling_fluid_four_views.gif": {
+      "encoded_frames": 47,
+      "total_ms": 2780,
+      "size": [
+        1856,
+        518
+      ]
+    },
+    "felling_native_eight_views.gif": {
+      "encoded_frames": 8,
+      "total_ms": 2780,
+      "size": [
+        1856,
+        518
+      ]
+    }
+  },
+  "note": "Identical consecutive end samples can merge in GIF encoding; genuine 49-sample source renders retained locally."
+}

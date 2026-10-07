@@ -1,0 +1,10 @@
+{
+  "R2": {
+    "peak_trunk_acceleration_degrees_per_pose_squared": 6.833333333333329,
+    "peak_branch_field_weight": 1.0
+  },
+  "R3": {
+    "peak_trunk_acceleration_degrees_per_pose_squared": 2.563398692810466,
+    "peak_branch_field_weight": 0.72
+  }
+}

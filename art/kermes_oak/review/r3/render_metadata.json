@@ -1,0 +1,6479 @@
+{
+  "scene_sha256": "2458cf253300e56dd1fbb4ce8bf740481729df6135a63a6ca583a72947ae5fd8",
+  "render_recipe_sha256": "5b88c32d1ab4ab1821eaf3aa746820826a01fd8a2923c6b5d86e33e11f418681",
+  "renderer": "Cycles",
+  "pilot": false,
+  "coverage": "fall-only review, not a full sprite export",
+  "raw_directory": "work/kermes_oak_r3/review/17ff0b0500cc/_frames",
+  "pixels_per_m": 45.25966850828729,
+  "frames": {
+    "fall_a45_00.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 1.0,
+        "young": 1.0,
+        "medium": 1.0,
+        "mature": 1.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.32623291015625,
+          505.50780487060547
+        ],
+        "young": [
+          265.3388671875,
+          505.50780487060547
+        ],
+        "medium": [
+          268.3514404296875,
+          505.50780487060547
+        ],
+        "mature": [
+          271.0626220703125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_01.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 1.5,
+        "young": 1.5,
+        "medium": 1.5,
+        "mature": 1.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.1626281738281,
+          505.50780487060547
+        ],
+        "young": [
+          265.08050537109375,
+          505.50780487060547
+        ],
+        "medium": [
+          268.0069580078125,
+          505.50780487060547
+        ],
+        "mature": [
+          270.632080078125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_02.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 2.0,
+        "young": 2.0,
+        "medium": 2.0,
+        "mature": 2.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          261.9990539550781,
+          505.50780487060547
+        ],
+        "young": [
+          264.8221435546875,
+          505.50780487060547
+        ],
+        "medium": [
+          267.6624755859375,
+          505.50780487060547
+        ],
+        "mature": [
+          270.2015380859375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_03.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 2.5,
+        "young": 2.5,
+        "medium": 2.5,
+        "mature": 2.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          261.53460693359375,
+          505.50780487060547
+        ],
+        "young": [
+          264.08892822265625,
+          505.50780487060547
+        ],
+        "medium": [
+          266.6849365234375,
+          505.50780487060547
+        ],
+        "mature": [
+          268.9794921875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_04.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 3.0,
+        "young": 3.0,
+        "medium": 3.0,
+        "mature": 3.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          261.0700988769531,
+          505.50780487060547
+        ],
+        "young": [
+          263.35552978515625,
+          505.50780487060547
+        ],
+        "medium": [
+          265.70703125,
+          505.50780487060547
+        ],
+        "mature": [
+          267.7572021484375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_05.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 3.5,
+        "young": 3.5,
+        "medium": 3.5,
+        "mature": 3.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          260.3446960449219,
+          505.50780487060547
+        ],
+        "young": [
+          262.21026611328125,
+          505.50780487060547
+        ],
+        "medium": [
+          264.179931640625,
+          505.50780487060547
+        ],
+        "mature": [
+          265.8485107421875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_06.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 4.0,
+        "young": 4.0,
+        "medium": 4.0,
+        "mature": 4.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          259.619140625,
+          505.50780487060547
+        ],
+        "young": [
+          261.0648193359375,
+          505.50780487060547
+        ],
+        "medium": [
+          262.6527099609375,
+          505.50780487060547
+        ],
+        "mature": [
+          263.9395751953125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_07.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 4.5,
+        "young": 4.5,
+        "medium": 4.5,
+        "mature": 4.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          258.6728210449219,
+          505.50780487060547
+        ],
+        "young": [
+          259.5709228515625,
+          505.50780487060547
+        ],
+        "medium": [
+          260.660888671875,
+          505.50780487060547
+        ],
+        "mature": [
+          261.449951171875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_08.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 5.0,
+        "young": 5.0,
+        "medium": 5.0,
+        "mature": 5.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          257.72686767578125,
+          505.50780487060547
+        ],
+        "young": [
+          258.07763671875,
+          505.50780487060547
+        ],
+        "medium": [
+          258.669921875,
+          505.50780487060547
+        ],
+        "mature": [
+          258.9613037109375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_09.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 5.5,
+        "young": 5.5,
+        "medium": 5.5,
+        "mature": 5.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          256.60101318359375,
+          505.50780487060547
+        ],
+        "young": [
+          256.30047607421875,
+          505.50780487060547
+        ],
+        "medium": [
+          256.300537109375,
+          505.50780487060547
+        ],
+        "mature": [
+          255.9998779296875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_10.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 6.0,
+        "young": 6.0,
+        "medium": 6.0,
+        "mature": 6.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          255.4766082763672,
+          505.50780487060547
+        ],
+        "young": [
+          254.525634765625,
+          505.50780487060547
+        ],
+        "medium": [
+          253.93408203125,
+          505.50780487060547
+        ],
+        "mature": [
+          253.0423583984375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_11.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 6.5,
+        "young": 6.5,
+        "medium": 6.5,
+        "mature": 6.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          254.21400451660156,
+          505.50780487060547
+        ],
+        "young": [
+          252.53289794921875,
+          505.50780487060547
+        ],
+        "medium": [
+          251.2772216796875,
+          505.50780487060547
+        ],
+        "mature": [
+          249.7218017578125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_12.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 7.0,
+        "young": 7.0,
+        "medium": 7.0,
+        "mature": 7.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          252.9544219970703,
+          505.50780487060547
+        ],
+        "young": [
+          250.545166015625,
+          505.50780487060547
+        ],
+        "medium": [
+          248.6270751953125,
+          505.50780487060547
+        ],
+        "mature": [
+          246.40966796875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_13.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 7.5,
+        "young": 7.5,
+        "medium": 7.5,
+        "mature": 7.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          250.81362915039062,
+          505.50780487060547
+        ],
+        "young": [
+          247.1671142578125,
+          505.50780487060547
+        ],
+        "medium": [
+          244.1234130859375,
+          505.50780487060547
+        ],
+        "mature": [
+          240.7811279296875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_14.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 8.0,
+        "young": 8.0,
+        "medium": 8.0,
+        "mature": 8.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          248.68740844726562,
+          505.50780487060547
+        ],
+        "young": [
+          243.8123779296875,
+          505.50780487060547
+        ],
+        "medium": [
+          239.6507568359375,
+          505.50780487060547
+        ],
+        "mature": [
+          235.1917724609375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_15.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 8.5,
+        "young": 8.5,
+        "medium": 8.5,
+        "mature": 8.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          245.51614379882812,
+          505.50780487060547
+        ],
+        "young": [
+          238.80950927734375,
+          505.50780487060547
+        ],
+        "medium": [
+          232.98095703125,
+          505.50780487060547
+        ],
+        "mature": [
+          226.857177734375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_16.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 9.0,
+        "young": 9.0,
+        "medium": 9.0,
+        "mature": 9.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          242.39727783203125,
+          505.50780487060547
+        ],
+        "young": [
+          233.890380859375,
+          505.50780487060547
+        ],
+        "medium": [
+          226.4229736328125,
+          505.50780487060547
+        ],
+        "mature": [
+          218.6627197265625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_17.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 9.5,
+        "young": 9.5,
+        "medium": 9.5,
+        "mature": 9.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          239.12896728515625,
+          505.50780487060547
+        ],
+        "young": [
+          228.73687744140625,
+          505.50780487060547
+        ],
+        "medium": [
+          219.552734375,
+          505.50780487060547
+        ],
+        "mature": [
+          210.0789794921875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_18.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 10.0,
+        "young": 10.0,
+        "medium": 10.0,
+        "mature": 10.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          235.94776916503906,
+          505.50780487060547
+        ],
+        "young": [
+          223.72174072265625,
+          505.50780487060547
+        ],
+        "medium": [
+          212.8670654296875,
+          505.50780487060547
+        ],
+        "mature": [
+          201.7264404296875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_19.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 10.5,
+        "young": 10.5,
+        "medium": 10.5,
+        "mature": 10.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          233.8587646484375,
+          505.50780487060547
+        ],
+        "young": [
+          219.73382568359375,
+          505.50780487060547
+        ],
+        "medium": [
+          207.4453125,
+          505.50780487060547
+        ],
+        "mature": [
+          194.560791015625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_20.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 11.0,
+        "young": 11.0,
+        "medium": 11.0,
+        "mature": 11.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          231.3743896484375,
+          505.50780487060547
+        ],
+        "young": [
+          215.84722900390625,
+          505.50780487060547
+        ],
+        "medium": [
+          202.168212890625,
+          505.50780487060547
+        ],
+        "mature": [
+          187.612060546875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_21.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 11.5,
+        "young": 11.5,
+        "medium": 11.5,
+        "mature": 11.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          229.36912536621094,
+          505.50780487060547
+        ],
+        "young": [
+          212.6109619140625,
+          505.50780487060547
+        ],
+        "medium": [
+          197.9417724609375,
+          505.50780487060547
+        ],
+        "mature": [
+          182.4442138671875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_22.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 12.0,
+        "young": 12.0,
+        "medium": 12.0,
+        "mature": 12.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          227.37464904785156,
+          505.50780487060547
+        ],
+        "young": [
+          208.94268798828125,
+          505.50780487060547
+        ],
+        "medium": [
+          192.97119140625,
+          505.50780487060547
+        ],
+        "mature": [
+          176.14794921875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_23.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 12.5,
+        "young": 12.5,
+        "medium": 12.5,
+        "mature": 12.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          225.38113403320312,
+          505.50780487060547
+        ],
+        "young": [
+          206.03253173828125,
+          505.50780487060547
+        ],
+        "medium": [
+          189.1259765625,
+          505.50780487060547
+        ],
+        "mature": [
+          171.4716796875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_24.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 13.0,
+        "young": 13.0,
+        "medium": 13.0,
+        "mature": 13.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          223.34841918945312,
+          505.50780487060547
+        ],
+        "young": [
+          203.094970703125,
+          505.50780487060547
+        ],
+        "medium": [
+          185.25341796875,
+          505.50780487060547
+        ],
+        "mature": [
+          166.79541015625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_25.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 13.5,
+        "young": 13.5,
+        "medium": 13.5,
+        "mature": 13.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          220.9752197265625,
+          505.50780487060547
+        ],
+        "young": [
+          199.415771484375,
+          505.50780487060547
+        ],
+        "medium": [
+          180.357666015625,
+          505.50780487060547
+        ],
+        "mature": [
+          160.7120361328125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_26.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 14.0,
+        "young": 14.0,
+        "medium": 14.0,
+        "mature": 14.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          218.6483154296875,
+          505.50780487060547
+        ],
+        "young": [
+          195.936767578125,
+          505.50780487060547
+        ],
+        "medium": [
+          175.73486328125,
+          505.50780487060547
+        ],
+        "mature": [
+          154.9918212890625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_27.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 14.5,
+        "young": 14.5,
+        "medium": 14.5,
+        "mature": 14.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          216.43386840820312,
+          505.50780487060547
+        ],
+        "young": [
+          192.58984375,
+          505.50780487060547
+        ],
+        "medium": [
+          171.3087158203125,
+          505.50780487060547
+        ],
+        "mature": [
+          149.5943603515625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_28.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 15.0,
+        "young": 15.0,
+        "medium": 15.0,
+        "mature": 15.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          214.40512084960938,
+          505.50780487060547
+        ],
+        "young": [
+          189.50250244140625,
+          505.50780487060547
+        ],
+        "medium": [
+          167.209716796875,
+          505.50780487060547
+        ],
+        "mature": [
+          144.5361328125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_29.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 15.5,
+        "young": 15.5,
+        "medium": 15.5,
+        "mature": 15.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          213.0369415283203,
+          505.50780487060547
+        ],
+        "young": [
+          187.431884765625,
+          505.50780487060547
+        ],
+        "medium": [
+          164.462890625,
+          505.50780487060547
+        ],
+        "mature": [
+          141.155029296875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_30.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 16.0,
+        "young": 16.0,
+        "medium": 16.0,
+        "mature": 16.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          211.7777099609375,
+          505.50780487060547
+        ],
+        "young": [
+          185.54559326171875,
+          505.50780487060547
+        ],
+        "medium": [
+          161.9635009765625,
+          505.50780487060547
+        ],
+        "mature": [
+          138.08984375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_31.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 16.5,
+        "young": 16.5,
+        "medium": 16.5,
+        "mature": 16.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          211.01458740234375,
+          505.50780487060547
+        ],
+        "young": [
+          184.4049072265625,
+          505.50780487060547
+        ],
+        "medium": [
+          160.452392578125,
+          505.50780487060547
+        ],
+        "mature": [
+          136.2381591796875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_32.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 17.0,
+        "young": 17.0,
+        "medium": 17.0,
+        "mature": 17.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.301025390625,
+          505.50780487060547
+        ],
+        "young": [
+          183.34466552734375,
+          505.50780487060547
+        ],
+        "medium": [
+          159.0489501953125,
+          505.50780487060547
+        ],
+        "mature": [
+          134.5224609375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_33.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 17.5,
+        "young": 17.5,
+        "medium": 17.5,
+        "mature": 17.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          209.9510498046875,
+          505.50780487060547
+        ],
+        "young": [
+          182.8275146484375,
+          505.50780487060547
+        ],
+        "medium": [
+          158.364990234375,
+          505.50780487060547
+        ],
+        "mature": [
+          133.6881103515625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_34.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 18.0,
+        "young": 18.0,
+        "medium": 18.0,
+        "mature": 18.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          209.59400939941406,
+          505.50780487060547
+        ],
+        "young": [
+          182.29949951171875,
+          505.50780487060547
+        ],
+        "medium": [
+          157.66650390625,
+          505.50780487060547
+        ],
+        "mature": [
+          132.8360595703125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_35.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 18.5,
+        "young": 18.5,
+        "medium": 18.5,
+        "mature": 18.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          209.75552368164062,
+          505.50780487060547
+        ],
+        "young": [
+          182.5462646484375,
+          505.50780487060547
+        ],
+        "medium": [
+          157.9942626953125,
+          505.50780487060547
+        ],
+        "mature": [
+          133.240478515625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_36.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 19.0,
+        "young": 19.0,
+        "medium": 19.0,
+        "mature": 19.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          209.91600036621094,
+          505.50780487060547
+        ],
+        "young": [
+          182.79107666015625,
+          505.50780487060547
+        ],
+        "medium": [
+          158.3193359375,
+          505.50780487060547
+        ],
+        "mature": [
+          133.6419677734375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_37.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 19.5,
+        "young": 19.5,
+        "medium": 19.5,
+        "mature": 19.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.19017028808594,
+          505.50780487060547
+        ],
+        "young": [
+          183.202880859375,
+          505.50780487060547
+        ],
+        "medium": [
+          158.865234375,
+          505.50780487060547
+        ],
+        "mature": [
+          134.311767578125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_38.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 20.0,
+        "young": 20.0,
+        "medium": 20.0,
+        "mature": 20.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.30490112304688,
+          505.50780487060547
+        ],
+        "young": [
+          183.16741943359375,
+          505.50780487060547
+        ],
+        "medium": [
+          158.78466796875,
+          505.50780487060547
+        ],
+        "mature": [
+          134.086669921875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_39.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 20.5,
+        "young": 20.5,
+        "medium": 20.5,
+        "mature": 20.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.07199096679688,
+          505.50780487060547
+        ],
+        "young": [
+          182.785400390625,
+          505.50780487060547
+        ],
+        "medium": [
+          158.273193359375,
+          505.50780487060547
+        ],
+        "mature": [
+          133.4404296875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_40.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 21.0,
+        "young": 21.0,
+        "medium": 21.0,
+        "mature": 21.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          209.84056091308594,
+          505.50780487060547
+        ],
+        "young": [
+          182.40594482421875,
+          505.50780487060547
+        ],
+        "medium": [
+          157.7652587890625,
+          505.50780487060547
+        ],
+        "mature": [
+          132.798583984375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_41.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 21.5,
+        "young": 21.5,
+        "medium": 21.5,
+        "mature": 21.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.04808044433594,
+          505.50780487060547
+        ],
+        "young": [
+          182.744384765625,
+          505.50780487060547
+        ],
+        "medium": [
+          158.218017578125,
+          505.50780487060547
+        ],
+        "mature": [
+          133.3697509765625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_42.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 22.0,
+        "young": 22.0,
+        "medium": 22.0,
+        "mature": 22.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.2563934326172,
+          505.50780487060547
+        ],
+        "young": [
+          183.08428955078125,
+          505.50780487060547
+        ],
+        "medium": [
+          158.6728515625,
+          505.50780487060547
+        ],
+        "mature": [
+          133.943603515625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_43.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 22.5,
+        "young": 22.5,
+        "medium": 22.5,
+        "mature": 22.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.379150390625,
+          505.50780487060547
+        ],
+        "young": [
+          183.31689453125,
+          505.50780487060547
+        ],
+        "medium": [
+          158.9853515625,
+          505.50780487060547
+        ],
+        "mature": [
+          134.3424072265625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_44.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 23.0,
+        "young": 23.0,
+        "medium": 23.0,
+        "mature": 23.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.24948120117188,
+          505.50780487060547
+        ],
+        "young": [
+          183.29290771484375,
+          505.50780487060547
+        ],
+        "medium": [
+          158.95458984375,
+          505.50780487060547
+        ],
+        "mature": [
+          134.3084716796875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_45.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 23.5,
+        "young": 23.5,
+        "medium": 23.5,
+        "mature": 23.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.2103729248047,
+          505.50780487060547
+        ],
+        "young": [
+          183.19146728515625,
+          505.50780487060547
+        ],
+        "medium": [
+          158.8201904296875,
+          505.50780487060547
+        ],
+        "mature": [
+          134.1435546875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_46.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 24.0,
+        "young": 24.0,
+        "medium": 24.0,
+        "mature": 24.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.1717071533203,
+          505.50780487060547
+        ],
+        "young": [
+          183.0904541015625,
+          505.50780487060547
+        ],
+        "medium": [
+          158.686279296875,
+          505.50780487060547
+        ],
+        "mature": [
+          133.979248046875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_47.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 24.5,
+        "young": 24.5,
+        "medium": 24.5,
+        "mature": 24.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.1717071533203,
+          505.50780487060547
+        ],
+        "young": [
+          183.0904541015625,
+          505.50780487060547
+        ],
+        "medium": [
+          158.686279296875,
+          505.50780487060547
+        ],
+        "mature": [
+          133.979248046875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a45_48.png": {
+      "azimuth": 45,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 25.0,
+        "young": 25.0,
+        "medium": 25.0,
+        "mature": 25.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          210.1717071533203,
+          505.50780487060547
+        ],
+        "young": [
+          183.0904541015625,
+          505.50780487060547
+        ],
+        "medium": [
+          158.686279296875,
+          505.50780487060547
+        ],
+        "mature": [
+          133.979248046875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_00.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 1.0,
+        "young": 1.0,
+        "medium": 1.0,
+        "mature": 1.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_01.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 1.5,
+        "young": 1.5,
+        "medium": 1.5,
+        "mature": 1.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_02.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 2.0,
+        "young": 2.0,
+        "medium": 2.0,
+        "mature": 2.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_03.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 2.5,
+        "young": 2.5,
+        "medium": 2.5,
+        "mature": 2.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_04.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 3.0,
+        "young": 3.0,
+        "medium": 3.0,
+        "mature": 3.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.10845947265625,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_05.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 3.5,
+        "young": 3.5,
+        "medium": 3.5,
+        "mature": 3.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_06.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 4.0,
+        "young": 4.0,
+        "medium": 4.0,
+        "mature": 4.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_07.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 4.5,
+        "young": 4.5,
+        "medium": 4.5,
+        "mature": 4.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.10845947265625,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_08.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 5.0,
+        "young": 5.0,
+        "medium": 5.0,
+        "mature": 5.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_09.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 5.5,
+        "young": 5.5,
+        "medium": 5.5,
+        "mature": 5.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_10.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 6.0,
+        "young": 6.0,
+        "medium": 6.0,
+        "mature": 6.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_11.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 6.5,
+        "young": 6.5,
+        "medium": 6.5,
+        "mature": 6.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_12.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 7.0,
+        "young": 7.0,
+        "medium": 7.0,
+        "mature": 7.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.10845947265625,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_13.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 7.5,
+        "young": 7.5,
+        "medium": 7.5,
+        "mature": 7.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_14.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 8.0,
+        "young": 8.0,
+        "medium": 8.0,
+        "mature": 8.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_15.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 8.5,
+        "young": 8.5,
+        "medium": 8.5,
+        "mature": 8.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_16.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 9.0,
+        "young": 9.0,
+        "medium": 9.0,
+        "mature": 9.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_17.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 9.5,
+        "young": 9.5,
+        "medium": 9.5,
+        "mature": 9.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_18.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 10.0,
+        "young": 10.0,
+        "medium": 10.0,
+        "mature": 10.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9766845703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.1085205078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.240234375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.6588134765625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_19.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 10.5,
+        "young": 10.5,
+        "medium": 10.5,
+        "mature": 10.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.91177368164062,
+          505.5077590942383
+        ],
+        "young": [
+          247.0482177734375,
+          505.5077819824219
+        ],
+        "medium": [
+          244.1663818359375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.5909423828125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_20.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 11.0,
+        "young": 11.0,
+        "medium": 11.0,
+        "mature": 11.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.84686279296875,
+          505.5077819824219
+        ],
+        "young": [
+          246.98797607421875,
+          505.5077819824219
+        ],
+        "medium": [
+          244.0926513671875,
+          505.5077819824219
+        ],
+        "mature": [
+          241.52294921875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_21.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 11.5,
+        "young": 11.5,
+        "medium": 11.5,
+        "mature": 11.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.76121520996094,
+          505.5077819824219
+        ],
+        "young": [
+          246.8553466796875,
+          505.5077819824219
+        ],
+        "medium": [
+          243.9161376953125,
+          505.50780487060547
+        ],
+        "mature": [
+          241.3037109375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_22.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 12.0,
+        "young": 12.0,
+        "medium": 12.0,
+        "mature": 12.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.649169921875,
+          505.5077590942383
+        ],
+        "young": [
+          246.7066650390625,
+          505.5077819824219
+        ],
+        "medium": [
+          243.722412109375,
+          505.50780487060547
+        ],
+        "mature": [
+          241.078369140625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_23.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 12.5,
+        "young": 12.5,
+        "medium": 12.5,
+        "mature": 12.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.59046936035156,
+          505.5077819824219
+        ],
+        "young": [
+          246.564453125,
+          505.5077819824219
+        ],
+        "medium": [
+          243.532958984375,
+          505.5077819824219
+        ],
+        "mature": [
+          240.8427734375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_24.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 13.0,
+        "young": 13.0,
+        "medium": 13.0,
+        "mature": 13.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.60531616210938,
+          505.5077590942383
+        ],
+        "young": [
+          246.5528564453125,
+          505.5077819824219
+        ],
+        "medium": [
+          243.5042724609375,
+          505.5077819824219
+        ],
+        "mature": [
+          240.7568359375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_25.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 13.5,
+        "young": 13.5,
+        "medium": 13.5,
+        "mature": 13.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.61697387695312,
+          505.5077819824219
+        ],
+        "young": [
+          246.57281494140625,
+          505.5077819824219
+        ],
+        "medium": [
+          243.5311279296875,
+          505.5077819824219
+        ],
+        "mature": [
+          240.7913818359375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_26.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 14.0,
+        "young": 14.0,
+        "medium": 14.0,
+        "mature": 14.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.71910095214844,
+          505.5077590942383
+        ],
+        "young": [
+          246.68548583984375,
+          505.5077819824219
+        ],
+        "medium": [
+          243.6737060546875,
+          505.5077819824219
+        ],
+        "mature": [
+          240.9410400390625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_27.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 14.5,
+        "young": 14.5,
+        "medium": 14.5,
+        "mature": 14.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.8268280029297,
+          505.5077819824219
+        ],
+        "young": [
+          246.85821533203125,
+          505.5077819824219
+        ],
+        "medium": [
+          243.9044189453125,
+          505.5077819824219
+        ],
+        "mature": [
+          241.231201171875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_28.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 15.0,
+        "young": 15.0,
+        "medium": 15.0,
+        "mature": 15.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9345703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.01995849609375,
+          505.5077819824219
+        ],
+        "medium": [
+          244.1181640625,
+          505.5077819824219
+        ],
+        "mature": [
+          241.4912109375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_29.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 15.5,
+        "young": 15.5,
+        "medium": 15.5,
+        "mature": 15.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.93438720703125,
+          505.5077819824219
+        ],
+        "young": [
+          247.01348876953125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.1094970703125,
+          505.50780487060547
+        ],
+        "mature": [
+          241.4803466796875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_30.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 16.0,
+        "young": 16.0,
+        "medium": 16.0,
+        "mature": 16.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.930419921875,
+          505.5077819824219
+        ],
+        "young": [
+          247.007080078125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.1009521484375,
+          505.50780487060547
+        ],
+        "mature": [
+          241.46923828125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_31.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 16.5,
+        "young": 16.5,
+        "medium": 16.5,
+        "mature": 16.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9373321533203,
+          505.5077819824219
+        ],
+        "young": [
+          247.01953125,
+          505.5077819824219
+        ],
+        "medium": [
+          244.1177978515625,
+          505.5077819824219
+        ],
+        "mature": [
+          241.4913330078125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_32.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 17.0,
+        "young": 17.0,
+        "medium": 17.0,
+        "mature": 17.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.94415283203125,
+          505.5077590942383
+        ],
+        "young": [
+          247.031982421875,
+          505.5077819824219
+        ],
+        "medium": [
+          244.1346435546875,
+          505.5077819824219
+        ],
+        "mature": [
+          241.5133056640625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_33.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 17.5,
+        "young": 17.5,
+        "medium": 17.5,
+        "mature": 17.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.96253967285156,
+          505.5077590942383
+        ],
+        "young": [
+          247.05389404296875,
+          505.5077819824219
+        ],
+        "medium": [
+          244.1627197265625,
+          505.5077819824219
+        ],
+        "mature": [
+          241.543701171875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_34.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 18.0,
+        "young": 18.0,
+        "medium": 18.0,
+        "mature": 18.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9808349609375,
+          505.5077590942383
+        ],
+        "young": [
+          247.07574462890625,
+          505.5077819824219
+        ],
+        "medium": [
+          244.190673828125,
+          505.5077819824219
+        ],
+        "mature": [
+          241.57421875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_35.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 18.5,
+        "young": 18.5,
+        "medium": 18.5,
+        "mature": 18.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.9295654296875,
+          505.5077590942383
+        ],
+        "young": [
+          246.99285888671875,
+          505.5077819824219
+        ],
+        "medium": [
+          244.079833984375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.4344482421875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_36.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 19.0,
+        "young": 19.0,
+        "medium": 19.0,
+        "mature": 19.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.87828063964844,
+          505.5077819824219
+        ],
+        "young": [
+          246.9100341796875,
+          505.5077819824219
+        ],
+        "medium": [
+          243.968994140625,
+          505.50780487060547
+        ],
+        "mature": [
+          241.294677734375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_37.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 19.5,
+        "young": 19.5,
+        "medium": 19.5,
+        "mature": 19.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.82510375976562,
+          505.5077819824219
+        ],
+        "young": [
+          246.81964111328125,
+          505.5077819824219
+        ],
+        "medium": [
+          243.8475341796875,
+          505.50780487060547
+        ],
+        "mature": [
+          241.1392822265625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_38.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 20.0,
+        "young": 20.0,
+        "medium": 20.0,
+        "mature": 20.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.77175903320312,
+          505.5077590942383
+        ],
+        "young": [
+          246.72930908203125,
+          505.5077819824219
+        ],
+        "medium": [
+          243.72607421875,
+          505.5077819824219
+        ],
+        "mature": [
+          240.9837646484375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_39.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 20.5,
+        "young": 20.5,
+        "medium": 20.5,
+        "mature": 20.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.74050903320312,
+          505.5077819824219
+        ],
+        "young": [
+          246.67425537109375,
+          505.5077819824219
+        ],
+        "medium": [
+          243.6517333984375,
+          505.5077819824219
+        ],
+        "mature": [
+          240.887451171875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_40.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 21.0,
+        "young": 21.0,
+        "medium": 21.0,
+        "mature": 21.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.70907592773438,
+          505.5077819824219
+        ],
+        "young": [
+          246.61920166015625,
+          505.5077819824219
+        ],
+        "medium": [
+          243.577392578125,
+          505.5077819824219
+        ],
+        "mature": [
+          240.791015625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_41.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 21.5,
+        "young": 21.5,
+        "medium": 21.5,
+        "mature": 21.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.7360076904297,
+          505.5077590942383
+        ],
+        "young": [
+          246.666259765625,
+          505.5077819824219
+        ],
+        "medium": [
+          243.6409912109375,
+          505.5077819824219
+        ],
+        "mature": [
+          240.8734130859375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_42.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 22.0,
+        "young": 22.0,
+        "medium": 22.0,
+        "mature": 22.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.7627716064453,
+          505.5077819824219
+        ],
+        "young": [
+          246.71337890625,
+          505.5077819824219
+        ],
+        "medium": [
+          243.70458984375,
+          505.5077819824219
+        ],
+        "mature": [
+          240.955810546875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_43.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 22.5,
+        "young": 22.5,
+        "medium": 22.5,
+        "mature": 22.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.7889404296875,
+          505.5077819824219
+        ],
+        "young": [
+          246.7593994140625,
+          505.5077819824219
+        ],
+        "medium": [
+          243.7667236328125,
+          505.50780487060547
+        ],
+        "mature": [
+          241.036376953125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_44.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 23.0,
+        "young": 23.0,
+        "medium": 23.0,
+        "mature": 23.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.81509399414062,
+          505.5077819824219
+        ],
+        "young": [
+          246.805419921875,
+          505.5077819824219
+        ],
+        "medium": [
+          243.828857421875,
+          505.5077819824219
+        ],
+        "mature": [
+          241.116943359375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_45.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 23.5,
+        "young": 23.5,
+        "medium": 23.5,
+        "mature": 23.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.80628967285156,
+          505.5077819824219
+        ],
+        "young": [
+          246.7900390625,
+          505.5077819824219
+        ],
+        "medium": [
+          243.8079833984375,
+          505.5077819824219
+        ],
+        "mature": [
+          241.0899658203125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a135_46.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 24.0,
+        "young": 24.0,
+        "medium": 24.0,
+        "mature": 24.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.7974853515625,
+          505.5077819824219
+        ],
+        "young": [
+          246.7745361328125,
+          505.5077819824219
+        ],
+        "medium": [
+          243.7872314453125,
+          505.5077819824219
+        ],
+        "mature": [
+          241.06298828125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_47.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 24.5,
+        "young": 24.5,
+        "medium": 24.5,
+        "mature": 24.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.7974853515625,
+          505.5077819824219
+        ],
+        "young": [
+          246.7745361328125,
+          505.5077819824219
+        ],
+        "medium": [
+          243.7872314453125,
+          505.5077819824219
+        ],
+        "mature": [
+          241.06298828125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a135_48.png": {
+      "azimuth": 135,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 25.0,
+        "young": 25.0,
+        "medium": 25.0,
+        "mature": 25.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.7974853515625,
+          505.5077819824219
+        ],
+        "young": [
+          246.7745361328125,
+          505.5077819824219
+        ],
+        "medium": [
+          243.7872314453125,
+          505.5077819824219
+        ],
+        "mature": [
+          241.06298828125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a225_00.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 1.0,
+        "young": 1.0,
+        "medium": 1.0,
+        "mature": 1.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.6735076904297,
+          505.5077362060547
+        ],
+        "young": [
+          246.66094970703125,
+          505.5077133178711
+        ],
+        "medium": [
+          243.6483154296875,
+          505.5076904296875
+        ],
+        "mature": [
+          240.93701171875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_01.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 1.5,
+        "young": 1.5,
+        "medium": 1.5,
+        "mature": 1.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          249.83709716796875,
+          505.5077362060547
+        ],
+        "young": [
+          246.9193115234375,
+          505.5077133178711
+        ],
+        "medium": [
+          243.9927978515625,
+          505.5077133178711
+        ],
+        "mature": [
+          241.3675537109375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_02.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 2.0,
+        "young": 2.0,
+        "medium": 2.0,
+        "mature": 2.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          250.0006866455078,
+          505.5077362060547
+        ],
+        "young": [
+          247.17767333984375,
+          505.5077133178711
+        ],
+        "medium": [
+          244.3372802734375,
+          505.5076904296875
+        ],
+        "mature": [
+          241.7982177734375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_03.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 2.5,
+        "young": 2.5,
+        "medium": 2.5,
+        "mature": 2.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          250.46511840820312,
+          505.5077362060547
+        ],
+        "young": [
+          247.910888671875,
+          505.5077133178711
+        ],
+        "medium": [
+          245.31494140625,
+          505.5076904296875
+        ],
+        "mature": [
+          243.020263671875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_04.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 3.0,
+        "young": 3.0,
+        "medium": 3.0,
+        "mature": 3.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          250.9296417236328,
+          505.5077362060547
+        ],
+        "young": [
+          248.64422607421875,
+          505.5077133178711
+        ],
+        "medium": [
+          246.292724609375,
+          505.5076904296875
+        ],
+        "mature": [
+          244.242431640625,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_05.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 3.5,
+        "young": 3.5,
+        "medium": 3.5,
+        "mature": 3.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          251.65504455566406,
+          505.5077362060547
+        ],
+        "young": [
+          249.78955078125,
+          505.5077133178711
+        ],
+        "medium": [
+          247.81982421875,
+          505.5076904296875
+        ],
+        "mature": [
+          246.151123046875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_06.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 4.0,
+        "young": 4.0,
+        "medium": 4.0,
+        "mature": 4.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          252.380615234375,
+          505.5077590942383
+        ],
+        "young": [
+          250.93499755859375,
+          505.5077133178711
+        ],
+        "medium": [
+          249.3470458984375,
+          505.5076904296875
+        ],
+        "mature": [
+          248.0601806640625,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_07.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 4.5,
+        "young": 4.5,
+        "medium": 4.5,
+        "mature": 4.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          253.32691955566406,
+          505.5077362060547
+        ],
+        "young": [
+          252.42889404296875,
+          505.5077133178711
+        ],
+        "medium": [
+          251.3388671875,
+          505.5076904296875
+        ],
+        "mature": [
+          250.5498046875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_08.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 5.0,
+        "young": 5.0,
+        "medium": 5.0,
+        "mature": 5.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          254.2728729248047,
+          505.5077362060547
+        ],
+        "young": [
+          253.92218017578125,
+          505.5077133178711
+        ],
+        "medium": [
+          253.329833984375,
+          505.5076904296875
+        ],
+        "mature": [
+          253.0384521484375,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_09.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 5.5,
+        "young": 5.5,
+        "medium": 5.5,
+        "mature": 5.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          255.39874267578125,
+          505.5077362060547
+        ],
+        "young": [
+          255.6993408203125,
+          505.5077133178711
+        ],
+        "medium": [
+          255.6993408203125,
+          505.5076904296875
+        ],
+        "mature": [
+          255.9998779296875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_10.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 6.0,
+        "young": 6.0,
+        "medium": 6.0,
+        "mature": 6.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          256.5232238769531,
+          505.5077362060547
+        ],
+        "young": [
+          257.47412109375,
+          505.5077133178711
+        ],
+        "medium": [
+          258.065673828125,
+          505.5076904296875
+        ],
+        "mature": [
+          258.9573974609375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_11.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 6.5,
+        "young": 6.5,
+        "medium": 6.5,
+        "mature": 6.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          257.78582763671875,
+          505.5077362060547
+        ],
+        "young": [
+          259.4669189453125,
+          505.5077133178711
+        ],
+        "medium": [
+          260.7225341796875,
+          505.5076904296875
+        ],
+        "mature": [
+          262.27783203125,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_12.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 7.0,
+        "young": 7.0,
+        "medium": 7.0,
+        "mature": 7.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          259.0453186035156,
+          505.5077590942383
+        ],
+        "young": [
+          261.45465087890625,
+          505.5077133178711
+        ],
+        "medium": [
+          263.3726806640625,
+          505.5076904296875
+        ],
+        "mature": [
+          265.590087890625,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_13.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 7.5,
+        "young": 7.5,
+        "medium": 7.5,
+        "mature": 7.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          261.1861267089844,
+          505.5077362060547
+        ],
+        "young": [
+          264.83270263671875,
+          505.5077133178711
+        ],
+        "medium": [
+          267.87646484375,
+          505.5076904296875
+        ],
+        "mature": [
+          271.2186279296875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_14.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 8.0,
+        "young": 8.0,
+        "medium": 8.0,
+        "mature": 8.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          263.3124084472656,
+          505.5077362060547
+        ],
+        "young": [
+          268.18743896484375,
+          505.5077133178711
+        ],
+        "medium": [
+          272.34912109375,
+          505.5076904296875
+        ],
+        "mature": [
+          276.8079833984375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_15.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 8.5,
+        "young": 8.5,
+        "medium": 8.5,
+        "mature": 8.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          266.4836730957031,
+          505.5077362060547
+        ],
+        "young": [
+          273.19024658203125,
+          505.5077133178711
+        ],
+        "medium": [
+          279.018798828125,
+          505.5077133178711
+        ],
+        "mature": [
+          285.1424560546875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_16.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 9.0,
+        "young": 9.0,
+        "medium": 9.0,
+        "mature": 9.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          269.6025695800781,
+          505.5077362060547
+        ],
+        "young": [
+          278.10943603515625,
+          505.5077133178711
+        ],
+        "medium": [
+          285.576904296875,
+          505.5077133178711
+        ],
+        "mature": [
+          293.3369140625,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_17.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 9.5,
+        "young": 9.5,
+        "medium": 9.5,
+        "mature": 9.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          272.8707580566406,
+          505.5077362060547
+        ],
+        "young": [
+          283.26287841796875,
+          505.5077133178711
+        ],
+        "medium": [
+          292.447021484375,
+          505.5077133178711
+        ],
+        "mature": [
+          301.9207763671875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_18.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 10.0,
+        "young": 10.0,
+        "medium": 10.0,
+        "mature": 10.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          276.0519714355469,
+          505.5077362060547
+        ],
+        "young": [
+          288.278076171875,
+          505.5077133178711
+        ],
+        "medium": [
+          299.1326904296875,
+          505.5077133178711
+        ],
+        "mature": [
+          310.2733154296875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_19.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 10.5,
+        "young": 10.5,
+        "medium": 10.5,
+        "mature": 10.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          278.14105224609375,
+          505.5077362060547
+        ],
+        "young": [
+          292.2659912109375,
+          505.5077133178711
+        ],
+        "medium": [
+          304.554443359375,
+          505.5076904296875
+        ],
+        "mature": [
+          317.43896484375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_20.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 11.0,
+        "young": 11.0,
+        "medium": 11.0,
+        "mature": 11.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          280.6253356933594,
+          505.5077362060547
+        ],
+        "young": [
+          296.15264892578125,
+          505.5077133178711
+        ],
+        "medium": [
+          309.83154296875,
+          505.5077133178711
+        ],
+        "mature": [
+          324.3878173828125,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_21.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 11.5,
+        "young": 11.5,
+        "medium": 11.5,
+        "mature": 11.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          282.630615234375,
+          505.5077362060547
+        ],
+        "young": [
+          299.38885498046875,
+          505.5077133178711
+        ],
+        "medium": [
+          314.0579833984375,
+          505.5076904296875
+        ],
+        "mature": [
+          329.5555419921875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_22.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 12.0,
+        "young": 12.0,
+        "medium": 12.0,
+        "mature": 12.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          284.6250915527344,
+          505.5077362060547
+        ],
+        "young": [
+          303.05712890625,
+          505.5077133178711
+        ],
+        "medium": [
+          319.0286865234375,
+          505.5076904296875
+        ],
+        "mature": [
+          335.851806640625,
+          505.5077133178711
+        ]
+      }
+    },
+    "fall_a225_23.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 12.5,
+        "young": 12.5,
+        "medium": 12.5,
+        "mature": 12.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          286.6186218261719,
+          505.5077362060547
+        ],
+        "young": [
+          305.96728515625,
+          505.5077133178711
+        ],
+        "medium": [
+          322.873779296875,
+          505.5076904296875
+        ],
+        "mature": [
+          340.528076171875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_24.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 13.0,
+        "young": 13.0,
+        "medium": 13.0,
+        "mature": 13.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          288.6513366699219,
+          505.5077362060547
+        ],
+        "young": [
+          308.90484619140625,
+          505.5077133178711
+        ],
+        "medium": [
+          326.7464599609375,
+          505.5076904296875
+        ],
+        "mature": [
+          345.204345703125,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_25.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 13.5,
+        "young": 13.5,
+        "medium": 13.5,
+        "mature": 13.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          291.0245056152344,
+          505.5077362060547
+        ],
+        "young": [
+          312.58404541015625,
+          505.5077133178711
+        ],
+        "medium": [
+          331.64208984375,
+          505.5077133178711
+        ],
+        "mature": [
+          351.2877197265625,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_26.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 14.0,
+        "young": 14.0,
+        "medium": 14.0,
+        "mature": 14.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          293.3514404296875,
+          505.5077362060547
+        ],
+        "young": [
+          316.06304931640625,
+          505.5077133178711
+        ],
+        "medium": [
+          336.264892578125,
+          505.5076904296875
+        ],
+        "mature": [
+          357.0079345703125,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_27.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 14.5,
+        "young": 14.5,
+        "medium": 14.5,
+        "mature": 14.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          295.5659484863281,
+          505.5077362060547
+        ],
+        "young": [
+          319.409912109375,
+          505.5077133178711
+        ],
+        "medium": [
+          340.691162109375,
+          505.5076904296875
+        ],
+        "mature": [
+          362.4052734375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_28.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 15.0,
+        "young": 15.0,
+        "medium": 15.0,
+        "mature": 15.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          297.5946044921875,
+          505.5077362060547
+        ],
+        "young": [
+          322.497314453125,
+          505.5077133178711
+        ],
+        "medium": [
+          344.7901611328125,
+          505.5076904296875
+        ],
+        "mature": [
+          367.463623046875,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_29.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 15.5,
+        "young": 15.5,
+        "medium": 15.5,
+        "mature": 15.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          298.9627990722656,
+          505.5077362060547
+        ],
+        "young": [
+          324.56793212890625,
+          505.5077133178711
+        ],
+        "medium": [
+          347.536865234375,
+          505.5077133178711
+        ],
+        "mature": [
+          370.8447265625,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_30.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 16.0,
+        "young": 16.0,
+        "medium": 16.0,
+        "mature": 16.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          300.2220764160156,
+          505.5077362060547
+        ],
+        "young": [
+          326.4542236328125,
+          505.5077133178711
+        ],
+        "medium": [
+          350.0362548828125,
+          505.5076904296875
+        ],
+        "mature": [
+          373.909912109375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_31.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 16.5,
+        "young": 16.5,
+        "medium": 16.5,
+        "mature": 16.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          300.9851989746094,
+          505.5077362060547
+        ],
+        "young": [
+          327.59490966796875,
+          505.5077133178711
+        ],
+        "medium": [
+          351.54736328125,
+          505.5076904296875
+        ],
+        "mature": [
+          375.7615966796875,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_32.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 17.0,
+        "young": 17.0,
+        "medium": 17.0,
+        "mature": 17.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.69873046875,
+          505.5077362060547
+        ],
+        "young": [
+          328.6551513671875,
+          505.5077133178711
+        ],
+        "medium": [
+          352.9508056640625,
+          505.5076904296875
+        ],
+        "mature": [
+          377.477294921875,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_33.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 17.5,
+        "young": 17.5,
+        "medium": 17.5,
+        "mature": 17.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          302.0486755371094,
+          505.5077362060547
+        ],
+        "young": [
+          329.17230224609375,
+          505.5077133178711
+        ],
+        "medium": [
+          353.6348876953125,
+          505.5076904296875
+        ],
+        "mature": [
+          378.311767578125,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_34.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 18.0,
+        "young": 18.0,
+        "medium": 18.0,
+        "mature": 18.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          302.40582275390625,
+          505.5077362060547
+        ],
+        "young": [
+          329.7003173828125,
+          505.5077133178711
+        ],
+        "medium": [
+          354.333251953125,
+          505.5076904296875
+        ],
+        "mature": [
+          379.163818359375,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_35.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 18.5,
+        "young": 18.5,
+        "medium": 18.5,
+        "mature": 18.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          302.24420166015625,
+          505.5077362060547
+        ],
+        "young": [
+          329.45355224609375,
+          505.5077133178711
+        ],
+        "medium": [
+          354.005615234375,
+          505.5076904296875
+        ],
+        "mature": [
+          378.75927734375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_36.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 19.0,
+        "young": 19.0,
+        "medium": 19.0,
+        "mature": 19.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          302.0837707519531,
+          505.5077362060547
+        ],
+        "young": [
+          329.208740234375,
+          505.5077133178711
+        ],
+        "medium": [
+          353.680419921875,
+          505.5076904296875
+        ],
+        "mature": [
+          378.3577880859375,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_37.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 19.5,
+        "young": 19.5,
+        "medium": 19.5,
+        "mature": 19.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.8096618652344,
+          505.5077362060547
+        ],
+        "young": [
+          328.79693603515625,
+          505.5077133178711
+        ],
+        "medium": [
+          353.134521484375,
+          505.5076904296875
+        ],
+        "mature": [
+          377.68798828125,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_38.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 20.0,
+        "young": 20.0,
+        "medium": 20.0,
+        "mature": 20.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.6949768066406,
+          505.5077362060547
+        ],
+        "young": [
+          328.8323974609375,
+          505.5077133178711
+        ],
+        "medium": [
+          353.2152099609375,
+          505.5076904296875
+        ],
+        "mature": [
+          377.9129638671875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_39.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 20.5,
+        "young": 20.5,
+        "medium": 20.5,
+        "mature": 20.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.92779541015625,
+          505.5077362060547
+        ],
+        "young": [
+          329.21441650390625,
+          505.5077133178711
+        ],
+        "medium": [
+          353.7266845703125,
+          505.5076904296875
+        ],
+        "mature": [
+          378.5594482421875,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_40.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 21.0,
+        "young": 21.0,
+        "medium": 21.0,
+        "mature": 21.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          302.1591796875,
+          505.5077362060547
+        ],
+        "young": [
+          329.59381103515625,
+          505.5077133178711
+        ],
+        "medium": [
+          354.234619140625,
+          505.5076904296875
+        ],
+        "mature": [
+          379.201171875,
+          505.5077133178711
+        ]
+      }
+    },
+    "fall_a225_41.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 21.5,
+        "young": 21.5,
+        "medium": 21.5,
+        "mature": 21.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.9516906738281,
+          505.5077362060547
+        ],
+        "young": [
+          329.25537109375,
+          505.5077133178711
+        ],
+        "medium": [
+          353.78173828125,
+          505.5076904296875
+        ],
+        "mature": [
+          378.6298828125,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_42.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 22.0,
+        "young": 22.0,
+        "medium": 22.0,
+        "mature": 22.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.7434387207031,
+          505.5077362060547
+        ],
+        "young": [
+          328.91552734375,
+          505.5077133178711
+        ],
+        "medium": [
+          353.3270263671875,
+          505.5077133178711
+        ],
+        "mature": [
+          378.05615234375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_43.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 22.5,
+        "young": 22.5,
+        "medium": 22.5,
+        "mature": 22.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.62060546875,
+          505.5077362060547
+        ],
+        "young": [
+          328.682861328125,
+          505.5077133178711
+        ],
+        "medium": [
+          353.014404296875,
+          505.5076904296875
+        ],
+        "mature": [
+          377.6573486328125,
+          505.5076675415039
+        ]
+      }
+    },
+    "fall_a225_44.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 23.0,
+        "young": 23.0,
+        "medium": 23.0,
+        "mature": 23.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.75030517578125,
+          505.5077362060547
+        ],
+        "young": [
+          328.70697021484375,
+          505.5077133178711
+        ],
+        "medium": [
+          353.045166015625,
+          505.5076904296875
+        ],
+        "mature": [
+          377.691162109375,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_45.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 23.5,
+        "young": 23.5,
+        "medium": 23.5,
+        "mature": 23.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.7894592285156,
+          505.5077362060547
+        ],
+        "young": [
+          328.808349609375,
+          505.5077133178711
+        ],
+        "medium": [
+          353.1796875,
+          505.5076904296875
+        ],
+        "mature": [
+          377.8563232421875,
+          505.5076904296875
+        ]
+      }
+    },
+    "fall_a225_46.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 24.0,
+        "young": 24.0,
+        "medium": 24.0,
+        "mature": 24.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.8281555175781,
+          505.5077362060547
+        ],
+        "young": [
+          328.90936279296875,
+          505.5077133178711
+        ],
+        "medium": [
+          353.3134765625,
+          505.5076904296875
+        ],
+        "mature": [
+          378.0205078125,
+          505.5077133178711
+        ]
+      }
+    },
+    "fall_a225_47.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 24.5,
+        "young": 24.5,
+        "medium": 24.5,
+        "mature": 24.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.8281555175781,
+          505.5077362060547
+        ],
+        "young": [
+          328.90936279296875,
+          505.5077133178711
+        ],
+        "medium": [
+          353.3134765625,
+          505.5076904296875
+        ],
+        "mature": [
+          378.0205078125,
+          505.5077133178711
+        ]
+      }
+    },
+    "fall_a225_48.png": {
+      "azimuth": 225,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 25.0,
+        "young": 25.0,
+        "medium": 25.0,
+        "mature": 25.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          301.8281555175781,
+          505.5077362060547
+        ],
+        "young": [
+          328.90936279296875,
+          505.5077133178711
+        ],
+        "medium": [
+          353.3134765625,
+          505.5076904296875
+        ],
+        "mature": [
+          378.0205078125,
+          505.5077133178711
+        ]
+      }
+    },
+    "fall_a315_00.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 1.0,
+        "young": 1.0,
+        "medium": 1.0,
+        "mature": 1.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_01.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 1.5,
+        "young": 1.5,
+        "medium": 1.5,
+        "mature": 1.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a315_02.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 2.0,
+        "young": 2.0,
+        "medium": 2.0,
+        "mature": 2.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234680175781,
+          505.50785064697266
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_03.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 2.5,
+        "young": 2.5,
+        "medium": 2.5,
+        "mature": 2.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_04.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 3.0,
+        "young": 3.0,
+        "medium": 3.0,
+        "mature": 3.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_05.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 3.5,
+        "young": 3.5,
+        "medium": 3.5,
+        "mature": 3.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_06.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 4.0,
+        "young": 4.0,
+        "medium": 4.0,
+        "mature": 4.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_07.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 4.5,
+        "young": 4.5,
+        "medium": 4.5,
+        "mature": 4.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_08.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 5.0,
+        "young": 5.0,
+        "medium": 5.0,
+        "mature": 5.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_09.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 5.5,
+        "young": 5.5,
+        "medium": 5.5,
+        "mature": 5.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_10.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 6.0,
+        "young": 6.0,
+        "medium": 6.0,
+        "mature": 6.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_11.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 6.5,
+        "young": 6.5,
+        "medium": 6.5,
+        "mature": 6.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_12.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 7.0,
+        "young": 7.0,
+        "medium": 7.0,
+        "mature": 7.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.34130859375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_13.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 7.5,
+        "young": 7.5,
+        "medium": 7.5,
+        "mature": 7.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_14.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 8.0,
+        "young": 8.0,
+        "medium": 8.0,
+        "mature": 8.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_15.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 8.5,
+        "young": 8.5,
+        "medium": 8.5,
+        "mature": 8.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_16.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 9.0,
+        "young": 9.0,
+        "medium": 9.0,
+        "mature": 9.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.7598876953125,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_17.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 9.5,
+        "young": 9.5,
+        "medium": 9.5,
+        "mature": 9.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_18.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 10.0,
+        "young": 10.0,
+        "medium": 10.0,
+        "mature": 10.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0234069824219,
+          505.50787353515625
+        ],
+        "young": [
+          264.8916015625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.759765625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.3411865234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_19.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 10.5,
+        "young": 10.5,
+        "medium": 10.5,
+        "mature": 10.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.08831787109375,
+          505.50787353515625
+        ],
+        "young": [
+          264.95184326171875,
+          505.50785064697266
+        ],
+        "medium": [
+          267.8336181640625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.4091796875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_20.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 11.0,
+        "young": 11.0,
+        "medium": 11.0,
+        "mature": 11.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.1533203125,
+          505.50785064697266
+        ],
+        "young": [
+          265.0120849609375,
+          505.50782775878906
+        ],
+        "medium": [
+          267.907470703125,
+          505.50780487060547
+        ],
+        "mature": [
+          270.4771728515625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_21.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 11.5,
+        "young": 11.5,
+        "medium": 11.5,
+        "mature": 11.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.23876953125,
+          505.50787353515625
+        ],
+        "young": [
+          265.144775390625,
+          505.50782775878906
+        ],
+        "medium": [
+          268.083984375,
+          505.50780487060547
+        ],
+        "mature": [
+          270.696533203125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_22.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 12.0,
+        "young": 12.0,
+        "medium": 12.0,
+        "mature": 12.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.3509216308594,
+          505.50787353515625
+        ],
+        "young": [
+          265.29345703125,
+          505.50782775878906
+        ],
+        "medium": [
+          268.2777099609375,
+          505.50780487060547
+        ],
+        "mature": [
+          270.9217529296875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a315_23.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 12.5,
+        "young": 12.5,
+        "medium": 12.5,
+        "mature": 12.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.4095153808594,
+          505.50787353515625
+        ],
+        "young": [
+          265.4356689453125,
+          505.50782775878906
+        ],
+        "medium": [
+          268.4671630859375,
+          505.50780487060547
+        ],
+        "mature": [
+          271.1575927734375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_24.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 13.0,
+        "young": 13.0,
+        "medium": 13.0,
+        "mature": 13.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.3948669433594,
+          505.50785064697266
+        ],
+        "young": [
+          265.447265625,
+          505.50782775878906
+        ],
+        "medium": [
+          268.495849609375,
+          505.50780487060547
+        ],
+        "mature": [
+          271.243408203125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_25.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 13.5,
+        "young": 13.5,
+        "medium": 13.5,
+        "mature": 13.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.38311767578125,
+          505.50787353515625
+        ],
+        "young": [
+          265.42724609375,
+          505.50782775878906
+        ],
+        "medium": [
+          268.4688720703125,
+          505.50780487060547
+        ],
+        "mature": [
+          271.208740234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_26.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 14.0,
+        "young": 14.0,
+        "medium": 14.0,
+        "mature": 14.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.28106689453125,
+          505.50787353515625
+        ],
+        "young": [
+          265.31463623046875,
+          505.50782775878906
+        ],
+        "medium": [
+          268.3262939453125,
+          505.50780487060547
+        ],
+        "mature": [
+          271.05908203125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_27.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 14.5,
+        "young": 14.5,
+        "medium": 14.5,
+        "mature": 14.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.1732482910156,
+          505.50787353515625
+        ],
+        "young": [
+          265.14190673828125,
+          505.50782775878906
+        ],
+        "medium": [
+          268.095703125,
+          505.50780487060547
+        ],
+        "mature": [
+          270.76904296875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_28.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 15.0,
+        "young": 15.0,
+        "medium": 15.0,
+        "mature": 15.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0654296875,
+          505.50787353515625
+        ],
+        "young": [
+          264.98016357421875,
+          505.50782775878906
+        ],
+        "medium": [
+          267.8819580078125,
+          505.50780487060547
+        ],
+        "mature": [
+          270.509033203125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_29.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 15.5,
+        "young": 15.5,
+        "medium": 15.5,
+        "mature": 15.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.06561279296875,
+          505.50787353515625
+        ],
+        "young": [
+          264.986572265625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.8905029296875,
+          505.50780487060547
+        ],
+        "mature": [
+          270.5198974609375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_30.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 16.0,
+        "young": 16.0,
+        "medium": 16.0,
+        "mature": 16.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0696716308594,
+          505.50787353515625
+        ],
+        "young": [
+          264.99298095703125,
+          505.50785064697266
+        ],
+        "medium": [
+          267.899169921875,
+          505.50780487060547
+        ],
+        "mature": [
+          270.5308837890625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_31.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 16.5,
+        "young": 16.5,
+        "medium": 16.5,
+        "mature": 16.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0628356933594,
+          505.50785064697266
+        ],
+        "young": [
+          264.9805908203125,
+          505.50782775878906
+        ],
+        "medium": [
+          267.88232421875,
+          505.50780487060547
+        ],
+        "mature": [
+          270.5089111328125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_32.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 17.0,
+        "young": 17.0,
+        "medium": 17.0,
+        "mature": 17.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0559387207031,
+          505.50787353515625
+        ],
+        "young": [
+          264.9681396484375,
+          505.50782775878906
+        ],
+        "medium": [
+          267.865478515625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.4869384765625,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a315_33.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 17.5,
+        "young": 17.5,
+        "medium": 17.5,
+        "mature": 17.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.0376281738281,
+          505.50787353515625
+        ],
+        "young": [
+          264.94622802734375,
+          505.50785064697266
+        ],
+        "medium": [
+          267.83740234375,
+          505.50780487060547
+        ],
+        "mature": [
+          270.4564208984375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_34.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 18.0,
+        "young": 18.0,
+        "medium": 18.0,
+        "mature": 18.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.01934814453125,
+          505.50787353515625
+        ],
+        "young": [
+          264.92431640625,
+          505.50782775878906
+        ],
+        "medium": [
+          267.8094482421875,
+          505.50780487060547
+        ],
+        "mature": [
+          270.4259033203125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_35.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 18.5,
+        "young": 18.5,
+        "medium": 18.5,
+        "mature": 18.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.07061767578125,
+          505.50787353515625
+        ],
+        "young": [
+          265.0072021484375,
+          505.50782775878906
+        ],
+        "medium": [
+          267.9202880859375,
+          505.50780487060547
+        ],
+        "mature": [
+          270.565673828125,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a315_36.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 19.0,
+        "young": 19.0,
+        "medium": 19.0,
+        "mature": 19.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.1217346191406,
+          505.50787353515625
+        ],
+        "young": [
+          265.09014892578125,
+          505.50782775878906
+        ],
+        "medium": [
+          268.0311279296875,
+          505.50780487060547
+        ],
+        "mature": [
+          270.7054443359375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_37.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 19.5,
+        "young": 19.5,
+        "medium": 19.5,
+        "mature": 19.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.17498779296875,
+          505.50787353515625
+        ],
+        "young": [
+          265.18048095703125,
+          505.50782775878906
+        ],
+        "medium": [
+          268.152587890625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.8609619140625,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_38.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 20.0,
+        "young": 20.0,
+        "medium": 20.0,
+        "mature": 20.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.22833251953125,
+          505.50785064697266
+        ],
+        "young": [
+          265.27081298828125,
+          505.50782775878906
+        ],
+        "medium": [
+          268.2740478515625,
+          505.50780487060547
+        ],
+        "mature": [
+          271.016357421875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a315_39.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 20.5,
+        "young": 20.5,
+        "medium": 20.5,
+        "mature": 20.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.2596740722656,
+          505.50787353515625
+        ],
+        "young": [
+          265.32586669921875,
+          505.50785064697266
+        ],
+        "medium": [
+          268.348388671875,
+          505.50780487060547
+        ],
+        "mature": [
+          271.11279296875,
+          505.50780487060547
+        ]
+      }
+    },
+    "fall_a315_40.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 21.0,
+        "young": 21.0,
+        "medium": 21.0,
+        "mature": 21.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.291015625,
+          505.50787353515625
+        ],
+        "young": [
+          265.3809814453125,
+          505.50782775878906
+        ],
+        "medium": [
+          268.4227294921875,
+          505.50780487060547
+        ],
+        "mature": [
+          271.2091064453125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_41.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 21.5,
+        "young": 21.5,
+        "medium": 21.5,
+        "mature": 21.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.26416015625,
+          505.50787353515625
+        ],
+        "young": [
+          265.33380126953125,
+          505.50782775878906
+        ],
+        "medium": [
+          268.359130859375,
+          505.50780487060547
+        ],
+        "mature": [
+          271.126708984375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_42.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 22.0,
+        "young": 22.0,
+        "medium": 22.0,
+        "mature": 22.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.2373962402344,
+          505.50787353515625
+        ],
+        "young": [
+          265.2867431640625,
+          505.50782775878906
+        ],
+        "medium": [
+          268.2955322265625,
+          505.50780487060547
+        ],
+        "mature": [
+          271.0443115234375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_43.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 22.5,
+        "young": 22.5,
+        "medium": 22.5,
+        "mature": 22.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.21124267578125,
+          505.50785064697266
+        ],
+        "young": [
+          265.24072265625,
+          505.50782775878906
+        ],
+        "medium": [
+          268.2333984375,
+          505.50780487060547
+        ],
+        "mature": [
+          270.9637451171875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_44.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 23.0,
+        "young": 23.0,
+        "medium": 23.0,
+        "mature": 23.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.18499755859375,
+          505.50787353515625
+        ],
+        "young": [
+          265.1947021484375,
+          505.50782775878906
+        ],
+        "medium": [
+          268.1712646484375,
+          505.50780487060547
+        ],
+        "mature": [
+          270.8831787109375,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_45.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 23.5,
+        "young": 23.5,
+        "medium": 23.5,
+        "mature": 23.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.19378662109375,
+          505.50787353515625
+        ],
+        "young": [
+          265.21014404296875,
+          505.50785064697266
+        ],
+        "medium": [
+          268.192138671875,
+          505.50780487060547
+        ],
+        "mature": [
+          270.9102783203125,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_46.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 24.0,
+        "young": 24.0,
+        "medium": 24.0,
+        "mature": 24.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.2026062011719,
+          505.50787353515625
+        ],
+        "young": [
+          265.22552490234375,
+          505.50782775878906
+        ],
+        "medium": [
+          268.212890625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.93701171875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_47.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 24.5,
+        "young": 24.5,
+        "medium": 24.5,
+        "mature": 24.5
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.2026062011719,
+          505.50787353515625
+        ],
+        "young": [
+          265.22552490234375,
+          505.50782775878906
+        ],
+        "medium": [
+          268.212890625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.93701171875,
+          505.5077819824219
+        ]
+      }
+    },
+    "fall_a315_48.png": {
+      "azimuth": 315,
+      "modes": {
+        "sapling": "fall",
+        "young": "fall",
+        "medium": "fall",
+        "mature": "fall"
+      },
+      "poses": {
+        "sapling": 25.0,
+        "young": 25.0,
+        "medium": 25.0,
+        "mature": 25.0
+      },
+      "roots_in_512px_cell": {
+        "sapling": [
+          262.2026062011719,
+          505.50787353515625
+        ],
+        "young": [
+          265.22552490234375,
+          505.50782775878906
+        ],
+        "medium": [
+          268.212890625,
+          505.50780487060547
+        ],
+        "mature": [
+          270.93701171875,
+          505.5077819824219
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "same_camera_recipe": true,
+  "reference": "R2 preserved R1 endpoint",
+  "views": [
+    {
+      "view": 45,
+      "maximum_rgba_difference": 0,
+      "different_pixels": 0
+    },
+    {
+      "view": 135,
+      "maximum_rgba_difference": 0,
+      "different_pixels": 0
+    },
+    {
+      "view": 225,
+      "maximum_rgba_difference": 0,
+      "different_pixels": 0
+    },
+    {
+      "view": 315,
+      "maximum_rgba_difference": 0,
+      "different_pixels": 0
+    }
+  ],
+  "note": "Exact endpoint geometry/normals verified independently; same-camera RGBA comparison."
+}

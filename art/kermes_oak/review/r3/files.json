@@ -1,0 +1,28 @@
+{
+  "state": "PROPOSED",
+  "sha256": {
+    "changes.md": "f2e0136601d20749365aee6e02176dea6abee4fb123bbc661c3381ab2579908c",
+    "checks.json": "4ea40854b9870a4d4473660ad37553cb2ce96dcdcad475df31f9a6eecad9e896",
+    "felling_all_growth.gif": "223400e4212c068d296b4a64d7eb8c48434718c118b293f888527d210612457b",
+    "felling_all_growth_contact.png": "2ee8d18da7f439855d35603c3f7704aaa8d50eb59556637530aa3a03c71bcf60",
+    "felling_before_after.gif": "c22fb6ddc8f143de48ffbf45acc6b7169de6a7bb35dd7201643baf80a88b6d4e",
+    "felling_before_after_contact.png": "e67daa4898864b59cbab2785d4f56e2b26e0f6778874d3f79c5f02ad331c6c8e",
+    "felling_fluid_four_views.gif": "dfc6cc48743efccf46ff0d8da4a8d693f4b65e80d9b6a44e538fbcc784fc8a17",
+    "felling_fluid_four_views_contact.png": "3544e800e3e624401d267f0121f83a59fb4ac79a540edbfef52a6051bcc389bd",
+    "felling_native_eight_views.gif": "83e6431c908d14b467790a741ab11993f8ebf888d18e67a963bb1331becee5d6",
+    "felling_native_eight_views_contact.png": "dce3d4273ae5a40644d9243c7bede5c23c7f764d48bffb6161f97a423ef54eff",
+    "final_render_checks.json": "d97794e14165e9e87d890d288b82b49146d4783719c78651d72059a0657d10e0",
+    "manifest.json": "e5b58429f7efdc21ee86aa97f7146414c3014dc0ce28944e4231e8a744c0a24e",
+    "media_checks.json": "5cf63d4d7d3a828e9893e9dd3331f38750d132059ce6ba07bfe2de41fd87c676",
+    "motion_comparison.json": "6b900435eec1f960ead575382dc038ec9bf5634fc3a1b13ffbda3d14e27dc1e4",
+    "README.md": "2ae10dab7b3205eb82d270c0fcb6bf5299ebf392c07e00381f0cd45bb6f66e22",
+    "render_metadata.json": "b1e1df6cb82a3bd24b395cd0f8d86d6728ffb9897c6036de824aaa9794a72cf4",
+    "review.json": "3d2ed244aa719237dde4e6c3ac51ad3dbba40a2983f4db2bd7f7fd98942b6a53"
+  },
+  "recipes_sha256": {
+    "spring_kermes_oak_r3.py": "18509b423febf763702d7ce034013bed0ab91c80d22ef8c98243ee1c1795416f",
+    "check_kermes_oak_spring_r3.py": "ee51756c2f864753f1876163b49c8fc6426b38b0111db7a2d7db1884090e0467",
+    "render_kermes_oak_spring_r3.py": "5b88c32d1ab4ab1821eaf3aa746820826a01fd8a2923c6b5d86e33e11f418681",
+    "preview_kermes_oak_spring_r3.py": "6380d3a56879be34927ff39f7f4777a141f46d0eab3612281ac502d56894373b"
+  }
+}

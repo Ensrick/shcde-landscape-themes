@@ -1,0 +1,415 @@
+{
+  "pass": true,
+  "scene_sha256": "2458cf253300e56dd1fbb4ce8bf740481729df6135a63a6ca583a72947ae5fd8",
+  "base_scene_sha256": "56544bb29059676fb256825c7ce348335281efc30304dfc0535c13867e27824f",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "assets_src/animated_oak_trees/source/AnimatedOak.glb",
+      "assets_src/animated_oak_trees/textures/bark_normal_0.png",
+      "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png",
+      "assets_src/animated_oak_trees/textures/Image_0_1.png",
+      "assets_src/animated_oak_trees/textures/oak_color_4.png",
+      "assets_src/animated_oak_trees/textures/oak_normal_3.png",
+      "tools/kermes_oak_mesh.py"
+    ],
+    "registry_sha256": "ac1e5ef3dd96d432c832a436904d98ff826464b6a61b2cc502e7c31d6c8326a3"
+  },
+  "intermediate_poses_checked": 97,
+  "minimum_ground_z_m": 0.004421661656877518,
+  "maximum_unrelated_evaluated_error_m": 0.0,
+  "maximum_final_evaluated_error_m": 0,
+  "maximum_final_corner_normal_error": 0,
+  "appearance_unchanged": true,
+  "records": [
+    {
+      "pose": 1.0,
+      "minimum_ground_z_m": 0.1547636240720749
+    },
+    {
+      "pose": 1.25,
+      "minimum_ground_z_m": 0.15462537598941922
+    },
+    {
+      "pose": 1.5,
+      "minimum_ground_z_m": 0.15448711686607175
+    },
+    {
+      "pose": 1.75,
+      "minimum_ground_z_m": 0.15434886548892784
+    },
+    {
+      "pose": 2.0,
+      "minimum_ground_z_m": 0.15421062786702455
+    },
+    {
+      "pose": 2.25,
+      "minimum_ground_z_m": 0.1538184050918115
+    },
+    {
+      "pose": 2.5,
+      "minimum_ground_z_m": 0.15342620907645896
+    },
+    {
+      "pose": 2.75,
+      "minimum_ground_z_m": 0.15303403610394808
+    },
+    {
+      "pose": 3.0,
+      "minimum_ground_z_m": 0.15264189874221662
+    },
+    {
+      "pose": 3.25,
+      "minimum_ground_z_m": 0.15202969925484247
+    },
+    {
+      "pose": 3.5,
+      "minimum_ground_z_m": 0.15141763439496198
+    },
+    {
+      "pose": 3.75,
+      "minimum_ground_z_m": 0.15080572523013558
+    },
+    {
+      "pose": 4.0,
+      "minimum_ground_z_m": 0.15019397997397788
+    },
+    {
+      "pose": 4.25,
+      "minimum_ground_z_m": 0.14939638011109735
+    },
+    {
+      "pose": 4.5,
+      "minimum_ground_z_m": 0.1485991801270302
+    },
+    {
+      "pose": 4.75,
+      "minimum_ground_z_m": 0.14780246630996388
+    },
+    {
+      "pose": 5.0,
+      "minimum_ground_z_m": 0.14700628490941212
+    },
+    {
+      "pose": 5.25,
+      "minimum_ground_z_m": 0.14605879447343298
+    },
+    {
+      "pose": 5.5,
+      "minimum_ground_z_m": 0.14511224764026975
+    },
+    {
+      "pose": 5.75,
+      "minimum_ground_z_m": 0.14416677228826297
+    },
+    {
+      "pose": 6.0,
+      "minimum_ground_z_m": 0.14322245457655455
+    },
+    {
+      "pose": 6.25,
+      "minimum_ground_z_m": 0.14216172797760773
+    },
+    {
+      "pose": 6.5,
+      "minimum_ground_z_m": 0.1411027592166832
+    },
+    {
+      "pose": 6.75,
+      "minimum_ground_z_m": 0.14004567395402842
+    },
+    {
+      "pose": 7.0,
+      "minimum_ground_z_m": 0.1389906429569667
+    },
+    {
+      "pose": 7.25,
+      "minimum_ground_z_m": 0.13719500844699362
+    },
+    {
+      "pose": 7.5,
+      "minimum_ground_z_m": 0.13540648289248847
+    },
+    {
+      "pose": 7.75,
+      "minimum_ground_z_m": 0.13362577199561215
+    },
+    {
+      "pose": 8.0,
+      "minimum_ground_z_m": 0.13185362436826775
+    },
+    {
+      "pose": 8.25,
+      "minimum_ground_z_m": 0.12919909246268052
+    },
+    {
+      "pose": 8.5,
+      "minimum_ground_z_m": 0.12656806719182528
+    },
+    {
+      "pose": 8.75,
+      "minimum_ground_z_m": 0.12396297270990791
+    },
+    {
+      "pose": 9.0,
+      "minimum_ground_z_m": 0.12138619904193393
+    },
+    {
+      "pose": 9.25,
+      "minimum_ground_z_m": 0.11866147480680656
+    },
+    {
+      "pose": 9.5,
+      "minimum_ground_z_m": 0.11597481887194017
+    },
+    {
+      "pose": 9.75,
+      "minimum_ground_z_m": 0.1133290368958576
+    },
+    {
+      "pose": 10.0,
+      "minimum_ground_z_m": 0.07701442609662479
+    },
+    {
+      "pose": 10.25,
+      "minimum_ground_z_m": 0.057839117951434815
+    },
+    {
+      "pose": 10.5,
+      "minimum_ground_z_m": 0.041228145288428664
+    },
+    {
+      "pose": 10.75,
+      "minimum_ground_z_m": 0.027127187513606543
+    },
+    {
+      "pose": 11.0,
+      "minimum_ground_z_m": 0.015476501128729225
+    },
+    {
+      "pose": 11.25,
+      "minimum_ground_z_m": 0.010673557548503965
+    },
+    {
+      "pose": 11.5,
+      "minimum_ground_z_m": 0.009151337938899218
+    },
+    {
+      "pose": 11.75,
+      "minimum_ground_z_m": 0.010793696524320495
+    },
+    {
+      "pose": 12.0,
+      "minimum_ground_z_m": 0.015476401366312231
+    },
+    {
+      "pose": 12.25,
+      "minimum_ground_z_m": 0.011845147020338231
+    },
+    {
+      "pose": 12.5,
+      "minimum_ground_z_m": 0.010713715188831685
+    },
+    {
+      "pose": 12.75,
+      "minimum_ground_z_m": 0.011965062519429637
+    },
+    {
+      "pose": 13.0,
+      "minimum_ground_z_m": 0.015476183772292984
+    },
+    {
+      "pose": 13.25,
+      "minimum_ground_z_m": 0.01268381271251684
+    },
+    {
+      "pose": 13.5,
+      "minimum_ground_z_m": 0.01184271661040981
+    },
+    {
+      "pose": 13.75,
+      "minimum_ground_z_m": 0.012819666736703539
+    },
+    {
+      "pose": 14.0,
+      "minimum_ground_z_m": 0.015476698780325648
+    },
+    {
+      "pose": 14.25,
+      "minimum_ground_z_m": 0.013727830354376636
+    },
+    {
+      "pose": 14.5,
+      "minimum_ground_z_m": 0.013228094750228792
+    },
+    {
+      "pose": 14.75,
+      "minimum_ground_z_m": 0.013853245547702286
+    },
+    {
+      "pose": 15.0,
+      "minimum_ground_z_m": 0.01547655197969533
+    },
+    {
+      "pose": 15.25,
+      "minimum_ground_z_m": 0.01497252670894511
+    },
+    {
+      "pose": 15.5,
+      "minimum_ground_z_m": 0.0148339516450946
+    },
+    {
+      "pose": 15.75,
+      "minimum_ground_z_m": 0.015016704441133122
+    },
+    {
+      "pose": 16.0,
+      "minimum_ground_z_m": 0.015476614316379589
+    },
+    {
+      "pose": 16.25,
+      "minimum_ground_z_m": 0.015370059633071698
+    },
+    {
+      "pose": 16.5,
+      "minimum_ground_z_m": 0.015340752379707112
+    },
+    {
+      "pose": 16.75,
+      "minimum_ground_z_m": 0.015379420709296987
+    },
+    {
+      "pose": 17.0,
+      "minimum_ground_z_m": 0.015476005103423063
+    },
+    {
+      "pose": 17.25,
+      "minimum_ground_z_m": 0.01539962267044892
+    },
+    {
+      "pose": 17.5,
+      "minimum_ground_z_m": 0.015375824587803066
+    },
+    {
+      "pose": 17.75,
+      "minimum_ground_z_m": 0.0154024816460403
+    },
+    {
+      "pose": 18.0,
+      "minimum_ground_z_m": 0.01547663919962261
+    },
+    {
+      "pose": 18.25,
+      "minimum_ground_z_m": 0.015408493100785847
+    },
+    {
+      "pose": 18.5,
+      "minimum_ground_z_m": 0.015385236060321272
+    },
+    {
+      "pose": 18.75,
+      "minimum_ground_z_m": 0.015407986594757173
+    },
+    {
+      "pose": 19.0,
+      "minimum_ground_z_m": 0.01547643361458606
+    },
+    {
+      "pose": 19.25,
+      "minimum_ground_z_m": 0.015464170208997263
+    },
+    {
+      "pose": 19.5,
+      "minimum_ground_z_m": 0.015459925579300149
+    },
+    {
+      "pose": 19.75,
+      "minimum_ground_z_m": 0.01546391647936285
+    },
+    {
+      "pose": 20.0,
+      "minimum_ground_z_m": 0.01547632629882223
+    },
+    {
+      "pose": 20.25,
+      "minimum_ground_z_m": 0.015475763067950066
+    },
+    {
+      "pose": 20.5,
+      "minimum_ground_z_m": 0.015475643894562907
+    },
+    {
+      "pose": 20.75,
+      "minimum_ground_z_m": 0.015475948371531434
+    },
+    {
+      "pose": 21.0,
+      "minimum_ground_z_m": 0.01547665233571216
+    },
+    {
+      "pose": 21.25,
+      "minimum_ground_z_m": 0.014555086809875384
+    },
+    {
+      "pose": 21.5,
+      "minimum_ground_z_m": 0.013633687531906524
+    },
+    {
+      "pose": 21.75,
+      "minimum_ground_z_m": 0.01271244207246136
+    },
+    {
+      "pose": 22.0,
+      "minimum_ground_z_m": 0.011791270530569165
+    },
+    {
+      "pose": 22.25,
+      "minimum_ground_z_m": 0.010869368359531784
+    },
+    {
+      "pose": 22.5,
+      "minimum_ground_z_m": 0.009947954214277743
+    },
+    {
+      "pose": 22.75,
+      "minimum_ground_z_m": 0.009027055471072298
+    },
+    {
+      "pose": 23.0,
+      "minimum_ground_z_m": 0.008106808053824466
+    },
+    {
+      "pose": 23.25,
+      "minimum_ground_z_m": 0.007183382814731409
+    },
+    {
+      "pose": 23.5,
+      "minimum_ground_z_m": 0.006261527608675266
+    },
+    {
+      "pose": 23.75,
+      "minimum_ground_z_m": 0.005340892884884596
+    },
+    {
+      "pose": 24.0,
+      "minimum_ground_z_m": 0.004421661656877518
+    },
+    {
+      "pose": 24.25,
+      "minimum_ground_z_m": 0.004421661656877518
+    },
+    {
+      "pose": 24.5,
+      "minimum_ground_z_m": 0.004421661656877518
+    },
+    {
+      "pose": 24.75,
+      "minimum_ground_z_m": 0.004421661656877518
+    },
+    {
+      "pose": 25.0,
+      "minimum_ground_z_m": 0.004421661656877518
+    }
+  ],
+  "note": "Contact geometry and preservation checks, not physical species calibration or author visual approval."
+}

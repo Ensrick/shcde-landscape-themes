@@ -3,12 +3,13 @@
   "updated": "2026-10-07",
   "state": "PROPOSED",
   "complete_baseline": "art/kermes_oak/review/r1/",
-  "current_fall": "art/kermes_oak/review/r2/",
-  "local_scene": "work/kermes_oak_r2/lifecycle.blend",
-  "scene_sha256": "f8fa37b870ebf58d1cc2d15b1d727937fc62a28e26160e573640c8e4370b1cbe",
-  "changed": "fall contact, branch compression/rebound and retiming only",
+  "current_fall": "art/kermes_oak/review/r3/",
+  "local_scene": "work/kermes_oak_r3/lifecycle.blend",
+  "scene_sha256": "2458cf253300e56dd1fbb4ce8bf740481729df6135a63a6ca583a72947ae5fd8",
+  "changed": "softer eased fall, reduced contact/recoil; 49-sample review plus eight-pose comparison",
   "preserved": "standing/wind/growth, materials/light, harvested end states and runtime",
-  "author_verdict": "pending on R2 rebound",
+  "author_verdict": "R2: good, refine softer/fluid; R3 visual verdict pending",
   "staged_package": "R1 only; art superseded, do not deploy without current FINAL and repackage",
-  "installed": "unchanged LandscapeThemes0.2.7"
+  "installed": "unchanged LandscapeThemes0.2.7",
+  "review_frame_budget": "49 half-pose samples for review; unchanged native mature fall budget eight, sapling six; runtime expansion pending"
 }
