@@ -37,4 +37,8 @@ Inspected the Earth/Rocky/Thin comparison at matching native pixel scale.
 `earth_hue_comparison.png` compares current R4 on the left and proposed red-brown
 on the right; `grass_hue_comparison.png` shows the same change under Thick/Oasis.
 No install, game launch, object/tree/house edits or changed rock/marsh artwork.
-Author hue approval and production exporter integration remain pending. L-17.
+Author subsequently said "That looks good" about this soil colour, then asked
+to soften harsh grass shadows/dark spots. Treat the hue as liked direction,
+not acceptance of the complete terrain. R6 review is documented in
+terrain_shadow_r6.md; exporter integration and in-game acceptance remain pending.
+L-17.

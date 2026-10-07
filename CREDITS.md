@@ -55,3 +55,13 @@ Inherited textures, roughness, normals and surface grain remain. Original
 recipe hash is registered in docs/assets/landscape_assets.json. Public art
 licensing remains an owner decision. Firefly rock/marsh previews remain local,
 ignored derivatives, not CC0 assets or distributable art.
+
+
+R6 terrain source recipe: `tools/render_terrain_shadow_r6.py`, original project
+work by Astra (ChatGPT Codex),2026-10-07. Reuses the registered R3/R2 limestone
+and verified Poly Haven CC0 grass/dirt models/maps; no new download. Sparse
+Earth stone subset, fewer Rocky stones and a taller/narrower grass probe.
+Recipe hash registered before use; public original-art licence remains undecided.
+`tools/preview_terrain_shadow_r6.py` is the companion original finishing/review
+recipe by the same author: source-derived coverage, milder grass enhancement
+and shade-preserving soil grade. No new texture source or manually painted mask.

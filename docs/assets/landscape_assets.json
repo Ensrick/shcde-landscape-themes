@@ -515,6 +515,32 @@
           "bytes": 10347
         }
       ]
+    },
+    {
+      "id": "terrain_shadow_r6_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), for this project",
+      "source": "tools/render_terrain_shadow_r6.py",
+      "license": "Original project recipe; public art licence not yet designated. Reused source maps retain recorded CC0 licences.",
+      "evidence": [
+        "Original deterministic scene edit; registered R3/R2 helpers and verified Poly Haven models/maps reused. No new external asset. Sparse Earth and reduced Rocky stone selection; slender grass transformation probe.",
+        "Companion full-field finish preserves R5 soil hue; source-derived grass coverage reduces residual enhancement, and deep-shade soil grading fades. No new imported art."
+      ],
+      "verified_on": "2026-10-07",
+      "use": "R6 terrain source previews only",
+      "files": [
+        {
+          "path": "tools/render_terrain_shadow_r6.py",
+          "sha256": "b6e28779c4760112a245e0cb581cc4cac2d8f3a94fad96f45195e2e4c8801010",
+          "bytes": 3876
+        },
+        {
+          "path": "tools/preview_terrain_shadow_r6.py",
+          "sha256": "2217c8c4ae5c8637478cc14a427c32a62e639fa78aa07069595d2e03cdf6352c",
+          "bytes": 9456
+        }
+      ]
     }
   ]
 }

@@ -8,3 +8,6 @@ tools/mediterranean_surface_detail_r2.py text eol=lf
 
 # Registered Terrain R4 recipe hashes must survive Windows clone checkouts.
 tools/render_mediterranean_rocky_r3.py text eol=lf
+
+tools/render_terrain_shadow_r6.py text eol=lf
+tools/preview_terrain_shadow_r6.py text eol=lf
