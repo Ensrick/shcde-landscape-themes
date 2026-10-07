@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 ROOT=Path(__file__).resolve().parents[1];MAIN=ROOT.parent/'shcde-byzantine-mod'
 credit='''
-## Landscape Kermes-oak candidate — Jagobo
+## Landscape Kermes-oak candidate - Jagobo
 
 | Source | Creator | Licence | Use |
 |---|---|---|---|
@@ -17,7 +17,7 @@ Our changes to Jagobo's Animated Oak Trees:
   companion docs/assets/animated_oak_intake_2026-10-07.json and landscape_assets.json.
 '''
 p=MAIN/'CREDITS.md';s=p.read_text(encoding='utf-8')
-if '## Landscape Kermes-oak candidate — Jagobo' not in s:p.write_text(s+credit,encoding='utf-8',newline='\n')
+if '## Landscape Kermes-oak candidate - Jagobo' not in s:p.write_text(s+credit,encoding='utf-8',newline='\n')
 entry={'title':'Animated Oak Trees (Kermes-oak landscape candidate)','licence':'CC BY4.0','status':'verified','prepared':[],
        'creditsRows':[['Animated Oak Trees','Jagobo','CC BY4.0']], 'changes':"Our changes to Jagobo's Animated Oak Trees:",
        'note':'Primary Sketchfab API and CC BY4.0 verified2026-10-07; source https://sketchfab.com/3d-models/animated-oak-trees-fcb0374d91334eb7a119bfc316167f7e. All6 original file hashes in companion landscape registry. Attribution and modifications supplied with rendered candidate. Generic donor leaf silhouettes retained; no source-model archive in package.'}

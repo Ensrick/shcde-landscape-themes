@@ -1,0 +1,31 @@
+{
+  "state": "PROPOSED, staged only; not installed",
+  "checked_on": "2026-10-07",
+  "sourceCommit": "c597a290f0895ba1a33490dc499d1da784a3cdb1",
+  "stage": "work/mixed_palettes_r1/stage_20261007-121937",
+  "version": "0.3.0",
+  "dllFileVersion": "0.3.0.0",
+  "buildWarnings": 0,
+  "buildErrors": 0,
+  "persistenceTestsPassed": 13,
+  "geometryPosesChecked": 25,
+  "oakFrameViews": 592,
+  "combinedTreeFrames": 4144,
+  "unchangedInstalledFiles": 2805,
+  "patchFiles": {
+    "info.json": "4a6b5cadd685705ec07eed950c9ff5345a74e13f6b365998192da20bf07f6148",
+    "LandscapeThemes.dll": "31a78a9b66330cc2a2ce78fead7457fab325be130ff4305ec9cf63ba1086636e",
+    "themes/byzantine/trees/CREDITS.txt": "e1e1d0c8da95cd3d338cf4f524d4a10a8b80eb876320a731a7f45a46cf4528c9",
+    "themes/byzantine/trees/manifest.json": "655ad02fe69a5070bd16744c871e9abe83e695201832cc63cc602e5a970a32f0",
+    "themes/byzantine/trees/trees.tsv": "a712e67345b1624d8fb175b485ecbd88001e91cfe38d1f8ed551d5de1fc40827",
+    "themes/byzantine/trees/kermes01/view135/atlas.png": "054880818509f1e23f8c4783477f2e26159da5d20eff6b878885acf8c2d03cc1",
+    "themes/byzantine/trees/kermes01/view225/atlas.png": "24b337565f2a459faefe1b29f3ccc6cc626fe29476a91cae80c1d649b70a7099",
+    "themes/byzantine/trees/kermes01/view315/atlas.png": "58087ba3e46c69a7eaff5f12ced7165a24e0a1e503a2cc9d9116c9cd5efe8456",
+    "themes/byzantine/trees/kermes01/view45/atlas.png": "fcb325b5e1c893e4d6ce6bc5533895771cba18f7b92f49885aad6766c6e17dd2"
+  },
+  "stageReceiptSha256": "dc85303e80662afdf3f3ba388ec646d35c57b6cdf7d62923a0df3e0b27295aae",
+  "artSceneSha256": "56544bb29059676fb256825c7ce348335281efc30304dfc0535c13867e27824f",
+  "artApproval": "pending",
+  "nativeQA": "not run; author tests",
+  "groundR8Included": false
+}

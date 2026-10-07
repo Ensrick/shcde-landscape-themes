@@ -106,7 +106,7 @@ shapes and material, preserves the previous stone prefix, and lets real grass
 geometry obscure added stones. No unverified downloaded stone asset is used.
 
 
-## Queued Animated Oak Trees source — 2026-10-07
+## Animated Oak Trees source - Kermes oak R1, 2026-10-07
 
 [Animated Oak Trees](https://sketchfab.com/3d-models/animated-oak-trees-fcb0374d91334eb7a119bfc316167f7e)
 by [Jagobo](https://sketchfab.com/Jagobo), [CC BY4.0](https://creativecommons.org/licenses/by/4.0/).
