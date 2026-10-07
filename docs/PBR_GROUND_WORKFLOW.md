@@ -236,3 +236,18 @@ are in Downloads under `Byzantine Dirt PBR Recovery R3`.
 This script is a material/scale review, not a complete tile exporter. 4m and6m
 show more source structure than R2 locally; neither has author approval or
 random-native-neighbour checks yet. Do not install these images as tiles.
+
+## Native readability diagnosis — 2026-10-06
+
+Author reports soft/thin texture relative to vanilla. Read
+[terrain_readability_r1](research/terrain_readability_r1.md) before exporting
+Rocky R2. Five extracted-stock/native crop comparisons show3.6–5.1x stronger
+fine contrast in stock after brightness normalization, plus wider soil value
+ranges. Fine blades mix heavily with soil in native pixels. R2 has pre-reduction
+sharpening, not the old final-resolution unsharp step. Denoising is disabled;
+do not claim it caused this. Moderate/strong local finishing-only probes are
+review examples, not an approved recipe. Next proposals separate readable soil
+feature scale, lighting/shadow separation and edge-limited native finishing.
+Preserve current sources; no stronger Sun energy or per-tile sharpening by
+assumption. Finish a continuous overscanned patch once, then cut; inspect native
+halos/clipping and mixed-neighbour seams. L-16 remains open, no installation.
