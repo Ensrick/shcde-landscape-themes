@@ -1,0 +1,23 @@
+{
+  "baseline_commit": "51cbc58b2d31ba327c40f55c4a5e619e896dcca0",
+  "baseline": "Existing working 0.2.6 runtime, frozen here without editing shared canonical files",
+  "sha256": {
+    "runtime/LandscapeThemes.csproj": "f2f0e4e3e5bf344613e290648cdc8bd05b83b076ce3bf9f3cdc8a299dc536417",
+    "runtime/info.json": "cd02913ea877ede86f3a74ff6e482e54a6e523cdad07026ffe40a370f84f49a4",
+    "runtime/src/OliveArt.cs": "8d62494108443f2c1e31e2f003aa5345e57265b37ca849014e47b3579a6ace90",
+    "runtime/src/TerrainArt.cs": "6f00d8537ab9d3b60351a7e5981fc3764de1f7627dc3dd856e09d85563e2a45a",
+    "runtime/src/TerrainHeadlessAudit.cs": "e784f750f768e69e0f1c0c2977c44ebfcd120dcc954d7191a93dea864676161c",
+    "runtime/src/ThemeApplier.cs": "4805e0af1813bff270061e0dcf1723c8f10a364521105b08989f8aaff943452a",
+    "runtime/src/ThemeArt.cs": "f21cf589ec62c0eca56479090e8d08cc99d808d486c3496209c71b563c3d4847",
+    "runtime/src/ThemeButton.cs": "ba8d83e64dfd7247b8bf276b4f1ec21d6348666057bcf543e7a016e818285f6c",
+    "runtime/src/ThemeMapLifecycle.cs": "7b7abf70772da0a18949520e2a40034c0838c2dbb4988fe57a26817609bd60fd",
+    "runtime/src/ThemePersistenceProbe.cs": "682e0c93aac573c1da363b0e458be9656a4795878e11e264d0648c1b50a08edb",
+    "runtime/src/ThemePlugin.cs": "802056b027225387950f7c00ca77b65f456fa0baa00d99a8be155e0ec56f4220",
+    "runtime/src/ThemeState.cs": "8504a87879a5f3e236cb1f3f4b59f7a354d30ec1de0102d11a307a820b9206b7",
+    "runtime/src/TileSwap.cs": "970c63a7828154271be3662729b119fe38c548097d19c2f3f807363f67f095a7",
+    "runtime/src/TreeArt.cs": "20740f5a366562f17b2fa21c88319af42db15c4d1aa0f09ffc510138a05b33d9",
+    "runtime/src/TreeHeadlessAudit.cs": "8599f6123dc1164d27ae6a75fa74cf6dc7d496d9e97279171d944c1a6fdc6ae3",
+    "runtime/src/TreeLifecycleProbe.cs": "9e31936905793979fa26cf899f0ad43b64911ce2cac8bbd31f35b49df1e22b15",
+    "runtime/src/TreeSwap.cs": "1d363ff70c66229eb7d76b4aa274dcc9371b37ea0b97d68d472511e13f5e25cb"
+  }
+}

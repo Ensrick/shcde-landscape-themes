@@ -1,6 +1,7 @@
 # Complete ground-only tileset candidate R1 — 2026-10-06
 
-State **PROPOSED**, not installed or accepted in-game. Author assigned the full
+Candidate-state record: **PROPOSED** at export. See the dated installation
+section below for the current deployment state; in-game acceptance is separate. Author assigned the full
 terrain-tile task, excluding objects, animals, trees, buildings and separately
 placed plants. Use the approved basic ground, and replace only appropriate land
 portions in mixed edges. Marsh, pitch, beach and water portions must remain as
@@ -141,3 +142,28 @@ appearance, plausible slope texture, varied large-area patterns or game loading.
 
 Backlog L-17 tracks the complete terrain task; it remains open. This round is
 the first complete disposition/export candidate, not a completed installation.
+
+
+## Approved installation — 2026-10-07
+
+Author: “Ok ok. I like it. Install and we'll see in-game”. Approval covers the
+current R1 review sheets. This supersedes the appearance-review blocker above.
+
+Runtime 0.2.7 is staged in `runtime/releases/ground_r1/`. It freezes the existing
+0.2.6 runtime without rewriting shared dirty source files; inherited byte hashes
+are in `baseline_sources.json`. Only bank support, optional audit counts and
+version declarations change. Offline compilation passes with zero warnings and
+zero errors. The optional live audit has not run and is not required for this
+installation; the author tests in game.
+
+`tools/install_ground_tiles_r1.ps1` builds a git export of this committed source,
+checks the frozen candidate and package manifest hashes, verifies that all 772
+retained rock/cliff rows still match the live package, then preserves the actual
+installed trees, houses, olive atlas and other object files. The whole previous
+plugin is moved into a verified rollback backup. The generated receipt is
+`runtime/out/ground-r1-installed.json`, superseding the older canonical receipt
+for this release. Run the same installer with `-Rollback` to restore the backup
+with the game closed. No game launch, desktop control or other plugin write.
+
+State before running the installer: **staged**. The receipt and the subsequent
+installation record establish INSTALLED; they do not establish ACCEPTED.
