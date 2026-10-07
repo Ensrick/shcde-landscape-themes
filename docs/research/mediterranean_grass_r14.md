@@ -71,3 +71,11 @@ holdout layer. Pebbles now read as small surface fragments, with most obscured
 in Oasis. They are much less prominent than R13; artistic balance still awaits
 review. Actual 3D render supplies all occlusion; diagnostic masks never alter
 final art. Earlier sources/review media remain. No native export/install.
+
+## Author review, 2026-10-06
+
+"That's good, don't remove from this, but add more of varying sizes."
+Approves R14's small embedded pebble treatment and protects existing stones;
+new additions are R15. Later direction asks brighter sunlight, so lighting is
+revised separately across all families. This is preview appearance approval,
+not native export or in-game acceptance. Baseline `aa0139a` remains preserved.

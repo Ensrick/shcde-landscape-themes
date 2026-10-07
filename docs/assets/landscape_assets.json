@@ -409,6 +409,29 @@
           "bytes": 5424
         }
       ]
+    },
+    {
+      "id": "original_mediterranean_limestone_r15",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), for this project",
+      "source": "tools/create_mediterranean_stones_r15.py",
+      "license": "Original project work; no third-party asset licence applies. Public art release licence not yet designated.",
+      "evidence": [
+        "Generator creates five bmesh icosphere-derived shapes and a procedural limestone shader; no downloaded model or texture.",
+        "Author instructed: make some yourself if you cannot find the source.",
+        "Derivative of the original R13 generator; smaller widths, compressed height, deeper soil burial. R13 source preserved.",
+        "Calls unchanged original R14 generator, then appends stones using its original meshes/material; no downloaded input."
+      ],
+      "verified_on": "2026-10-06",
+      "use": "Append128 mixed-size pebbles per family without changing the approved R14 prefix",
+      "files": [
+        {
+          "path": "tools/create_mediterranean_stones_r15.py",
+          "sha256": "10948e68566b9844bc679b2e0abb1f078f233103dbaf02e8b4c71f6577b02978",
+          "bytes": 3444
+        }
+      ]
     }
   ]
 }

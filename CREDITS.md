@@ -25,3 +25,7 @@ certify unrelated tree/legacy outputs or change installed files.
 Original R14 embedded limestone: tools/create_mediterranean_stones_r14.py,
 derived from the original R13 authoring source. Astra (ChatGPT Codex),
 2026-10-06; no downloaded input. New generator hash in the source inventory.
+
+Original R15 mixed-size additions: tools/create_mediterranean_stones_r15.py;
+uses the original R14 meshes/material with an append-only scatter. Astra
+(ChatGPT Codex),2026-10-06. Both generator hashes registered before rendering.

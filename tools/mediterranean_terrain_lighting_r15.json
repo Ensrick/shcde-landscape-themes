@@ -1,0 +1,13 @@
+{
+  "state": "PROPOSED",
+  "scope": "All new Mediterranean ground types; no per-family lighting exceptions",
+  "sun_energy": 12.0,
+  "sky_strength": 1.65,
+  "sky_rgb": [0.84, 0.82, 0.75],
+  "sun_rotation_degrees": [40, 0, -72],
+  "sun_angle_degrees": 4,
+  "view_transform": "Standard",
+  "view_look": "None",
+  "exposure": 0,
+  "gamma": 1
+}

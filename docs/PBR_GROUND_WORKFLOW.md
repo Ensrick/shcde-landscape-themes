@@ -91,6 +91,13 @@ Render soil/grass/stones in one scene and verify occlusion with holdout diagnost
 passes. The diagnostic layers are measurement only, never a sprite compositing
 method. R14 is PROPOSED pending review; no native tile export/install.
 
+The author approved R14's pebble integration and requested additions plus brighter
+sunlight. [R15](research/mediterranean_grass_r15.md) preserves every original stone,
+appends128 mixed-size pebbles per family (192 total) and uses common Sun12 across
+Earth/Thin/Thick/Oasis. Added stones remain low with a3.5cm exposed-height cap;
+grass size/coverage/scatter/shaders stay unchanged. Use the R15 shared preset for
+future ground families too. R15 is PROPOSED pending review, no native export/install.
+
 ## What already existed, and where we departed
 
 The method was recorded in pieces, not lost:
