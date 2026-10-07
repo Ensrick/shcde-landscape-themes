@@ -1,5 +1,16 @@
 # PBR ground workflow — agent entry point
 
+## Stronger native terrain finish R2 - 2026-10-06
+
+Author requested contrast/sharpening stronger than the R1 stronger sample and
+slightly darker dirt. PROPOSED full-field finish: tools/finish_mediterranean_terrain_r2.py;
+recipe/checks/scale audit: research/terrain_finish_r2.md. Apply one common curve and
+alpha-derived non-grass darkening, then bounded native fine/local detail after one
+downsample, before cutting tiles. Source geometry/maps remain unchanged. Real
+overscan and mixed-neighbour joins are required for production; review fields use
+reflected outer boundaries. More plant/rock types and coarser soil detail remain
+separate proposed source changes. No export/install or appearance acceptance.
+
 Read this before changing ground art. It consolidates the surviving renderer,
 finisher and dated review notes; it does not certify every old output as good.
 Author direction and current installed receipts take precedence.

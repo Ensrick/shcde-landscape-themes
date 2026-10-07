@@ -220,3 +220,13 @@ Earth2%, Rocky5%, Thin30%, Thick60%, Oasis90%. Retain common sunny soil/light;
 revise 3D surfaces on all families, with darker living-green clumps on Earth
 and Rocky only. These supersede the R1 density targets, not in-game acceptance.
 Recipe: docs/research/mediterranean_rocky_r2.md. Houses remain paused.
+
+
+## Terrain contrast and readability direction - 2026-10-06 (Astra)
+
+Author: "our colors are a bit too bright actually for the dirt", "Try applying
+both now", then "The stronger finish helps, but we need it to be even stronger,
+and perhaps more plants and rock types". Apply stronger contrast and native
+sharpening across the new ground set with slightly darker exposed dirt. Source
+variety remains exploratory, not a settled density or species change. Review
+recipe/evidence: docs/research/terrain_finish_r2.md; backlog L-16.
