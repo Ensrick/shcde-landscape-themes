@@ -1,0 +1,39 @@
+{
+  "state": "PROPOSED runtime / RENDERED approved art",
+  "version": "0.3.1",
+  "build": {
+    "warnings": 0,
+    "errors": 0
+  },
+  "palette_and_fall_tests": 23,
+  "installed_metadata_bindings": 7,
+  "oak_export": {
+    "pass": true,
+    "native_frames_checked": 592,
+    "dense_fall_frames_checked": 784,
+    "unchanged_r1_crops_and_pivots": 464,
+    "native_fall_rows_match_dense_samples": true,
+    "source_scene_sha256": "2458cf253300e56dd1fbb4ce8bf740481729df6135a63a6ca583a72947ae5fd8",
+    "author_game_QA": "pending"
+  },
+  "scene_sha256": "2458cf253300e56dd1fbb4ce8bf740481729df6135a63a6ca583a72947ae5fd8",
+  "game_launched": false,
+  "desktop_input": false,
+  "live_QA": "pending author test",
+  "source_files_sha256": {
+    "src/FallPlayback.cs": "d0b5d3b6754c96ab0b2127c5ca24659688a42f28fef9767fbf03f155a0b4c1d2",
+    "src/OliveArt.cs": "8d62494108443f2c1e31e2f003aa5345e57265b37ca849014e47b3579a6ace90",
+    "src/PaletteMap.cs": "dba1399e8b59333ac2bfdb7fe334814f575276569f6be590b5e6da30c6bb8725",
+    "src/PlacementPalettes.cs": "88aa50dc6af0bac2b95dd1a39c58208b3abb014a003d4df255d40100d41a0488",
+    "src/TerrainArt.cs": "5ec6e7de9f9ecd400e7f669fd07a86a7c8d9178397d9b181a58a2b2c19574765",
+    "src/ThemeApplier.cs": "4805e0af1813bff270061e0dcf1723c8f10a364521105b08989f8aaff943452a",
+    "src/ThemeArt.cs": "f21cf589ec62c0eca56479090e8d08cc99d808d486c3496209c71b563c3d4847",
+    "src/ThemeButton.cs": "7c11c8ec121d7f0740f7b6ebea3f88912d7d93904717c3ef3d8e80868aee350c",
+    "src/ThemeMapLifecycle.cs": "8335431ccd9c65e705d3d1f7ace5d96a9b7bf8edf9fad086003e52f64a2a2c62",
+    "src/ThemePlugin.cs": "da9ddaf8ca6b18c88b81b7be527caab93041341185051c92e1dfeb2fd07989dc",
+    "src/ThemeState.cs": "8504a87879a5f3e236cb1f3f4b59f7a354d30ec1de0102d11a307a820b9206b7",
+    "src/TileSwap.cs": "b078591c21fd199bd2d17e69b7515a274c533cfa3b2418958fa6a8f8584175c2",
+    "src/TreeArt.cs": "07374fb451e20c8d64dd30022a8e6f9f29543a0fdc3d026683582c28ef61b1da",
+    "src/TreeSwap.cs": "341fb914dc5523997ac0697ff7744d923550a0ca12a1ffdb268e18cf6e7047d7"
+  }
+}

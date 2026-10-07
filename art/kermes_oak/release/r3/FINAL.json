@@ -1,0 +1,25 @@
+{
+  "state": "FINAL",
+  "approved_on": "2026-10-07",
+  "author_words": "Good! let's get them in-game as replacements on the date palm. We'll have a full Greek set of regular trees. However, the with the new terrain system we can mix and match with a menu toggle. So, set that up please",
+  "candidate_commit": "fcb7d1b",
+  "scene": "work/kermes_oak_r3/lifecycle.blend",
+  "scene_sha256": "2458cf253300e56dd1fbb4ce8bf740481729df6135a63a6ca583a72947ae5fd8",
+  "base_complete_art": "art/kermes_oak/candidate/r1",
+  "approved_fall_review": "art/kermes_oak/review/r3",
+  "review_receipts_sha256": "2f430baee1c53875723805a2d502d3c8ea6772ac067c53c2efea5c769c985c49",
+  "input_sha256": {
+    "assets_src/animated_oak_trees/source/AnimatedOak.glb": "3ce5d70970aa242dcba86b05a6e4d73ef8e027517bee943f13b7257a0a5ed78a",
+    "assets_src/animated_oak_trees/textures/bark_normal_0.png": "fb6744a506871587da11e1c99626d64922bc35e2ef67705399f208598f2f2196",
+    "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png": "9b9dfd902c08e32b7cb36fff7e1e0c9dcce1f47d0f2b30b48753c8a79dc036bf",
+    "assets_src/animated_oak_trees/textures/Image_0_1.png": "40009258488e2fbc158ecab8b0de1dfdd9d80efa76c3bcfa91650b5d0ffe3a18",
+    "assets_src/animated_oak_trees/textures/oak_color_4.png": "b4a4d11f11a4adf0ee854903f5820b01ea7d82f4d3e340117e666b1d7ad75bb2",
+    "assets_src/animated_oak_trees/textures/oak_normal_3.png": "0bd4c289d6f23a53683f1fc328624f4538f18b64264025d9e9f6cb37c8e66ec9",
+    "tools/build_kermes_oak.py": "2be43dea114c8f70b8689a3d4f4411adabee55493011e4c16a4503ed343179c6",
+    "tools/kermes_oak_mesh.py": "ed148d0915ccdde6969051d715bd2c5f59930a21373b4dc882280dfc13a3c4f8",
+    "tools/finish_kermes_oak_materials.py": "7c2e1e2a09c2e237836c8d91734d27247b8ad214a1331316d09ab34201898b38",
+    "tools/settle_kermes_oak_fall.py": "5d5fdbfcbcfe7c6fb272429a7b2e4c3ca54ecd68affe0405389ff64aa0eb1136",
+    "tools/spring_kermes_oak_r3.py": "18509b423febf763702d7ce034013bed0ab91c80d22ef8c98243ee1c1795416f"
+  },
+  "scope": "Complete R1 standing/harvest preserved; approved R3 fall replaces earlier fall; native-resource/date-palm logic with per-tree Greek/Desert appearance and expanded private fall art."
+}

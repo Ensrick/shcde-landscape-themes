@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "native_frames_checked": 592,
+  "dense_fall_frames_checked": 784,
+  "unchanged_r1_crops_and_pivots": 464,
+  "native_fall_rows_match_dense_samples": true,
+  "source_scene_sha256": "2458cf253300e56dd1fbb4ce8bf740481729df6135a63a6ca583a72947ae5fd8",
+  "author_game_QA": "pending"
+}

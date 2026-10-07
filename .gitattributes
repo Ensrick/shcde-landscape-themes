@@ -30,3 +30,6 @@ tools/preview_terrain_texture_r8.py text eol=lf
 tools/*kermes_oak*.py text eol=lf
 # Review/candidate receipts and TSVs are byte-pinned to rendered output.
 art/kermes_oak/** -text whitespace=cr-at-eol
+
+# Byte-pinned mixed-tree release sources and checks survive Windows clones.
+runtime/releases/mixed_palettes_r2/** text eol=lf

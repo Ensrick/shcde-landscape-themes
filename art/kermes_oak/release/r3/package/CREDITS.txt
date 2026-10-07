@@ -1,0 +1,11 @@
+Animated Oak Trees — Jagobo
+https://sketchfab.com/3d-models/animated-oak-trees-fcb0374d91334eb7a119bfc316167f7e
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Changes: selected upright oak, compact crown and evergreen-inspired leaf material,
+four growth sizes, sampled source WindSwayAnimation excursion, rooted cuts,
+ground-contact felling and progressive harvesting, isometric Cycles renders.
+Generic donor leaf silhouette retained: stylized Kermes-oak candidate.
+No Firefly pixels or third-party source-model archive in this package.
+
+Additional changes: softer eased ground contact/recoil, 49 fall samples per age/view.
