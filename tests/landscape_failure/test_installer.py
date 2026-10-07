@@ -9,6 +9,11 @@ installer=importlib.util.module_from_spec(spec);spec.loader.exec_module(installe
 
 
 class InstallerTests(unittest.TestCase):
+    def test_export_includes_actual_closure_test_fixture(self):
+        dependency = "docs/engineering/L18_review_gate.json"
+        self.assertIn(dependency,installer.EXPORT_PATHS)
+        self.assertTrue((ROOT/dependency).is_file())
+
     def fixture(self, root):
         live=root/"live";live.mkdir();source=root/"source";source.mkdir()
         for name in ("LandscapeThemes.dll","info.json"):

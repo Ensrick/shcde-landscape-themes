@@ -17,7 +17,8 @@ ROOT = Path(__file__).resolve().parents[2]
 RELEASE = "runtime/releases/diagnostic_palettes_r4"
 RECIPE = "tools/diagnostics/install_landscape_repair.py"
 EXPORT_PATHS = [RELEASE, "runtime/releases/mixed_palettes_r3", "tests/landscape_failure",
-                "tools/diagnostics", "tools/test_native_palette_cells_r3.py", ".gitattributes"]
+                "tools/diagnostics", "tools/test_native_palette_cells_r3.py", ".gitattributes",
+                "docs/engineering/L18_review_gate.json"]
 
 
 def sha(path):

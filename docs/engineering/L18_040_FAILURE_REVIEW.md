@@ -13,6 +13,15 @@ authority. No new native sites/layouts, no art changes or game launch. General
 release blockers and every live acceptance condition remain open; this limited
 installation authorization is not verification or issue closure.
 
+**Installer preflight review:** first committed-export attempt from `265f8b1`
+failed the real-issue closure-gate test because its JSON fixture was not in
+`EXPORT_PATHS`. This is an installer dependency-closure defect, not a new game
+result. No installation phase or game-file writes occurred. Preserve that
+attempt under ignored `work/landscape_repair_r4/20261007-233851Z/`.
+Correction: include the exact fixture in the committed archive and add an
+export-dependency regression; installation must still pass the complete export
+runner. This self-review does not close L-18 or its original live failure.
+
 ## Baseline and evidence
 
 - Failed source: `a5d32c987b2bc637f8c26225c7e0023e188d791b`, frozen
