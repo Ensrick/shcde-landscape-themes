@@ -57,6 +57,12 @@ R8 dimensions/plant shaders and uses smooth periodic weighted patches; measured
 30.41/60.19% cover. Earth/Oasis are explicitly copied, byte-identical R8
 images. Review boards/checks are ready; author patch-distribution review
 pending. No native tile export/install.
+Author then requested something between R8 spread and R9 patches. Latest
+[Grass R10](research/mediterranean_grass_r10.md) mixes normalized patch
+density equally with uniform density; measured30.14/59.91% cover with
+intermediate local grouping. Plant size/shaders/soil and exact Earth/Oasis
+images are protected. Three-column R8/R10/R9 review is ready; distribution
+review pending, no native export/install.
 
 ## What already existed, and where we departed
 

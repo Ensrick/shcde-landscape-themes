@@ -164,3 +164,11 @@ and the30/60/90 coverage direction; group only Thin/Thick more loosely into
 patches. Earth/Oasis stay as R8. Positive preview feedback does not imply
 installed acceptance. Evidence/settings: docs/research/mediterranean_grass_r9.md,
 backlog L-13.
+
+## Intermediate grass grouping — author, 2026-10-06
+
+"I want something between loose patches a and more spread". Soften the
+Thin/Thick distribution between the R8 even spread and R9 patch layout;
+preserve the smaller plant size, colours, common dirt and30/60/90 cover
+direction. Earth/Oasis remain unchanged. Evidence/settings:
+docs/research/mediterranean_grass_r10.md, backlog L-13.
