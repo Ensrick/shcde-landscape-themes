@@ -260,3 +260,15 @@ trees can grow/spread; no separate woodland-floor terrain. Author: "The Coastal
 ground is already fine"; preserve it. These supersede earlier general dry-theme
 wording. Inventory/suggestions: docs/research/terrain_style_inventory_r1.md;
 those appearance proposals are not confirmed replacement choices. Backlog L-17.
+
+
+## Marsh, pitch, beach and elevation scope - 2026-10-06 (Astra)
+
+Author: "marshland is pretty much going to stay the same, so is oil and so is
+beach". Preserve these; comparing SH1 alternatives is exploratory and does not
+select a replacement. Elevation surfaces must match our natural ground using
+the approved earth texture, fitted to native sprite coverage/pivots without
+gaps. Include non-central variants and actual bank/shore artwork in review;
+central ground patches alone are insufficient. Reference findings and routing
+limits: docs/research/ground_variants_r1.md; backlog L-17. The new elevation
+replacement is not yet implemented, exported or installed.
