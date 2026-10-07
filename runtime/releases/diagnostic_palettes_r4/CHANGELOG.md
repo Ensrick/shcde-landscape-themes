@@ -11,3 +11,8 @@
   counters. Log bounded aggregate metadata/lifecycle evidence.
 - Open L-18 stays open. Live verification, startup rollback, cache/event ordering
   and performance gates remain pending. No art changed or game launched.
+- Author requests diagnostic installation on 2026-10-07. Add committed-export
+  installer with exact 0.4.0 baseline, protected art hashes, version metadata,
+  source/native regression gates, tested two-leaf rollback and atomic receipt.
+  No new native hook sites, offsets or register layouts; compiled sprite loader
+  readiness correction and bounded observation are the gameplay-runtime delta.

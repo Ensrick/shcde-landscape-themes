@@ -25,6 +25,7 @@ def main():
         ("diagnostic_counters", ["dotnet", "run", "--project", "tests/landscape_failure/Diagnostics.csproj", "-c", "Release"], 0, "diagnostics passed=7"),
         ("collector_contract", [sys.executable, "-m", "unittest", "discover", "-s", "tests/landscape_failure", "-p", "test_diagnostics.py", "-v"], 0, "Ran 10 tests"),
         ("closure_gate_contract", [sys.executable, "-m", "unittest", "discover", "-s", "tests/landscape_failure", "-p", "test_review_gate.py", "-v"], 0, "Ran 6 tests"),
+        ("installer_rollback_contract", [sys.executable, "-m", "unittest", "discover", "-s", "tests/landscape_failure", "-p", "test_installer.py", "-v"], 0, "Ran 7 tests"),
         ("retained_palette_contract", ["dotnet", "run", "--project", "runtime/releases/mixed_palettes_r3/tests/PaletteTests.csproj", "-c", "Release"], 0, "PALETTE_TESTS_OK 28"),
         ("installed_SE_bindings", ["dotnet", "run", "--project", "runtime/releases/mixed_palettes_r3/tests/Bindings.csproj", "-c", "Release", "-p:GameDir="+str(args.game), "--", str(args.game)], 0, "BINDINGS_OK 16"),
         ("candidate_build", ["dotnet", "build", "runtime/releases/diagnostic_palettes_r4/LandscapeThemes.csproj", "-c", "Release", "-p:GameDir="+str(args.game)], 0, "0 Warning(s)"),

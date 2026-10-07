@@ -4,6 +4,15 @@
 No issue closure, game launch, desktop control or installation in this review.
 Follow `../../../shcde-byzantine-mod/FAILED_CHANGE_REVIEW.md` on every failed change.
 
+**Deployment follow-up, 2026-10-07:** author now requests “Ok, get it installed
+and try to fix”. This explicitly authorizes the narrow diagnostic repair despite
+pending live proof. Frozen review results below describe the uninstalled review
+checkpoint. The new committed-export installer gates the actual deployment;
+`runtime/out/landscape-repair-r4-installed.json`, once present, is installation
+authority. No new native sites/layouts, no art changes or game launch. General
+release blockers and every live acceptance condition remain open; this limited
+installation authorization is not verification or issue closure.
+
 ## Baseline and evidence
 
 - Failed source: `a5d32c987b2bc637f8c26225c7e0023e188d791b`, frozen
