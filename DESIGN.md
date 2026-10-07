@@ -249,3 +249,14 @@ Earth2%, Rocky5%, Thin30%, Thick60% and Oasis90%, with R2 sharpening/contrast.
 Further terrain elements should reference this palette and finish. Approval
 covers the shown preview, not native joins/transitions/export or game acceptance.
 Evidence: docs/research/terrain_soil_r3.md; backlog L-16.
+
+
+## Bright, lush landscape and forest/coast limits - 2026-10-06 (Astra)
+
+Author: "this game is supposed to be a bit lush and bright". Preserve the
+approved basic ground but make subsequent landscape choices reflect that
+direction. Forests use the existing Thin/Thick/Oasis grass replacements where
+trees can grow/spread; no separate woodland-floor terrain. Author: "The Coastal
+ground is already fine"; preserve it. These supersede earlier general dry-theme
+wording. Inventory/suggestions: docs/research/terrain_style_inventory_r1.md;
+those appearance proposals are not confirmed replacement choices. Backlog L-17.

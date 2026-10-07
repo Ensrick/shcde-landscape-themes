@@ -31,3 +31,5 @@ Thin/Thick appearance is now author-approved ("The other two grasses look good")
 Oasis plants remain QA/open: only64/152 frames were covered in the installed
 package. New88-frame coverage is rendered and checked, PROPOSED, not installed.
 Keep its appearance change separate from the grassier-default L-10 candidate.
+
+| L-17 | Complete remaining terrain appearances under bright-lush Greek direction | **open** - 2026-10-06: author requests native-type inventory and per-type appearance suggestions. Nine base ground-art families verified against local text/XAML/TileType/property sources and existing native routing inventory; additional rocks, height, deposits and water features separated. Bright/lush direction, forest on existing grass and unchanged coast confirmed; new appearance suggestions unapproved. Current water-tool exposure and some resource sprite states remain unverified. docs/research/terrain_style_inventory_r1.md. No art/export/install change. |

@@ -1,5 +1,14 @@
 # PBR ground workflow — agent entry point
 
+## Bright and lush landscape direction - 2026-10-06
+
+Current author direction is a bright, somewhat lush Greek landscape, not a
+uniformly dry theme. Keep approved R3 base ground, use existing Thin/Thick/Oasis
+grass beneath forests; no separate woodland-floor tiles. Existing coastal
+ground stays. Native type inventory and unapproved appearance suggestions are
+in research/terrain_style_inventory_r1.md. Earlier dry-theme descriptions are
+historical and do not authorize drying/desaturating vegetation again.
+
 ## Darker shared soil R3 - 2026-10-06
 
 Author likes the R2 Thick finish but finds the shared dirt too bright. Current
