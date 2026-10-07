@@ -3,3 +3,5 @@ tools/create_mediterranean_stones.py text eol=lf
 tools/create_mediterranean_stones_r14.py text eol=lf
 tools/create_mediterranean_stones_r15.py text eol=lf
 tools/create_mediterranean_stones_rocky_r1.py text eol=lf
+tools/create_mediterranean_stones_rocky_r2.py text eol=lf
+tools/mediterranean_surface_detail_r2.py text eol=lf

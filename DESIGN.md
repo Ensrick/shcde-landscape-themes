@@ -209,3 +209,14 @@ Oasis90%, all sharing the same soil and R15 sunlight. Preserve approved grassy
 previews. No native export/install or game acceptance implied by this direction.
 Candidate recipes and verification are in docs/research/mediterranean_rocky_r1.md;
 older almost-bare Earth notes are historical.
+
+## Rocky/Earth density and all-family surfaces R2 — 2026-10-06 (Astra)
+
+Author: "Perhaps 5% grass on rocky and 2% on regular", with "rocks more
+haphazard, vary in size a bit more" and "unique texture" applied to all rocks
+and grass, including shapes/shadows/texture. Follow-up: "For the earth and
+rocky also make the some of the grass a bit darker green". Targets now
+Earth2%, Rocky5%, Thin30%, Thick60%, Oasis90%. Retain common sunny soil/light;
+revise 3D surfaces on all families, with darker living-green clumps on Earth
+and Rocky only. These supersede the R1 density targets, not in-game acceptance.
+Recipe: docs/research/mediterranean_rocky_r2.md. Houses remain paused.

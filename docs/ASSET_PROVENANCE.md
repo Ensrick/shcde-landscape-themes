@@ -65,3 +65,13 @@ procedural material come entirely from `tools/create_mediterranean_stones.py`.
 Their recipe and all placements are recorded in the render manifest. There is
 no dependency on the unidentified stone model or its textures. Public release
 licensing of original project art remains an owner decision.
+
+## R2 original surface-helper gate extension — 2026-10-06
+
+Rocky R2 registers its geometry and surface-shader helpers before use. The gate
+now validates any registered code asset against the registry, rather than
+allowing all non-stone Python files to bypass asset verification. Unregistered
+`mediterranean_surface_detail*` helpers fail closed, as stone helpers do.
+Original procedural art still needs author/source/recipe/hash records and a
+separate public-licence decision. Frozen older manifests retain their own
+checker hash; use their recorded commit when reproducing historical evidence.

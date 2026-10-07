@@ -6,15 +6,16 @@ Author direction and current installed receipts take precedence.
 
 ## Current scope, 2026-10-06
 
-**Latest author direction (Rocky R1):** R15 sunny grass/stone appearance
-approved with "Grand"; preserve it. Earth now targets5% grass (superseding
-almost bare), new Rocky10% with more original embedded limestone and a few
-larger stones, Thin30%, Thick60%, Oasis90%. Every ground family shares R15
-Sun12/sky1.65 and the same flat Dirt PBR shader. See
-[Rocky R1 and Earth5%](research/mediterranean_rocky_r1.md) for reproducible
-commands, independent seeds, source/licence hashes and measured coverage.
-Continuous-field previews only; native tile export/transitions/install pending.
-The older dated rounds below are preservation history, not current targets.
+**Latest author direction (Rocky R2):** Earth now targets2% grass, Rocky5%,
+Thin30%, Thick60%, Oasis90%. The author wants haphazard stone placement,
+broader size/shape variation and individual surface texture on all stones and
+grass. Some living grass is darker green on Earth/Rocky only. R15 common
+Sun12/sky1.65 and the same flat Dirt PBR material remain. See
+[Rocky R2](research/mediterranean_rocky_r2.md) for reproduction and source/licence
+hashes. Original48-shape stone generator and 4D per-object mineral/blade grain
+are applied in3D and rerendered for all five families. Rocky R1 remains a
+checkpoint, not current density/art. Continuous-field previews only; native
+neighbours/transitions/export/install pending. Older rounds below are history.
 
 
 **Author's tileset foundation:** one common Mediterranean/Greek soil material

@@ -453,6 +453,48 @@
           "bytes": 3470
         }
       ]
+    },
+    {
+      "id": "create_mediterranean_stones_rocky_r2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), for this project",
+      "source": "tools/create_mediterranean_stones_rocky_r2.py",
+      "license": "Original project work; no third-party asset licence applies. Public art release licence not yet designated.",
+      "evidence": [
+        "Original procedural geometry/material/shader edits authored for this project; no downloaded rock geometry or texture inputs.",
+        "Grass modification layers on verified Poly Haven CC0 source maps, retaining original UV/alpha/normal/roughness; source packs separately credited and hash registered."
+      ],
+      "verified_on": "2026-10-06",
+      "use": "Rocky R2 shared unique surface grain across all five terrain families",
+      "files": [
+        {
+          "path": "tools/create_mediterranean_stones_rocky_r2.py",
+          "sha256": "03f36460c6536dbc00c816f1e7d0d8571528d43b9519a18e406bb028f2b5a784",
+          "bytes": 5144
+        }
+      ]
+    },
+    {
+      "id": "mediterranean_surface_detail_r2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), for this project",
+      "source": "tools/mediterranean_surface_detail_r2.py",
+      "license": "Original project work; no third-party asset licence applies. Public art release licence not yet designated.",
+      "evidence": [
+        "Original procedural geometry/material/shader edits authored for this project; no downloaded rock geometry or texture inputs.",
+        "Grass modification layers on verified Poly Haven CC0 source maps, retaining original UV/alpha/normal/roughness; source packs separately credited and hash registered."
+      ],
+      "verified_on": "2026-10-06",
+      "use": "Rocky R2 shared unique surface grain across all five terrain families",
+      "files": [
+        {
+          "path": "tools/mediterranean_surface_detail_r2.py",
+          "sha256": "9ca83e7746d39f4ded71feb00be751a6e37a186870f7652d284fa36afaf57035",
+          "bytes": 6776
+        }
+      ]
     }
   ]
 }

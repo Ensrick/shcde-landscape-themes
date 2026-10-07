@@ -33,3 +33,13 @@ uses the original R14 meshes/material with an append-only scatter. Astra
 ## Original rocky-field limestone R1 (2026-10-06)
 
 Astra (ChatGPT Codex), original project work: `tools/create_mediterranean_stones_rocky_r1.py` adds 800 deterministic placements to the unchanged R15/R14 original meshes and matte procedural limestone material. No imported stone asset. Widths 0.045–0.48 m, buried bases and category-specific exposed height caps; the soil remains flat. Source hash and dependencies are registered in `docs/assets/landscape_assets.json`. Public licensing of original project art remains undecided.
+
+## Original terrain surface and limestone R2 (2026-10-06)
+
+Astra (ChatGPT Codex), original project work: `tools/create_mediterranean_stones_rocky_r2.py`
+creates 48 limestone shapes and deterministic irregular placements;
+`tools/mediterranean_surface_detail_r2.py` authors independently phased mineral
+noise/bump/roughness and blade colour grain over verified Poly Haven grass PBR
+maps. Source maps, UVs, alpha and normals retained; no downloaded stone inputs.
+Exact source hashes and recipes are registered in docs/assets/landscape_assets.json.
+Public original-art licence remains undecided. Prior rounds stay unchanged.
