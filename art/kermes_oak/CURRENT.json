@@ -1,17 +1,18 @@
 {
   "schema": "kermes_oak_action_authority/1",
   "updated": "2026-10-07",
-  "state": "RENDERED",
+  "state": "INSTALLED",
   "complete_baseline": "art/kermes_oak/review/r1/",
   "current_fall": "art/kermes_oak/review/r3/",
   "local_scene": "work/kermes_oak_r3/lifecycle.blend",
   "scene_sha256": "2458cf253300e56dd1fbb4ce8bf740481729df6135a63a6ca583a72947ae5fd8",
   "changed": "softer eased fall, reduced contact/recoil; 49-sample review plus eight-pose comparison",
   "preserved": "standing/wind/growth, materials/light, harvested end states and runtime",
-  "author_verdict": "R3 approved and installation requested2026-10-07; quote in release/r3/FINAL.json",
-  "staged_package": "0.3.1 release overlay pending committed build/install; R1 stage historical",
-  "installed": "unchanged LandscapeThemes0.2.7",
+  "author_verdict": "R3 preview approved; installed-game placement/save/growth/cut QA pending",
+  "staged_package": "Approved R3/native +dense fall exported and installed via0.3.1 overlay; R1 stage historical",
+  "installed": "LandscapeThemes0.3.1; runtime/out/mixed-trees-r2-installed.json",
   "review_frame_budget": "49 dense private visual poses per age/view; native IDs/table unchanged; observed-phase interpolation added to 0.3.1",
   "rendered_release": "art/kermes_oak/release/r3/package",
-  "export_checks": "art/kermes_oak/release/r3/export_checks.json"
+  "export_checks": "art/kermes_oak/release/r3/export_checks.json",
+  "installation_source_commit": "b4ac1bc3d803599a8fb0339f876b86a077f7b84f"
 }
