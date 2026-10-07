@@ -284,3 +284,21 @@ for replacement, including marsh/pitch/beach/water. The unused alternative
 macro terrain is established as retained inside Crusader; preserve these
 source blocks. No new object/building/tree work belongs to this assignment.
 Implementation/review status: docs/research/ground_tiles_r1.md, backlog L-17.
+
+## Terrain in-game R1 feedback — 2026-10-07 (Astra)
+
+Author endorses the shared-soil method: “Having our own earth and then building
+on that works much better because the terrain all feels like it fits together”.
+Preserve that method and all existing checkpoints. Installed0.2.7 remains the
+review baseline, not an accepted final terrain package.
+
+Next review: grass coverage Thin25%, Thick55%, Oasis80%; preserve Earth2% and
+Rocky5%. Increase existing grass and ground-stone geometry25% relative to the
+installed source, not back to the original large imported grass. Author:
+“the ground is way too sandy and bleached ... back to a more earthy tone”.
+Retain sharp contrast/detail; darken and neutralize exposed soil uniformly under
+all families. New limestone is slightly too bright; retained Firefly rock art
+is too dark and should resemble sandy-white limestone while retaining relief.
+The author reports unchanged grassy marsh edges; show those separately and
+preserve native wet soil/reeds. No install requested for this revision: preview
+first. Reproducible candidate/evidence: docs/research/terrain_scale_r4.md; L-17.

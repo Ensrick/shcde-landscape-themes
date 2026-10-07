@@ -495,6 +495,26 @@
           "bytes": 6776
         }
       ]
+    },
+    {
+      "id": "terrain_scale_r4_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), for this project",
+      "source": "tools/render_mediterranean_rocky_r3.py",
+      "license": "Original project work; public art release licence not yet designated. Inherited third-party maps retain their recorded CC0 licences.",
+      "evidence": [
+        "Original wrapper recipe scales existing registered limestone and Poly Haven grass geometry by1.25. No new downloaded source; inherited shaders, textures and geometry helpers are separately credited and byte-verified."
+      ],
+      "verified_on": "2026-10-07",
+      "use": "Terrain R4 scale and coverage preview, not installed",
+      "files": [
+        {
+          "path": "tools/render_mediterranean_rocky_r3.py",
+          "sha256": "2541438744cdecc403e5a092b97ffbb880811ba8f350762056d5f3c01a56bbc0",
+          "bytes": 10347
+        }
+      ]
     }
   ]
 }

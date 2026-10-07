@@ -43,3 +43,15 @@ noise/bump/roughness and blade colour grain over verified Poly Haven grass PBR
 maps. Source maps, UVs, alpha and normals retained; no downloaded stone inputs.
 Exact source hashes and recipes are registered in docs/assets/landscape_assets.json.
 Public original-art licence remains undecided. Prior rounds stay unchanged.
+
+
+## Terrain R4 scale review (2026-10-07)
+
+`tools/render_mediterranean_rocky_r3.py` is an original project recipe by Astra
+(ChatGPT Codex). It reuses the registered R2 limestone/surface helpers and CC0
+Poly Haven Dirt and Grass Medium01/02 sources, with a1.25 geometry scale and
+recalibrated2/5/25/55/80% projected grass coverage. No new downloaded input.
+Inherited textures, roughness, normals and surface grain remain. Original
+recipe hash is registered in docs/assets/landscape_assets.json. Public art
+licensing remains an owner decision. Firefly rock/marsh previews remain local,
+ignored derivatives, not CC0 assets or distributable art.
