@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems><TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ArtSource Condition="'$(ArtSource)' == ''">../../runtime/releases/mixed_palettes_r3/src</ArtSource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(ArtSource)/ThemeArt.cs" /><Compile Include="$(ArtSource)/TerrainArt.cs" />
+    <Compile Include="$(ArtSource)/RuntimeDiagnostics.cs" Condition="Exists('$(ArtSource)/RuntimeDiagnostics.cs')" />
+    <Compile Include="Doubles.cs" /><Compile Include="Program.cs" />
+  </ItemGroup>
+</Project>

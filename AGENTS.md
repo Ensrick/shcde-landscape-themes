@@ -1,5 +1,13 @@
 # Instructions for agents working in shcde-landscape-themes
 
+Mandatory failed-change review (author, 2026-10-07): read
+`../shcde-byzantine-mod/FAILED_CHANGE_REVIEW.md` before investigating a failed
+change or missed specification. Never close an issue without verified correction.
+Current L-18 is **open**: installed 0.4.0 rejected; read
+`docs/engineering/L18_040_FAILURE_REVIEW.md`, not stale global-toggle readiness.
+Diagnostic 0.4.1 is PROPOSED and uninstalled; acceptance gate must remain failing
+until actual corrected-installation evidence and author in-game verdict exist.
+
 This repository is part of the SHCDE Byzantine project. The shared rules live in the main repo:
 read `../shcde-byzantine-mod/CONVENTIONS.md` (shared checkout, commits, definition of done, installs), then
 `../shcde-byzantine-mod/AGENTS.md` (including the author's game-testing preference of 2026-10-03: no launching the

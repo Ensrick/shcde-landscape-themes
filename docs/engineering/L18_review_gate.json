@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "issue": "L-18",
+  "state": "open",
+  "failedVersion": "0.4.0",
+  "failedSourceCommit": "a5d32c987b2bc637f8c26225c7e0023e188d791b",
+  "candidateVersion": "0.4.1",
+  "candidateState": "PROPOSED; not installed",
+  "verifiedVersion": null,
+  "verifiedSourceCommit": null,
+  "openReleaseBlockers": [
+    "Partial startup registration/ownership failure cleanup",
+    "Live native/managed observer and full brush integration",
+    "Building-event ordering and construction-only cache refresh",
+    "Persistence/growth/map-mode lifecycle verification",
+    "Instrumentation performance measurement"
+  ],
+  "requirements": [
+    {"id": "R01", "description": "One placement dropdown, editor only", "status": "unverified"},
+    {"id": "R02", "description": "Selection preserves every existing placement", "status": "unverified"},
+    {"id": "R03", "description": "Only accepted brush cells record style; mirrors and cleanup", "status": "unverified"},
+    {"id": "R04", "description": "Ground variants visibly mix", "status": "failed on 0.4.0"},
+    {"id": "R05", "description": "Native palms and Greek oak coexist through their lifecycle", "status": "unverified"},
+    {"id": "R06", "description": "Supported building variants coexist, including rebuild", "status": "unverified"},
+    {"id": "R07", "description": "Native mechanics and stock controls remain unchanged", "status": "unverified"},
+    {"id": "R08", "description": "Map/save-game reload and Skirmish preserve styles", "status": "unverified"},
+    {"id": "R09", "description": "Map lifecycle cannot cross-contaminate appearances", "status": "unverified"},
+    {"id": "R10", "description": "Transitions, marsh edges, elevation and rotation render correctly", "status": "unverified"}
+  ],
+  "installation": {},
+  "authorVerdict": {"confirmed": false, "quote": null, "date": null}
+}

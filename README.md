@@ -1,5 +1,12 @@
 # Landscape themes for Stronghold Crusader: Definitive Edition (companion to shcde-byzantine-mod)
 
+**2026-10-07 FAILURE — L-18 open:** the author reports installed 0.4.0 does not
+work. The preserved game log confirms terrain art failed to load. Read the
+[formal audit](docs/engineering/L18_040_FAILURE_REVIEW.md) and
+[closure gate](docs/engineering/L18_review_gate.json). A separate diagnostic
+0.4.1 candidate passes loader regressions but is **not installed or accepted**.
+The descriptions below state the intended implementation, not verified behavior.
+
 **Current placement implementation:** [unified palette 0.4.0](runtime/releases/mixed_palettes_r3/README.md).
 One editor landscape dropdown changes future placements only. It replaces the
 rejected tree-only dropdown and map-wide ground switch. Terrain, trees/objects

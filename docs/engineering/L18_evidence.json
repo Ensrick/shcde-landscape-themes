@@ -1,0 +1,188 @@
+{
+  "logSha256": "ef18827bd2cfa91b37ae731ded14fd95bbd0286857ad6825f4676a9007735a37",
+  "sourceLines": 1237,
+  "sessionStartLine": 903,
+  "sessionBoundaryKnown": true,
+  "startupFailed": false,
+  "artFailed": true,
+  "artLoadedEvidence": false,
+  "selectionObserved": true,
+  "placementObservation": "unknown",
+  "liveAcceptance": "unverified",
+  "errors": [
+    {
+      "line": 1017,
+      "text": "[Error  :Landscape themes] Theme 'byzantine': no usable frame (no stock 912, missing 0, unreadable 0, wrong size 0); Desert stays."
+    },
+    {
+      "line": 1018,
+      "text": "[Error  :Landscape themes] Theme 'byzantine' art could not be loaded; Desert stays. System.IO.InvalidDataException: Missing native terrain 2/1"
+    }
+  ],
+  "collectedUtc": "2026-10-07T22:22:41.473538+00:00",
+  "version": "0.4.0",
+  "sourceCommit": "a5d32c987b2bc637f8c26225c7e0023e188d791b",
+  "receiptSha256": "589c1da070e3140b59d29539e2cf28b9f53b6334bbc73f6083cf9f6a8df76c19",
+  "verifiedFiles": 2814,
+  "fileProblems": [],
+  "logChangedDuringRead": false,
+  "dependencies": {
+    "BepInEx/plugins/000shcdese/SHCDESE.dll": "d7013ce2c112f0189458da8d6d2a739d1f05bb05271b6fca3c10f084ad5a12b0",
+    "BepInEx/core/MonoMod.RuntimeDetour.dll": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c",
+    "Stronghold Crusader Definitive Edition_Data/Managed/Assembly-CSharp.dll": "bc8b6a395f01d48557db413600c8dd8d1fdfd3abdf97bfbbb68a3c56b04fd789"
+  },
+  "events": [
+    {
+      "line": 907,
+      "text": "[Info   :Landscape themes] Landscape themes 0.4.0 ready: one next-placement landscape dropdown; legacy map default key 'LandscapeThemes', theme 'byzantine' (912 frames listed, art: ground_r1)."
+    },
+    {
+      "line": 1017,
+      "text": "[Error  :Landscape themes] Theme 'byzantine': no usable frame (no stock 912, missing 0, unreadable 0, wrong size 0); Desert stays."
+    },
+    {
+      "line": 1018,
+      "text": "[Error  :Landscape themes] Theme 'byzantine' art could not be loaded; Desert stays. System.IO.InvalidDataException: Missing native terrain 2/1"
+    },
+    {
+      "line": 1114,
+      "text": "[Info   :Landscape themes] Next placement landscape: byzantine; existing map unchanged."
+    },
+    {
+      "line": 1116,
+      "text": "[Info   :Landscape themes] Next placement landscape: desert; existing map unchanged."
+    },
+    {
+      "line": 1117,
+      "text": "[Info   :Landscape themes] Next placement landscape: byzantine; existing map unchanged."
+    }
+  ],
+  "scope": "Read-only failed installed baseline; no game launch/desktop input or install",
+  "tests": {
+    "utc": "2026-10-07T22:30:31.465336+00:00",
+    "results": [
+      {
+        "suite": "installed_source_RED",
+        "expectedExit": 1,
+        "actualExit": 1,
+        "expectedOutcomeObserved": true,
+        "output": "installed_source_RED.log"
+      },
+      {
+        "suite": "candidate_source_GREEN",
+        "expectedExit": 0,
+        "actualExit": 0,
+        "expectedOutcomeObserved": true,
+        "output": "candidate_source_GREEN.log"
+      },
+      {
+        "suite": "diagnostic_counters",
+        "expectedExit": 0,
+        "actualExit": 0,
+        "expectedOutcomeObserved": true,
+        "output": "diagnostic_counters.log"
+      },
+      {
+        "suite": "collector_contract",
+        "expectedExit": 0,
+        "actualExit": 0,
+        "expectedOutcomeObserved": true,
+        "output": "collector_contract.log"
+      },
+      {
+        "suite": "closure_gate_contract",
+        "expectedExit": 0,
+        "actualExit": 0,
+        "expectedOutcomeObserved": true,
+        "output": "closure_gate_contract.log"
+      },
+      {
+        "suite": "retained_palette_contract",
+        "expectedExit": 0,
+        "actualExit": 0,
+        "expectedOutcomeObserved": true,
+        "output": "retained_palette_contract.log"
+      },
+      {
+        "suite": "installed_SE_bindings",
+        "expectedExit": 0,
+        "actualExit": 0,
+        "expectedOutcomeObserved": true,
+        "output": "installed_SE_bindings.log"
+      },
+      {
+        "suite": "candidate_build",
+        "expectedExit": 0,
+        "actualExit": 0,
+        "expectedOutcomeObserved": true,
+        "output": "candidate_build.log"
+      }
+    ],
+    "liveAcceptance": "unverified"
+  },
+  "testOutputHashes": {
+    "candidate_build.log": "16900beeb8ca61a42ab8d36ba6cc035889594364834af77b7d602d9728459378",
+    "candidate_source_GREEN.log": "fddd653018a62719585daa6fdbfbdfac4404e0bf757d46f5130a9e15790da153",
+    "closure_gate_contract.log": "36d4c3daab0755fc87ad91372b7ea3aad47c6c26958f5dac1f674e800208968f",
+    "collector_contract.log": "5cbb00589131dd06532c5fe517f6619040a81b3a5b84705d7dfd70f0267c6f27",
+    "diagnostic_counters.log": "ef3aec7e4f99d2f1f1d5b40ad1104a4171a43fecaba747a5a975ba85bfad4985",
+    "installed_SE_bindings.log": "1f61b0da611a41f3152958b17532ccfc8341ff3368f0c563f6bc8db7b40632b5",
+    "installed_source_RED.log": "af27ba113e63ca20d7dc4fa121507a3e98d4ea2b439c2ba6e17b3c574011ec73",
+    "retained_palette_contract.log": "7a2802024b25ca4c6216e855b50a1d743878cfe80c4fb0ef0bdfb8bee8d42972"
+  },
+  "latestCollectorTests": {
+    "exit": 0,
+    "cases": 10,
+    "stdoutSha256": "17f34fb5affcda33ba886b61031404b10accda9d227814030cb2352e2b63e472"
+  },
+  "closureGate": {
+    "issue": "L-18",
+    "closureAllowed": false,
+    "problems": [
+      "verified corrected source commit missing",
+      "corrected installed version not verified",
+      "release blockers remain open",
+      "R01: no verification on corrected installation",
+      "R01: evidence/hash missing",
+      "R02: no verification on corrected installation",
+      "R02: evidence/hash missing",
+      "R03: no verification on corrected installation",
+      "R03: evidence/hash missing",
+      "R04: no verification on corrected installation",
+      "R04: evidence/hash missing",
+      "R05: no verification on corrected installation",
+      "R05: evidence/hash missing",
+      "R06: no verification on corrected installation",
+      "R06: evidence/hash missing",
+      "R07: no verification on corrected installation",
+      "R07: evidence/hash missing",
+      "R08: no verification on corrected installation",
+      "R08: evidence/hash missing",
+      "R09: no verification on corrected installation",
+      "R09: evidence/hash missing",
+      "R10: no verification on corrected installation",
+      "R10: evidence/hash missing",
+      "author's in-game acceptance missing",
+      "author verdict: evidence/hash missing",
+      "installation receipt: evidence/hash missing"
+    ]
+  },
+  "candidateSourceHashes": {
+    "runtime/releases/diagnostic_palettes_r4/src/FallPlayback.cs": "d0b5d3b6754c96ab0b2127c5ca24659688a42f28fef9767fbf03f155a0b4c1d2",
+    "runtime/releases/diagnostic_palettes_r4/src/OliveArt.cs": "8d62494108443f2c1e31e2f003aa5345e57265b37ca849014e47b3579a6ace90",
+    "runtime/releases/diagnostic_palettes_r4/src/PaletteMap.cs": "7c0c767e051ef5f4853085c55ba139a6759a3ca7d754ad5cca6ed80be9398113",
+    "runtime/releases/diagnostic_palettes_r4/src/PlacementPalettes.cs": "0ac16a635a37abe0c2dcfb7d593603cc37bd8f0a870795e08a572cf8c04e0576",
+    "runtime/releases/diagnostic_palettes_r4/src/RuntimeDiagnostics.cs": "a54f9b9ab9ba7519c9e6a60cb5f11d0f9c0c8c134fdff6fdf64badca7d7ad9c6",
+    "runtime/releases/diagnostic_palettes_r4/src/TerrainArt.cs": "f81ca990d89c1a1929a0250c4baafc71380ebb19ca2d2b77a085443ca4f41379",
+    "runtime/releases/diagnostic_palettes_r4/src/TerrainPlacementObserver.cs": "b09a335a458da950e633799d0b2298e934fa5c2c3c215a174fa2308e0349aa75",
+    "runtime/releases/diagnostic_palettes_r4/src/ThemeApplier.cs": "02c547105191f4ec517d2a9635d569c0a0de41700a02405f2dea2a2c0b2fac73",
+    "runtime/releases/diagnostic_palettes_r4/src/ThemeArt.cs": "bf3602c94570ae084690f57d2e0d26a48bc7260f1e6c52c85b05ca5b33eef9fb",
+    "runtime/releases/diagnostic_palettes_r4/src/ThemeButton.cs": "d2fb127bdf783c2b040fe6ef095aa6c8ab7fdc6615409bdaffad2598e59bcc10",
+    "runtime/releases/diagnostic_palettes_r4/src/ThemeMapLifecycle.cs": "8ec727b04008f8489fb598031cbe3135a9ffa8fecf1acc2f68d7207ecb0ff55d",
+    "runtime/releases/diagnostic_palettes_r4/src/ThemePlugin.cs": "5c1d0dc5e5ab8aeb6dc80908af11f16e934c2e806aeef8a911e08117e660f457",
+    "runtime/releases/diagnostic_palettes_r4/src/ThemeState.cs": "8504a87879a5f3e236cb1f3f4b59f7a354d30ec1de0102d11a307a820b9206b7",
+    "runtime/releases/diagnostic_palettes_r4/src/TileSwap.cs": "1717144831e18b093713137e65272256968686aeb393e83f93029362c70e0f09",
+    "runtime/releases/diagnostic_palettes_r4/src/TreeArt.cs": "07374fb451e20c8d64dd30022a8e6f9f29543a0fdc3d026683582c28ef61b1da",
+    "runtime/releases/diagnostic_palettes_r4/src/TreeSwap.cs": "f44117c3d91dbedac1641e7072c5633b6a27c9fc974a5dbb9643fb26beba437d"
+  }
+}
