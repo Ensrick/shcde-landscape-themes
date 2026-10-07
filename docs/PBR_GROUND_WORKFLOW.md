@@ -280,3 +280,15 @@ feature scale, lighting/shadow separation and edge-limited native finishing.
 Preserve current sources; no stronger Sun energy or per-tile sharpening by
 assumption. Finish a continuous overscanned patch once, then cut; inspect native
 halos/clipping and mixed-neighbour seams. L-16 remains open, no installation.
+
+
+## Complete ground-only candidate exporter — 2026-10-06
+
+After the author's R3 basic-ground preview approval, use
+[ground_tiles_r1](research/ground_tiles_r1.md) for the first full native-frame
+candidate. `build_ground_tiles_r1.py`, `check_ground_tiles_r1.py` and
+`package_ground_tiles_r1.py` use frozen approved native fields, conservative
+bank edit masks and native height silhouettes. The new partial theme is
+PROPOSED; the old installed package is unchanged. The method/checks and remaining
+runtime support are documented there. Do not confuse an export/payload PASS
+with bank segmentation ground truth, author approval or a completed installation.

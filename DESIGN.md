@@ -272,3 +272,15 @@ gaps. Include non-central variants and actual bank/shore artwork in review;
 central ground patches alone are insufficient. Reference findings and routing
 limits: docs/research/ground_variants_r1.md; backlog L-17. The new elevation
 replacement is not yet implemented, exported or installed.
+
+
+## Complete ground-only assignment - 2026-10-06 (Astra)
+
+Author: "fully completing terrain tiles (not objects, animals, trees, plants,
+etc)" using what is available now. Use the approved shared terrain for all
+required ground variants/elevation surfaces and replace only the appropriate
+land portions in mixed edges. Preserve the portions and types not selected
+for replacement, including marsh/pitch/beach/water. The unused alternative
+macro terrain is established as retained inside Crusader; preserve these
+source blocks. No new object/building/tree work belongs to this assignment.
+Implementation/review status: docs/research/ground_tiles_r1.md, backlog L-17.
