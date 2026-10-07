@@ -1,5 +1,10 @@
 # Landscape repair 0.4.1 — diagnostic deployment authorized, acceptance pending
 
+Installed 2026-10-07 from `2411252236727187d2810a9121408e49bf52947f`;
+receipt `../../out/landscape-repair-r4-installed.json`. All nine committed-export
+suites and 22 native-cell cases passed their expected outcomes. Only DLL/info
+changed; 2,812 art/data files retained exactly. No game launch; L-18 remains open.
+
 Read `../../../docs/engineering/L18_040_FAILURE_REVIEW.md` before use. Baseline:
 R3 / a5d32c987b2bc637f8c26225c7e0023e188d791b. Frozen R3 remains unchanged.
 

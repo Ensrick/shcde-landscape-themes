@@ -20,6 +20,7 @@ def analyse_log(data: bytes) -> dict:
     lines = data.decode("utf-8-sig", errors="replace").splitlines()
     starts = [i for i, line in enumerate(lines) if re.search(r"Loading \[Landscape themes [^]]+\]", line)]
     start = starts[-1] if starts else 0
+    version_match = re.search(r"Loading \[Landscape themes ([^]]+)\]", lines[start]) if starts else None
     scope = lines[start:]
     landscape = [(start+i+1, line) for i, line in enumerate(scope)
                  if "Landscape themes]" in line or "Loading [Landscape themes " in line]
@@ -33,6 +34,7 @@ def analyse_log(data: bytes) -> dict:
     return {
         "logSha256": sha(data), "sourceLines": len(lines), "sessionStartLine": start+1,
         "sessionBoundaryKnown": bool(starts),
+        "pluginVersion": version_match.group(1).strip() if version_match else None,
         "startupFailed": startup_failed, "artFailed": art_failed, "artLoadedEvidence": art_loaded,
         "selectionObserved": any("Next placement landscape:" in line for _, line in landscape),
         "placementObservation": "instrumented" if any("stage=snapshot" in line for _, line in landscape) else "unknown",
@@ -42,6 +44,16 @@ def analyse_log(data: bytes) -> dict:
                    if "LPD " in line or "ready:" in line or "Next placement" in line or
                    "no usable frame" in line or "art could not" in line or "Selected terrain:" in line],
     }
+
+
+def classify(report: dict, installed_version: str) -> str:
+    # Old-session errors survive installation. Never attribute them to a build
+    # which the author has not launched yet.
+    if report.get("fileProblems"):
+        return "FAIL"
+    if report.get("pluginVersion") == installed_version and (report["artFailed"] or report["startupFailed"]):
+        return "FAIL"
+    return "INCOMPLETE"
 
 
 def verify_files(plugin: Path, expected: dict) -> list:
@@ -94,13 +106,16 @@ def main() -> int:
         p = args.game / rel
         dependencies[rel] = sha(p.read_bytes()) if p.is_file() else None
     report["dependencies"] = dependencies
+    report["logMatchesInstalledVersion"] = report["pluginVersion"] == receipt["version"]
     args.out.mkdir(parents=True, exist_ok=False)
     (args.out / "LogOutput.snapshot.log").write_bytes(log)
     (args.out / "install-receipt.snapshot.json").write_bytes(receipt_data)
     (args.out / "report.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf-8")
-    verdict = "FAIL" if report["artFailed"] or report["startupFailed"] or report["fileProblems"] else "INCOMPLETE"
+    verdict = classify(report, receipt["version"])
     print(json.dumps({"verdict": verdict, "files":len(expected), "fileProblems":len(report["fileProblems"]),
                       "artFailed":report["artFailed"], "startupFailed":report["startupFailed"],
+                      "installedVersion":receipt["version"], "logVersion":report["pluginVersion"],
+                      "logMatchesInstalledVersion":report["logMatchesInstalledVersion"],
                       "liveAcceptance":"unverified", "report":str(args.out / "report.json")}))
     return 2 if verdict == "FAIL" else 3
 

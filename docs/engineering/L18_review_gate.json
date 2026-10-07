@@ -5,7 +5,7 @@
   "failedVersion": "0.4.0",
   "failedSourceCommit": "a5d32c987b2bc637f8c26225c7e0023e188d791b",
   "candidateVersion": "0.4.1",
-  "candidateState": "PROPOSED; not installed",
+  "candidateState": "INSTALLED diagnostic repair; corrected-version live verification pending",
   "verifiedVersion": null,
   "verifiedSourceCommit": null,
   "openReleaseBlockers": [
@@ -16,17 +16,67 @@
     "Instrumentation performance measurement"
   ],
   "requirements": [
-    {"id": "R01", "description": "One placement dropdown, editor only", "status": "unverified"},
-    {"id": "R02", "description": "Selection preserves every existing placement", "status": "unverified"},
-    {"id": "R03", "description": "Only accepted brush cells record style; mirrors and cleanup", "status": "unverified"},
-    {"id": "R04", "description": "Ground variants visibly mix", "status": "failed on 0.4.0"},
-    {"id": "R05", "description": "Native palms and Greek oak coexist through their lifecycle", "status": "unverified"},
-    {"id": "R06", "description": "Supported building variants coexist, including rebuild", "status": "unverified"},
-    {"id": "R07", "description": "Native mechanics and stock controls remain unchanged", "status": "unverified"},
-    {"id": "R08", "description": "Map/save-game reload and Skirmish preserve styles", "status": "unverified"},
-    {"id": "R09", "description": "Map lifecycle cannot cross-contaminate appearances", "status": "unverified"},
-    {"id": "R10", "description": "Transitions, marsh edges, elevation and rotation render correctly", "status": "unverified"}
+    {
+      "id": "R01",
+      "description": "One placement dropdown, editor only",
+      "status": "unverified"
+    },
+    {
+      "id": "R02",
+      "description": "Selection preserves every existing placement",
+      "status": "unverified"
+    },
+    {
+      "id": "R03",
+      "description": "Only accepted brush cells record style; mirrors and cleanup",
+      "status": "unverified"
+    },
+    {
+      "id": "R04",
+      "description": "Ground variants visibly mix",
+      "status": "unverified on 0.4.1; failed baseline 0.4.0 preserved"
+    },
+    {
+      "id": "R05",
+      "description": "Native palms and Greek oak coexist through their lifecycle",
+      "status": "unverified"
+    },
+    {
+      "id": "R06",
+      "description": "Supported building variants coexist, including rebuild",
+      "status": "unverified"
+    },
+    {
+      "id": "R07",
+      "description": "Native mechanics and stock controls remain unchanged",
+      "status": "unverified"
+    },
+    {
+      "id": "R08",
+      "description": "Map/save-game reload and Skirmish preserve styles",
+      "status": "unverified"
+    },
+    {
+      "id": "R09",
+      "description": "Map lifecycle cannot cross-contaminate appearances",
+      "status": "unverified"
+    },
+    {
+      "id": "R10",
+      "description": "Transitions, marsh edges, elevation and rotation render correctly",
+      "status": "unverified"
+    }
   ],
-  "installation": {},
-  "authorVerdict": {"confirmed": false, "quote": null, "date": null}
+  "installation": {
+    "evidenceFile": "runtime/out/landscape-repair-r4-installed.json",
+    "evidenceSha256": "eb4078ab89578a43155102b0dec97d2cd928a839e199cc9dd06e29ed46547fcf"
+  },
+  "authorVerdict": {
+    "confirmed": false,
+    "quote": null,
+    "date": null
+  },
+  "installedVersion": "0.4.1",
+  "installedSourceCommit": "2411252236727187d2810a9121408e49bf52947f",
+  "installedUtc": "2026-10-07T23:40:44.342158+00:00"
 }

@@ -22,6 +22,23 @@ Correction: include the exact fixture in the committed archive and add an
 export-dependency regression; installation must still pass the complete export
 runner. This self-review does not close L-18 or its original live failure.
 
+**Actual installation:** 0.4.1 INSTALLED from `2411252236727187d2810a9121408e49bf52947f`
+on 2026-10-07; distinct receipt `runtime/out/landscape-repair-r4-installed.json`.
+All nine suites ran from the committed export with expected RED/green outcomes;
+22 shipped-native cell cases passed. Only DLL/info changed, 2,812 art/data files
+exact, zero concurrent other-plugin fingerprint changes. Prior two leaves backed
+up at `backups/landscape-repair-20261007-234012Z/plugins/LandscapeThemes`.
+Runtime inputs match the reviewed R4 sources; no game launched. The historical
+uninstalled candidate sections below describe the review checkpoint, superseded
+for installation state by this paragraph and receipt. No live acceptance claimed.
+
+Post-install collector now correlates the observed plugin version with the
+receipt. A preserved failed0.4.0 log is evidence of that failed session, never a
+new0.4.1 failure. Four additional collector regressions cover version extraction,
+stale errors, absent version and independent installed hash failures (14 total).
+The installation receipt preserves the actual ten-case collector suite run at
+source2411252; this read-only tool hardening does not change installed DLL bytes.
+
 ## Baseline and evidence
 
 - Failed source: `a5d32c987b2bc637f8c26225c7e0023e188d791b`, frozen

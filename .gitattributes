@@ -42,3 +42,4 @@ runtime/releases/diagnostic_palettes_r4/** text eol=lf
 tests/landscape_failure/** text eol=lf
 tools/diagnostics/** text eol=lf
 docs/engineering/** text eol=lf
+runtime/out/landscape-repair-r4-installed.json -text whitespace=cr-at-eol

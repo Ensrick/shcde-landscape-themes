@@ -10,6 +10,24 @@ spec.loader.exec_module(collector)
 
 
 class DiagnosticsTests(unittest.TestCase):
+    def test_extracts_observed_plugin_version(self):
+        r=collector.analyse_log(b"[Info:BepInEx] Loading [Landscape themes 0.4.0]\n")
+        self.assertEqual(r["pluginVersion"],"0.4.0")
+
+    def test_stale_failed_log_is_not_new_build_failure(self):
+        r=collector.analyse_log(b"Loading [Landscape themes 0.4.0]\n[Error:Landscape themes] art could not be loaded\n")
+        self.assertEqual(collector.classify(r,"0.4.1"),"INCOMPLETE")
+        self.assertEqual(collector.classify(r,"0.4.0"),"FAIL")
+
+    def test_missing_log_version_cannot_attribute_failure(self):
+        r=collector.analyse_log(b"[Error:Landscape themes] art could not be loaded\n")
+        self.assertEqual(collector.classify(r,"0.4.1"),"INCOMPLETE")
+
+    def test_installed_hash_failure_is_independent_of_stale_log(self):
+        r=collector.analyse_log(b"Loading [Landscape themes 0.4.0]\n")
+        r["fileProblems"]=[{"file":"LandscapeThemes.dll","reason":"hash mismatch"}]
+        self.assertEqual(collector.classify(r,"0.4.1"),"FAIL")
+
     def test_ready_is_not_functional_acceptance(self):
         r = collector.analyse_log(b"[Info:Landscape themes] Landscape themes 0.4.0 ready:\n")
         self.assertFalse(r["artLoadedEvidence"])

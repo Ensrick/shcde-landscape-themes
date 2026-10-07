@@ -3,10 +3,12 @@
 Mandatory failed-change review (author, 2026-10-07): read
 `../shcde-byzantine-mod/FAILED_CHANGE_REVIEW.md` before investigating a failed
 change or missed specification. Never close an issue without verified correction.
-Current L-18 is **open**: installed 0.4.0 rejected; read
+Current L-18 is **open**: failed baseline 0.4.0 rejected; read
 `docs/engineering/L18_040_FAILURE_REVIEW.md`, not stale global-toggle readiness.
-Diagnostic 0.4.1 is PROPOSED and uninstalled; acceptance gate must remain failing
-until actual corrected-installation evidence and author in-game verdict exist.
+Diagnostic repair 0.4.1 is INSTALLED from `2411252`; installation receipt is
+`runtime/out/landscape-repair-r4-installed.json`. Use the R4 capsule, not dirty
+canonical runtime/src. Acceptance gate must remain failing until corrected-version
+behavior is verified and the author's in-game verdict exists.
 
 This repository is part of the SHCDE Byzantine project. The shared rules live in the main repo:
 read `../shcde-byzantine-mod/CONVENTIONS.md` (shared checkout, commits, definition of done, installs), then
