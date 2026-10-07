@@ -33,7 +33,7 @@ def check(manifest, registry=None):
             raise ValueError(f'Render input changed: {path}')
         # Scripts/recipes are already hashed in the round manifest. All imported
         # assets and the procedural stone authoring source also need an entry.
-        if (not path.startswith('assets_src/') and path != 'tools/create_mediterranean_stones.py'
+        if (not path.startswith('assets_src/') and not local.name.startswith('create_mediterranean_stones')
                 and local.suffix.lower() in ('.py', '.json', '.md')):
             continue
         if path not in indexed:

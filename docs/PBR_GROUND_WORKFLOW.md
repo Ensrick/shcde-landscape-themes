@@ -83,6 +83,14 @@ before importing sources. R13 demonstrates the machine-readable source/hash
 inventory and final gate. Earlier script entry points need this gate added before
 new imported assets are used.
 
+The author rejected R13 stone size and requested different layouts across grass
+types. Current [R14](research/mediterranean_grass_r14.md) reduces stone width to
+about45%, compresses height and buries the base deeper; separate Thin/Thick/Oasis
+stone seeds avoid repeated placement. Keep grass grouping and Sun8 unchanged.
+Render soil/grass/stones in one scene and verify occlusion with holdout diagnostic
+passes. The diagnostic layers are measurement only, never a sprite compositing
+method. R14 is PROPOSED pending review; no native tile export/install.
+
 ## What already existed, and where we departed
 
 The method was recorded in pieces, not lost:

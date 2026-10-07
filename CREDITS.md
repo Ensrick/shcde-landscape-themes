@@ -21,3 +21,7 @@ need the author's source pages; until then the material stays local.
 Ground source-file inventory and mandatory preflight: docs/ASSET_PROVENANCE.md.
 Existing generic TO FILL entries remain unresolved; this ground audit does not
 certify unrelated tree/legacy outputs or change installed files.
+
+Original R14 embedded limestone: tools/create_mediterranean_stones_r14.py,
+derived from the original R13 authoring source. Astra (ChatGPT Codex),
+2026-10-06; no downloaded input. New generator hash in the source inventory.
