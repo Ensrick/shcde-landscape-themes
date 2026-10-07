@@ -1,5 +1,15 @@
 # Darker shared soil R3 - 2026-10-06
 
+## Author verdict - 2026-10-06
+
+Author: "Perfect! That covers basic ground, we have more to go though."
+Basic-ground R3 preview appearance approved at `29c682c`: shared darker soil,
+five cover families and retained R2 finish. Freeze this appearance as the
+reference while exploring other terrain elements. Native tile packaging,
+transitions/neighbours, runtime shading and in-game acceptance remain pending.
+The PROPOSED wording below describes the round before this verdict; no install
+or ACCEPTED in-game state is implied by preview approval.
+
 State **PROPOSED**, preview only; no export or installation. Baseline finish
 `e4e69af`. Author: "I think thick is good, the dirt texture under all of them
 is perhaps too bright". This is approval of the shown Thick finish, not native

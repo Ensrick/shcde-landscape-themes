@@ -239,3 +239,13 @@ too bright". Preserve the shown R2 Thick vegetation/contrast/sharpening while
 darkening shared soil under all five families. This appearance feedback is not
 native tile or in-game acceptance. Candidate: docs/research/terrain_soil_r3.md;
 backlog L-16. Source variety remains a separate optional experiment.
+
+
+## Basic ground R3 preview approved - 2026-10-06 (Astra)
+
+Author: "Perfect! That covers basic ground, we have more to go though."
+Preserve the basic-ground appearance at29c682c: darker shared soil beneath
+Earth2%, Rocky5%, Thin30%, Thick60% and Oasis90%, with R2 sharpening/contrast.
+Further terrain elements should reference this palette and finish. Approval
+covers the shown preview, not native joins/transitions/export or game acceptance.
+Evidence: docs/research/terrain_soil_r3.md; backlog L-16.
