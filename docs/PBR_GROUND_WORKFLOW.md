@@ -6,6 +6,17 @@ Author direction and current installed receipts take precedence.
 
 ## Current scope, 2026-10-06
 
+**Latest author direction (Rocky R1):** R15 sunny grass/stone appearance
+approved with "Grand"; preserve it. Earth now targets5% grass (superseding
+almost bare), new Rocky10% with more original embedded limestone and a few
+larger stones, Thin30%, Thick60%, Oasis90%. Every ground family shares R15
+Sun12/sky1.65 and the same flat Dirt PBR shader. See
+[Rocky R1 and Earth5%](research/mediterranean_rocky_r1.md) for reproducible
+commands, independent seeds, source/licence hashes and measured coverage.
+Continuous-field previews only; native tile export/transitions/install pending.
+The older dated rounds below are preservation history, not current targets.
+
+
 **Author's tileset foundation:** one common Mediterranean/Greek soil material
 under every ground family, with rocks, grass and other groundcovers layered
 over it. Preserve Crusader's terrain-type/building/fertility logic; do not

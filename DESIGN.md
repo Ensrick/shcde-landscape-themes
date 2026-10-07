@@ -198,3 +198,14 @@ all current ground source files; its scope does not certify unrelated assets.
 
 R13 PROPOSED: brightness/stone review pending. No native export/install or new
 in-game acceptance. Evidence and exact reproduction: docs/research/mediterranean_grass_r13.md.
+
+## Rocky/Earth coverage direction — 2026-10-06 (Astra)
+
+Author approved the shown R15 sunny grass-and-stone appearance with "Grand"
+and requested "rocky terrain now, which is just 10% grass coverage more rocks,
+maybe a few larger ones". Follow-up: "For the regular earth we should do 5%
+grass coverage maybe". Current targets: Earth5%, Rocky10%, Thin30%, Thick60%,
+Oasis90%, all sharing the same soil and R15 sunlight. Preserve approved grassy
+previews. No native export/install or game acceptance implied by this direction.
+Candidate recipes and verification are in docs/research/mediterranean_rocky_r1.md;
+older almost-bare Earth notes are historical.

@@ -432,6 +432,27 @@
           "bytes": 3444
         }
       ]
+    },
+    {
+      "id": "original_mediterranean_limestone_rocky_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), for this project",
+      "source": "tools/create_mediterranean_stones_rocky_r1.py",
+      "license": "Original project work; no third-party asset licence applies. Public art release licence not yet designated.",
+      "evidence": [
+        "Calls the unchanged original R15/R14 limestone generator and its procedural matte shader, then appends 800 original placements with explicit burial and height caps.",
+        "No downloaded stone geometry or textures; five original shapes, exact source recipe and deterministic transforms recorded."
+      ],
+      "verified_on": "2026-10-06",
+      "use": "Rocky terrain preview: 10% grass with 992 embedded limestone pieces, eight larger stones",
+      "files": [
+        {
+          "path": "tools/create_mediterranean_stones_rocky_r1.py",
+          "sha256": "47b2f556b0f5c8209e05f25a1b3976f662c95e15839450f3e6ea8fd08d57bee0",
+          "bytes": 3470
+        }
+      ]
     }
   ]
 }

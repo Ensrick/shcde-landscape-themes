@@ -80,3 +80,10 @@ board, native R14/R15 comparison and initial Thin closeup. Added stones provide
 more fragments and varied sizes; they stay low and most are obscured in Oasis.
 Illumination looks warmer/brighter locally, preserving readable ground and grass
 detail; sunlight/addition review remains pending. Native export/install unchanged.
+
+## Author appearance review, 2026-10-06
+
+Author: "Grand, let's make the rocky terrain now". R15 sunlight and grassy
+terrain preview appearance approved (d6fd152); native export, transitions and
+game acceptance remain pending. New Rocky10% and Earth5% are separate
+[Rocky R1](mediterranean_rocky_r1.md) previews; preserve this reference.
