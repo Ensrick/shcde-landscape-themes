@@ -302,3 +302,22 @@ is too dark and should resemble sandy-white limestone while retaining relief.
 The author reports unchanged grassy marsh edges; show those separately and
 preserve native wet soil/reeds. No install requested for this revision: preview
 first. Reproducible candidate/evidence: docs/research/terrain_scale_r4.md; L-17.
+
+## Mixed landscapes: palette selection, not map replacement — 2026-10-07 (Astra)
+
+Author: “I decided I want all the palm trees to be placeable too” and “Instead
+of changing the entire map template, just have a menu swapping option ... map
+makers can make a blend of landscapes like greek coastline next to a desert”.
+This supersedes the map-wide switch as the intended future editor workflow.
+Use a landscape palette menu to choose the look of new terrain/object/building
+placements, without changing existing placements. Preserve every existing native
+and Byzantine version, including palms and both olive looks. Maps retain mixed
+looks when saved/loaded and played; selection must not be merely an editor view.
+
+Kermes oak is a queued tree candidate. Date palm can be its Byzantine counterpart
+while native date palms remain available; the exact native tree mapping and
+model adaptation require inspection. A binary “non-native” toggle was an initial
+idea; the broader palette selector is preferred for multiple future landscapes.
+Keep existing assets/install intact while developing that feature separately.
+Implementation plan and gaps: docs/research/mixed_landscape_palettes_plan.md;
+backlog L-18/L-19. This is a decision, not implemented or accepted runtime behaviour.

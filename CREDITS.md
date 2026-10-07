@@ -104,3 +104,15 @@ Freideriki Dionysopoulou, CC BY-SA3.0, verified2026-10-07. It is not used by R8.
 buried fragments on Thin and Thick grass. It reuses registered original R2 stone
 shapes and material, preserves the previous stone prefix, and lets real grass
 geometry obscure added stones. No unverified downloaded stone asset is used.
+
+
+## Queued Animated Oak Trees source — 2026-10-07
+
+[Animated Oak Trees](https://sketchfab.com/3d-models/animated-oak-trees-fcb0374d91334eb7a119bfc316167f7e)
+by [Jagobo](https://sketchfab.com/Jagobo), [CC BY4.0](https://creativecommons.org/licenses/by/4.0/).
+Verified from the primary Sketchfab model API2026-10-07. Attribution and a
+modification notice are required if used; do not call this CC0. Download archive
+and all six source-file hashes are in docs/assets/animated_oak_intake_2026-10-07.json.
+Current status: inspected metadata only, not imported/rendered/installed. Future
+Kermes-oak adaptation must credit Jagobo, identify changes, and register imported
+model/texture bytes before use. No copyrighted source geometry is committed here.

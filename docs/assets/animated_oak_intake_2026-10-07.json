@@ -1,0 +1,53 @@
+{
+  "archive": "animated-oak-trees.zip",
+  "bytes": 100278262,
+  "sha256": "901467f58c6b946d36223592f0cabc96136de2c62912f4ef698ff0c24ffea741",
+  "files": [
+    {
+      "path": "source/AnimatedOak.glb",
+      "bytes": 85292716,
+      "sha256": "3ce5d70970aa242dcba86b05a6e4d73ef8e027517bee943f13b7257a0a5ed78a"
+    },
+    {
+      "path": "textures/oak_normal_3.png",
+      "bytes": 684768,
+      "sha256": "0bd4c289d6f23a53683f1fc328624f4538f18b64264025d9e9f6cb37c8e66ec9"
+    },
+    {
+      "path": "textures/oak_color_4.png",
+      "bytes": 664562,
+      "sha256": "b4a4d11f11a4adf0ee854903f5820b01ea7d82f4d3e340117e666b1d7ad75bb2"
+    },
+    {
+      "path": "textures/bark_normal_0.png",
+      "bytes": 8549542,
+      "sha256": "fb6744a506871587da11e1c99626d64922bc35e2ef67705399f208598f2f2196"
+    },
+    {
+      "path": "textures/Image_0_1.png",
+      "bytes": 2130822,
+      "sha256": "40009258488e2fbc158ecab8b0de1dfdd9d80efa76c3bcfa91650b5d0ffe3a18"
+    },
+    {
+      "path": "textures/bark_roughness_2@channels=G.png",
+      "bytes": 2955056,
+      "sha256": "9b9dfd902c08e32b7cb36fff7e1e0c9dcce1f47d0f2b30b48753c8a79dc036bf"
+    }
+  ],
+  "source_api": "https://api.sketchfab.com/v3/models/fcb0374d91334eb7a119bfc316167f7e",
+  "source_api_sha256": "61d49d426c25dd266d0e2561e267ea26193b6fbbec34997d5619b681ea59be21",
+  "verified_on": "2026-10-07",
+  "author": "Jagobo",
+  "license": "CC BY4.0",
+  "animation": "WindSwayAnimation",
+  "imported": false,
+  "source": "https://sketchfab.com/3d-models/animated-oak-trees-fcb0374d91334eb7a119bfc316167f7e",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_evidence": "Primary Sketchfab model API reports Creative Commons Attribution, CC Attribution, by4.0 URL; author Jagobo; downloadable=true. Archive has no licence file.",
+  "status": "SOURCE_VERIFIED_NOT_IMPORTED",
+  "use": "Queued candidate for Kermes-oak adaptation; inspect leaf form/crown before identifying it as that species. Attribution and modification notice required if used.",
+  "animation_channels": 9213,
+  "meshes": 6,
+  "nodes": 3080,
+  "skins": 3
+}
