@@ -1,5 +1,14 @@
 # PBR ground workflow — agent entry point
 
+## Darker shared soil R3 - 2026-10-06
+
+Author likes the R2 Thick finish but finds the shared dirt too bright. Current
+PROPOSED preview: tools/finish_mediterranean_soil_r3.py; recipe/verification in
+research/terrain_soil_r3.md. Keep the R2 contrast/sharpening and vegetation;
+use rendered3D cover to darken exposed soil by up to14 image values. Bound
+one equal-channel delta to prevent new colour clipping. No new geometry,
+plants, textures, tile export, install or whole-package acceptance.
+
 ## Stronger native terrain finish R2 - 2026-10-06
 
 Author requested contrast/sharpening stronger than the R1 stronger sample and

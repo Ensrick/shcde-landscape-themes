@@ -230,3 +230,12 @@ and perhaps more plants and rock types". Apply stronger contrast and native
 sharpening across the new ground set with slightly darker exposed dirt. Source
 variety remains exploratory, not a settled density or species change. Review
 recipe/evidence: docs/research/terrain_finish_r2.md; backlog L-16.
+
+
+## Darker soil beneath preserved Thick finish - 2026-10-06 (Astra)
+
+Author: "I think thick is good, the dirt texture under all of them is perhaps
+too bright". Preserve the shown R2 Thick vegetation/contrast/sharpening while
+darkening shared soil under all five families. This appearance feedback is not
+native tile or in-game acceptance. Candidate: docs/research/terrain_soil_r3.md;
+backlog L-16. Source variety remains a separate optional experiment.
