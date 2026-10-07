@@ -22,6 +22,8 @@ BASE = ROOT / 'work/terrain_soil_r3'
 NATIVE = ROOT / 'work/legacy_terrain/crusader'
 FAMILIES = [('earth', 'Earth 2%'), ('rocky', 'Rocky 5%'),
             ('scrub', 'Thin 25%'), ('thick_scrub', 'Thick 55%'), ('oasis', 'Oasis 80%')]
+BASELINE_LABELS = {'earth': 'Earth 2%', 'rocky': 'Rocky 5%',
+                   'scrub': 'Thin 30%', 'thick_scrub': 'Thick 60%', 'oasis': 'Oasis 90%'}
 SOIL_RGB_OFFSET = np.array([-35., -30., -23.])
 BG = '#716956'
 
@@ -94,7 +96,7 @@ def comparisons(fields):
             label = dict(FAMILIES)[key]
             for col, pixels in enumerate(fields[key]):
                 x, y = 16 + col * 524, 82 + row * 306
-                old_label = {'scrub': 'Thin 30%', 'thick_scrub': 'Thick 60%', 'oasis': 'Oasis 90%'}.get(key, label)
+                old_label = BASELINE_LABELS[key]
                 d.text((x, y), (old_label + ' - installed baseline') if col == 0 else (label + ' - proposed'), font=font(20, True), fill='white')
                 board.paste(Image.fromarray(pixels[:, :, :3]), (x, y + 30))
         board.save(OUT / f'{name}.png')
@@ -105,7 +107,7 @@ def comparisons(fields):
     for row, key in enumerate(['scrub', 'thick_scrub', 'oasis']):
         for col, pixels in enumerate(fields[key]):
             x, y = 16 + col * 524, 84 + row * 244
-            d.text((x, y), dict(FAMILIES)[key], font=font(19, True), fill='white')
+            d.text((x, y), BASELINE_LABELS[key] if col == 0 else dict(FAMILIES)[key], font=font(19, True), fill='white')
             crop = Image.fromarray(pixels[80:176, 128:384, :3]).resize((512, 192), Image.Resampling.NEAREST)
             detail.paste(crop, (x, y + 29))
     detail.save(OUT / 'grass_detail_2x.png')
