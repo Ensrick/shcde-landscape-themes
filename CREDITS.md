@@ -113,6 +113,11 @@ by [Jagobo](https://sketchfab.com/Jagobo), [CC BY4.0](https://creativecommons.or
 Verified from the primary Sketchfab model API2026-10-07. Attribution and a
 modification notice are required if used; do not call this CC0. Download archive
 and all six source-file hashes are in docs/assets/animated_oak_intake_2026-10-07.json.
-Current status: inspected metadata only, not imported/rendered/installed. Future
-Kermes-oak adaptation must credit Jagobo, identify changes, and register imported
-model/texture bytes before use. No copyrighted source geometry is committed here.
+Current status: PROPOSED Kermes-oak R1, imported after registering all6 verified
+source files. Complete lifecycle review candidate; not approved FINAL or installed.
+Changes: compact crown, evergreen-inspired leaf material, sampled original wind,
+four growth stages, rooted cuts, ground-contact felling and progressive harvest.
+Generic donor oak leaf silhouettes remain. Attribution/change notice travels
+with candidate renders. Original project cutting helper frozen in
+tools/kermes_oak_mesh.py; standing topology preserved, only cut copies weld seams.
+No downloaded source model/texture archive is committed here.

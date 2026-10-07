@@ -1,0 +1,71 @@
+{
+  "schema": "landscape_theme_trees/1",
+  "status": "PROPOSED complete atlas candidate; author review pending, not installed",
+  "source_scene_sha256": "56544bb29059676fb256825c7ce348335281efc30304dfc0535c13867e27824f",
+  "native_frames": 592,
+  "variants": [
+    {
+      "name": "kermes01",
+      "gm": 70,
+      "frames": 592
+    }
+  ],
+  "checks": [
+    {
+      "view": 45,
+      "frames": 148,
+      "atlas_size": [
+        2048,
+        3472
+      ],
+      "sha256": "fcb325b5e1c893e4d6ce6bc5533895771cba18f7b92f49885aad6766c6e17dd2",
+      "unscaled_exact_pixels": true,
+      "root_pivots_in_bounds": true
+    },
+    {
+      "view": 135,
+      "frames": 148,
+      "atlas_size": [
+        2048,
+        2892
+      ],
+      "sha256": "054880818509f1e23f8c4783477f2e26159da5d20eff6b878885acf8c2d03cc1",
+      "unscaled_exact_pixels": true,
+      "root_pivots_in_bounds": true
+    },
+    {
+      "view": 225,
+      "frames": 148,
+      "atlas_size": [
+        2048,
+        3660
+      ],
+      "sha256": "24b337565f2a459faefe1b29f3ccc6cc626fe29476a91cae80c1d649b70a7099",
+      "unscaled_exact_pixels": true,
+      "root_pivots_in_bounds": true
+    },
+    {
+      "view": 315,
+      "frames": 148,
+      "atlas_size": [
+        2048,
+        3208
+      ],
+      "sha256": "58087ba3e46c69a7eaff5f12ced7165a24e0a1e503a2cc9d9116c9cd5efe8456",
+      "unscaled_exact_pixels": true,
+      "root_pivots_in_bounds": true
+    }
+  ],
+  "input_sha256": {
+    "assets_src/animated_oak_trees/source/AnimatedOak.glb": "3ce5d70970aa242dcba86b05a6e4d73ef8e027517bee943f13b7257a0a5ed78a",
+    "assets_src/animated_oak_trees/textures/bark_normal_0.png": "fb6744a506871587da11e1c99626d64922bc35e2ef67705399f208598f2f2196",
+    "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png": "9b9dfd902c08e32b7cb36fff7e1e0c9dcce1f47d0f2b30b48753c8a79dc036bf",
+    "assets_src/animated_oak_trees/textures/Image_0_1.png": "40009258488e2fbc158ecab8b0de1dfdd9d80efa76c3bcfa91650b5d0ffe3a18",
+    "assets_src/animated_oak_trees/textures/oak_color_4.png": "b4a4d11f11a4adf0ee854903f5820b01ea7d82f4d3e340117e666b1d7ad75bb2",
+    "assets_src/animated_oak_trees/textures/oak_normal_3.png": "0bd4c289d6f23a53683f1fc328624f4538f18b64264025d9e9f6cb37c8e66ec9",
+    "tools/build_kermes_oak.py": "2be43dea114c8f70b8689a3d4f4411adabee55493011e4c16a4503ed343179c6",
+    "tools/kermes_oak_mesh.py": "ed148d0915ccdde6969051d715bd2c5f59930a21373b4dc882280dfc13a3c4f8",
+    "tools/finish_kermes_oak_materials.py": "7c2e1e2a09c2e237836c8d91734d27247b8ad214a1331316d09ab34201898b38",
+    "tools/settle_kermes_oak_fall.py": "5d5fdbfcbcfe7c6fb272429a7b2e4c3ca54ecd68affe0405389ff64aa0eb1136"
+  }
+}

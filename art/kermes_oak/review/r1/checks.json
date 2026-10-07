@@ -1,0 +1,52 @@
+{
+  "status": "PROPOSED",
+  "frames": 592,
+  "checks": [
+    {
+      "view": 45,
+      "frames": 148,
+      "atlas_size": [
+        2048,
+        3472
+      ],
+      "sha256": "fcb325b5e1c893e4d6ce6bc5533895771cba18f7b92f49885aad6766c6e17dd2",
+      "unscaled_exact_pixels": true,
+      "root_pivots_in_bounds": true
+    },
+    {
+      "view": 135,
+      "frames": 148,
+      "atlas_size": [
+        2048,
+        2892
+      ],
+      "sha256": "054880818509f1e23f8c4783477f2e26159da5d20eff6b878885acf8c2d03cc1",
+      "unscaled_exact_pixels": true,
+      "root_pivots_in_bounds": true
+    },
+    {
+      "view": 225,
+      "frames": 148,
+      "atlas_size": [
+        2048,
+        3660
+      ],
+      "sha256": "24b337565f2a459faefe1b29f3ccc6cc626fe29476a91cae80c1d649b70a7099",
+      "unscaled_exact_pixels": true,
+      "root_pivots_in_bounds": true
+    },
+    {
+      "view": 315,
+      "frames": 148,
+      "atlas_size": [
+        2048,
+        3208
+      ],
+      "sha256": "58087ba3e46c69a7eaff5f12ced7165a24e0a1e503a2cc9d9116c9cd5efe8456",
+      "unscaled_exact_pixels": true,
+      "root_pivots_in_bounds": true
+    }
+  ],
+  "source_sha256": "56544bb29059676fb256825c7ce348335281efc30304dfc0535c13867e27824f",
+  "native_contract": "9567ebdce10ef16baf12cf49a9cbdfa064d6b159cdbf3b2d180ea6d04c79730a"
+}

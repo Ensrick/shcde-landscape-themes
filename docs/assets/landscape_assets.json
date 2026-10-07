@@ -678,6 +678,73 @@
           "bytes": 8690
         }
       ]
+    },
+    {
+      "id": "jagobo_animated_oak",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "Jagobo",
+      "source": "https://sketchfab.com/3d-models/animated-oak-trees-fcb0374d91334eb7a119bfc316167f7e",
+      "license": "CC BY4.0",
+      "evidence": [
+        "https://api.sketchfab.com/v3/models/fcb0374d91334eb7a119bfc316167f7e",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "verified_on": "2026-10-07",
+      "use": "Kermes oak adaptation: preserve source wind, create growth/fall/harvest derivatives; CC BY attribution required.",
+      "files": [
+        {
+          "path": "assets_src/animated_oak_trees/source/AnimatedOak.glb",
+          "bytes": 85292716,
+          "sha256": "3ce5d70970aa242dcba86b05a6e4d73ef8e027517bee943f13b7257a0a5ed78a"
+        },
+        {
+          "path": "assets_src/animated_oak_trees/textures/oak_normal_3.png",
+          "bytes": 684768,
+          "sha256": "0bd4c289d6f23a53683f1fc328624f4538f18b64264025d9e9f6cb37c8e66ec9"
+        },
+        {
+          "path": "assets_src/animated_oak_trees/textures/oak_color_4.png",
+          "bytes": 664562,
+          "sha256": "b4a4d11f11a4adf0ee854903f5820b01ea7d82f4d3e340117e666b1d7ad75bb2"
+        },
+        {
+          "path": "assets_src/animated_oak_trees/textures/bark_normal_0.png",
+          "bytes": 8549542,
+          "sha256": "fb6744a506871587da11e1c99626d64922bc35e2ef67705399f208598f2f2196"
+        },
+        {
+          "path": "assets_src/animated_oak_trees/textures/Image_0_1.png",
+          "bytes": 2130822,
+          "sha256": "40009258488e2fbc158ecab8b0de1dfdd9d80efa76c3bcfa91650b5d0ffe3a18"
+        },
+        {
+          "path": "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png",
+          "bytes": 2955056,
+          "sha256": "9b9dfd902c08e32b7cb36fff7e1e0c9dcce1f47d0f2b30b48753c8a79dc036bf"
+        }
+      ]
+    },
+    {
+      "id": "kermes_oak_geometry_helper_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Landscape Themes project; original tree_mesh helper retained",
+      "source": "tools/kermes_oak_mesh.py",
+      "license": "Project original art; public licence undecided",
+      "evidence": [
+        "Existing project geometry helper copied byte-for-byte from art/trees/tree_mesh.py; no external unidentified stone model",
+        "Cut copies weld glTF UV-seam vertices before clipping; standing donor topology and UV loops retained"
+      ],
+      "verified_on": "2026-10-07",
+      "use": "Separate oak lifecycle mesh preparation; preserve held forest helpers",
+      "files": [
+        {
+          "path": "tools/kermes_oak_mesh.py",
+          "sha256": "ed148d0915ccdde6969051d715bd2c5f59930a21373b4dc882280dfc13a3c4f8",
+          "bytes": 3797
+        }
+      ]
     }
   ]
 }

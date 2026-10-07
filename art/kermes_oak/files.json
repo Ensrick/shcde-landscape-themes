@@ -1,0 +1,31 @@
+{
+  "status": "PROPOSED",
+  "sha256": {
+    "native_tables.json": "5a9a6cc1283d1670faed6906d6e4baa8bbae7950096207d8a0c82a27007f5bc1",
+    "README.md": "d10479b84fdc50cbb72cddc73bf5922b1faf7b629819c64a4355f2c2f166bc77",
+    "candidate/r1/CREDITS.txt": "c76324f92f22efd4b58bb86e6963081d147b7c7604197a0e01c31aaf1080677a",
+    "candidate/r1/manifest.json": "12d1688fa69caf399b9a2ea8827b2ad1dd3bcf924ec3390f5873e745fbb83d1a",
+    "candidate/r1/trees.tsv": "00ce7f714a3628bf4fc0b6043e8ba1947ad76525dcacd49f3b39f47f3b0cbb13",
+    "candidate/r1/kermes01/view135/atlas.json": "64ed9112851a7574f625efe41428514e0b6b9b2f8b68f88fc4000d55cb02bbf2",
+    "candidate/r1/kermes01/view135/atlas.png": "054880818509f1e23f8c4783477f2e26159da5d20eff6b878885acf8c2d03cc1",
+    "candidate/r1/kermes01/view225/atlas.json": "a3f6981d01ce593c9c5acaa65639fe477c49938cd4a65a67ce3381e82db44356",
+    "candidate/r1/kermes01/view225/atlas.png": "24b337565f2a459faefe1b29f3ccc6cc626fe29476a91cae80c1d649b70a7099",
+    "candidate/r1/kermes01/view315/atlas.json": "94d35217ce205da5c7a3c58b99607e9db6c4380f7075ae046f033e82ee4f3bd4",
+    "candidate/r1/kermes01/view315/atlas.png": "58087ba3e46c69a7eaff5f12ced7165a24e0a1e503a2cc9d9116c9cd5efe8456",
+    "candidate/r1/kermes01/view45/atlas.json": "0a5272e70330e0321778b08398485d4cf47733916b53da9529549aac653d97ce",
+    "candidate/r1/kermes01/view45/atlas.png": "fcb325b5e1c893e4d6ce6bc5533895771cba18f7b92f49885aad6766c6e17dd2",
+    "review/r1/changes.md": "432ab8283eb91f45da9d08898573d2d187a9bd591276899570323369a7fbd7db",
+    "review/r1/checks.json": "fe87c731f46516043a9624d865bb144360632d6b95aed45faee95fd33ed31bb8",
+    "review/r1/felling.gif": "8b186ac88d999bc469c39ecb1bbcec674c2fcf17136f4bc35387e1cb78b15be1",
+    "review/r1/growth_four_views.png": "4105c4446b6a3380daff1449a13cc14599bc2b290e152878fb11b207338700f3",
+    "review/r1/gust.gif": "8832d0ceb4fa1e5cc856e30f191d6def347e82d1655d47f9c303a7ee464a93f0",
+    "review/r1/harvesting.gif": "036ef8103a1796e91f1ad6e6675ba871feba318bd51ce22d9afad2ded7d33132",
+    "review/r1/harvesting_four_views.png": "b3b26540c393302bf5f2f19eb44ad98b2243cad02fb0a5043b3a7cb33d5c674b",
+    "review/r1/manifest.json": "d77512800acf1ee432789ef38ca02dfbc9d9c987ebe009b86bf46ddac0b2b174",
+    "review/r1/native_contract.json": "d6e3e96c897a0723b44f665b0a20066077d2e6da46091eb4cc660426e03016eb",
+    "review/r1/render_metadata.json": "d24d050ae8b7fb875e7844a62413b68a76731103c81fcf63f44e166b2f81592d",
+    "review/r1/scene_checks.json": "2bbb868ae670ff468d182f6a99b53206fc2d2b6fcacb34ac9db0f079176d5e73",
+    "review/r1/wind_front.gif": "0cc8e70b198338634657a5f512b4b1745803330197852e4983f598d0d6c079d5",
+    "review/r1/wind_rear.gif": "0f7cbe81978b130397ed65a45c34f06b1f7301d3958e8fbf9c77657c55606daf"
+  }
+}

@@ -1,0 +1,1377 @@
+{
+  "tree": "kermes01",
+  "native_group": 70,
+  "input_sha256": {
+    "assets_src/animated_oak_trees/source/AnimatedOak.glb": "3ce5d70970aa242dcba86b05a6e4d73ef8e027517bee943f13b7257a0a5ed78a",
+    "assets_src/animated_oak_trees/textures/bark_normal_0.png": "fb6744a506871587da11e1c99626d64922bc35e2ef67705399f208598f2f2196",
+    "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png": "9b9dfd902c08e32b7cb36fff7e1e0c9dcce1f47d0f2b30b48753c8a79dc036bf",
+    "assets_src/animated_oak_trees/textures/Image_0_1.png": "40009258488e2fbc158ecab8b0de1dfdd9d80efa76c3bcfa91650b5d0ffe3a18",
+    "assets_src/animated_oak_trees/textures/oak_color_4.png": "b4a4d11f11a4adf0ee854903f5820b01ea7d82f4d3e340117e666b1d7ad75bb2",
+    "assets_src/animated_oak_trees/textures/oak_normal_3.png": "0bd4c289d6f23a53683f1fc328624f4538f18b64264025d9e9f6cb37c8e66ec9",
+    "tools/build_kermes_oak.py": "2be43dea114c8f70b8689a3d4f4411adabee55493011e4c16a4503ed343179c6",
+    "tools/kermes_oak_mesh.py": "ed148d0915ccdde6969051d715bd2c5f59930a21373b4dc882280dfc13a3c4f8",
+    "tools/finish_kermes_oak_materials.py": "7c2e1e2a09c2e237836c8d91734d27247b8ad214a1331316d09ab34201898b38",
+    "tools/settle_kermes_oak_fall.py": "5d5fdbfcbcfe7c6fb272429a7b2e4c3ca54ecd68affe0405389ff64aa0eb1136"
+  },
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "assets_src/animated_oak_trees/source/AnimatedOak.glb",
+      "assets_src/animated_oak_trees/textures/bark_normal_0.png",
+      "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png",
+      "assets_src/animated_oak_trees/textures/Image_0_1.png",
+      "assets_src/animated_oak_trees/textures/oak_color_4.png",
+      "assets_src/animated_oak_trees/textures/oak_normal_3.png",
+      "tools/kermes_oak_mesh.py"
+    ],
+    "registry_sha256": "ac1e5ef3dd96d432c832a436904d98ff826464b6a61b2cc502e7c31d6c8326a3"
+  },
+  "stages": {
+    "sapling": {
+      "height_m": 2.431999921798706,
+      "cut_m": 0.1547636313871904,
+      "hinge": [
+        -0.08346991240978241,
+        -0.03397725895047188,
+        0.1547636240720749
+      ],
+      "landing_angle_degrees": 82,
+      "harvest": [
+        {
+          "mode": "harvest00",
+          "kind": "log",
+          "remaining_height_fraction": 0.26,
+          "ground_min_z_m": 0.0044218190014362335
+        }
+      ],
+      "first_contact_degrees": 31.666264756404413
+    },
+    "young": {
+      "height_m": 3.8400001525878906,
+      "cut_m": 0.24436364607377487,
+      "hinge": [
+        -0.12321749329566956,
+        -0.05015690624713898,
+        0.24436365067958832
+      ],
+      "landing_angle_degrees": 82,
+      "harvest": [
+        {
+          "mode": "harvest00",
+          "kind": "crown",
+          "remaining_height_fraction": 0.78,
+          "ground_min_z_m": 0.0069817304611206055
+        },
+        {
+          "mode": "harvest01",
+          "kind": "log",
+          "remaining_height_fraction": 0.23,
+          "ground_min_z_m": 0.00698181614279747
+        }
+      ],
+      "first_contact_degrees": 33.526798041048096
+    },
+    "medium": {
+      "height_m": 5.119999885559082,
+      "cut_m": 0.32581817453557793,
+      "hinge": [
+        -0.1629650741815567,
+        -0.06633654981851578,
+        0.32581818103790283
+      ],
+      "landing_angle_degrees": 82,
+      "harvest": [
+        {
+          "mode": "harvest00",
+          "kind": "fall",
+          "remaining_height_fraction": 1
+        },
+        {
+          "mode": "harvest01",
+          "kind": "crown",
+          "remaining_height_fraction": 0.78,
+          "ground_min_z_m": 0.009308964014053345
+        },
+        {
+          "mode": "harvest02",
+          "kind": "log",
+          "remaining_height_fraction": 0.45,
+          "ground_min_z_m": 0.009309053421020508
+        },
+        {
+          "mode": "harvest03",
+          "kind": "log",
+          "remaining_height_fraction": 0.2,
+          "ground_min_z_m": 0.009309090673923492
+        }
+      ],
+      "first_contact_degrees": 33.75531909518031
+    },
+    "mature": {
+      "height_m": 6.400000095367432,
+      "cut_m": 0.4072727333415639,
+      "hinge": [
+        -0.19873788952827454,
+        -0.0808982327580452,
+        0.40727272629737854
+      ],
+      "landing_angle_degrees": 82,
+      "harvest": [
+        {
+          "mode": "harvest00",
+          "kind": "fall",
+          "remaining_height_fraction": 1
+        },
+        {
+          "mode": "harvest01",
+          "kind": "crown",
+          "remaining_height_fraction": 0.91,
+          "ground_min_z_m": 0.011636197566986084
+        },
+        {
+          "mode": "harvest02",
+          "kind": "crown",
+          "remaining_height_fraction": 0.81,
+          "ground_min_z_m": 0.011636197566986084
+        },
+        {
+          "mode": "harvest03",
+          "kind": "crown",
+          "remaining_height_fraction": 0.7,
+          "ground_min_z_m": 0.01163625717163086
+        },
+        {
+          "mode": "harvest04",
+          "kind": "log",
+          "remaining_height_fraction": 0.65,
+          "ground_min_z_m": 0.01163637638092041
+        },
+        {
+          "mode": "harvest05",
+          "kind": "log",
+          "remaining_height_fraction": 0.48,
+          "ground_min_z_m": 0.01163637638092041
+        },
+        {
+          "mode": "harvest06",
+          "kind": "log",
+          "remaining_height_fraction": 0.32,
+          "ground_min_z_m": 0.011636359617114067
+        },
+        {
+          "mode": "harvest07",
+          "kind": "log",
+          "remaining_height_fraction": 0.16,
+          "ground_min_z_m": 0.011636359617114067
+        },
+        {
+          "mode": "harvest08",
+          "kind": "stump",
+          "remaining_height_fraction": 0
+        }
+      ],
+      "first_contact_degrees": 34.458227523009555
+    }
+  },
+  "donor": "Jagobo Animated Oak Trees, first upright oak",
+  "source_wind_frames": [
+    0.0,
+    5.541666666666667,
+    11.083333333333334,
+    16.625,
+    22.166666666666668,
+    27.708333333333336,
+    33.25,
+    38.79166666666667,
+    44.333333333333336,
+    49.875,
+    55.41666666666667,
+    60.958333333333336,
+    66.5,
+    72.04166666666667,
+    77.58333333333334,
+    83.125,
+    88.66666666666667,
+    94.20833333333334,
+    99.75,
+    105.29166666666667,
+    110.83333333333334,
+    116.375,
+    121.91666666666667,
+    127.45833333333334,
+    133.0
+  ],
+  "leaf_note": "Compact evergreen-inspired material/crown adaptation; original lobed leaf atlas retained, exact botanical leaf fidelity not asserted.",
+  "status": "PROPOSED; complete lifecycle candidate; author review and live acceptance pending",
+  "frames": [
+    {
+      "id": 0,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 1
+    },
+    {
+      "id": 1,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 2
+    },
+    {
+      "id": 2,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 3
+    },
+    {
+      "id": 3,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 4
+    },
+    {
+      "id": 4,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 5
+    },
+    {
+      "id": 5,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 6
+    },
+    {
+      "id": 6,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 7
+    },
+    {
+      "id": 7,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 8
+    },
+    {
+      "id": 8,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 9
+    },
+    {
+      "id": 9,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 10
+    },
+    {
+      "id": 10,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 11
+    },
+    {
+      "id": 11,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 12
+    },
+    {
+      "id": 12,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 13
+    },
+    {
+      "id": 13,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 14
+    },
+    {
+      "id": 14,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 15
+    },
+    {
+      "id": 15,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 16
+    },
+    {
+      "id": 16,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 17
+    },
+    {
+      "id": 17,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 18
+    },
+    {
+      "id": 18,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 19
+    },
+    {
+      "id": 19,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 20
+    },
+    {
+      "id": 20,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 21
+    },
+    {
+      "id": 21,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 22
+    },
+    {
+      "id": 22,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 23
+    },
+    {
+      "id": 23,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 24
+    },
+    {
+      "id": 24,
+      "stage": "mature",
+      "mode": "standing",
+      "pose": 25
+    },
+    {
+      "id": 25,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 1
+    },
+    {
+      "id": 26,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 2
+    },
+    {
+      "id": 27,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 3
+    },
+    {
+      "id": 28,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 4
+    },
+    {
+      "id": 29,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 5
+    },
+    {
+      "id": 30,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 6
+    },
+    {
+      "id": 31,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 7
+    },
+    {
+      "id": 32,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 8
+    },
+    {
+      "id": 33,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 9
+    },
+    {
+      "id": 34,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 10
+    },
+    {
+      "id": 35,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 11
+    },
+    {
+      "id": 36,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 12
+    },
+    {
+      "id": 37,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 13
+    },
+    {
+      "id": 38,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 14
+    },
+    {
+      "id": 39,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 15
+    },
+    {
+      "id": 40,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 16
+    },
+    {
+      "id": 41,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 17
+    },
+    {
+      "id": 42,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 18
+    },
+    {
+      "id": 43,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 19
+    },
+    {
+      "id": 44,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 20
+    },
+    {
+      "id": 45,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 21
+    },
+    {
+      "id": 46,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 22
+    },
+    {
+      "id": 47,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 23
+    },
+    {
+      "id": 48,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 24
+    },
+    {
+      "id": 49,
+      "stage": "medium",
+      "mode": "standing",
+      "pose": 25
+    },
+    {
+      "id": 50,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 1
+    },
+    {
+      "id": 51,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 2
+    },
+    {
+      "id": 52,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 3
+    },
+    {
+      "id": 53,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 4
+    },
+    {
+      "id": 54,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 5
+    },
+    {
+      "id": 55,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 6
+    },
+    {
+      "id": 56,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 7
+    },
+    {
+      "id": 57,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 8
+    },
+    {
+      "id": 58,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 9
+    },
+    {
+      "id": 59,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 10
+    },
+    {
+      "id": 60,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 11
+    },
+    {
+      "id": 61,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 12
+    },
+    {
+      "id": 62,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 13
+    },
+    {
+      "id": 63,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 14
+    },
+    {
+      "id": 64,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 15
+    },
+    {
+      "id": 65,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 16
+    },
+    {
+      "id": 66,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 17
+    },
+    {
+      "id": 67,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 18
+    },
+    {
+      "id": 68,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 19
+    },
+    {
+      "id": 69,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 20
+    },
+    {
+      "id": 70,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 21
+    },
+    {
+      "id": 71,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 22
+    },
+    {
+      "id": 72,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 23
+    },
+    {
+      "id": 73,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 24
+    },
+    {
+      "id": 74,
+      "stage": "young",
+      "mode": "standing",
+      "pose": 25
+    },
+    {
+      "id": 75,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 1
+    },
+    {
+      "id": 76,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 2
+    },
+    {
+      "id": 77,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 3
+    },
+    {
+      "id": 78,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 4
+    },
+    {
+      "id": 79,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 5
+    },
+    {
+      "id": 80,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 6
+    },
+    {
+      "id": 81,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 7
+    },
+    {
+      "id": 82,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 8
+    },
+    {
+      "id": 83,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 9
+    },
+    {
+      "id": 84,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 10
+    },
+    {
+      "id": 85,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 11
+    },
+    {
+      "id": 86,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 12
+    },
+    {
+      "id": 87,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 13
+    },
+    {
+      "id": 88,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 14
+    },
+    {
+      "id": 89,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 15
+    },
+    {
+      "id": 90,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 16
+    },
+    {
+      "id": 91,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 17
+    },
+    {
+      "id": 92,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 18
+    },
+    {
+      "id": 93,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 19
+    },
+    {
+      "id": 94,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 20
+    },
+    {
+      "id": 95,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 21
+    },
+    {
+      "id": 96,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 22
+    },
+    {
+      "id": 97,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 23
+    },
+    {
+      "id": 98,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 24
+    },
+    {
+      "id": 99,
+      "stage": "sapling",
+      "mode": "standing",
+      "pose": 25
+    },
+    {
+      "id": 100,
+      "stage": "mature",
+      "mode": "fall",
+      "pose": 1
+    },
+    {
+      "id": 101,
+      "stage": "mature",
+      "mode": "fall",
+      "pose": 7
+    },
+    {
+      "id": 102,
+      "stage": "mature",
+      "mode": "fall",
+      "pose": 10
+    },
+    {
+      "id": 103,
+      "stage": "mature",
+      "mode": "fall",
+      "pose": 13
+    },
+    {
+      "id": 104,
+      "stage": "mature",
+      "mode": "fall",
+      "pose": 16
+    },
+    {
+      "id": 105,
+      "stage": "mature",
+      "mode": "fall",
+      "pose": 18
+    },
+    {
+      "id": 106,
+      "stage": "mature",
+      "mode": "fall",
+      "pose": 20
+    },
+    {
+      "id": 107,
+      "stage": "mature",
+      "mode": "fall",
+      "pose": 24
+    },
+    {
+      "id": 108,
+      "stage": "mature",
+      "mode": "fall",
+      "pose": 24,
+      "harvest_index": 0
+    },
+    {
+      "id": 109,
+      "stage": "mature",
+      "mode": "harvest01",
+      "pose": 24,
+      "harvest_index": 1
+    },
+    {
+      "id": 110,
+      "stage": "mature",
+      "mode": "harvest02",
+      "pose": 24,
+      "harvest_index": 2
+    },
+    {
+      "id": 111,
+      "stage": "mature",
+      "mode": "harvest03",
+      "pose": 24,
+      "harvest_index": 3
+    },
+    {
+      "id": 112,
+      "stage": "mature",
+      "mode": "harvest04",
+      "pose": 24,
+      "harvest_index": 4
+    },
+    {
+      "id": 113,
+      "stage": "mature",
+      "mode": "harvest05",
+      "pose": 24,
+      "harvest_index": 5
+    },
+    {
+      "id": 114,
+      "stage": "mature",
+      "mode": "harvest06",
+      "pose": 24,
+      "harvest_index": 6
+    },
+    {
+      "id": 115,
+      "stage": "mature",
+      "mode": "harvest07",
+      "pose": 24,
+      "harvest_index": 7
+    },
+    {
+      "id": 116,
+      "stage": "mature",
+      "mode": "stump",
+      "pose": 24,
+      "harvest_index": 8
+    },
+    {
+      "id": 117,
+      "stage": "medium",
+      "mode": "fall",
+      "pose": 1
+    },
+    {
+      "id": 118,
+      "stage": "medium",
+      "mode": "fall",
+      "pose": 7
+    },
+    {
+      "id": 119,
+      "stage": "medium",
+      "mode": "fall",
+      "pose": 10
+    },
+    {
+      "id": 120,
+      "stage": "medium",
+      "mode": "fall",
+      "pose": 13
+    },
+    {
+      "id": 121,
+      "stage": "medium",
+      "mode": "fall",
+      "pose": 16
+    },
+    {
+      "id": 122,
+      "stage": "medium",
+      "mode": "fall",
+      "pose": 18
+    },
+    {
+      "id": 123,
+      "stage": "medium",
+      "mode": "fall",
+      "pose": 20
+    },
+    {
+      "id": 124,
+      "stage": "medium",
+      "mode": "fall",
+      "pose": 24
+    },
+    {
+      "id": 125,
+      "stage": "medium",
+      "mode": "fall",
+      "pose": 24,
+      "harvest_index": 0
+    },
+    {
+      "id": 126,
+      "stage": "medium",
+      "mode": "harvest01",
+      "pose": 24,
+      "harvest_index": 1
+    },
+    {
+      "id": 127,
+      "stage": "medium",
+      "mode": "harvest02",
+      "pose": 24,
+      "harvest_index": 2
+    },
+    {
+      "id": 128,
+      "stage": "medium",
+      "mode": "harvest03",
+      "pose": 24,
+      "harvest_index": 3
+    },
+    {
+      "id": 129,
+      "stage": "young",
+      "mode": "fall",
+      "pose": 1
+    },
+    {
+      "id": 130,
+      "stage": "young",
+      "mode": "fall",
+      "pose": 7
+    },
+    {
+      "id": 131,
+      "stage": "young",
+      "mode": "fall",
+      "pose": 10
+    },
+    {
+      "id": 132,
+      "stage": "young",
+      "mode": "fall",
+      "pose": 13
+    },
+    {
+      "id": 133,
+      "stage": "young",
+      "mode": "fall",
+      "pose": 16
+    },
+    {
+      "id": 134,
+      "stage": "young",
+      "mode": "fall",
+      "pose": 18
+    },
+    {
+      "id": 135,
+      "stage": "young",
+      "mode": "fall",
+      "pose": 20
+    },
+    {
+      "id": 136,
+      "stage": "young",
+      "mode": "fall",
+      "pose": 24
+    },
+    {
+      "id": 137,
+      "stage": "young",
+      "mode": "harvest00",
+      "pose": 24,
+      "harvest_index": 0
+    },
+    {
+      "id": 138,
+      "stage": "young",
+      "mode": "harvest01",
+      "pose": 24,
+      "harvest_index": 1
+    },
+    {
+      "id": 139,
+      "stage": "sapling",
+      "mode": "fall",
+      "pose": 1
+    },
+    {
+      "id": 140,
+      "stage": "sapling",
+      "mode": "fall",
+      "pose": 9
+    },
+    {
+      "id": 141,
+      "stage": "sapling",
+      "mode": "fall",
+      "pose": 13
+    },
+    {
+      "id": 142,
+      "stage": "sapling",
+      "mode": "fall",
+      "pose": 17
+    },
+    {
+      "id": 143,
+      "stage": "sapling",
+      "mode": "fall",
+      "pose": 20
+    },
+    {
+      "id": 144,
+      "stage": "sapling",
+      "mode": "fall",
+      "pose": 24
+    },
+    {
+      "id": 145,
+      "stage": "sapling",
+      "mode": "harvest00",
+      "pose": 24,
+      "harvest_index": 0
+    },
+    {
+      "id": 146,
+      "stage": "mature",
+      "mode": "withered",
+      "pose": 13
+    },
+    {
+      "id": 147,
+      "stage": "mature",
+      "mode": "stump",
+      "pose": 13
+    }
+  ],
+  "scene_sha256": "56544bb29059676fb256825c7ce348335281efc30304dfc0535c13867e27824f",
+  "lighting": {
+    "sun": 6.38,
+    "world": 1.7051999999999998,
+    "fills": [
+      754,
+      116
+    ],
+    "elevation": 30,
+    "native_pixels_per_m": 45.25966850828729
+  },
+  "material_finish": {
+    "leaf_multiply": {
+      "strength": 0.85,
+      "linear_rgb": [
+        0.36,
+        0.56,
+        0.33
+      ]
+    },
+    "geometry_animation_light_preserved": true,
+    "before_scene_sha256": "218c265fa33f89f66b1829d3d3846f4c10bd1276273d15c1fdfbee4939170892"
+  },
+  "fall_finish": {
+    "before_scene_sha256": "2369f74e2d208df35a4e9b86da22dbae0406ccb1298cfa579af3d76e446a6bf6",
+    "landing_degrees": 82,
+    "ground": {
+      "sapling": {
+        "per_pose_ground_min": [
+          0.1547636240720749,
+          0.15411363542079926,
+          0.15294377505779266,
+          0.15138445794582367,
+          0.14917725324630737,
+          0.1463259756565094,
+          0.14283838868141174,
+          0.13821685314178467,
+          0.13250313699245453,
+          0.1256473958492279,
+          0.1175435483455658,
+          0.02264627441763878,
+          0.004421815276145935,
+          0.004421830177307129,
+          0.004421830177307129,
+          0.004421830177307129,
+          0.004421830177307129,
+          0.004421830177307129,
+          0.004421830177307129,
+          0.004421815276145935,
+          0.004421830177307129,
+          0.004421830177307129,
+          0.004421830177307129,
+          0.004421815276145935
+        ],
+        "ground_factors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.23464431824479448,
+          0.4545883131853555,
+          0.6211585246245491,
+          0.7303752490713802,
+          0.8175967320617625,
+          0.8994958184898639,
+          0.9669063509174123,
+          0.9999997519542174,
+          0.984593800667067,
+          0.9901028481980745,
+          0.9967034530114351,
+          0.9999997519542174
+        ],
+        "standing_preserved": true
+      },
+      "young": {
+        "per_pose_ground_min": [
+          0.24436365067958832,
+          0.24340415000915527,
+          0.2416772097349167,
+          0.23937536776065826,
+          0.23611710965633392,
+          0.23190805315971375,
+          0.22675973176956177,
+          0.21993745863437653,
+          0.21150293946266174,
+          0.2013825625181198,
+          0.18941974639892578,
+          0.11006056517362595,
+          0.0069818198680877686,
+          0.006981790065765381,
+          0.006981790065765381,
+          0.006981849670410156,
+          0.006981849670410156,
+          0.006981849670410156,
+          0.006981849670410156,
+          0.006981790065765381,
+          0.006981849670410156,
+          0.006981849670410156,
+          0.006981849670410156,
+          0.006981790065765381
+        ],
+        "ground_factors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.18019040007902476,
+          0.4158984624540198,
+          0.5943598073121529,
+          0.7113427104606694,
+          0.8047451129336821,
+          0.8924278350885331,
+          0.9645827950327823,
+          0.9999997519542174,
+          0.9835124919837287,
+          0.9894084039494861,
+          0.9964721083511493,
+          0.9999997519542174
+        ],
+        "standing_preserved": true
+      },
+      "medium": {
+        "per_pose_ground_min": [
+          0.32581818103790283,
+          0.32454913854599,
+          0.3222651481628418,
+          0.31922078132629395,
+          0.31491145491600037,
+          0.30934464931488037,
+          0.3025355935096741,
+          0.29351258277893066,
+          0.28235724568367004,
+          0.2689722180366516,
+          0.25315043330192566,
+          0.15822511911392212,
+          0.009309083223342896,
+          0.009309113025665283,
+          0.009309053421020508,
+          0.009309053421020508,
+          0.009309053421020508,
+          0.009309053421020508,
+          0.009309053421020508,
+          0.009309053421020508,
+          0.009309053421020508,
+          0.009309053421020508,
+          0.009309053421020508,
+          0.009309053421020508
+        ],
+        "ground_factors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.17327100819614716,
+          0.4109823424800792,
+          0.5909546182872812,
+          0.7089243568967876,
+          0.8031119899891415,
+          0.8915297442602832,
+          0.9642876149889056,
+          0.9999997519542174,
+          0.9833751877900666,
+          0.9893201315076331,
+          0.9964426433291099,
+          0.9999997519542174
+        ],
+        "standing_preserved": true
+      },
+      "mature": {
+        "per_pose_ground_min": [
+          0.40727272629737854,
+          0.4057251214981079,
+          0.4029397666454315,
+          0.399227112531662,
+          0.39397183060646057,
+          0.3871830403804779,
+          0.3788793087005615,
+          0.3678756356239319,
+          0.3542715907096863,
+          0.33794838190078735,
+          0.31865352392196655,
+          0.2408231794834137,
+          0.01163637638092041,
+          0.01163637638092041,
+          0.011636376380920188,
+          0.01163637638092041,
+          0.01163625717163086,
+          0.01163625717163086,
+          0.01163625717163086,
+          0.01163625717163086,
+          0.01163625717163086,
+          0.01163625717163086,
+          0.01163625717163086,
+          0.01163625717163086
+        ],
+        "ground_factors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.15165259950509524,
+          0.39562240180877634,
+          0.580315426157809,
+          0.7013684496962241,
+          0.7980097692122073,
+          0.8887236786326828,
+          0.963365092503988,
+          0.9999997519542174,
+          0.9829458843732869,
+          0.9890442456609841,
+          0.9963508521731903,
+          0.9999997519542174
+        ],
+        "standing_preserved": true
+      }
+    },
+    "protected_geometry_hashes": {
+      "mature_LEAVES": "055a278b23786ae72a4753db1b00487d22c4fe82b0d61c6ce52b9b872f595e61",
+      "mature_STUMP": "aab587ffd144a6a15f7671e506a00089d45963e0cc39c2cea93899f874e464a2",
+      "mature_TRUNK_BRANCHES": "2a95bf757bfebf90f6d3536fc8ac9d3ac60f977e57ab08af6032958902d1f941",
+      "mature_WITHERED_LEAVES": "055a278b23786ae72a4753db1b00487d22c4fe82b0d61c6ce52b9b872f595e61",
+      "mature_WITHERED_TRUNK_BRANCHES": "2a95bf757bfebf90f6d3536fc8ac9d3ac60f977e57ab08af6032958902d1f941",
+      "medium_LEAVES": "15f86a9083a8854af06b5e5e4364cab599b4f3a234fa99a3db5923c98da70621",
+      "medium_STUMP": "562c0b4c6f0abb5152a55ec24d8e8b7b833a86ef76642dbee7c1c3a152d88d9d",
+      "medium_TRUNK_BRANCHES": "3844f519b1ea207602bebb5c584bebfe05d48730853b3a44df6b291e61482054",
+      "sapling_LEAVES": "2b67d805f1899ff0f6d72ed6f51abdcd3dc6b3614e554ac4db832a0e834f7ef8",
+      "sapling_STUMP": "1d3e30154a3ec6fa6ebf2a43b3bc60121036cb57a4b4f01288fe5209f2e79028",
+      "sapling_TRUNK_BRANCHES": "98921dfd1fde3a0ff34b61e0defd6e30c71a6230e4651693416ecfa91032d0bb",
+      "young_LEAVES": "778de9ef52ab7e374313c3290fc370d88dde734827d1fc0929e6944f4a013610",
+      "young_STUMP": "bfb380ca693535f525fabe0004c8cd00a2ca2c1379ffed76301b73356f23a32f",
+      "young_TRUNK_BRANCHES": "d99791be68989192005ab7a5b76d7ebc47f65d27f502f12f1b7c5017d19db91b"
+    }
+  }
+}

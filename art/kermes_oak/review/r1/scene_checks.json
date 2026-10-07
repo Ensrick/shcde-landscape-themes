@@ -1,0 +1,171 @@
+{
+  "pass": true,
+  "scene_sha256": "56544bb29059676fb256825c7ce348335281efc30304dfc0535c13867e27824f",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "assets_src/animated_oak_trees/source/AnimatedOak.glb",
+      "assets_src/animated_oak_trees/textures/bark_normal_0.png",
+      "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png",
+      "assets_src/animated_oak_trees/textures/Image_0_1.png",
+      "assets_src/animated_oak_trees/textures/oak_color_4.png",
+      "assets_src/animated_oak_trees/textures/oak_normal_3.png",
+      "tools/kermes_oak_mesh.py"
+    ],
+    "registry_sha256": "ac1e5ef3dd96d432c832a436904d98ff826464b6a61b2cc502e7c31d6c8326a3"
+  },
+  "poses_checked": 25,
+  "records": [
+    {
+      "pose": 1,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.1547636240720749,
+      "standing_max_step_m": 0
+    },
+    {
+      "pose": 2,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.15411363542079926,
+      "standing_max_step_m": 0.01940031163394451
+    },
+    {
+      "pose": 3,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.15294377505779266,
+      "standing_max_step_m": 0.01940470188856125
+    },
+    {
+      "pose": 4,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.15138445794582367,
+      "standing_max_step_m": 0.012288522906601429
+    },
+    {
+      "pose": 5,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.14917726814746857,
+      "standing_max_step_m": 0.01922623999416828
+    },
+    {
+      "pose": 6,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.1463259756565094,
+      "standing_max_step_m": 0.015611623413860798
+    },
+    {
+      "pose": 7,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.14283838868141174,
+      "standing_max_step_m": 0.02239273488521576
+    },
+    {
+      "pose": 8,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.13821686804294586,
+      "standing_max_step_m": 0.018924811854958534
+    },
+    {
+      "pose": 9,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.13250313699245453,
+      "standing_max_step_m": 0.017116812989115715
+    },
+    {
+      "pose": 10,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.1256473958492279,
+      "standing_max_step_m": 0.023632148280739784
+    },
+    {
+      "pose": 11,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.1175435483455658,
+      "standing_max_step_m": 0.013110678642988205
+    },
+    {
+      "pose": 12,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.022646211087703705,
+      "standing_max_step_m": 0.020208394154906273
+    },
+    {
+      "pose": 13,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.00442185252904892,
+      "standing_max_step_m": 0.026015546172857285
+    },
+    {
+      "pose": 14,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004422076046466827,
+      "standing_max_step_m": 0.01995719224214554
+    },
+    {
+      "pose": 15,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004421710968017578,
+      "standing_max_step_m": 0.019654816016554832
+    },
+    {
+      "pose": 16,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004421979188919067,
+      "standing_max_step_m": 0.009769986383616924
+    },
+    {
+      "pose": 17,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.0044221580028533936,
+      "standing_max_step_m": 0.02163458988070488
+    },
+    {
+      "pose": 18,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004421740770339966,
+      "standing_max_step_m": 0.015685753896832466
+    },
+    {
+      "pose": 19,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.0044219717383384705,
+      "standing_max_step_m": 0.020816311240196228
+    },
+    {
+      "pose": 20,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004421651363372803,
+      "standing_max_step_m": 0.021005729213356972
+    },
+    {
+      "pose": 21,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004421859979629517,
+      "standing_max_step_m": 0.009714529849588871
+    },
+    {
+      "pose": 22,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004421979188919067,
+      "standing_max_step_m": 0.018288420513272285
+    },
+    {
+      "pose": 23,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004422008991241455,
+      "standing_max_step_m": 0.005641461815685034
+    },
+    {
+      "pose": 24,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004421651363372803,
+      "standing_max_step_m": 0.018295710906386375
+    },
+    {
+      "pose": 25,
+      "standing_min_z": 0.0,
+      "fall_min_z": 0.004421651363372803,
+      "standing_max_step_m": 0.0182707030326128
+    }
+  ],
+  "note": "Independent evaluated vertices at all native wind/fall poses, not proof of live placement/render binding or artistic acceptance."
+}

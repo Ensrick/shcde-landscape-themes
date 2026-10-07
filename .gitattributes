@@ -27,3 +27,6 @@ tools/terrain_texture_material_r8.py text eol=lf
 tools/append_terrain_stones_r8.py text eol=lf
 tools/render_terrain_texture_r8.py text eol=lf
 tools/preview_terrain_texture_r8.py text eol=lf
+tools/*kermes_oak*.py text eol=lf
+# Review/candidate receipts and TSVs are byte-pinned to rendered output.
+art/kermes_oak/** -text whitespace=cr-at-eol
