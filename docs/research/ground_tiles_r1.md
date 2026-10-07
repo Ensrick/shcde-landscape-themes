@@ -167,3 +167,42 @@ with the game closed. No game launch, desktop control or other plugin write.
 
 State before running the installer: **staged**. The receipt and the subsequent
 installation record establish INSTALLED; they do not establish ACCEPTED.
+
+
+## Installed record — 2026-10-06 (23:59 America/Chicago)
+
+State **INSTALLED**, backlog **QA**, in-game acceptance pending. Installed from
+`960ec39d4f786b461158ab52f5683b4bc33b6f71`, version **0.2.7**. The committed
+snapshot build completed with zero warnings/errors. All **2,805 installed
+files** match the full staged hashes; an independent rehash verified both the
+installed plugin and the complete prior-plugin backup. **142 object/other
+files** are unchanged, including live trees, houses and olive art. All 772
+retained rock/cliff rows and their PNGs match the previous live package.
+
+The installed root table has **912** macros; the supplemental table has **1,809**
+entries: GM2 512, GM3 512, GM5 13, GM56 740, GM9 32. This replaces the old
+supplemental macro imports so they cannot override the approved R1 soil.
+Marsh, pitch, beach and the other water/unused ground frames remain native.
+No game was launched and no other plugin or configuration file was written.
+
+Live receipt: `runtime/out/ground-r1-installed.json` (generated, authoritative).
+Backup: `runtime/backups/20261006-235830-ground-r1-install/plugin`.
+DLL SHA-256: `598d27b0d7beb1436157d2e48906096b2e8b6e9f047cc32c3928dbbfdba6bafb`.
+The installer recorded **1352** unrelated plugin/config length-time
+fingerprints with **zero** observed changes. These fingerprints are a scoped
+write check; they are not a full content hash audit of every other plugin.
+
+Author test checklist:
+
+1. Enable Byzantine on a test map; compare Earth, Earth/Stones, Thin Scrub,
+   Thick Scrub, Oasis and Driven. Check sparse/medium/lush coverage and soil tone.
+2. Mix the brushes side-by-side and inspect large flat areas in each map view.
+   Look for gaps, seams, raised soil, obvious repeats or grass reverting to SH1.
+3. Raise/lower terrain: inspect slope tops and vertical sides for full coverage,
+   no blue/missing texture, and plausible relief matching the new Earth.
+4. Check sandy water banks against native marsh, pitch and beach; confirm that
+   water and embedded coastal rocks remain intact.
+5. Switch Desert/back, save/reload the Byzantine map and load an ordinary map.
+   Check that the theme stays per-map and original terrain restores correctly.
+
+Game draw routing, visual joins and map-save acceptance still require that review.
