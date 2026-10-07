@@ -1,0 +1,56 @@
+{
+  "state": "PROPOSED",
+  "installed": false,
+  "author": "Astra (ChatGPT Codex); built-in image_gen sources directed by the author",
+  "recipe": "Periodic-plus-smooth FFT boundary preparation; mean-centred colour multipliers; original PBR microdetail retained by the Blender material.",
+  "input_sha256": {
+    "tools/prepare_terrain_texture_r7.py": "835f047e8e255a24daabe17b4969f99aa63219085b3b891500b5407d88ec268b",
+    "assets_src/terrain_texture_r7/soil_ai_raw.png": "1d18e8a49a062551bc850171b76b3097dc82cb9f1133e035ed8076d025154885",
+    "assets_src/terrain_texture_r7/limestone_ai_raw.png": "fc0e8384ac5ffabbdeac70a9bc12c701066af07af5c7e6af06526d1016189bbc",
+    "assets_src/terrain_texture_r7/prompts.json": "f5a96c11fc9b7af135e6f2e9ac8d8c8253745d2847a648151aef6093c9f66dd6"
+  },
+  "maps": {
+    "soil": {
+      "path": "assets_src/terrain_texture_r7/soil_variation.png",
+      "sha256": "5ac321b98e4bf26f136ea65f289e69c6fd615d5b641a5b9275661ff34fd50dc8",
+      "colour_space": "Non-Color; shader doubles encoded RGB to obtain linear multipliers",
+      "working_size": [
+        1024,
+        1024
+      ],
+      "filter_sigma_source_px": 8.0,
+      "channel_mean_multiplier": [
+        0.9999832228118298,
+        0.9999606487797755,
+        0.9998960083606196
+      ],
+      "multiplier_limits": [
+        0.8,
+        1.2
+      ],
+      "target_p90_variation": 0.12,
+      "mean_wrap_edge_delta_encoded": 0.37076822916666663
+    },
+    "limestone": {
+      "path": "assets_src/terrain_texture_r7/limestone_variation.png",
+      "sha256": "c50ed628c78aa493710cedd620fd4a7327ba129eba079941e9944d27d0974093",
+      "colour_space": "Non-Color; shader doubles encoded RGB to obtain linear multipliers",
+      "working_size": [
+        1024,
+        1024
+      ],
+      "filter_sigma_source_px": 2.0,
+      "channel_mean_multiplier": [
+        1.0000208910773782,
+        1.0000275331384996,
+        1.0000501969281366
+      ],
+      "multiplier_limits": [
+        0.72,
+        1.28
+      ],
+      "target_p90_variation": 0.18,
+      "mean_wrap_edge_delta_encoded": 2.19580078125
+    }
+  }
+}

@@ -541,6 +541,72 @@
           "bytes": 9456
         }
       ]
+    },
+    {
+      "id": "terrain_texture_r7_ai_sources",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), author-directed built-in image_gen generation/edit",
+      "source": "assets_src/terrain_texture_r7/prompts.json; tools/prepare_terrain_texture_r7.py; tools/terrain_texture_material_r7.py",
+      "license": "Original project AI-assisted art; public art licence not yet designated. Soil edit reference is verified Poly Haven Dirt CC0. No CC0 licence is inferred for the generated outputs.",
+      "evidence": [
+        "Built-in image_gen edited the registered Poly Haven Dirt diffuse map and generated a new unlit limestone texture on2026-10-07. Exact prompts, untouched tool outputs and deterministic preparation are preserved.",
+        "Colour multiplier maps derive from those recorded outputs, mean-centred and made periodic; original PBR maps and stone geometry remain separately credited. No native game render was sent to image_gen."
+      ],
+      "verified_on": "2026-10-07",
+      "use": "R7 texture-only material preview; not installed",
+      "files": [
+        {
+          "path": "assets_src/terrain_texture_r7/limestone_ai_raw.png",
+          "sha256": "fc0e8384ac5ffabbdeac70a9bc12c701066af07af5c7e6af06526d1016189bbc",
+          "bytes": 4087228
+        },
+        {
+          "path": "assets_src/terrain_texture_r7/limestone_variation.png",
+          "sha256": "c50ed628c78aa493710cedd620fd4a7327ba129eba079941e9944d27d0974093",
+          "bytes": 1067144
+        },
+        {
+          "path": "assets_src/terrain_texture_r7/preparation.json",
+          "sha256": "62bc999170ba315f7f4c9fef3928cd028b8489cfb59e76587e0e39b0b01f9820",
+          "bytes": 2156
+        },
+        {
+          "path": "assets_src/terrain_texture_r7/prompts.json",
+          "sha256": "f5a96c11fc9b7af135e6f2e9ac8d8c8253745d2847a648151aef6093c9f66dd6",
+          "bytes": 2418
+        },
+        {
+          "path": "assets_src/terrain_texture_r7/soil_ai_raw.png",
+          "sha256": "1d18e8a49a062551bc850171b76b3097dc82cb9f1133e035ed8076d025154885",
+          "bytes": 2908198
+        },
+        {
+          "path": "assets_src/terrain_texture_r7/soil_variation.png",
+          "sha256": "5ac321b98e4bf26f136ea65f289e69c6fd615d5b641a5b9275661ff34fd50dc8",
+          "bytes": 534778
+        },
+        {
+          "path": "tools/prepare_terrain_texture_r7.py",
+          "sha256": "835f047e8e255a24daabe17b4969f99aa63219085b3b891500b5407d88ec268b",
+          "bytes": 3904
+        },
+        {
+          "path": "tools/terrain_texture_material_r7.py",
+          "sha256": "b6ed5de1641e6b6a41efadeb01c0bb412167c20311df09633b2f5be96c1f3dc7",
+          "bytes": 5218
+        },
+        {
+          "path": "tools/render_terrain_texture_r7.py",
+          "sha256": "cead33c783fdfa99f9feb14aea1aefec766ff3720afd164050049e89be0f0781",
+          "bytes": 3516
+        },
+        {
+          "path": "tools/preview_terrain_texture_r7.py",
+          "sha256": "28e7f7b3cf2518409833a24e29eefd991eada93c2cab4fe398696e8113304307",
+          "bytes": 7976
+        }
+      ]
     }
   ]
 }

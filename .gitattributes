@@ -11,3 +11,11 @@ tools/render_mediterranean_rocky_r3.py text eol=lf
 
 tools/render_terrain_shadow_r6.py text eol=lf
 tools/preview_terrain_shadow_r6.py text eol=lf
+
+# R7 registered texture preparation and material recipe hashes.
+tools/prepare_terrain_texture_r7.py text eol=lf
+tools/terrain_texture_material_r7.py text eol=lf
+tools/render_terrain_texture_r7.py text eol=lf
+# Frozen source receipts/prompts retain exact bytes used by the render gate.
+assets_src/terrain_texture_r7/*.json -text whitespace=cr-at-eol
+tools/preview_terrain_texture_r7.py text eol=lf

@@ -65,3 +65,17 @@ Recipe hash registered before use; public original-art licence remains undecided
 `tools/preview_terrain_shadow_r6.py` is the companion original finishing/review
 recipe by the same author: source-derived coverage, milder grass enhancement
 and shade-preserving soil grade. No new texture source or manually painted mask.
+
+
+## AI-assisted terrain source textures R7 (2026-10-07)
+
+Author-directed built-in `image_gen` outputs, prepared by Astra (ChatGPT Codex):
+`assets_src/terrain_texture_r7/soil_ai_raw.png` edits the verified Poly Haven
+Dirt diffuse reference (CC0); `limestone_ai_raw.png` is a new generated unlit
+mineral texture with no external image reference. Exact prompts, raw outputs,
+input/output hashes and mean-centred periodic preparation are preserved in the
+round source folder and registered before rendering. The source maps feed the
+3D material via `terrain_texture_material_r7.py`; no final terrain render was
+generated or edited by AI. Original PBR grain/normals and procedural limestone
+geometry remain in use with their existing credits. No public licence is
+inferred for AI-assisted project art; the owner decides the release licence.
