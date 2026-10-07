@@ -607,6 +607,77 @@
           "bytes": 7976
         }
       ]
+    },
+    {
+      "id": "terrain_texture_r8_ai_sources",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), author-directed built-in image_gen generation/edit",
+      "source": "assets_src/terrain_texture_r8/prompts.json; tools/prepare_terrain_texture_r8.py; tools/terrain_texture_material_r8.py; tools/append_terrain_stones_r8.py",
+      "license": "Original project AI-assisted/procedural art; public art licence not yet designated. Inherited Poly Haven Dirt and grass retain their recorded CC0 licences. Reference photos are not embedded or submitted to image_gen.",
+      "evidence": [
+        "Exact edit prompts and raw outputs retained, with R7 edit target hashes. Sunny Greek-country photographic palette studied verbally; Argolid photo Julien Seguinot CC BY-SA2.0. No photograph sampled into shaders or passed to image_gen.",
+        "Stronger periodic material colour multipliers preserve original PBR detail. Original appended Thin/Thick stone scatter uses existing registered shapes and preserves prior placement prefix. No final render AI edit."
+      ],
+      "verified_on": "2026-10-07",
+      "use": "R8 Greek-country source material preview and Thin/Thick stone additions; not installed",
+      "files": [
+        {
+          "path": "assets_src/terrain_texture_r8/limestone_ai_raw.png",
+          "sha256": "b58c5628e2883a675a8e8aad2a322d0da7d1da4da00b2d6c34b03d7bd3704733",
+          "bytes": 4296932
+        },
+        {
+          "path": "assets_src/terrain_texture_r8/limestone_variation.png",
+          "sha256": "1c88bdb3003ca05098cb79f426c423d3957df453ae2a60c69c373dca9003b21a",
+          "bytes": 1672290
+        },
+        {
+          "path": "assets_src/terrain_texture_r8/preparation.json",
+          "sha256": "ca8f6dc5ed38b2fa70c422bdd6768c81dd28cb0557d1f3ec02d1238e5e7134fa",
+          "bytes": 2200
+        },
+        {
+          "path": "assets_src/terrain_texture_r8/prompts.json",
+          "sha256": "7d616d8548e0ef40185541d2fbb916d6c4c05e6fcb65cb25e631360bc436c900",
+          "bytes": 4176
+        },
+        {
+          "path": "assets_src/terrain_texture_r8/soil_ai_raw.png",
+          "sha256": "35eeb0217160f5e408edc880c3ca0ced468a72bc8da9de2ce7985d588df98ff4",
+          "bytes": 3955266
+        },
+        {
+          "path": "assets_src/terrain_texture_r8/soil_variation.png",
+          "sha256": "9688689691b68589f89338caf324583259de2e3f0b9d1e05814f6f0af0a2b81b",
+          "bytes": 2009149
+        },
+        {
+          "path": "tools/prepare_terrain_texture_r8.py",
+          "sha256": "4ede11d009db4dea9012d7c9d31f3479ab8d0c58bc1a9a68f395de436afff2ae",
+          "bytes": 2625
+        },
+        {
+          "path": "tools/terrain_texture_material_r8.py",
+          "sha256": "5a5ea2432f91ff89adbef462ca61195319c0c380352f6db8fd42a53e4b7fe3ac",
+          "bytes": 5280
+        },
+        {
+          "path": "tools/append_terrain_stones_r8.py",
+          "sha256": "3bcbe871076f604b9d9753f0260ae700478737008028a0d61894e772a6394816",
+          "bytes": 3979
+        },
+        {
+          "path": "tools/render_terrain_texture_r8.py",
+          "sha256": "db0b01ebc6e77a05d650de7ab37f8512ffd7ead789f4423ce9a12149165ab47e",
+          "bytes": 4189
+        },
+        {
+          "path": "tools/preview_terrain_texture_r8.py",
+          "sha256": "5fb3d370911a703924676ec77a7e6e019f8f715c5b8d84057ba6199515639efe",
+          "bytes": 8690
+        }
+      ]
     }
   ]
 }

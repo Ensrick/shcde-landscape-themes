@@ -1,0 +1,57 @@
+{
+  "state": "PROPOSED",
+  "installed": false,
+  "author": "Astra (ChatGPT Codex); author-directed built-in image_gen",
+  "recipe": "Periodic-plus-smooth boundary preparation, lightly filtered source grain, pronounced mean-centred linear RGB multipliers; original PBR normals retained.",
+  "input_sha256": {
+    "tools/prepare_terrain_texture_r8.py": "4ede11d009db4dea9012d7c9d31f3479ab8d0c58bc1a9a68f395de436afff2ae",
+    "tools/prepare_terrain_texture_r7.py": "835f047e8e255a24daabe17b4969f99aa63219085b3b891500b5407d88ec268b",
+    "assets_src/terrain_texture_r8/prompts.json": "7d616d8548e0ef40185541d2fbb916d6c4c05e6fcb65cb25e631360bc436c900",
+    "assets_src/terrain_texture_r8/soil_ai_raw.png": "35eeb0217160f5e408edc880c3ca0ced468a72bc8da9de2ce7985d588df98ff4",
+    "assets_src/terrain_texture_r8/limestone_ai_raw.png": "b58c5628e2883a675a8e8aad2a322d0da7d1da4da00b2d6c34b03d7bd3704733"
+  },
+  "maps": {
+    "soil": {
+      "path": "assets_src/terrain_texture_r8/soil_variation.png",
+      "sha256": "9688689691b68589f89338caf324583259de2e3f0b9d1e05814f6f0af0a2b81b",
+      "colour_space": "Non-Color; multiply encoded RGB by2 for linear multiplier",
+      "working_size": [
+        1024,
+        1024
+      ],
+      "filter_sigma_source_px": 0.7,
+      "multiplier_limits": [
+        0.43999999999999995,
+        1.56
+      ],
+      "target_p90_variation": 0.36,
+      "channel_mean_multiplier": [
+        0.9999944275500727,
+        0.9995287577311198,
+        0.9976590025658701
+      ],
+      "mean_wrap_edge_delta_encoded": 4.4521484375
+    },
+    "limestone": {
+      "path": "assets_src/terrain_texture_r8/limestone_variation.png",
+      "sha256": "1c88bdb3003ca05098cb79f426c423d3957df453ae2a60c69c373dca9003b21a",
+      "colour_space": "Non-Color; multiply encoded RGB by2 for linear multiplier",
+      "working_size": [
+        1024,
+        1024
+      ],
+      "filter_sigma_source_px": 1.2,
+      "multiplier_limits": [
+        0.38,
+        1.62
+      ],
+      "target_p90_variation": 0.4,
+      "channel_mean_multiplier": [
+        0.9999943677116843,
+        0.9999929989085478,
+        1.0000828911276425
+      ],
+      "mean_wrap_edge_delta_encoded": 3.8193359375
+    }
+  }
+}

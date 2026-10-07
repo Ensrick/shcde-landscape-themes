@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-07",
+  "mode": "built-in image_gen",
+  "soil": {
+    "prompt": "Use case: precise-object-edit. Asset type: seamless flat diffuse/base-colour texture for the sunlit GREEK COUNTRYSIDE, Mediterranean limestone soils of the Argolid and Peloponnese, for a strategy game viewed at extremely small sprite resolution. Edit target: the supplied previous dirt texture. It currently looks much too monotone and fine: make a STRONGLY more textured and mineral-varied version. Keep a dusty earthy warm brown base but add clearly distinct irregular patches of rusty terracotta, ochre brown, pale chalky beige dust, warm taupe and neutral limestone grey. Think dry exposed stony ground among Greek olive groves in bright summer sunshine, not desert dunes, dark wet mud or grey northern forest soil. Coarse natural embedded angular limestone grit and gravel should be visibly scattered and have varied sizes and colours; bring some of it up to about 1-2 percent of the image width so it survives downsampling. Broader broken-up mottling and mineral colour changes should be obvious, around 35-50 percent local value/colour variation, not almost invisible speckles. Dust must feel dry and chalky, porous and granular, with many small irregular aggregate fragments; avoid evenly spaced particles. Keep the overall warm earthy mean, do not bleach the entire surface. Full-frame perfectly flat top-down texture, no perspective, no landscape, plants, grass, paths, horizons, terrain humps, raised tile shapes, chunky slab paving or uniform rows. This is an ALBEDO texture only: colours inspired by sunny Greek photographs but uniform diffuse illumination, no strong painted directional shadows or highlights. Tileable/seamless matching edges, no text, borders or grid.",
+    "edit_target": "assets_src/terrain_texture_r7/soil_ai_raw.png",
+    "edit_target_sha256": "1d18e8a49a062551bc850171b76b3097dc82cb9f1133e035ed8076d025154885"
+  },
+  "limestone": {
+    "prompt": "Use case: precise-object-edit. Asset type: seamless limestone base-colour material texture for tiny strategy-game stones in the bright sunny GREEK COUNTRYSIDE, Argolid and Peloponnese. Input: supplied limestone texture is the edit target. Make its dusty mineral variation much more pronounced so it reads when reduced to a few pixels. Chalky warm beige and pale off-white limestone with irregular warm grey, ochre-brown and rusty terracotta mineral patches, broken veins and porous granular chips. Strong broad variations across each stone, not barely visible fine speckle. Dry weathered rough rock, dusty angular aggregate and coarse pores; occasional smoother mineral surfaces but not polished marble, not wet or dark. Colours inspired by bright summer Greek olive groves with exposed limestone: warm sun-soaked ochre earth, pale chalk and grey-brown stone. Preserve full-frame flat top-down material-texture layout; no perspective, no landscape, plants, grass, tile grid or text. Even diffuse illumination for ALBEDO, no painted directional sunshine or shadows. Seamless/tileable edges. Clearly varied but maintain an overall light sandy limestone colour.",
+    "edit_target": "assets_src/terrain_texture_r7/limestone_ai_raw.png",
+    "edit_target_sha256": "fc0e8384ac5ffabbdeac70a9bc12c701066af07af5c7e6af06526d1016189bbc"
+  },
+  "palette_study": {
+    "source": "https://commons.wikimedia.org/wiki/File:Rural_landscape_in_the_Argolid_countryside_(50451481806).jpg",
+    "author": "Julien Seguinot",
+    "license": "CC BY-SA 2.0",
+    "use": "Viewed for verbal palette guidance only; not passed to image_gen or sampled into texture maps.",
+    "verified_on": "2026-10-07",
+    "reference_photo_sha256": "1d010945ef99a40505ff055f77a85a7ca97c190716bff2966ae7c537bf3b7728"
+  },
+  "rejected_palette_study": {
+    "source": "https://commons.wikimedia.org/wiki/File:1.The_olive_grove.jpg",
+    "author": "Freideriki Dionysopoulou",
+    "license": "CC BY-SA 3.0",
+    "use": "Evaluated then rejected: gloomy image unsuitable for sunny palette. Not used as an image input.",
+    "verified_on": "2026-10-07",
+    "reference_photo_sha256": "781c6c6ea9f40d0d0b7a233a6476e7faea9dd29550a012ff84368c0df28d0141"
+  }
+}

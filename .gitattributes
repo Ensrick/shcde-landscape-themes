@@ -19,3 +19,11 @@ tools/render_terrain_texture_r7.py text eol=lf
 # Frozen source receipts/prompts retain exact bytes used by the render gate.
 assets_src/terrain_texture_r7/*.json -text whitespace=cr-at-eol
 tools/preview_terrain_texture_r7.py text eol=lf
+
+# R8 frozen source maps and registered recipes preserve exact LF bytes.
+assets_src/terrain_texture_r8/*.json text eol=lf
+tools/prepare_terrain_texture_r8.py text eol=lf
+tools/terrain_texture_material_r8.py text eol=lf
+tools/append_terrain_stones_r8.py text eol=lf
+tools/render_terrain_texture_r8.py text eol=lf
+tools/preview_terrain_texture_r8.py text eol=lf

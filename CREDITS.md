@@ -79,3 +79,28 @@ round source folder and registered before rendering. The source maps feed the
 generated or edited by AI. Original PBR grain/normals and procedural limestone
 geometry remain in use with their existing credits. No public licence is
 inferred for AI-assisted project art; the owner decides the release licence.
+
+
+## Greek-country terrain textures R8 (2026-10-07)
+
+Author-directed built-in `image_gen` edits of the project's R7 raw soil and
+limestone maps, prepared by Astra (ChatGPT Codex). Raw output files, exact prompts,
+edit-target SHA-256, neutral-centred periodic maps and authoring scripts are in
+`assets_src/terrain_texture_r8/` and the asset registry. No final terrain render
+is AI-edited. Original Poly Haven CC0 maps and original limestone meshes remain
+credited separately. Public release licence of original/AI-assisted art remains
+undecided; it is not automatically CC0.
+
+Palette reference, viewed only: [Rural landscape in the Argolid countryside](https://commons.wikimedia.org/wiki/File:Rural_landscape_in_the_Argolid_countryside_(50451481806).jpg),
+Julien Seguinot, [CC BY-SA2.0](https://creativecommons.org/licenses/by-sa/2.0/),
+verified2026-10-07. Sunny limestone/ochre/rust-brown colours inform a verbal prompt;
+no photograph pixels are redistributed in the assets, sampled into a map, or
+submitted to image_gen. The photo is retained only in the ignored authoring cache;
+its hash is in prompts.json. Also evaluated then rejected as unsuitable for sunny
+colour study: [1.The olive grove.jpg](https://commons.wikimedia.org/wiki/File:1.The_olive_grove.jpg),
+Freideriki Dionysopoulou, CC BY-SA3.0, verified2026-10-07. It is not used by R8.
+
+`tools/append_terrain_stones_r8.py` is original project work, deterministic new
+buried fragments on Thin and Thick grass. It reuses registered original R2 stone
+shapes and material, preserves the previous stone prefix, and lets real grass
+geometry obscure added stones. No unverified downloaded stone asset is used.
