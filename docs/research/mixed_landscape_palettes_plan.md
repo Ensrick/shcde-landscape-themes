@@ -1,6 +1,8 @@
 # Queued mixed-landscape editor palettes and Kermes oak — 2026-10-07
 
-**Design recorded; implementation queued under L-18/L-19. Nothing installed.**
+**Historical planning snapshot.** Current implementation and scope correction:
+[unified placement palettes](../../runtime/releases/mixed_palettes_r3/README.md).
+Installation authority is the versioned receipt, not this original queue status.
 Preserve current terrain candidates, native palms, pines/cypresses, both olive
 looks and all existing building variants. This is separate from ground-only
 R8 review; no source art or runtime is changed by this plan.

@@ -33,3 +33,6 @@ art/kermes_oak/** -text whitespace=cr-at-eol
 
 # Byte-pinned mixed-tree release sources and checks survive Windows clones.
 runtime/releases/mixed_palettes_r2/** text eol=lf
+runtime/releases/mixed_palettes_r3/** text eol=lf
+tools/*palettes_r3.py text eol=lf
+tools/*palette_cells_r3.py text eol=lf

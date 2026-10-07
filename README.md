@@ -1,5 +1,17 @@
 # Landscape themes for Stronghold Crusader: Definitive Edition (companion to shcde-byzantine-mod)
 
+**Current placement implementation:** [unified palette 0.4.0](runtime/releases/mixed_palettes_r3/README.md).
+One editor landscape dropdown changes future placements only. It replaces the
+rejected tree-only dropdown and map-wide ground switch. Terrain, trees/objects
+and available building variants can coexist on one map. Installation authority:
+[0.4.0 receipt](runtime/out/unified-palettes-r3-installed.json).
+The older canonical `runtime/src` is held by other work; do not install that
+map-wide implementation over this release. Asset installers must retain the
+per-placement routing and both palettes. Native menu art/text work is later.
+
+The following overview is historical; the current placement rules above and
+release README take precedence over its per-map description.
+
 A per-map Mediterranean landscape reskin as a BepInEx plugin on the SHCDE Script Extender. Part of
 the Byzantine project; shared rules and the backlog hierarchy are in ../shcde-byzantine-mod
 (README.md, CONVENTIONS.md, TRACKING.md).
