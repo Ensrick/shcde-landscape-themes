@@ -1,0 +1,24 @@
+{
+  "state": "PROPOSED",
+  "sha256": {
+    "changes.md": "75ea6ab66391d4f1ca673b9a00e6c4d121089df3f7c46aa374acfe17a2d08bc5",
+    "checks.json": "e0f23ad921cdcad62e89bae4d722a5589cad27991c3eb9e128a82eceb37cb365",
+    "felling_all_growth.gif": "5a81014a88e2037ea8c3ce22551496e5cb13780fd5238c2c98bed74d22892b89",
+    "felling_all_growth_contact.png": "66fb308ec4b8e2eede3190baa3068740c93467f9c6501697934d0d6ea2084b06",
+    "felling_before_after.gif": "b875e35a1d54612af270ca87d61ac0b13606a6f8b6181dd92a959bbda94b802b",
+    "felling_before_after_contact.png": "29b143320af168dac5fe6b858fb5c92f59146d6b38391aab03004a2ea670580d",
+    "felling_spring_four_views.gif": "0a46ffcaedddcf7fec89e978ba71374d78a8ff87ffa910172bcc79afcebe9cf6",
+    "felling_spring_four_views_contact.png": "ddb6ac519893a0fdf3481b9f4699f86b8696ffc54b67bcf8eb42bcd47b307c95",
+    "final_render_checks.json": "66248363471816136c6fd130a5f8d5bc1fc678921d2ff256f38d729f7a3deb6e",
+    "manifest.json": "4d74fa1d4f9518ba7a2d56a5b2396e21b400dc7bb7e0a2a21adde949541fa90d",
+    "README.md": "62c81d70c0a8b07bb8cd882f370b9c3577188226ccbf2a22b35bf3b0117be560",
+    "render_metadata.json": "9132fa037f356ca02302406276156b171af88e1cca2abbe04aac56ec6095dd03",
+    "review.json": "b2a86caaf26393374b66c7a7dbe5abfee0641718457f98cb6f4fbb23ffe34553"
+  },
+  "recipes_sha256": {
+    "spring_kermes_oak_r2.py": "8bfb1a5a29605b86a2688a4b98038742009bc650552ab57c793c696639cc404e",
+    "check_kermes_oak_spring_r2.py": "f13443d87385d20a4658b718b0a56c81c317b7158bb436c90a434fc64bfa9314",
+    "render_kermes_oak_spring_r2.py": "482ac673b540fac36766fe67e94c0d9727c104e9d6d9234eb95159ee8d25ce15",
+    "preview_kermes_oak_spring_r2.py": "1ff634d23bca2355aefae5e6f44f49d3b3c0674e427161bed4e9ad2e3fc95cf7"
+  }
+}

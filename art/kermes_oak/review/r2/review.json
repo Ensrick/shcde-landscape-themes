@@ -1,0 +1,21 @@
+{
+  "state": "PROPOSED fall-only correction",
+  "scene_sha256": "f8fa37b870ebf58d1cc2d15b1d727937fc62a28e26160e573640c8e4370b1cbe",
+  "base_scene_sha256": "56544bb29059676fb256825c7ce348335281efc30304dfc0535c13867e27824f",
+  "render_recipe_sha256": "482ac673b540fac36766fe67e94c0d9727c104e9d6d9234eb95159ee8d25ce15",
+  "preview_recipe_sha256": "1ff634d23bca2355aefae5e6f44f49d3b3c0674e427161bed4e9ad2e3fc95cf7",
+  "native_frame_count_unchanged": 148,
+  "image_resampling": false,
+  "frames_rendered": 32,
+  "durations_ms": [
+    180,
+    180,
+    180,
+    180,
+    180,
+    180,
+    180,
+    1100
+  ],
+  "live_game_timing_verified": false
+}

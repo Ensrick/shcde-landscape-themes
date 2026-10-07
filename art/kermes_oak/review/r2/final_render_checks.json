@@ -1,0 +1,26 @@
+{
+  "same_camera_recipe": true,
+  "views": [
+    {
+      "view": 45,
+      "maximum_rgba_difference": 0,
+      "different_pixels": 0
+    },
+    {
+      "view": 135,
+      "maximum_rgba_difference": 0,
+      "different_pixels": 0
+    },
+    {
+      "view": 225,
+      "maximum_rgba_difference": 0,
+      "different_pixels": 0
+    },
+    {
+      "view": 315,
+      "maximum_rgba_difference": 1,
+      "different_pixels": 1
+    }
+  ],
+  "note": "Independent rendered endpoint comparison; exact geometry/normals separately verified."
+}

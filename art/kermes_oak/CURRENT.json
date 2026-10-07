@@ -1,0 +1,14 @@
+{
+  "schema": "kermes_oak_action_authority/1",
+  "updated": "2026-10-07",
+  "state": "PROPOSED",
+  "complete_baseline": "art/kermes_oak/review/r1/",
+  "current_fall": "art/kermes_oak/review/r2/",
+  "local_scene": "work/kermes_oak_r2/lifecycle.blend",
+  "scene_sha256": "f8fa37b870ebf58d1cc2d15b1d727937fc62a28e26160e573640c8e4370b1cbe",
+  "changed": "fall contact, branch compression/rebound and retiming only",
+  "preserved": "standing/wind/growth, materials/light, harvested end states and runtime",
+  "author_verdict": "pending on R2 rebound",
+  "staged_package": "R1 only; art superseded, do not deploy without current FINAL and repackage",
+  "installed": "unchanged LandscapeThemes0.2.7"
+}
