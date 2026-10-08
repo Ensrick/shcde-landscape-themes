@@ -153,3 +153,13 @@ Young oak posture R6: original smooth stem correction, source landmark capture
 and review helpers by Astra (ChatGPT Codex); source geometry/textures/rig from
 Jagobo Animated Oak Trees, CC BY4.0 as credited above. No new external art.
 Recipe public licence remains undecided. Registered before scene use.
+## Olive leaf-only brightness review R1 and animal audit (2026-10-08)
+
+Native olive atlas, foliage mask and animal sprites: Firefly Studios,
+locally installed Stronghold Crusader Definitive Edition / Stronghold
+Definitive Edition assets. Proprietary native pixels remain in ignored local
+review caches, never this commit. No public redistribution permission is inferred.
+The existing installed olive treatment is refined using its native foliage
+mask; no third-party art is imported. `preview_olive_leaf_lift_r1.py` is an
+original deterministic project recipe by Astra (ChatGPT Codex), public art/recipe
+licensing undecided. Source hashes and exact checks accompany the local preview.
