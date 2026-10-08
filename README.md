@@ -56,3 +56,7 @@ stages, with nested branching as the tree develops. No further scaling; mature
 model and approved installed R3 remain unchanged. Wind R4 and slower gust timing
 are review candidates; the other two source oak shapes and export/live QA remain
 open under L-26. [Preservation audit](art/kermes_oak/review/young_canopy_r5/preservation_review.md).
+
+Young standing posture R6 is a separate [review](art/kermes_oak/review/young_posture_r6/changes.md):
+less curved main stem and8% shorter, keeping R5 branch development and other ages.
+Updated young lifecycle must follow shape approval before export; no install.

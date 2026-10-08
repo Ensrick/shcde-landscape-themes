@@ -59,3 +59,8 @@ tools/render_young_oak_r5.py text eol=lf
 tools/preview_young_oak_r5.py text eol=lf
 
 tools/check_young_oak_mature_r5.py text eol=lf
+
+tools/straighten_young_oak_r6.py text eol=lf
+tools/render_young_oak_r6.py text eol=lf
+tools/preview_young_oak_r6.py text eol=lf
+art/kermes_oak/review/young_posture_r6/stem_anchors.json text eol=lf

@@ -864,6 +864,43 @@
           "bytes": 1970
         }
       ]
+    },
+    {
+      "id": "young_oak_posture_r6",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project; source tree by Jagobo",
+      "source": "Original smooth main-stem straightening recipe and evaluated bone0/bone1/bone263 source landmarks",
+      "license": "Original project recipe public licence undecided; source tree CC BY4.0",
+      "evidence": [
+        "Source model licence and hashes verified in animated_oak_trees entry. No new external art.",
+        "Stem landmarks measured from evaluated source pose0 with existing calibrated young scale.",
+        "Recipes and landmark data registered before execution."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Young standing posture review, preserve branches, masks, all other ages and appearance",
+      "files": [
+        {
+          "path": "tools/straighten_young_oak_r6.py",
+          "sha256": "0c70091bbaf83fb792f4cae183f8adf4bf2729c8592c8ea9fbbb61544c849c5b",
+          "bytes": 6156
+        },
+        {
+          "path": "tools/render_young_oak_r6.py",
+          "sha256": "fb7d26aa2fc913f81d57d7fb8ece165fc40cea046231e0fb57da1681ac816ea3",
+          "bytes": 6526
+        },
+        {
+          "path": "tools/preview_young_oak_r6.py",
+          "sha256": "84e318656e541fcf088cbb02269983fddb1747c452a665f71fb7d66a6dbdace8",
+          "bytes": 6111
+        },
+        {
+          "path": "art/kermes_oak/review/young_posture_r6/stem_anchors.json",
+          "sha256": "ebd5d40cbea9ac90d759328439f141cd97499a5fc982612306c1ab01140060ec",
+          "bytes": 944
+        }
+      ]
     }
   ]
 }

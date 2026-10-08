@@ -44,6 +44,21 @@
     "issue": "L-26",
     "variants_ready": 1,
     "source_variants": 3,
-    "young_lifecycle_art_review": "pending;49 fractional geometry checks passed"
+    "young_lifecycle_art_review": "pending;49 fractional geometry checks passed",
+    "author_feedback": "2026-10-08: Excellent; requests young tree less bent and a bit shorter. R5 checkpoint retained; standing refinement R6 proposed."
+  },
+  "candidate_posture": {
+    "state": "PROPOSED",
+    "review": "art/kermes_oak/review/young_posture_r6/",
+    "local_scene": "work/kermes_oak_young_r6/lifecycle.blend",
+    "scene_sha256": "76e290f6a4a85f7a8de06943614e135f1ccae2720d77019a2c4f58efcd1dee1f",
+    "base_scene_sha256": "180ad6a97641485f4bb7756352e2fb74920de3ab5fcfd18bc3872942c9561611",
+    "scope": "Young standing stage only; other ages and appearance preserved",
+    "height_multiplier": 0.92,
+    "main_stem_bend_reduction": 0.65,
+    "author_verdict": "pending",
+    "exported_or_installed": false,
+    "lifecycle_gate": "Rebuild young fall/contact/harvest after standing approval before native export",
+    "issue": "L-26"
   }
 }

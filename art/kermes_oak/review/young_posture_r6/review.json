@@ -1,0 +1,52 @@
+{
+  "state": "PROPOSED",
+  "scene_sha256": "76e290f6a4a85f7a8de06943614e135f1ccae2720d77019a2c4f58efcd1dee1f",
+  "base_scene_sha256": "180ad6a97641485f4bb7756352e2fb74920de3ab5fcfd18bc3872942c9561611",
+  "render_recipe_sha256": "fb7d26aa2fc913f81d57d7fb8ece165fc40cea046231e0fb57da1681ac816ea3",
+  "preview_recipe_sha256": "84e318656e541fcf088cbb02269983fddb1747c452a665f71fb7d66a6dbdace8",
+  "rendered_rows": 100,
+  "age_facing_poses": 400,
+  "image_resampling": false,
+  "pixels_per_m": 45.25966850828729,
+  "normal_preview_step_ms": 100,
+  "gust_preview_step_ms": 140,
+  "young_height_multiplier": 0.92,
+  "main_stem_bend_reduction": 0.65,
+  "final_provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "assets_src/animated_oak_trees/source/AnimatedOak.glb",
+      "assets_src/animated_oak_trees/textures/bark_normal_0.png",
+      "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png",
+      "assets_src/animated_oak_trees/textures/Image_0_1.png",
+      "assets_src/animated_oak_trees/textures/oak_color_4.png",
+      "assets_src/animated_oak_trees/textures/oak_normal_3.png",
+      "tools/kermes_oak_mesh.py",
+      "tools/oak_forest_wind_r4.py",
+      "art/kermes_oak/review/wind_r4/native_tables.json",
+      "art/kermes_oak/review/wind_r4/forest_wind_reference.py.txt",
+      "tools/thin_young_oak_r5.py",
+      "tools/render_young_oak_r5.py",
+      "tools/preview_young_oak_r5.py",
+      "tools/check_young_oak_mature_r5.py",
+      "tools/render_oak_wind_r4.py",
+      "tools/straighten_young_oak_r6.py",
+      "art/kermes_oak/review/young_posture_r6/stem_anchors.json",
+      "tools/render_young_oak_r6.py",
+      "tools/preview_young_oak_r6.py"
+    ],
+    "registry_sha256": "dc1c812a989a1684cc9f990538b3052aec95d91f6b030edbc3d37c55c7c9e7c2"
+  },
+  "native_export_or_install": false,
+  "limits": "Standing shape only. Rebuild young fall/contact/harvest from approved shape before native export; no install.",
+  "outputs": {
+    "before_after_a135.png": "92ad29edf2a8a1c84b8966e6a973ad8a52460b9cb85db6464ece0467aca75258",
+    "before_after_a225.png": "eae16c3d62a6aabce7e8e40443ee89ef5ab7550eba2cc70e753f759315466c1c",
+    "before_after_a315.png": "16c0c37a40a912776bc6cdaa454bcfdca30382beb19878837ae324419cdd79f7",
+    "before_after_a45.png": "61448a9ac9ba3300ac8d5b412e68a49445e603140566fb33c0c21d54ab746fc3",
+    "before_after_wind.gif": "6737ab6c8a08321e202701903d8fa4c80d98ba23a6fb5fe5442aecdac6c59c36",
+    "growth_front.png": "bf6c19b04e4ae7545ce5bfd34c54b0b481593fd00921efc0b027756c16ea4d6f",
+    "growth_wind_gust.gif": "dd1735000d7d873590679571b5128b007f35d1d9be18c54c3d1c0d6b89bfa0fd",
+    "growth_wind_normal.gif": "dd39c924326b4ccfc49e098a141c2286fa017993efff6ed5cfdbb4d362a84693"
+  }
+}

@@ -1,0 +1,769 @@
+{
+  "pass": true,
+  "scene_sha256": "76e290f6a4a85f7a8de06943614e135f1ccae2720d77019a2c4f58efcd1dee1f",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "assets_src/animated_oak_trees/source/AnimatedOak.glb",
+      "assets_src/animated_oak_trees/textures/bark_normal_0.png",
+      "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png",
+      "assets_src/animated_oak_trees/textures/Image_0_1.png",
+      "assets_src/animated_oak_trees/textures/oak_color_4.png",
+      "assets_src/animated_oak_trees/textures/oak_normal_3.png",
+      "tools/kermes_oak_mesh.py",
+      "tools/oak_forest_wind_r4.py",
+      "art/kermes_oak/review/wind_r4/native_tables.json",
+      "art/kermes_oak/review/wind_r4/forest_wind_reference.py.txt",
+      "tools/thin_young_oak_r5.py",
+      "tools/render_young_oak_r5.py",
+      "tools/preview_young_oak_r5.py",
+      "tools/check_young_oak_mature_r5.py",
+      "tools/render_oak_wind_r4.py",
+      "tools/straighten_young_oak_r6.py",
+      "art/kermes_oak/review/young_posture_r6/stem_anchors.json",
+      "tools/render_young_oak_r6.py",
+      "tools/preview_young_oak_r6.py"
+    ],
+    "registry_sha256": "fb64c4556ae8bdaab4249ac233eddaa9ef5794b454d2770ce896b4700b1b0b2e"
+  },
+  "fractional_poses": 49,
+  "all_other_ages_lifecycle_materials_uvs_actions_preserved": true,
+  "samples": [
+    {
+      "pose": 1.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5155930519104004
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1013425588607788,
+          "max_z": 3.5397634506225586
+        }
+      }
+    },
+    {
+      "pose": 1.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5178165435791016
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1013357639312744,
+          "max_z": 3.5420103073120117
+        }
+      }
+    },
+    {
+      "pose": 2.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5200397968292236
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1013290882110596,
+          "max_z": 3.5442569255828857
+        }
+      }
+    },
+    {
+      "pose": 2.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.522092342376709
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1013216972351074,
+          "max_z": 3.5463309288024902
+        }
+      }
+    },
+    {
+      "pose": 3.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.524144411087036
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1013143062591553,
+          "max_z": 3.5484046936035156
+        }
+      }
+    },
+    {
+      "pose": 3.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5258665084838867
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1013057231903076,
+          "max_z": 3.550144672393799
+        }
+      }
+    },
+    {
+      "pose": 4.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5275886058807373
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.10129714012146,
+          "max_z": 3.551884412765503
+        }
+      }
+    },
+    {
+      "pose": 4.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.528843402862549
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1012868881225586,
+          "max_z": 3.553152084350586
+        }
+      }
+    },
+    {
+      "pose": 5.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5300984382629395
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1012765169143677,
+          "max_z": 3.55441951751709
+        }
+      }
+    },
+    {
+      "pose": 5.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5307810306549072
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1012641191482544,
+          "max_z": 3.5551087856292725
+        }
+      }
+    },
+    {
+      "pose": 6.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.531463861465454
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1012516021728516,
+          "max_z": 3.555798053741455
+        }
+      }
+    },
+    {
+      "pose": 6.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.531508207321167
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1012368202209473,
+          "max_z": 3.5558416843414307
+        }
+      }
+    },
+    {
+      "pose": 7.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.531553030014038
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.101222038269043,
+          "max_z": 3.5558855533599854
+        }
+      }
+    },
+    {
+      "pose": 7.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5309367179870605
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.101204752922058,
+          "max_z": 3.5552613735198975
+        }
+      }
+    },
+    {
+      "pose": 8.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.530320644378662
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1011874675750732,
+          "max_z": 3.5546374320983887
+        }
+      }
+    },
+    {
+      "pose": 8.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.529066562652588
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1011677980422974,
+          "max_z": 3.553367853164673
+        }
+      }
+    },
+    {
+      "pose": 9.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5278122425079346
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.101148247718811,
+          "max_z": 3.552098512649536
+        }
+      }
+    },
+    {
+      "pose": 9.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5259859561920166
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1011264324188232,
+          "max_z": 3.550250768661499
+        }
+      }
+    },
+    {
+      "pose": 10.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5241594314575195
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1011046171188354,
+          "max_z": 3.548402786254883
+        }
+      }
+    },
+    {
+      "pose": 10.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5218660831451416
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.101081132888794,
+          "max_z": 3.5460827350616455
+        }
+      }
+    },
+    {
+      "pose": 11.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5195722579956055
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1010576486587524,
+          "max_z": 3.543762683868408
+        }
+      }
+    },
+    {
+      "pose": 11.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.516948699951172
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1010329723358154,
+          "max_z": 3.5411086082458496
+        }
+      }
+    },
+    {
+      "pose": 12.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.51432466506958
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1010081768035889,
+          "max_z": 3.538454294204712
+        }
+      }
+    },
+    {
+      "pose": 12.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5115299224853516
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.100982904434204,
+          "max_z": 3.5356273651123047
+        }
+      }
+    },
+    {
+      "pose": 13.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.508734941482544
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1009575128555298,
+          "max_z": 3.5328001976013184
+        }
+      }
+    },
+    {
+      "pose": 13.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5059399604797363
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1009321212768555,
+          "max_z": 3.529973030090332
+        }
+      }
+    },
+    {
+      "pose": 14.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.503145217895508
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1009068489074707,
+          "max_z": 3.527146100997925
+        }
+      }
+    },
+    {
+      "pose": 14.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.500521183013916
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1008820533752441,
+          "max_z": 3.524491786956787
+        }
+      }
+    },
+    {
+      "pose": 15.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4978976249694824
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1008573770523071,
+          "max_z": 3.5218377113342285
+        }
+      }
+    },
+    {
+      "pose": 15.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4956037998199463
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1008338928222656,
+          "max_z": 3.519517660140991
+        }
+      }
+    },
+    {
+      "pose": 16.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4933104515075684
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1008104085922241,
+          "max_z": 3.517197608947754
+        }
+      }
+    },
+    {
+      "pose": 16.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4914839267730713
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1007885932922363,
+          "max_z": 3.515604257583618
+        }
+      }
+    },
+    {
+      "pose": 17.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4896576404571533
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1007667779922485,
+          "max_z": 3.514662027359009
+        }
+      }
+    },
+    {
+      "pose": 17.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4884033203125
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1007472276687622,
+          "max_z": 3.513962507247925
+        }
+      }
+    },
+    {
+      "pose": 18.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.487149238586426
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1007275581359863,
+          "max_z": 3.513262987136841
+        }
+      }
+    },
+    {
+      "pose": 18.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4865331649780273
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1007102727890015,
+          "max_z": 3.512834310531616
+        }
+      }
+    },
+    {
+      "pose": 19.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.48591685295105
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1006929874420166,
+          "max_z": 3.5124053955078125
+        }
+      }
+    },
+    {
+      "pose": 19.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.485961675643921
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1006782054901123,
+          "max_z": 3.5122570991516113
+        }
+      }
+    },
+    {
+      "pose": 20.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.486006021499634
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.100663423538208,
+          "max_z": 3.51210880279541
+        }
+      }
+    },
+    {
+      "pose": 20.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4866888523101807
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1006509065628052,
+          "max_z": 3.5122313499450684
+        }
+      }
+    },
+    {
+      "pose": 21.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4873714447021484
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.100638508796692,
+          "max_z": 3.5123536586761475
+        }
+      }
+    },
+    {
+      "pose": 21.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.488626480102539
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.100628137588501,
+          "max_z": 3.512718915939331
+        }
+      }
+    },
+    {
+      "pose": 22.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4898812770843506
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1006178855895996,
+          "max_z": 3.513715982437134
+        }
+      }
+    },
+    {
+      "pose": 22.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.491603374481201
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.100609302520752,
+          "max_z": 3.515455722808838
+        }
+      }
+    },
+    {
+      "pose": 23.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4933254718780518
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1006007194519043,
+          "max_z": 3.517195701599121
+        }
+      }
+    },
+    {
+      "pose": 23.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.495377540588379
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1005933284759521,
+          "max_z": 3.5192694664001465
+        }
+      }
+    },
+    {
+      "pose": 24.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4974300861358643
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1005859375,
+          "max_z": 3.521343469619751
+        }
+      }
+    },
+    {
+      "pose": 24.5,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.4996533393859863
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1005792617797852,
+          "max_z": 3.523590087890625
+        }
+      }
+    },
+    {
+      "pose": 25.0,
+      "meshes": {
+        "young_TRUNK_BRANCHES": {
+          "vertices": 17349,
+          "min_z": 0.0,
+          "max_z": 3.5018768310546875
+        },
+        "young_LEAVES": {
+          "vertices": 56866,
+          "min_z": 1.1005724668502808,
+          "max_z": 3.525836944580078
+        }
+      }
+    }
+  ],
+  "limits": "Standing shape only. Rebuild young fall/contact/harvest from approved shape before native export; no install."
+}

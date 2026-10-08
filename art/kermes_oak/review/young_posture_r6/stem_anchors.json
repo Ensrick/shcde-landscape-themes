@@ -1,0 +1,34 @@
+{
+  "source": "assets_src/animated_oak_trees/source/AnimatedOak.glb",
+  "source_sha256": "3ce5d70970aa242dcba86b05a6e4d73ef8e027517bee943f13b7257a0a5ed78a",
+  "source_frame": 0,
+  "scale": "R1 mature6.4m,width.82; young width.62,height.60",
+  "anchors": [
+    {
+      "name": "bone0",
+      "head": [
+        -0.050348151475191116,
+        -2.513227681522068e-10,
+        8.08482170100433e-10
+      ]
+    },
+    {
+      "name": "bone1",
+      "head": [
+        -0.14757661521434784,
+        -0.06361003965139389,
+        0.5116940140724182
+      ]
+    },
+    {
+      "name": "bone263",
+      "head": [
+        0.30577972531318665,
+        -0.055534280836582184,
+        1.8636754751205444
+      ]
+    }
+  ],
+  "method": "World-space evaluated source pose-bone heads; first oak main stem bone0->bone1->bone263",
+  "collection_script_sha256": "5cebf94bd34e33ad66c860efa6f62cc88f3a16af28dc8e447cf26a5dcd4e4907"
+}

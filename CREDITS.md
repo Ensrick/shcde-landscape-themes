@@ -148,3 +148,8 @@ change. Original project recipe public licence remains undecided.
 The R5 mature-isolation verification recipe `tools/check_young_oak_mature_r5.py`
 is original project tooling, also registered before execution. It introduces no
 new art source or third-party licence. Jagobo attribution above remains required.
+
+Young oak posture R6: original smooth stem correction, source landmark capture
+and review helpers by Astra (ChatGPT Codex); source geometry/textures/rig from
+Jagobo Animated Oak Trees, CC BY4.0 as credited above. No new external art.
+Recipe public licence remains undecided. Registered before scene use.
