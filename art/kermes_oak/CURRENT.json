@@ -26,6 +26,10 @@
     "exported_or_installed": false,
     "variants_ready": 1,
     "source_variants": 3,
-    "issue": "L-26"
+    "issue": "L-26",
+    "timing_review": "art/kermes_oak/review/wind_r4_timing_r1/",
+    "gust_preview_step_ms": 140,
+    "gust_native_timing_modified": false,
+    "author_feedback": "Gust is a little fast; baby tree stages requested. Slower review proposed; no approval inferred."
   }
 }

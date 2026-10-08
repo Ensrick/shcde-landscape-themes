@@ -1,0 +1,167 @@
+{
+  "state": "PROPOSED timing preview",
+  "source_review": "art/kermes_oak/review/wind_r4/review.json",
+  "scene_sha256": "eb272bfea80f2eacc6f6411313422b7e925ca8d38b8b20715d2e752b3a23770a",
+  "author_direction": "Gust is a little fast, the baby trees?",
+  "input_sha256": {
+    "tools/retime_oak_gust_r1.py": "e65e0d3537d61c4cab22a41a9ddbfee8a4b956318dc4e6328b3b927311b916ae",
+    "art/kermes_oak/review/wind_r4/wind_gust_four_views.gif": "8ca634ba773cfc9b7dfe74dd6ae18aafe69e23bad66a64f989166b6278720016"
+  },
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/retime_oak_gust_r1.py",
+      "art/kermes_oak/review/wind_r4/wind_gust_four_views.gif"
+    ],
+    "registry_sha256": "05d885ee30af70abe2ec02da871abdcb37731c9b80039c8db2055338c08a4ddf"
+  },
+  "outputs": {
+    "wind_gust_slower_four_views.gif": "9cd20f205507e1d7043bcae76e4e830fcb1126590aa0b1e640ace551a05d5c47"
+  },
+  "delay_factor": 1.4,
+  "speed_relative_to_previous": 0.7142857142857143,
+  "source_total_ms": 2500,
+  "target_total_ms": 3500,
+  "decoded_frame_count": 25,
+  "every_decoded_frame_identical": true,
+  "only_gif_delay_bytes_changed": true,
+  "closed_loop": true,
+  "delay_blocks": [
+    {
+      "offset": 804,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 188782,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 377804,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 566628,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 755630,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 944547,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 1133070,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 1321539,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 1509682,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 1697530,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 1885493,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 2073326,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 2261144,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 2448908,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 2636726,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 2824559,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 3012522,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 3200370,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 3388513,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 3576982,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 3765505,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 3954422,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 4143424,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 4332248,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    },
+    {
+      "offset": 4521270,
+      "source_centiseconds": 10,
+      "target_centiseconds": 14
+    }
+  ],
+  "growth_review": "art/kermes_oak/review/wind_r4/wind_all_growth.gif",
+  "growth_stages": [
+    "sapling",
+    "young",
+    "medium",
+    "mature"
+  ],
+  "baby_tree_motion": "Already rendered with root-pinned wind in all four directions; geometry unchanged.",
+  "native_timing_modified": false,
+  "installed": false,
+  "remaining": "Carry approved slower gust target through native playback/export and verify actual game speed; L-26 open."
+}

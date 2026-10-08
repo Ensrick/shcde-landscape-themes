@@ -802,6 +802,32 @@
           "bytes": 3760
         }
       ]
+    },
+    {
+      "id": "oak_gust_timing_review_r1",
+      "kind": "derived",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), project wind/render; Jagobo, source oak geometry/textures",
+      "source": "art/kermes_oak/review/wind_r4/review.json; registered Animated Oak Trees source",
+      "license": "Jagobo source art CC BY4.0; original project wind recipe public licence undecided",
+      "evidence": [
+        "Preserved R4 render receipt pins the input GIF and underlying scene/provenance.",
+        "Timing-only original helper changes GIF delay fields, preserving every image/compressed pixel payload. Registered before execution."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Slower gust review; no native/installed timing claim",
+      "files": [
+        {
+          "path": "tools/retime_oak_gust_r1.py",
+          "sha256": "e65e0d3537d61c4cab22a41a9ddbfee8a4b956318dc4e6328b3b927311b916ae",
+          "bytes": 4304
+        },
+        {
+          "path": "art/kermes_oak/review/wind_r4/wind_gust_four_views.gif",
+          "sha256": "8ca634ba773cfc9b7dfe74dd6ae18aafe69e23bad66a64f989166b6278720016",
+          "bytes": 4710013
+        }
+      ]
     }
   ]
 }

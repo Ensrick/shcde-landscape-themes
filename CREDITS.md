@@ -131,3 +131,9 @@ before use. Jagobo Animated Oak Trees geometry and textures remain CC BY4.0,
 with the original attribution above. Only standing motion is replaced; approved
 R3 fall retains its historical source-derived branch rebound. Original project
 recipe public licence remains undecided. No new external source.
+
+
+Oak gust timing review R1 (2026-10-08): original delay-only helper by Astra
+(ChatGPT Codex), using the credited R4 render. Jagobo CC BY4.0 attribution
+is retained. No source geometry, texture, motion pose or decoded pixel edits;
+only review GIF delay fields. Original project recipe licence undecided.

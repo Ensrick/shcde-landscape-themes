@@ -51,3 +51,5 @@ runtime/out/tree-repair-r5-installed.json -text
 tools/oak_forest_wind_r4.py text eol=lf
 tools/render_oak_wind_r4.py text eol=lf
 tools/preview_oak_wind_r4.py text eol=lf
+
+tools/retime_oak_gust_r1.py text eol=lf
