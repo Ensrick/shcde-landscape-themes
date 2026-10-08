@@ -4,11 +4,12 @@
   "state": "open",
   "failedVersion": "0.4.0",
   "failedSourceCommit": "a5d32c987b2bc637f8c26225c7e0023e188d791b",
-  "candidateVersion": "0.4.1",
-  "candidateState": "INSTALLED diagnostic repair; corrected-version live verification pending",
+  "candidateVersion": "0.4.2",
+  "candidateState": "PROPOSED tree identity repair; 0.4.1 remains installed, tree placement failed",
   "verifiedVersion": null,
   "verifiedSourceCommit": null,
   "openReleaseBlockers": [
+    "Tree slot correction/new placement must be verified on corrected installation (L-25)",
     "Partial startup registration/ownership failure cleanup",
     "Live native/managed observer and full brush integration",
     "Building-event ordering and construction-only cache refresh",
@@ -34,12 +35,12 @@
     {
       "id": "R04",
       "description": "Ground variants visibly mix",
-      "status": "unverified on 0.4.1; failed baseline 0.4.0 preserved"
+      "status": "partial author confirmation on0.4.1; full mixing/preservation matrix unverified"
     },
     {
       "id": "R05",
       "description": "Native palms and Greek oak coexist through their lifecycle",
-      "status": "unverified"
+      "status": "FAILED author tree placement review on0.4.1; R5 correction unverified"
     },
     {
       "id": "R06",
@@ -78,5 +79,12 @@
   },
   "installedVersion": "0.4.1",
   "installedSourceCommit": "2411252236727187d2810a9121408e49bf52947f",
-  "installedUtc": "2026-10-07T23:40:44.342158+00:00"
+  "installedUtc": "2026-10-07T23:40:44.342158+00:00",
+  "authorPartialReview": {
+    "version": "0.4.1",
+    "date": "2026-10-07",
+    "quote": "Ok ground seems to be working, setting trees does not. It\u2019s still desert trees",
+    "treeStatus": "FAILED",
+    "groundStatus": "partial confirmation; full matrix unverified"
+  }
 }

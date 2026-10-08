@@ -1,0 +1,100 @@
+{
+  "collectedUtc": "2026-10-08T00:05:58.138937+00:00",
+  "version": "0.4.1",
+  "sourceCommit": "2411252236727187d2810a9121408e49bf52947f",
+  "logSha256": "5cb42d1c9496ff3854b9461e50b9fc41dd2ead9c83b33d14a2dcb918aaf8c197",
+  "sourceLines": 2202,
+  "sessionStartLine": 907,
+  "sessionBoundaryKnown": true,
+  "receiptSha256": "eb4078ab89578a43155102b0dec97d2cd928a839e199cc9dd06e29ed46547fcf",
+  "verifiedFiles": 2814,
+  "fileProblems": [],
+  "logChangedDuringRead": false,
+  "dependencies": {
+    "BepInEx/plugins/000shcdese/SHCDESE.dll": "d7013ce2c112f0189458da8d6d2a739d1f05bb05271b6fca3c10f084ad5a12b0",
+    "BepInEx/core/MonoMod.RuntimeDetour.dll": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c",
+    "Stronghold Crusader Definitive Edition_Data/Managed/Assembly-CSharp.dll": "bc8b6a395f01d48557db413600c8dd8d1fdfd3abdf97bfbbb68a3c56b04fd789"
+  },
+  "logMatchesInstalledVersion": true,
+  "artLoadedEvidence": true,
+  "authorReport": "Ok ground seems to be working, setting trees does not. It\u2019s still desert trees",
+  "rawEvidence": "work/tree-incident-r5-20261007/ (local ignored)",
+  "observations": {
+    "session": "3d2306848f81480a8187a7cdc2c57ce4",
+    "lastSnapshot": {
+      "tree_editor_enter": 24,
+      "record_ground": 8508,
+      "resolve_ground_themed": 20045,
+      "record_tree": "absent"
+    },
+    "status": "ground partial author report; tree placement FAILED; full acceptance unverified"
+  },
+  "nativeSlots": {
+    "nativeHash": "fbcb93195fc7efca9bdac5204852efdd76f9818f59a6711750d77c9cef2831e2",
+    "cases": [
+      {
+        "returnedSlot": 1,
+        "actual": {
+          "slot": 1,
+          "alive": 1,
+          "type": 2,
+          "global": 12345,
+          "x": 121,
+          "y": 141
+        },
+        "preceding": {
+          "slot": 0,
+          "alive": 0,
+          "type": 0,
+          "global": 0,
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "returnedSlot": 7,
+        "actual": {
+          "slot": 7,
+          "alive": 1,
+          "type": 2,
+          "global": 12345,
+          "x": 120,
+          "y": 142
+        },
+        "preceding": {
+          "slot": 6,
+          "alive": 1,
+          "type": 0,
+          "global": 0,
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "returnedSlot": 3999,
+        "actual": {
+          "slot": 3999,
+          "alive": 1,
+          "type": 2,
+          "global": 12345,
+          "x": 122,
+          "y": 144
+        },
+        "preceding": {
+          "slot": 3998,
+          "alive": 1,
+          "type": 0,
+          "global": 0,
+          "x": 0,
+          "y": 0
+        }
+      }
+    ],
+    "skippedCalls": [
+      "native visual setup indirect call",
+      "native visual setup indirect call",
+      "native visual setup indirect call"
+    ],
+    "limitations": "isolated native allocation/field/return; managed detours and renderer not executed"
+  }
+}

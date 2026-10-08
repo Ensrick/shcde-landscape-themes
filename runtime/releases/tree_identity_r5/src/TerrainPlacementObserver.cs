@@ -1,0 +1,93 @@
+using BepInEx.Logging;
+using RedBird.Abstractions.Hooks;
+using RedBird.Abstractions.Hooks.Transaction;
+using RedBird.Backends.NativeX64;
+using RedBird.Core.Memory;
+using RedBird.X64.Assembly;
+using RedBird.X64.Hooks;
+using RedBird.X64.Hooks.Context;
+using RedBird.X64.Hooks.Transaction;
+using SHCDESE.API.LowLevel;
+using System;
+using System.IO;
+using System.Linq;
+using System.Runtime.InteropServices;
+using System.Security.Cryptography;
+using System.Text;
+
+namespace LandscapeThemes
+{
+    // Exact accepted cell observation, including same-type repaint and cleanup.
+    // The native 3x3 helper's arguments name the CENTER, never its neighbours.
+    internal sealed unsafe class TerrainPlacementObserver : IDisposable
+    {
+        internal const string NativeHash = "fbcb93195fc7efca9bdac5204852efdd76f9818f59a6711750d77c9cef2831e2";
+        private const int RefreshRva = 0xd90d0, ZeroPaintRva = 0x707db;
+        private static readonly byte[] RefreshBytes = { 0x48,0x89,0x5c,0x24,0x08,0x48,0x89,0x6c,0x24,0x10,0x48,0x89,0x74,0x24,0x18 };
+        private static readonly byte[] ZeroPaintBytes = { 0x66,0x83,0xa4,0x5f,0x40,0x5f,0xf0,0x00,0xdf,0x41,0x8d,0x47,0xff,0x83,0xf8,0x3f };
+        [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
+        private delegate void Refresh(IntPtr context, int tileY, int tileId);
+        [DllImport("kernel32.dll", CharSet=CharSet.Unicode)]
+        private static extern uint GetModuleFileName(IntPtr module, StringBuilder name, int size);
+        private readonly DetourHandle<Refresh> refresh = new DetourHandle<Refresh>();
+        private readonly HookHandle<X64InlineHook> zero = new HookHandle<X64InlineHook>();
+        private readonly Refresh refreshCallback;
+        private readonly ContextHookDelegate zeroCallback;
+        private readonly HookTransaction transaction;
+        private readonly PlacementPalettes palettes;
+        private readonly ManualLogSource log;
+        private bool warned;
+        internal TerrainPlacementObserver(ManualLogSource log, PlacementPalettes palettes, CrusaderLibraryLoadContext context)
+        {
+            this.log = log; this.palettes = palettes;
+            var path = new StringBuilder(32768);
+            if (GetModuleFileName(context.ModuleHandle, path, path.Capacity)==0) throw new InvalidOperationException("Native module path unavailable");
+            using (var file = File.OpenRead(path.ToString())) using (var sha = SHA256.Create())
+                if (BitConverter.ToString(sha.ComputeHash(file)).Replace("-", "").ToLowerInvariant()!=NativeHash)
+                    throw new InvalidOperationException("Unverified game DLL: terrain placement observer not installed");
+            Guard(context, RefreshRva, RefreshBytes); Guard(context, ZeroPaintRva, ZeroPaintBytes);
+            refreshCallback = OnRefresh; zeroCallback = OnZeroPaint;
+            transaction = new HookTransaction(context.Region, null, new HookTransactionOptions
+            {
+                FailureMode = TransactionFailureMode.RollbackAndThrow,
+                Backend = new NativeDetourBackend(new NativeDetourOptions { SuspendThreadsDuringPatch = false }), OwnsHooks = true
+            });
+            try
+            {
+                transaction.AddDetour(refresh, HookTarget.FromRva(RefreshRva), refreshCallback);
+                transaction.AddContextHook(zero, HookTarget.FromRva(ZeroPaintRva), zeroCallback,
+                    new ContextHookOptions { Registers = X64SmartCPUContextRegs.All, ErrorMode = CallbackErrorMode.LogAndContinue });
+                RuntimeDiagnostics.Event("native", "guarded", "hash="+NativeHash);
+                if (!transaction.Commit().IsCompleteSuccess || !refresh.IsInstalled || !zero.IsInstalled)
+                    throw new InvalidOperationException("Accepted-cell observers did not install");
+            }
+            catch { Dispose(); throw; }
+        }
+        private static void Guard(CrusaderLibraryLoadContext context, int rva, byte[] bytes)
+        {
+            if (context.Memory.Length < rva+bytes.Length || !context.Memory.Slice(rva,bytes.Length).SequenceEqual(bytes))
+                throw new InvalidOperationException("Native terrain observer snapshot mismatch");
+            var live = new byte[bytes.Length]; Marshal.Copy(IntPtr.Add(context.ModuleHandle,rva),live,0,live.Length);
+            if (!live.SequenceEqual(bytes)) throw new InvalidOperationException("Native terrain observer site already patched");
+        }
+        private void OnRefresh(IntPtr context, int y, int id)
+        {
+            try { RuntimeDiagnostics.Count("native_refresh"); palettes.AcceptTerrainCell(y,id); } catch (Exception ex) { Warn(ex); }
+            refresh.Original(context,y,id);
+        }
+        private void OnZeroPaint(NativePointer<X64SmartCPUContext> context)
+        {
+            try
+            {
+                var registers = context.Pointer;
+                // Accepted surface writes (grass/oasis/sand/stone) with property
+                // zero skip the native refresh. This is AFTER all rejection checks.
+                if (registers != null && (uint)registers->R13==0)
+                    { RuntimeDiagnostics.Count("native_zero"); palettes.AcceptTerrainCell((int)registers->R12,(int)registers->RBP); }
+            }
+            catch (Exception ex) { Warn(ex); }
+        }
+        private void Warn(Exception ex) { if (warned) return; warned=true; log.LogError("Terrain palette observation failed; native brush retained. "+ex); }
+        public void Dispose() => transaction?.Dispose();
+    }
+}

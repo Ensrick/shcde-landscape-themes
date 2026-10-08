@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems><AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <TreeSource Condition="'$(TreeSource)' == ''">../../runtime/releases/diagnostic_palettes_r4/src</TreeSource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(TreeSource)/PlacementPalettes.cs" /><Compile Include="$(TreeSource)/PaletteMap.cs" />
+    <Compile Include="$(TreeSource)/TreeSwap.cs" /><Compile Include="$(TreeSource)/FallPlayback.cs" />
+    <Compile Include="$(TreeSource)/VegetationIdentity.cs" Condition="Exists('$(TreeSource)/VegetationIdentity.cs')" />
+    <Compile Include="TreeDoubles.cs" /><Compile Include="TreeRenderDoubles.cs" /><Compile Include="TreeProgram.cs" />
+  </ItemGroup>
+</Project>
