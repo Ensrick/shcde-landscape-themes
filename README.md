@@ -1,6 +1,14 @@
 # Landscape themes for Stronghold Crusader: Definitive Edition (companion to shcde-byzantine-mod)
 
-**Current installation, 2026-10-07: repair 0.4.1**, committed source `2411252`,
+**Tree placement failure, 2026-10-07:** author reports ground seems working,
+but new trees remain desert in0.4.1. [Tree audit](docs/engineering/L18_TREE_041_FAILURE_REVIEW.md)
+reproduces native-slot versus public-API indexing. Separate0.4.2 correction is
+committed at `6bf5088` ([R5 source](runtime/releases/tree_identity_r5/README.md));
+**INSTALLED, author corrected-version review pending**. Existing ground/art
+preserved; L-18/L-25 open. Receipt: [0.4.2](runtime/out/tree-repair-r5-installed.json).
+Committed-export gates passed; only DLL/info changed,2812 art/data exact. Old unrecorded trees cannot be inferred/recolored.
+
+**Previous installation, 2026-10-07: repair 0.4.1**, committed source `2411252`,
 [receipt](runtime/out/landscape-repair-r4-installed.json). Fixes the reproduced
 terrain-loader readiness failure and enables bounded diagnostics. Only DLL/info
 changed; 2,812 art/data files exact. No game launch; **L-18 remains open** for

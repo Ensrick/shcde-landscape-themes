@@ -5,8 +5,13 @@ Mandatory failed-change review (author, 2026-10-07): read
 change or missed specification. Never close an issue without verified correction.
 Current L-18 is **open**: failed baseline 0.4.0 rejected; read
 `docs/engineering/L18_040_FAILURE_REVIEW.md`, not stale global-toggle readiness.
-Diagnostic repair 0.4.1 is INSTALLED from `2411252`; installation receipt is
-`runtime/out/landscape-repair-r4-installed.json`. Use the R4 capsule, not dirty
+Latest tree failure: read `docs/engineering/L18_TREE_041_FAILURE_REVIEW.md`.
+Author partly confirms ground0.4.1 but trees remain desert. R5/0.4.2 source
+`6bf5088` corrects native-slot identity; INSTALLED0.4.2, receipt
+`runtime/out/tree-repair-r5-installed.json`; author verification pending. Use `tools/diagnostics/install_tree_repair_r5.py` when closed, never rebuild
+dirty canonical source. L-18/L-25 stay open until corrected live acceptance.
+Previous diagnostic repair 0.4.1 was INSTALLED from `2411252`; installation receipt is
+`runtime/out/landscape-repair-r4-installed.json`. Current source is R5; preserve the failed R4 capsule and dirty
 canonical runtime/src. Acceptance gate must remain failing until corrected-version
 behavior is verified and the author's in-game verdict exists.
 

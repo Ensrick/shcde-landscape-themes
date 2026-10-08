@@ -111,3 +111,15 @@ Use the committed-source R5 installer when the game is closed. Only DLL/info
 are owned; backup0.4.1 and generated receipt establish exact installation state.
 Do not close L-18/L-25 until corrected-version author review and all relevant
 acceptance conditions are met. Other audited release blockers stay open.
+
+## Installation record
+
+0.4.2 INSTALLED from `6bf50885593dbc41aa8f2c94f07b11c2a6647e05` at `2026-10-08T00:24:00.411447+00:00`.
+Receipt: `runtime/out/tree-repair-r5-installed.json`. All14 committed-export
+suites and22 native terrain cases pass; separate post-install hash read verifies
+all2814 leaves,2812 art/data unchanged. Other-plugin stat changes: none.
+Only DLL/info patched;0.4.1 backup `backups/landscape-repair-20261008-002310Z/plugins/LandscapeThemes`.
+The earlier running-game attempt deferred before writes, all2814 hashes intact;
+after the process exited installation proceeded with closed-game checks.
+No game launch/desktop input. Author review of corrected new-tree placements
+and complete lifecycle/persistence matrix remains pending; L-18/L-25 open.

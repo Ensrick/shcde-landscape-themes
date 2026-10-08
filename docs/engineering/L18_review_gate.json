@@ -5,7 +5,7 @@
   "failedVersion": "0.4.0",
   "failedSourceCommit": "a5d32c987b2bc637f8c26225c7e0023e188d791b",
   "candidateVersion": "0.4.2",
-  "candidateState": "PROPOSED tree identity repair; 0.4.1 remains installed, tree placement failed",
+  "candidateState": "INSTALLED tree identity repair; corrected-version author verification pending",
   "verifiedVersion": null,
   "verifiedSourceCommit": null,
   "openReleaseBlockers": [
@@ -69,17 +69,17 @@
     }
   ],
   "installation": {
-    "evidenceFile": "runtime/out/landscape-repair-r4-installed.json",
-    "evidenceSha256": "eb4078ab89578a43155102b0dec97d2cd928a839e199cc9dd06e29ed46547fcf"
+    "evidenceFile": "runtime/out/tree-repair-r5-installed.json",
+    "evidenceSha256": "6c57547ba8433a4e66d691556b40b669374a7d4c272c94de7ece62878d10ca09"
   },
   "authorVerdict": {
     "confirmed": false,
     "quote": null,
     "date": null
   },
-  "installedVersion": "0.4.1",
-  "installedSourceCommit": "2411252236727187d2810a9121408e49bf52947f",
-  "installedUtc": "2026-10-07T23:40:44.342158+00:00",
+  "installedVersion": "0.4.2",
+  "installedSourceCommit": "6bf50885593dbc41aa8f2c94f07b11c2a6647e05",
+  "installedUtc": "2026-10-08T00:24:00.411447+00:00",
   "authorPartialReview": {
     "version": "0.4.1",
     "date": "2026-10-07",
