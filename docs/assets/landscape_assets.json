@@ -901,6 +901,48 @@
           "bytes": 944
         }
       ]
+    },
+    {
+      "id": "olive_leaf_lift_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "Original leaf-mask-weighted LUT recipe on locally installed native Firefly olive atlas",
+      "license": "Original project recipe public licence undecided; native game pixels proprietary, local reference only",
+      "evidence": [
+        "No new external art imported. Native inputs validated by texture names, dimensions and SHA-256 in local checks.",
+        "Leaf-only correction; alpha and pixels outside native leaf mask asserted unchanged; no game writes."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Local preview of modest olive foliage brightness change; native pixels excluded from commits",
+      "files": [
+        {
+          "path": "tools/preview_olive_leaf_lift_r1.py",
+          "sha256": "21b82f1733e737c9a91a1ae3de1bac9cca51e75fb96b19e55492ea0805d00e17",
+          "bytes": 5822
+        }
+      ]
+    },
+    {
+      "id": "retained_animals_audit_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "Original read-only installed-game Unity sprite inventory and comparison recipe",
+      "license": "Original project tooling public licence undecided; native Firefly sprites proprietary, local reference only",
+      "evidence": [
+        "No external art downloaded; output pixels restricted to ignored local work cache.",
+        "Root asset-container hashes and sprite path IDs recorded by the audit."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Identify animal sprite banks without modifying game or native art",
+      "files": [
+        {
+          "path": "tools/audit_retained_animals_r1.py",
+          "sha256": "0930dc7245f56910481d4d686461f791d4c8d8718d6cbe1c3f5861572c538f3c",
+          "bytes": 3226
+        }
+      ]
     }
   ]
 }

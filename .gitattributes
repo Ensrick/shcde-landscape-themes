@@ -64,3 +64,5 @@ tools/straighten_young_oak_r6.py text eol=lf
 tools/render_young_oak_r6.py text eol=lf
 tools/preview_young_oak_r6.py text eol=lf
 art/kermes_oak/review/young_posture_r6/stem_anchors.json text eol=lf
+tools/preview_olive_leaf_lift_r1.py text eol=lf
+tools/audit_retained_animals_r1.py text eol=lf
