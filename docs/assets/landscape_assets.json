@@ -828,6 +828,42 @@
           "bytes": 4710013
         }
       ]
+    },
+    {
+      "id": "young_oak_development_r5",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "tools/thin_young_oak_r5.py; registered Jagobo Animated Oak Trees branch hierarchy",
+      "license": "Project original recipe public licence undecided; Jagobo source art CC BY4.0",
+      "evidence": [
+        "Original nested source-skeleton branch-subtree selector, entire attached leaf cards, no extra scaling.",
+        "Uses previously registered CC BY4.0 geometry/maps; scripts registered before building."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Separate developmental canopy review, preserve mature oak and installed lifecycle",
+      "files": [
+        {
+          "path": "tools/thin_young_oak_r5.py",
+          "sha256": "e3b70aca50465329970f289b26e6988db0886524800ab47d53e3b17d15c25ac9",
+          "bytes": 11989
+        },
+        {
+          "path": "tools/render_young_oak_r5.py",
+          "sha256": "85bfcfc8f9e3a352e47498c29df3d8b2d0a424ae9e55ec7629ed700d87ca72f8",
+          "bytes": 6526
+        },
+        {
+          "path": "tools/preview_young_oak_r5.py",
+          "sha256": "b73911ef56408d0f8f228859ff172e9ce16299cd8988e315694a353bf9b8e585",
+          "bytes": 8606
+        },
+        {
+          "path": "tools/check_young_oak_mature_r5.py",
+          "sha256": "0977a992024127e6a83c3c8a11d4eabe1c95d16fdfda959cc7b812f7d807c522",
+          "bytes": 1970
+        }
+      ]
     }
   ]
 }

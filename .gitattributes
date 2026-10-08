@@ -53,3 +53,9 @@ tools/render_oak_wind_r4.py text eol=lf
 tools/preview_oak_wind_r4.py text eol=lf
 
 tools/retime_oak_gust_r1.py text eol=lf
+
+tools/thin_young_oak_r5.py text eol=lf
+tools/render_young_oak_r5.py text eol=lf
+tools/preview_young_oak_r5.py text eol=lf
+
+tools/check_young_oak_mature_r5.py text eol=lf

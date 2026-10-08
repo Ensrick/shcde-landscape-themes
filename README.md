@@ -47,3 +47,12 @@ purchased trees). Rule reminder from DESIGN.md: nothing derived from Firefly's f
 Known defects from the audit of 2026-10-03: 42 uncommitted entries including installed versions
 0.2.0 to 0.2.4 (commit per install, CONVENTIONS.md section 4); DESIGN.md has mojibake and a
 self-contradiction about reusing native frames; the 13 GB art/ folder is not ignored.
+
+## Oak art review, 2026-10-08
+
+Young-development R5 is **PROPOSED**, not installed: [comparison and recipe](art/kermes_oak/review/young_canopy_r5/changes.md).
+Whole source-skeleton branch families and attached foliage are absent in younger
+stages, with nested branching as the tree develops. No further scaling; mature
+model and approved installed R3 remain unchanged. Wind R4 and slower gust timing
+are review candidates; the other two source oak shapes and export/live QA remain
+open under L-26. [Preservation audit](art/kermes_oak/review/young_canopy_r5/preservation_review.md).

@@ -137,3 +137,14 @@ Oak gust timing review R1 (2026-10-08): original delay-only helper by Astra
 (ChatGPT Codex), using the credited R4 render. Jagobo CC BY4.0 attribution
 is retained. No source geometry, texture, motion pose or decoded pixel edits;
 only review GIF delay fields. Original project recipe licence undecided.
+
+
+Young oak development R5 (2026-10-08): original branch-subtree/whole-leaf-card
+selection recipe by Astra (ChatGPT Codex). Jagobo Animated Oak Trees source
+geometry, skeleton and textures retain CC BY4.0 attribution above. No new
+external source, AI texture or source animation is introduced. No extra scale
+change. Original project recipe public licence remains undecided.
+
+The R5 mature-isolation verification recipe `tools/check_young_oak_mature_r5.py`
+is original project tooling, also registered before execution. It introduces no
+new art source or third-party licence. Jagobo attribution above remains required.

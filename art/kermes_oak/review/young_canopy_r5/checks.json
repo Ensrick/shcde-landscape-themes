@@ -1,0 +1,3415 @@
+{
+  "pass": true,
+  "scene_sha256": "180ad6a97641485f4bb7756352e2fb74920de3ab5fcfd18bc3872942c9561611",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "assets_src/animated_oak_trees/source/AnimatedOak.glb",
+      "assets_src/animated_oak_trees/textures/bark_normal_0.png",
+      "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png",
+      "assets_src/animated_oak_trees/textures/Image_0_1.png",
+      "assets_src/animated_oak_trees/textures/oak_color_4.png",
+      "assets_src/animated_oak_trees/textures/oak_normal_3.png",
+      "tools/kermes_oak_mesh.py",
+      "tools/oak_forest_wind_r4.py",
+      "art/kermes_oak/review/wind_r4/native_tables.json",
+      "art/kermes_oak/review/wind_r4/forest_wind_reference.py.txt",
+      "tools/thin_young_oak_r5.py",
+      "tools/render_young_oak_r5.py",
+      "tools/preview_young_oak_r5.py",
+      "tools/check_young_oak_mature_r5.py",
+      "tools/render_oak_wind_r4.py"
+    ],
+    "registry_sha256": "5166e3e5857b332d93617f417c6306abf3f3e1894368c58676a98e31804bea9d"
+  },
+  "fractional_poses": 49,
+  "protected_raw_geometry_materials_actions_equal": true,
+  "mature_modifiers_absent": true,
+  "source_order_topology_confirmed_at_build": true,
+  "nested_branch_removal": true,
+  "all_changed_lifecycle_geometry_checked": true,
+  "samples": [
+    {
+      "pose": 1.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.6301601529121399
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.32581818103790283
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301668286323547
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9672819375991821
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.1547636240720749
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9678065180778503
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.196692943572998
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.24436365067958832
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1971114873886108
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 1.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.6331385374069214
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.3252783417701721
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301639080047607
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9658862352371216
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.15448713302612305
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.967761754989624
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.1959329843521118
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.24395547807216644
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1971040964126587
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 2.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.6361140608787537
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.3247385025024414
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301609873771667
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9644829630851746
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.15421061217784882
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9677169322967529
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.1947401762008667
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.24354732036590576
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.197096824645996
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 2.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.6445401310920715
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.3232070505619049
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301582455635071
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9604610800743103
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.15342620015144348
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9676737785339355
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.191307783126831
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.24238936603069305
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1970888376235962
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 3.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.6529422998428345
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.32167577743530273
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301555037498474
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9563790559768677
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.1526418924331665
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9676305651664734
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.187804937362671
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.24123159050941467
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1970808506011963
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 3.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.6660122871398926
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.3192855417728424
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301531195640564
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9498860836029053
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.15141762793064117
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9675903916358948
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.1821948289871216
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.23942434787750244
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1970714330673218
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 4.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.6790205240249634
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.3168964982032776
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301507353782654
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9432485699653625
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.150193989276886
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9675502181053162
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.1716691255569458
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.23761799931526184
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1970621347427368
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 4.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.6958909034729004
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.31378284096717834
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301488280296326
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9343755841255188
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.14859917759895325
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9675142765045166
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.1466368436813354
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.23526374995708466
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.197050929069519
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 5.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.7126468420028687
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.31067290902137756
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301469206809998
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.925261378288269
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.14700628817081451
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.967478334903717
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.1140164136886597
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.2329123318195343
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1970397233963013
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 5.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.7324473261833191
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.30697500705718994
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301456689834595
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9140952229499817
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.14511224627494812
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9674476385116577
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.0748138427734375
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.23011638224124908
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1970261335372925
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 6.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.7520694136619568
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.3032854199409485
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301443576812744
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.9025959372520447
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.14322246611118317
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9674169421195984
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 1.0352470874786377
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.22732669115066528
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1970126628875732
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 6.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.7694219946861267
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.29914698004722595
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301437020301819
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.8892686367034912
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.14110276103019714
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.967392086982727
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.9903252720832825
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.2241976112127304
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1969965696334839
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 7.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.7851347327232361
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.2950233221054077
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301431059837341
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.8755334615707397
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.13899065554141998
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9673671722412109
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.944981038570404
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.2210797369480133
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1969804763793945
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 7.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.7982655167579651
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.2880256772041321
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301431655883789
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.8511695861816406
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.1354064792394638
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9673483967781067
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.8582737445831299
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.2157888114452362
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1969616413116455
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 8.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.8090978264808655
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.2810891270637512
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301432847976685
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.8256792426109314
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.1318536102771759
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9673295021057129
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.7705735564231873
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.21054412424564362
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.196942925453186
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 8.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.8239488005638123
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.27076971530914307
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301440000534058
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.7573122978210449
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.12656806409358978
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9673165082931519
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.6357528567314148
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.20274163782596588
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.196921467781067
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 9.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.6683505177497864
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.26065272092819214
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301447153091431
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.6862988471984863
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.12138620018959045
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9673035144805908
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.4951205849647522
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.19509220123291016
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1969002485275269
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 9.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.4675782322883606
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.2500876188278198
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301460862159729
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.6081092953681946
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.11597481369972229
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672957062721252
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.34354549646377563
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.1871039867401123
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1968765258789062
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 10.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.266208291053772
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.2398417890071869
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.630147397518158
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.5280088782310486
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.11072693020105362
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672878980636597
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.19155225157737732
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.17935711145401
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1968529224395752
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 10.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.14352110028266907
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.22976884245872498
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.630149245262146
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.47828927636146545
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.10556761175394058
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672844409942627
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.10322357714176178
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.17174096405506134
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1968272924423218
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 11.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258194774389267
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.20220664143562317
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.630151093006134
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.4322985112667084
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.10062384605407715
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672808647155762
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.02443636953830719
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.14232029020786285
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.196801781654358
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 11.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.01944659650325775
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.10938547551631927
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.630153238773346
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.39572447538375854
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.09554369747638702
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672803282737732
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.01457080990076065
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.077031709253788
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.196774959564209
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 12.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.0325818732380867
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.0325816348195076
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301554441452026
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.36430981755256653
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.09076716005802155
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672797918319702
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024436533451080322
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.02443641424179077
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.19674813747406
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 12.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.023748308420181274
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.022670894861221313
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301578283309937
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.3259645402431488
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.0863187238574028
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.967280924320221
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.017801739275455475
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.01699397712945938
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1967204809188843
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 13.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258149325847626
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03258137404918671
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301601529121399
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.29091617465019226
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.08222118020057678
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672819375991821
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024436183273792267
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.024436064064502716
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.196692943572998
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 13.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.025790348649024963
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.025021567940711975
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301624774932861
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.24802541732788086
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.07822554558515549
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672829508781433
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.019335374236106873
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.018759354948997498
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1966654062271118
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 14.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258238732814789
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.032582566142082214
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301648616790771
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.20763301849365234
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.07468481361865997
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.967284083366394
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.02443692833185196
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.02443692833185196
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.196637749671936
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 14.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.028322964906692505
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.02789977192878723
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301670670509338
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.1636132150888443
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.07162003964185715
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672835469245911
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.02123790979385376
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.020920991897583008
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.196610927581787
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 15.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258214890956879
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03258214890956879
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301692128181458
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.12125461548566818
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.06904943287372589
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672830104827881
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.02443660795688629
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.024436578154563904
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1965841054916382
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 15.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.031313806772232056
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.031242281198501587
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301710605621338
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.08999955654144287
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.0675211250782013
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672794342041016
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.023484230041503906
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.02343088388442993
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1965585947036743
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 16.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258234262466431
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03258240222930908
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301729083061218
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.05728709697723389
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.06479087471961975
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672759771347046
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024436742067337036
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.024436771869659424
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.196532964706421
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 16.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03229802846908569
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.032316505908966064
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301742196083069
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.03629118204116821
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.0400497168302536
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.967268168926239
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.02422352135181427
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.024237290024757385
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1965093612670898
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 17.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258112072944641
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03258112072944641
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301755905151367
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.015476018190383911
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.015476018190383911
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672603607177734
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.0244358628988266
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.024435803294181824
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1964856386184692
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 17.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03243827819824219
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03253999352455139
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.630176305770874
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.015375837683677673
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.015404567122459412
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672473669052124
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024328768253326416
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.02440515160560608
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1964644193649292
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 18.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258240222930908
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.032582417130470276
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301770210266113
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.01547674834728241
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.015476688742637634
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672343730926514
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024436786770820618
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.0244368314743042
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.19644296169281
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 18.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03236442804336548
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03239244222640991
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301771402359009
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.015385225415229797
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.015388235449790955
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9672154784202576
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024273455142974854
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.024294644594192505
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1964242458343506
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 19.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258195519447327
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03258195519447327
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301771998405457
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.01547645777463913
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.015476427972316742
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9671967029571533
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024436473846435547
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.02443644404411316
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1964054107666016
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 19.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03254935145378113
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03254920244216919
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301766037940979
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.016389071941375732
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.015836656093597412
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9671717882156372
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024412058293819427
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.024411998689174652
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1963893175125122
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 20.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.032581716775894165
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.032581716775894165
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301759481430054
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.015476331114768982
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.015476316213607788
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9671469330787659
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024436302483081818
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.024436302483081818
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1963732242584229
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 20.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258027136325836
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03258697688579559
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301746368408203
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.015477336943149567
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.015888549387454987
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9671162366867065
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.024435169994831085
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.0244402214884758
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1963597536087036
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 21.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.03258246183395386
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.03258255124092102
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.63017338514328
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.015476807951927185
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.016294345259666443
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9670855402946472
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.02443685382604599
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.024436883628368378
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1963461637496948
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 21.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.028702452778816223
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.028706684708595276
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301714777946472
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.01370289921760559
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.014924600720405579
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9670495986938477
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.02152685821056366
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.021530047059059143
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.196334958076477
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 22.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.024823784828186035
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.024823755025863647
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301695704460144
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.011926017701625824
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.013550527393817902
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9670136570930481
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.018617838621139526
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.01861777901649475
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1963237524032593
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 22.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.020943090319633484
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.02094830572605133
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301671862602234
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.010036304593086243
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.011076480150222778
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9669734835624695
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.01570732891559601
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.015711218118667603
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1963144540786743
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 23.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.017066940665245056
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.01706700026988983
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301648020744324
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.00810687243938446
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.008106887340545654
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9669333100318909
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.01280020922422409
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.01280020922422409
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1963050365447998
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 23.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.013182267546653748
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.013182088732719421
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.6301620602607727
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.006262920796871185
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.006262846291065216
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9668900966644287
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.009886756539344788
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.009886577725410461
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1962970495224
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 24.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.0093088299036026
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.00930871069431305
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.630159318447113
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.004421710968017578
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.004421710968017578
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9668469429016113
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.0069816336035728455
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.006981663405895233
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1962890625
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 24.5,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.0093088299036026
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.00930871069431305
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.630156397819519
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.004421710968017578
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.004421710968017578
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9668021202087402
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.0069816336035728455
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.006981663405895233
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1962817907333374
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    },
+    {
+      "pose": 25.0,
+      "geometry": {
+        "medium_FALL_LEAVES": {
+          "evaluated_vertices": 26850,
+          "minimum_world_z": 0.0093088299036026
+        },
+        "medium_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 15225,
+          "minimum_world_z": 0.00930871069431305
+        },
+        "medium_harvest01_LEAVES": {
+          "evaluated_vertices": 22335,
+          "minimum_world_z": 0.009307682514190674
+        },
+        "medium_harvest01_TRUNK_BRANCHES": {
+          "evaluated_vertices": 13109,
+          "minimum_world_z": 0.00930774211883545
+        },
+        "medium_LEAVES": {
+          "evaluated_vertices": 85580,
+          "minimum_world_z": 0.630153477191925
+        },
+        "medium_TRUNK_BRANCHES": {
+          "evaluated_vertices": 26564,
+          "minimum_world_z": 0.0
+        },
+        "sapling_FALL_LEAVES": {
+          "evaluated_vertices": 11340,
+          "minimum_world_z": 0.004421710968017578
+        },
+        "sapling_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 6290,
+          "minimum_world_z": 0.004421710968017578
+        },
+        "sapling_LEAVES": {
+          "evaluated_vertices": 36152,
+          "minimum_world_z": 0.9667573571205139
+        },
+        "sapling_TRUNK_BRANCHES": {
+          "evaluated_vertices": 11088,
+          "minimum_world_z": 0.0
+        },
+        "young_FALL_LEAVES": {
+          "evaluated_vertices": 17835,
+          "minimum_world_z": 0.0069816336035728455
+        },
+        "young_FALL_TRUNK_BRANCHES": {
+          "evaluated_vertices": 9939,
+          "minimum_world_z": 0.006981663405895233
+        },
+        "young_harvest00_LEAVES": {
+          "evaluated_vertices": 14505,
+          "minimum_world_z": 0.0069807469844818115
+        },
+        "young_harvest00_TRUNK_BRANCHES": {
+          "evaluated_vertices": 8263,
+          "minimum_world_z": 0.006980806589126587
+        },
+        "young_LEAVES": {
+          "evaluated_vertices": 56866,
+          "minimum_world_z": 1.1962743997573853
+        },
+        "young_TRUNK_BRANCHES": {
+          "evaluated_vertices": 17349,
+          "minimum_world_z": 0.0
+        }
+      }
+    }
+  ],
+  "limits": "Artistic acceptance/contact appearance/native export/live timing pending."
+}

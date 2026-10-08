@@ -31,5 +31,19 @@
     "gust_preview_step_ms": 140,
     "gust_native_timing_modified": false,
     "author_feedback": "Gust is a little fast; baby tree stages requested. Slower review proposed; no approval inferred."
+  },
+  "candidate_growth": {
+    "state": "PROPOSED",
+    "review": "art/kermes_oak/review/young_canopy_r5/",
+    "local_scene": "work/kermes_oak_young_r5/lifecycle.blend",
+    "scene_sha256": "180ad6a97641485f4bb7756352e2fb74920de3ab5fcfd18bc3872942c9561611",
+    "base_scene_sha256": "eb272bfea80f2eacc6f6411313422b7e925ca8d38b8b20715d2e752b3a23770a",
+    "method": "Nested source skeleton branch-family removal with attached leaf cards; no further scale changes",
+    "author_verdict": "pending",
+    "exported_or_installed": false,
+    "issue": "L-26",
+    "variants_ready": 1,
+    "source_variants": 3,
+    "young_lifecycle_art_review": "pending;49 fractional geometry checks passed"
   }
 }

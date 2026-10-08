@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "zero_accepted": true,
+  "one_step_two_pixels_accepted": true,
+  "two_steps_rejected": true,
+  "excess_pixels_rejected": true,
+  "scope": "Numerical bound only; same-agent probe; no live/art acceptance"
+}
