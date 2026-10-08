@@ -1,0 +1,45 @@
+{
+  "status": "PROPOSED, not installed",
+  "game_writes": false,
+  "version": "0.1.0",
+  "build": "net481 Release, zero warnings/errors",
+  "compiled_dll_sha256": "959fa43a13433036a3df0146264384cc8d8adb5d72b78ed43787a81d1efb9c25",
+  "source_sha256": {
+    "runtime/releases/animals_r1/src/AnimalArt.cs": "5eb3684912c91be86686d0d2e379c1c8bccb8ef0539107561aa684e5bbcdec2c",
+    "runtime/releases/animals_r1/src/AnimalFrameTable.cs": "309a0c9ff5658f9b755e653429b68168895e19ebd03bf6d2880bdaa29d1f2bcb",
+    "runtime/releases/animals_r1/src/AnimalPlacementScope.cs": "227665433af44b16c0d5e38e0c4c6c7d0e97ae593437e14c4f846c8940d6dd29",
+    "runtime/releases/animals_r1/src/AnimalPlugin.cs": "dcaed8978dc3ea7cb663dab426023f2dbfa0058902473bc5d75d9fc6d07219d1",
+    "runtime/releases/animals_r1/src/AnimalRecords.cs": "34bc76b2e20a87ec47eadc1283f017dff2a616d396eb3c91d073a8f22a96de55",
+    "runtime/releases/animals_r1/src/AnimalRuntime.cs": "dffe5de4e2d5e6528febbd069b73fa63cb09419f5ff4b6d603de3d1a826849e1",
+    "runtime/releases/animals_r1/src/LandscapeBridge.cs": "5997ed9171ca679bbbb4e0b585da25085dbce55ac2d3e17cb1d7f24299098f2c"
+  },
+  "offline_kernel_checks": 30,
+  "offline_installed_contract_checks": 27,
+  "dependency_currency": {
+    "schema": 1,
+    "checkedAtUtc": "2026-10-08T22:06:17.4309284+00:00",
+    "policy": "exact latest official published stable assembly version; fail closed when unknown",
+    "officialApi": "https://gitlab.com/api/v4/projects/74440776/releases",
+    "latestTag": "v2.14.1",
+    "latestVersion": "2.14.1.0",
+    "latestReleasedAtUtc": "2026-10-08T14:31:34.2620000+00:00",
+    "officialReleaseUrl": "https://gitlab.com/rawra-stronghold-crusader/shcde-script-extender/-/releases/v2.14.1",
+    "officialCommit": "5908e1f12437deb7ef5f5b1dc2d64e301178fba3",
+    "installedRelativePath": "BepInEx/plugins/000shcdese/SHCDESE.dll",
+    "installedVersion": "2.14.1.0",
+    "installedSha256": "B170F163E69F7E8F64BDA5874D282F4EB5AE5D9D1852E985ED6BEF194C80D780",
+    "state": "CURRENT",
+    "passed": true,
+    "current": true,
+    "reason": "Installed assembly version equals the latest official published stable release.",
+    "verifies": "release currency only; package authenticity, native coexistence and author QA are separate gates"
+  },
+  "landscape_dependency_sha256": "a944c7c400c04d14f1bd95138f29158351c27502e1c6a0bf187a7a4099c5d017",
+  "pending": [
+    "author source-motion review",
+    "native phases/facings/alt/shadow/juvenile route",
+    "proven offspring palette inheritance",
+    "complete sprite export",
+    "live lifecycle and coexistence QA"
+  ]
+}

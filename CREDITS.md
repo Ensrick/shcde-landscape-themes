@@ -163,3 +163,6 @@ The existing installed olive treatment is refined using its native foliage
 mask; no third-party art is imported. `preview_olive_leaf_lift_r1.py` is an
 original deterministic project recipe by Astra (ChatGPT Codex), public art/recipe
 licensing undecided. Source hashes and exact checks accompany the local preview.
+## Quaternius deer, stag and wolf intake R1 (2026-10-08)
+
+Quaternius, Ultimate Animated Animal Pack, [primary source](https://quaternius.com/packs/ultimateanimatedanimals.html), [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/), verified2026-10-08. Local archive Animated Animal Pack-zip.zip contains Deer.fbx, Stag.fbx and Wolf.fbx with embedded materials and animation. Original author meshes/rigs/clips preserved for review; no Stronghold1DE animal art. Exact archive/source hashes and intended use recorded in docs/assets/animals_quaternius_intake_r1.json before Blender import. Pig/boar and other animals remain later scope. Original intake and review helpers by Astra (ChatGPT Codex); original project recipe public licence undecided.

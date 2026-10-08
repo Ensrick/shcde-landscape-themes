@@ -1,0 +1,9 @@
+{
+  "status": "PROPOSED",
+  "renderer": "Blender5.2 / Cycles16",
+  "input_sha256": {
+    "tools/inspect_animals_r1.py": "68292760e806227ff26920dfdb550169b3ebd82b89f1d28998541b9604b1d1f9",
+    "tools/render_animals_review_r1.py": "00ad51d83efac9166eb3b5de5bd0c6ec21bd45d50bad0c632dd7bb11b1c5d310",
+    "tools/preview_animals_r1.py": "5e4da88f9d5286adb2c8ff414b16923514e0f3f8aed323fb0a2ba48535ae6a4d"
+  }
+}

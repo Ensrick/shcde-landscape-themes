@@ -1,0 +1,31 @@
+{
+  "status": "PROPOSED, not installed",
+  "preflight": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/preview_animal_deaths_r2.py",
+      "tools/render_animal_deaths_r2.py",
+      "assets_src/animals_quaternius/Deer.fbx",
+      "assets_src/animals_quaternius/Stag.fbx",
+      "assets_src/animals_quaternius/Wolf.fbx"
+    ],
+    "registry_sha256": "53e754d1b4209d8f15f5f5f2f66af1af6d04bfd202a8ae70173ae60206ddb26e"
+  },
+  "input_sha256": {
+    "tools/preview_animal_deaths_r2.py": "dde65d31f7b4153425ec087a8057e947d4da6a5117b7346e88d30d4e13ee65d5",
+    "tools/render_animal_deaths_r2.py": "e44fc4a2541b259c618d2d328dc251bdbced77bd1ec3f44a1bfee4c0e96f6c27",
+    "assets_src/animals_quaternius/Deer.fbx": "caade87e4a074059f3add41429edc2a0ae7c2359c427d6957a917380953a86f6",
+    "assets_src/animals_quaternius/Stag.fbx": "3c4b6f5491ef07e89e7c66ac0d1fd10e169f400bd622c5558f4def866c7a5fbd",
+    "assets_src/animals_quaternius/Wolf.fbx": "b4738ee6aa3eddc9fc2bf8003694d370ef587a72db9670de24f3c9bfbdcbae81"
+  },
+  "checked_samples": 72,
+  "world_lift_max_by_species": {
+    "deer": 0.18218963658809662,
+    "stag": 0.1974474868774414,
+    "wolf": 0.05144965714216232
+  },
+  "outputs": {
+    "grounded_death_r2_contacts.png": "2e93af71eb9f0760e5856032aebf7ea8f8fbb94058bbedb18956ffc2b00a6703",
+    "grounded_death_r2.gif": "36f584bb7e6152b3dba12ecef1c6572813d962feab33014b30aafecbf1ad1e49"
+  }
+}

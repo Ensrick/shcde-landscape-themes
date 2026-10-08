@@ -66,3 +66,13 @@ tools/preview_young_oak_r6.py text eol=lf
 art/kermes_oak/review/young_posture_r6/stem_anchors.json text eol=lf
 tools/preview_olive_leaf_lift_r1.py text eol=lf
 tools/audit_retained_animals_r1.py text eol=lf
+# Animal source recipes and guarded runtime candidate retain recorded LF hashes.
+tools/inspect_animals_r1.py text eol=lf
+tools/render_animals_review_r1.py text eol=lf
+tools/preview_animals_r1.py text eol=lf
+tools/audit_animal_frames_r1.py text eol=lf
+tools/render_animal_deaths_r2.py text eol=lf
+tools/preview_animal_deaths_r2.py text eol=lf
+runtime/releases/animals_r1/** text eol=lf
+tests/animals_r1/** text eol=lf
+art/animals/** text eol=lf

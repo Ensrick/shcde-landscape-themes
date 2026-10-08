@@ -943,6 +943,157 @@
           "bytes": 3226
         }
       ]
+    },
+    {
+      "id": "quaternius_animals_r1",
+      "kind": "model",
+      "status": "VERIFIED",
+      "author": "Quaternius",
+      "source": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+      "license": "CC0-1.0",
+      "evidence": [
+        "Primary author page explicitly lists CC0 and twelve animated animals; local pack member names match the pack.",
+        "Exact archive and FBX hashes in animals_quaternius_intake_r1.json."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Greek next-placement deer/stag and grey-wolf replacements; original clips before any retarget",
+      "files": [
+        {
+          "path": "assets_src/animals_quaternius/Deer.fbx",
+          "sha256": "caade87e4a074059f3add41429edc2a0ae7c2359c427d6957a917380953a86f6",
+          "bytes": 6630028
+        },
+        {
+          "path": "assets_src/animals_quaternius/Stag.fbx",
+          "sha256": "3c4b6f5491ef07e89e7c66ac0d1fd10e169f400bd622c5558f4def866c7a5fbd",
+          "bytes": 5692956
+        },
+        {
+          "path": "assets_src/animals_quaternius/Wolf.fbx",
+          "sha256": "b4738ee6aa3eddc9fc2bf8003694d370ef587a72db9670de24f3c9bfbdcbae81",
+          "bytes": 6813244
+        }
+      ]
+    },
+    {
+      "id": "animals_intake_recipe_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "Original headless FBX rig/action inspection recipe",
+      "license": "Original project recipe public licence undecided",
+      "evidence": [
+        "Read-only imported human-authored geometry, rigs and clips. No new art."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Prepare source animation inventory and preserved review scenes",
+      "files": [
+        {
+          "path": "tools/inspect_animals_r1.py",
+          "sha256": "68292760e806227ff26920dfdb550169b3ebd82b89f1d28998541b9604b1d1f9",
+          "bytes": 2342
+        }
+      ]
+    },
+    {
+      "id": "animals_source_motion_review_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "Original Cycles review using registered Quaternius animal FBX rigs and untouched clips",
+      "license": "Original project recipe public licence undecided; Quaternius sources CC0-1.0",
+      "evidence": [
+        "No retargeting, bone key edits or geometry changes; uniform world scale only."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Pre-export multi-angle source animation review; native frame routing separately pending",
+      "files": [
+        {
+          "path": "tools/render_animals_review_r1.py",
+          "sha256": "00ad51d83efac9166eb3b5de5bd0c6ec21bd45d50bad0c632dd7bb11b1c5d310",
+          "bytes": 6299
+        }
+      ]
+    },
+    {
+      "id": "animals_review_compositor_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "Original source-motion review contact sheets, source-duration GIFs and native-scale board",
+      "license": "Original project recipe public licence undecided; Quaternius sources CC0-1.0",
+      "evidence": [
+        "Alpha compositing and review resampling only; original geometry and keys unchanged."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Author source art review before native export",
+      "files": [
+        {
+          "path": "tools/preview_animals_r1.py",
+          "sha256": "5e4da88f9d5286adb2c8ff414b16923514e0f3f8aed323fb0a2ba48535ae6a4d",
+          "bytes": 4118
+        }
+      ]
+    },
+    {
+      "id": "animals_native_frame_audit_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "Original read-only native Crusader gazelle/hyena frame audit; extracted game pixels local only",
+      "license": "Original project recipe public licence undecided; native Firefly assets remain proprietary",
+      "evidence": [
+        "No Stronghold1DE animal art used; native pixels are only routing evidence in ignored work/."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Identify native frame ranges and alternate frames before approved Quaternius export",
+      "files": [
+        {
+          "path": "tools/audit_animal_frames_r1.py",
+          "sha256": "6a638400fd081070d972cebb332a7142bcdd36fadd297e8143b770f0364907e6",
+          "bytes": 3049
+        }
+      ]
+    },
+    {
+      "id": "animals_death_ground_contact_r2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "Original bounded world-root ground-contact recipe derived from registered source-review R1",
+      "license": "Original project recipe public licence undecided; Quaternius models/clips CC0-1.0",
+      "evidence": [
+        "Source meshes, rigs and local pose keys unchanged; death-only whole-model vertical translation."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Prevent source death poses sinking below the review floor; no sprite export/install",
+      "files": [
+        {
+          "path": "tools/render_animal_deaths_r2.py",
+          "sha256": "e44fc4a2541b259c618d2d328dc251bdbced77bd1ec3f44a1bfee4c0e96f6c27",
+          "bytes": 6989
+        }
+      ]
+    },
+    {
+      "id": "animals_death_review_compositor_r2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "Original alpha-composited grounded-death review GIF and contact sheet",
+      "license": "Original project recipe public licence undecided; Quaternius sources CC0-1.0",
+      "evidence": [
+        "Composites registered source-root correction, verifies all sampled contact heights and bounded lifts."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Author death-motion/ground-contact review before export",
+      "files": [
+        {
+          "path": "tools/preview_animal_deaths_r2.py",
+          "sha256": "dde65d31f7b4153425ec087a8057e947d4da6a5117b7346e88d30d4e13ee65d5",
+          "bytes": 3245
+        }
+      ]
     }
   ]
 }

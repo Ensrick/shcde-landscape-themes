@@ -1,0 +1,35 @@
+{
+  "creator": "Quaternius",
+  "title": "Ultimate Animated Animal Pack",
+  "license": "CC0-1.0",
+  "source": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "verified_on": "2026-10-08",
+  "evidence": "Primary author page explicitly lists CC0 and twelve animated animals; local pack member names match the pack.",
+  "archive": {
+    "filename": "Animated Animal Pack-zip.zip",
+    "sha256": "af6a3013034578b95dfc8be2a7919428d4b9295fa349b56322a2d0875f3232b0",
+    "bytes": 17914182
+  },
+  "files": [
+    {
+      "path": "assets_src/animals_quaternius/Deer.fbx",
+      "archive_member": "Deer.glb/Deer.fbx",
+      "sha256": "caade87e4a074059f3add41429edc2a0ae7c2359c427d6957a917380953a86f6",
+      "bytes": 6630028
+    },
+    {
+      "path": "assets_src/animals_quaternius/Stag.fbx",
+      "archive_member": "Stag.glb/Stag.fbx",
+      "sha256": "3c4b6f5491ef07e89e7c66ac0d1fd10e169f400bd622c5558f4def866c7a5fbd",
+      "bytes": 5692956
+    },
+    {
+      "path": "assets_src/animals_quaternius/Wolf.fbx",
+      "archive_member": "Wolf.glb/Wolf.fbx",
+      "sha256": "b4738ee6aa3eddc9fc2bf8003694d370ef587a72db9670de24f3c9bfbdcbae81",
+      "bytes": 6813244
+    }
+  ],
+  "use": "Greek next-placement deer/stag and grey-wolf replacements; original clips before any retarget"
+}

@@ -1,0 +1,1357 @@
+{
+  "provenance_preflight": {
+    "pass": true,
+    "checked_art_inputs": [
+      "assets_src/animals_quaternius/Deer.fbx",
+      "assets_src/animals_quaternius/Stag.fbx",
+      "assets_src/animals_quaternius/Wolf.fbx"
+    ],
+    "registry_sha256": "03cdc590b80e3b4900cb5fd2f88999730d67a0d4c64347b26d182c1f93c4918d"
+  },
+  "animals": {
+    "Deer": {
+      "source_sha256": "caade87e4a074059f3add41429edc2a0ae7c2359c427d6957a917380953a86f6",
+      "fps": 30,
+      "rigs": [
+        {
+          "name": "AnimalArmature",
+          "bones": [
+            "Body",
+            "Back",
+            "Torso",
+            "Torso2",
+            "Torso3",
+            "Neck1",
+            "Neck2",
+            "Neck3",
+            "Head",
+            "Ear1.L",
+            "Ear2.L",
+            "Ear3.L",
+            "Ear4.L",
+            "Ear4.L_end",
+            "Ear1.R",
+            "Ear2.R",
+            "Ear3.R",
+            "Ear4.R",
+            "Ear4.R_end",
+            "FrontShoulder.L",
+            "FrontUpperLeg.L",
+            "FrontLowerLeg.L",
+            "FrontLowerLeg.L_end",
+            "FrontShoulder.R",
+            "FrontUpperLeg.R",
+            "FrontLowerLeg.R",
+            "FrontLowerLeg.R_end",
+            "BackShoulder.L",
+            "BackLeg.L",
+            "BackUpperLeg.L",
+            "BackLowerLeg.L",
+            "BackLowerLeg.L_end",
+            "BackShoulder.R",
+            "BackLeg.R",
+            "BackUpperLeg.R",
+            "BackLowerLeg.R",
+            "BackLowerLeg.R_end",
+            "Tail1",
+            "Tail2",
+            "Tail3",
+            "Tail3_end",
+            "PoleTargetBack.L",
+            "PoleTargetBack.L_end",
+            "PoleTarget.L",
+            "PoleTarget.L_end",
+            "PoleTargetBack.R",
+            "PoleTargetBack.R_end",
+            "PoleTarget.R",
+            "PoleTarget.R_end",
+            "IKBackLeg.L",
+            "FFB.L",
+            "FFB.L_end",
+            "IKFrontLeg.L",
+            "FF.L",
+            "FF.L_end",
+            "IKBackLeg.R",
+            "FFB.R",
+            "FFB.R_end",
+            "IKFrontLeg.R",
+            "FF.R",
+            "FF.R_end"
+          ],
+          "nla": []
+        }
+      ],
+      "meshes": [
+        {
+          "name": "Deer",
+          "vertices": 1051,
+          "faces": 1090,
+          "materials": [
+            "Main",
+            "Hooves",
+            "Muzzle",
+            "Main_Light",
+            "Main_Dark",
+            "Eye_Lighter",
+            "Eye_Black",
+            "Eye_White"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "name": "Eye_Black",
+          "diffuse": [
+            0.00901754666119814,
+            0.00901754666119814,
+            0.00901754666119814,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Eye_Lighter",
+          "diffuse": [
+            0.42922112345695496,
+            0.17829889059066772,
+            0.0811440721154213,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Eye_White",
+          "diffuse": [
+            0.7230369448661804,
+            0.7230369448661804,
+            0.7230369448661804,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Hooves",
+          "diffuse": [
+            0.07323051989078522,
+            0.052918363362550735,
+            0.04983120784163475,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Main",
+          "diffuse": [
+            0.29613831639289856,
+            0.1247718334197998,
+            0.057805441319942474,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Main_Dark",
+          "diffuse": [
+            0.17335247993469238,
+            0.07484988123178482,
+            0.03573969379067421,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Main_Light",
+          "diffuse": [
+            0.4769851267337799,
+            0.3990589380264282,
+            0.29124030470848083,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Muzzle",
+          "diffuse": [
+            0.07323051989078522,
+            0.052918363362550735,
+            0.04983120784163475,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "name": "AnimalArmature|AnimalArmature|Attack_Headbutt",
+          "start": 1.0,
+          "end": 25.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Attack_Kick",
+          "start": 1.0,
+          "end": 25.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Death",
+          "start": 1.0,
+          "end": 26.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Eating",
+          "start": 1.0,
+          "end": 181.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Gallop",
+          "start": 1.0,
+          "end": 17.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Gallop_Jump",
+          "start": 1.0,
+          "end": 43.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_2",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_Headlow",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_HitReact_Left",
+          "start": 1.0,
+          "end": 15.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_HitReact_Right",
+          "start": 1.0,
+          "end": 17.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Jump_toIdle",
+          "start": 1.0,
+          "end": 47.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Walk",
+          "start": 1.0,
+          "end": 36.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "start": 1.0,
+          "end": 25.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "start": 1.0,
+          "end": 25.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "start": 1.0,
+          "end": 26.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "start": 1.0,
+          "end": 181.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "start": 1.0,
+          "end": 17.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "start": 1.0,
+          "end": 43.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "start": 1.0,
+          "end": 15.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "start": 1.0,
+          "end": 17.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "start": 1.0,
+          "end": 47.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "start": 1.0,
+          "end": 36.0,
+          "slots": [
+            "OBSlot"
+          ]
+        }
+      ],
+      "bounds": {
+        "min": [
+          -0.7294886112213135,
+          -2.755115509033203,
+          -0.013107741251587868
+        ],
+        "max": [
+          0.7294899225234985,
+          1.6422019004821777,
+          4.260979175567627
+        ]
+      }
+    },
+    "Stag": {
+      "source_sha256": "3c4b6f5491ef07e89e7c66ac0d1fd10e169f400bd622c5558f4def866c7a5fbd",
+      "fps": 30,
+      "rigs": [
+        {
+          "name": "AnimalArmature",
+          "bones": [
+            "Body",
+            "Back",
+            "Torso",
+            "Torso2",
+            "Torso3",
+            "Neck1",
+            "Neck2",
+            "Neck3",
+            "Head",
+            "Head_end",
+            "FrontShoulder.L",
+            "FrontUpperLeg.L",
+            "FrontLowerLeg.L",
+            "FrontLowerLeg.L_end",
+            "FrontShoulder.R",
+            "FrontUpperLeg.R",
+            "FrontLowerLeg.R",
+            "FrontLowerLeg.R_end",
+            "BackShoulder.L",
+            "BackLeg.L",
+            "BackUpperLeg.L",
+            "BackLowerLeg.L",
+            "BackLowerLeg.L_end",
+            "BackShoulder.R",
+            "BackLeg.R",
+            "BackUpperLeg.R",
+            "BackLowerLeg.R",
+            "BackLowerLeg.R_end",
+            "Tail1",
+            "Tail2",
+            "Tail3",
+            "Tail3_end",
+            "PoleTargetBack.L",
+            "PoleTargetBack.L_end",
+            "PoleTarget.L",
+            "PoleTarget.L_end",
+            "PoleTargetBack.R",
+            "PoleTargetBack.R_end",
+            "PoleTarget.R",
+            "PoleTarget.R_end",
+            "IKBackLeg.L",
+            "FFB.L",
+            "FFB.L_end",
+            "IKFrontLeg.L",
+            "FF.L",
+            "FF.L_end",
+            "IKBackLeg.R",
+            "FFB.R",
+            "FFB.R_end",
+            "IKFrontLeg.R",
+            "FF.R",
+            "FF.R_end"
+          ],
+          "nla": []
+        }
+      ],
+      "meshes": [
+        {
+          "name": "Stag",
+          "vertices": 1027,
+          "faces": 1076,
+          "materials": [
+            "Material",
+            "Material.001",
+            "Material.003",
+            "Material.010",
+            "Eye_Lighter",
+            "Material.011"
+          ]
+        },
+        {
+          "name": "Stag_Horns",
+          "vertices": 818,
+          "faces": 808,
+          "materials": [
+            "Material",
+            "Material.001",
+            "Material.003",
+            "Material.010",
+            "Eye_Lighter",
+            "Material.011"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "name": "Eye_Lighter",
+          "diffuse": [
+            0.42922112345695496,
+            0.17829889059066772,
+            0.0811440721154213,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Material",
+          "diffuse": [
+            0.23954811692237854,
+            0.13950861990451813,
+            0.058208443224430084,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Material.001",
+          "diffuse": [
+            0.03560131788253784,
+            0.02624122053384781,
+            0.01599629409611225,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Material.003",
+          "diffuse": [
+            0.4769851267337799,
+            0.3990589380264282,
+            0.29124030470848083,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Material.010",
+          "diffuse": [
+            0.0871378555893898,
+            0.0524040162563324,
+            0.023438794538378716,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Material.011",
+          "diffuse": [
+            0.00901754666119814,
+            0.00901754666119814,
+            0.00901754666119814,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "name": "AnimalArmature|AnimalArmature|Attack_Headbutt",
+          "start": 1.0,
+          "end": 25.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Attack_Kick",
+          "start": 1.0,
+          "end": 25.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Death",
+          "start": 1.0,
+          "end": 34.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Eating",
+          "start": 1.0,
+          "end": 364.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Gallop",
+          "start": 1.0,
+          "end": 17.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Gallop_Jump",
+          "start": 1.0,
+          "end": 43.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_2",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_Headlow",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_HitReact_Left",
+          "start": 1.0,
+          "end": 15.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_HitReact_Right",
+          "start": 1.0,
+          "end": 17.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Jump_toIdle",
+          "start": 1.0,
+          "end": 47.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Walk",
+          "start": 1.0,
+          "end": 36.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "start": 1.0,
+          "end": 25.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "start": 1.0,
+          "end": 25.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "start": 1.0,
+          "end": 34.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "start": 1.0,
+          "end": 364.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "start": 1.0,
+          "end": 17.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "start": 1.0,
+          "end": 43.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "start": 1.0,
+          "end": 15.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "start": 1.0,
+          "end": 17.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "start": 1.0,
+          "end": 47.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "start": 1.0,
+          "end": 36.0,
+          "slots": [
+            "OBSlot"
+          ]
+        }
+      ],
+      "bounds": {
+        "min": [
+          -1.273292899131775,
+          -3.0358681678771973,
+          0.009703121148049831
+        ],
+        "max": [
+          1.2627922296524048,
+          1.8014483451843262,
+          5.387948036193848
+        ]
+      }
+    },
+    "Wolf": {
+      "source_sha256": "b4738ee6aa3eddc9fc2bf8003694d370ef587a72db9670de24f3c9bfbdcbae81",
+      "fps": 30,
+      "rigs": [
+        {
+          "name": "AnimalArmature",
+          "bones": [
+            "Body",
+            "Back",
+            "Torso",
+            "Torso2",
+            "Torso3",
+            "Neck1",
+            "Neck2",
+            "Neck3",
+            "Head",
+            "Head_end",
+            "Ear1.L",
+            "Ear2.L",
+            "Ear3.L",
+            "Ear4.L",
+            "Ear4.L_end",
+            "Ear1.R",
+            "Ear2.R",
+            "Ear3.R",
+            "Ear4.R",
+            "Ear4.R_end",
+            "FrontShoulder.L",
+            "FrontUpperLeg.L",
+            "FrontLowerLeg.L",
+            "FrontLowerLeg.L_end",
+            "FrontShoulder.R",
+            "FrontUpperLeg.R",
+            "FrontLowerLeg.R",
+            "FrontLowerLeg.R_end",
+            "BackShoulder.L",
+            "BackLeg.L",
+            "BackUpperLeg.L",
+            "BackLowerLeg.L",
+            "BackLowerLeg.L_end",
+            "BackShoulder.R",
+            "BackLeg.R",
+            "BackUpperLeg.R",
+            "BackLowerLeg.R",
+            "BackLowerLeg.R_end",
+            "Tail1",
+            "Tail2",
+            "Tail3",
+            "Tail4",
+            "Tail5",
+            "Tail6",
+            "Tail7",
+            "Tail8",
+            "Tail8_end",
+            "PoleTargetBack.L",
+            "PoleTargetBack.L_end",
+            "PoleTarget.L",
+            "PoleTarget.L_end",
+            "PoleTargetBack.R",
+            "PoleTargetBack.R_end",
+            "PoleTarget.R",
+            "PoleTarget.R_end",
+            "IKBackLeg.L",
+            "FFB.L",
+            "FFB.L_end",
+            "IKFrontLeg.L",
+            "FF.L",
+            "FF.L_end",
+            "IKBackLeg.R",
+            "FFB.R",
+            "FFB.R_end",
+            "IKFrontLeg.R",
+            "FF.R",
+            "FF.R_end"
+          ],
+          "nla": []
+        }
+      ],
+      "meshes": [
+        {
+          "name": "Wolf",
+          "vertices": 983,
+          "faces": 1016,
+          "materials": [
+            "Main",
+            "Nose",
+            "Main_Light",
+            "Eyes_Black"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "name": "Eyes_Black",
+          "diffuse": [
+            0.009018146432936192,
+            0.009018146432936192,
+            0.009018146432936192,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Main",
+          "diffuse": [
+            0.18424858152866364,
+            0.19017477333545685,
+            0.1684652715921402,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Main_Light",
+          "diffuse": [
+            0.36438384652137756,
+            0.3757456839084625,
+            0.33151277899742126,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        },
+        {
+          "name": "Nose",
+          "diffuse": [
+            0.027208736166357994,
+            0.027208736166357994,
+            0.027208736166357994,
+            1.0
+          ],
+          "nodes": [
+            {
+              "name": "Principled BSDF",
+              "type": "BSDF_PRINCIPLED"
+            },
+            {
+              "name": "Material Output",
+              "type": "OUTPUT_MATERIAL"
+            },
+            {
+              "name": "Normal Map",
+              "type": "NORMAL_MAP"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "name": "AnimalArmature|AnimalArmature|Attack",
+          "start": 1.0,
+          "end": 41.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Death",
+          "start": 1.0,
+          "end": 33.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Eating",
+          "start": 1.0,
+          "end": 77.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Gallop",
+          "start": 1.0,
+          "end": 18.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Gallop_Jump",
+          "start": 1.0,
+          "end": 29.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_2",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_2_HeadLow",
+          "start": 1.0,
+          "end": 121.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_HitReact_Left",
+          "start": 1.0,
+          "end": 21.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Idle_HitReact_Right",
+          "start": 1.0,
+          "end": 21.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Jump_ToIdle",
+          "start": 1.0,
+          "end": 41.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|AnimalArmature|Walk",
+          "start": 1.0,
+          "end": 33.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Attack",
+          "start": 1.0,
+          "end": 41.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "start": 1.0,
+          "end": 33.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "start": 1.0,
+          "end": 77.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "start": 1.0,
+          "end": 18.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "start": 1.0,
+          "end": 29.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "start": 1.0,
+          "end": 101.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_2_HeadLow",
+          "start": 1.0,
+          "end": 121.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "start": 1.0,
+          "end": 21.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "start": 1.0,
+          "end": 21.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Jump_ToIdle",
+          "start": 1.0,
+          "end": 41.0,
+          "slots": [
+            "OBSlot"
+          ]
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "start": 1.0,
+          "end": 33.0,
+          "slots": [
+            "OBSlot"
+          ]
+        }
+      ],
+      "bounds": {
+        "min": [
+          -0.5280058979988098,
+          -2.561190366744995,
+          -0.01020317804068327
+        ],
+        "max": [
+          0.5280054807662964,
+          2.7131779193878174,
+          2.6637563705444336
+        ]
+      }
+    }
+  }
+}

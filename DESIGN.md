@@ -331,3 +331,13 @@ existing forest wind method rather than donor standing animation. New shapes
 need complete growth/fall/harvest/facing banks and stable per-tree selection;
 changing the editor palette must never recolor already placed trees.
 Preview one motion change at a time before release. L-26 tracks delivery.
+## Greek wildlife sources — author2026-10-08
+
+Use the Quaternius deer, stag and wolf models **and their animations** for Greek
+landscape animal replacements. Author: "we should use the deer, stag, and wolf
+models and animations"; "get started on the wiring up the wolf and deer as
+replacements when set to byzantine landscape". This follows the standing
+next-placement-only mixed-landscape rule. Do not import Stronghold1DE animal art.
+Downloaded farm pig/boar conversion and other animal models are later work.
+Candidate details and unresolved carrier/lifecycle decisions belong to L-28,
+not confirmed design. Keep existing animals and earlier landscape work intact.

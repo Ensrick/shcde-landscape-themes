@@ -1,0 +1,8 @@
+{
+  "status": "PROPOSED",
+  "source_review": "art/animals/review/source_r1/preview.json",
+  "death_ground_review": "art/animals/review/death_ground_r2/preview.json",
+  "runtime": "runtime/releases/animals_r1",
+  "installed": false,
+  "issue": "L-28"
+}

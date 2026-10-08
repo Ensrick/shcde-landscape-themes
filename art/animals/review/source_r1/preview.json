@@ -1,0 +1,24 @@
+{
+  "status": "PROPOSED, not installed",
+  "preflight": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/render_animals_review_r1.py",
+      "tools/preview_animals_r1.py",
+      "assets_src/animals_quaternius/Deer.fbx",
+      "assets_src/animals_quaternius/Stag.fbx",
+      "assets_src/animals_quaternius/Wolf.fbx"
+    ],
+    "registry_sha256": "0a7e4536f0c585940a97513c6cef063aada5a340311c9bf863fb619c5a301847"
+  },
+  "outputs": {
+    "animals_four_views.png": "08501858b4c38586ce77ea27b08b65de13e4c67f3338d82385e444f3c70e8ada",
+    "idle_two_angles.gif": "fa0cd121715a7176f24cde332af2989d2c776514a646fe2050b98232821be989",
+    "walk_two_angles.gif": "be5da81c4a67f0746d064f5169e4448b7ab0ed78aed9448d86fa84ba4b9713c2",
+    "gallop_two_angles.gif": "7b24b5723b54b73ed1a7dcac324cdc9c8fd27a0103e12a781278371625ea88d9",
+    "eating_two_angles.gif": "87afc0d9473a44c70d7fa3f7fefcaa263f3fb4fe70caf556be7a8303e3be3fc2",
+    "death_two_angles.gif": "07abc81b3e84d1a17d459d90fc27e6705525e1d89b0970a39eb9ba3ba00aaace",
+    "attack_two_angles.gif": "85898284cba9a65f24e12bf02fc600e30abddc27c90b92ae7f96f796069e236a",
+    "animals_native_scale.png": "eac7de0dd4c7ea9b46c5801a782dc34b2a65d9b5314fdf75bcf7dfa3cfe277ae"
+  }
+}
