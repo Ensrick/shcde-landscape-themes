@@ -745,6 +745,63 @@
           "bytes": 3797
         }
       ]
+    },
+    {
+      "id": "oak_authored_wind_r4",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), Landscape Themes project",
+      "source": "tools/oak_forest_wind_r4.py; project forest continuous field",
+      "license": "Project original art; public licence undecided",
+      "evidence": [
+        "Original analytic wind recipe adapted from existing project pine/cypress continuous root-pinned field. Jagobo source geometry/textures keep their CC BY4.0 credit.",
+        "Registered before executing builder/render. No third-party motion model or unverified external asset."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Separate oak standing-wind review, preserve approved R3 fall and installed runtime",
+      "files": [
+        {
+          "path": "tools/oak_forest_wind_r4.py",
+          "sha256": "e7d75b1fc92a5b827176183a4a2a5718003d4b5cdcb8d63288155b7b834f1b88",
+          "bytes": 12747
+        },
+        {
+          "path": "tools/render_oak_wind_r4.py",
+          "sha256": "8c76b002d03d9916ad50493a0896f88d94bd4141b17126d12ff9922b501ef9ee",
+          "bytes": 6531
+        },
+        {
+          "path": "tools/preview_oak_wind_r4.py",
+          "sha256": "70dbe922068247afbf366cd8717b280c15a9ce33091faeaf07c659569ce7057f",
+          "bytes": 6141
+        }
+      ]
+    },
+    {
+      "id": "oak_forest_motion_reference_r4",
+      "kind": "reference",
+      "status": "VERIFIED",
+      "author": "Landscape Themes project (recipe); Firefly Studios (native playback parameters)",
+      "source": "Frozen copies of art/trees/strengthen_forest_wind.py and art/trees/research/native_tables.json",
+      "license": "Project recipe public licence undecided; native table is extracted factual playback parameters, no source art",
+      "evidence": [
+        "Byte-identical frozen reference copies, not new downloaded art or executed external code.",
+        "Tables pin native executable SHA and addresses; origin remains in the snapshot."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Reproduce authored oak wind and native excursion traversal",
+      "files": [
+        {
+          "path": "art/kermes_oak/review/wind_r4/native_tables.json",
+          "sha256": "5a9a6cc1283d1670faed6906d6e4baa8bbae7950096207d8a0c82a27007f5bc1",
+          "bytes": 2205
+        },
+        {
+          "path": "art/kermes_oak/review/wind_r4/forest_wind_reference.py.txt",
+          "sha256": "c272173d033c2653ad93bd8e4236b80336ef59d1d1fc3a8306fa08d1d3373d78",
+          "bytes": 3760
+        }
+      ]
     }
   ]
 }

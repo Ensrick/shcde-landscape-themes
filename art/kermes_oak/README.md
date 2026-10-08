@@ -92,3 +92,28 @@ this oak. Source/review state and the exact remaining plan are documented in
 `docs/research/mixed_palettes_r1.md`. The installed0.2.7 and pending GroundR8
 were preserved. Before FINAL/install, record the author's review verdict against
 this scene hash, following the shared `art/ART_PROCESS.md` review gate.
+
+
+## Standing wind replacement R4 (2026-10-08)
+
+The donor-wind description above is historical installed art. The author now
+requests our forest-style wind and all three source shapes. New wind-only
+PROPOSED review: `review/wind_r4/changes.md`, `review/wind_r4/review.json`;
+author verdict pending. CURRENT.json distinguishes that candidate from the
+installed R3 lifecycle and actual0.4.2 receipt. L-26 remains open for the other
+two complete variants and their runtime loading/selection.
+
+Reproduce from the repository root using headless Blender5.2 with
+`--background --disable-autoexec --python-exit-code 1 -t 2`:
+
+1. `--python tools/oak_forest_wind_r4.py -- build`
+2. `--python tools/oak_forest_wind_r4.py -- check` (stop on any failure)
+3. `--python tools/render_oak_wind_r4.py` (one render process)
+4. Run bundled Python `tools/preview_oak_wind_r4.py`.
+
+Review normal/gust four-facing GIFs, all-growth GIF and25-pose board. The
+render recipe separates pilot/full caches. Frozen forest recipe/native tables
+are included so uncommitted historical tree files are not required. Registered
+Jagobo source and original recipe hashes must pass before work. This workflow
+creates a preview, not native export or install. Production release still
+requires author approval and a versioned committed-source installer.

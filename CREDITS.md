@@ -121,3 +121,13 @@ Generic donor oak leaf silhouettes remain. Attribution/change notice travels
 with candidate renders. Original project cutting helper frozen in
 tools/kermes_oak_mesh.py; standing topology preserved, only cut copies weld seams.
 No downloaded source model/texture archive is committed here.
+
+
+## Authored oak wind R4 (2026-10-08)
+
+Standing wind authored by Astra (ChatGPT Codex) using the project forest
+continuous root-pinned displacement field. Recipes and hashes are registered
+before use. Jagobo Animated Oak Trees geometry and textures remain CC BY4.0,
+with the original attribution above. Only standing motion is replaced; approved
+R3 fall retains its historical source-derived branch rebound. Original project
+recipe public licence remains undecided. No new external source.

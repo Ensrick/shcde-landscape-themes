@@ -1,0 +1,1302 @@
+{
+  "pass": true,
+  "scene_sha256": "eb272bfea80f2eacc6f6411313422b7e925ca8d38b8b20715d2e752b3a23770a",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "assets_src/animated_oak_trees/source/AnimatedOak.glb",
+      "assets_src/animated_oak_trees/textures/bark_normal_0.png",
+      "assets_src/animated_oak_trees/textures/bark_roughness_2@channels=G.png",
+      "assets_src/animated_oak_trees/textures/Image_0_1.png",
+      "assets_src/animated_oak_trees/textures/oak_color_4.png",
+      "assets_src/animated_oak_trees/textures/oak_normal_3.png",
+      "tools/kermes_oak_mesh.py",
+      "tools/oak_forest_wind_r4.py",
+      "art/kermes_oak/review/wind_r4/native_tables.json",
+      "art/kermes_oak/review/wind_r4/forest_wind_reference.py.txt"
+    ],
+    "registry_sha256": "8c48e71ffd361e0250c844cace27c1378a5fdfec32431faac75a54581825ac1b"
+  },
+  "quarter_poses": 97,
+  "standing_meshes": 8,
+  "protected_state_equal": true,
+  "root_mutation_rejected": true,
+  "playback": {
+    "normal": {
+      "table_length": 59,
+      "closed": true,
+      "max_step_m": 0.14518481492996216,
+      "max_step_native_pixels": 6.571016596167127
+    },
+    "gust": {
+      "table_length": 25,
+      "closed": true,
+      "max_step_m": 0.16346706449985504,
+      "max_step_native_pixels": 7.398465151286257
+    }
+  },
+  "samples": [
+    {
+      "pose": 1.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.29726147651672363,
+        "mature_TRUNK_BRANCHES": 0.29277873039245605,
+        "medium_LEAVES": 0.2378091663122177,
+        "medium_TRUNK_BRANCHES": 0.23422296345233917,
+        "sapling_LEAVES": 0.11295934021472931,
+        "sapling_TRUNK_BRANCHES": 0.11125591397285461,
+        "young_LEAVES": 0.17835690081119537,
+        "young_TRUNK_BRANCHES": 0.17566722631454468
+      }
+    },
+    {
+      "pose": 1.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.2953389883041382,
+        "mature_TRUNK_BRANCHES": 0.2908855080604553,
+        "medium_LEAVES": 0.23625895380973816,
+        "medium_TRUNK_BRANCHES": 0.2326965183019638,
+        "sapling_LEAVES": 0.1122015044093132,
+        "sapling_TRUNK_BRANCHES": 0.11050962656736374,
+        "young_LEAVES": 0.17717911303043365,
+        "young_TRUNK_BRANCHES": 0.1745075285434723
+      }
+    },
+    {
+      "pose": 1.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.29460063576698303,
+        "mature_TRUNK_BRANCHES": 0.29015880823135376,
+        "medium_LEAVES": 0.23565170168876648,
+        "medium_TRUNK_BRANCHES": 0.23209893703460693,
+        "sapling_LEAVES": 0.111885666847229,
+        "sapling_TRUNK_BRANCHES": 0.11019871383905411,
+        "young_LEAVES": 0.17670391499996185,
+        "young_TRUNK_BRANCHES": 0.1740398406982422
+      }
+    },
+    {
+      "pose": 1.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.2950553596019745,
+        "mature_TRUNK_BRANCHES": 0.290607213973999,
+        "medium_LEAVES": 0.23599480092525482,
+        "medium_TRUNK_BRANCHES": 0.23243743181228638,
+        "sapling_LEAVES": 0.11201552301645279,
+        "sapling_TRUNK_BRANCHES": 0.1103268563747406,
+        "young_LEAVES": 0.1769368052482605,
+        "young_TRUNK_BRANCHES": 0.1742696762084961
+      }
+    },
+    {
+      "pose": 2.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.296697735786438,
+        "mature_TRUNK_BRANCHES": 0.2922254204750061,
+        "medium_LEAVES": 0.23728406429290771,
+        "medium_TRUNK_BRANCHES": 0.23370788991451263,
+        "sapling_LEAVES": 0.11258960515260696,
+        "sapling_TRUNK_BRANCHES": 0.11089248210191727,
+        "young_LEAVES": 0.17787519097328186,
+        "young_TRUNK_BRANCHES": 0.1751943975687027
+      }
+    },
+    {
+      "pose": 2.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.2988784611225128,
+        "mature_TRUNK_BRANCHES": 0.29437392950057983,
+        "medium_LEAVES": 0.2390022873878479,
+        "medium_TRUNK_BRANCHES": 0.23540103435516357,
+        "sapling_LEAVES": 0.11336580663919449,
+        "sapling_TRUNK_BRANCHES": 0.11165717989206314,
+        "young_LEAVES": 0.1791338175535202,
+        "young_TRUNK_BRANCHES": 0.17643451690673828
+      }
+    },
+    {
+      "pose": 2.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.30206358432769775,
+        "mature_TRUNK_BRANCHES": 0.2975119352340698,
+        "medium_LEAVES": 0.24152132868766785,
+        "medium_TRUNK_BRANCHES": 0.23788298666477203,
+        "sapling_LEAVES": 0.11451871693134308,
+        "sapling_TRUNK_BRANCHES": 0.1127929836511612,
+        "young_LEAVES": 0.18098995089530945,
+        "young_TRUNK_BRANCHES": 0.17826330661773682
+      }
+    },
+    {
+      "pose": 2.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.30622199177742004,
+        "mature_TRUNK_BRANCHES": 0.30160850286483765,
+        "medium_LEAVES": 0.24481651186943054,
+        "medium_TRUNK_BRANCHES": 0.24112936854362488,
+        "sapling_LEAVES": 0.11603711545467377,
+        "sapling_TRUNK_BRANCHES": 0.11428873240947723,
+        "young_LEAVES": 0.1834256649017334,
+        "young_TRUNK_BRANCHES": 0.1806628704071045
+      }
+    },
+    {
+      "pose": 3.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.31131449341773987,
+        "mature_TRUNK_BRANCHES": 0.306625097990036,
+        "medium_LEAVES": 0.24885697662830353,
+        "medium_TRUNK_BRANCHES": 0.24510988593101501,
+        "sapling_LEAVES": 0.11790693551301956,
+        "sapling_TRUNK_BRANCHES": 0.11613064259290695,
+        "young_LEAVES": 0.18641811609268188,
+        "young_TRUNK_BRANCHES": 0.18361090123653412
+      }
+    },
+    {
+      "pose": 3.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.31564226746559143,
+        "mature_TRUNK_BRANCHES": 0.3108883798122406,
+        "medium_LEAVES": 0.2522886097431183,
+        "medium_TRUNK_BRANCHES": 0.248490571975708,
+        "sapling_LEAVES": 0.11949241161346436,
+        "sapling_TRUNK_BRANCHES": 0.11769242584705353,
+        "young_LEAVES": 0.18895752727985382,
+        "young_TRUNK_BRANCHES": 0.18611259758472443
+      }
+    },
+    {
+      "pose": 3.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3206350803375244,
+        "mature_TRUNK_BRANCHES": 0.31580689549446106,
+        "medium_LEAVES": 0.2562512457370758,
+        "medium_TRUNK_BRANCHES": 0.25239434838294983,
+        "sapling_LEAVES": 0.12132879346609116,
+        "sapling_TRUNK_BRANCHES": 0.11950135976076126,
+        "young_LEAVES": 0.19189408421516418,
+        "young_TRUNK_BRANCHES": 0.18900549411773682
+      }
+    },
+    {
+      "pose": 3.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3262626528739929,
+        "mature_TRUNK_BRANCHES": 0.32135048508644104,
+        "medium_LEAVES": 0.2607206106185913,
+        "medium_TRUNK_BRANCHES": 0.2567974030971527,
+        "sapling_LEAVES": 0.12340495735406876,
+        "sapling_TRUNK_BRANCHES": 0.12154645472764969,
+        "young_LEAVES": 0.1952098309993744,
+        "young_TRUNK_BRANCHES": 0.1922718584537506
+      }
+    },
+    {
+      "pose": 4.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3324926793575287,
+        "mature_TRUNK_BRANCHES": 0.3274874985218048,
+        "medium_LEAVES": 0.26567140221595764,
+        "medium_TRUNK_BRANCHES": 0.2616744637489319,
+        "sapling_LEAVES": 0.1257089376449585,
+        "sapling_TRUNK_BRANCHES": 0.12381593137979507,
+        "young_LEAVES": 0.19888591766357422,
+        "young_TRUNK_BRANCHES": 0.19589312374591827
+      }
+    },
+    {
+      "pose": 4.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3365495502948761,
+        "mature_TRUNK_BRANCHES": 0.3314838707447052,
+        "medium_LEAVES": 0.268890380859375,
+        "medium_TRUNK_BRANCHES": 0.264845609664917,
+        "sapling_LEAVES": 0.12720021605491638,
+        "sapling_TRUNK_BRANCHES": 0.12528495490550995,
+        "young_LEAVES": 0.20127072930335999,
+        "young_TRUNK_BRANCHES": 0.19824247062206268
+      }
+    },
+    {
+      "pose": 4.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3409857451915741,
+        "mature_TRUNK_BRANCHES": 0.3358538746833801,
+        "medium_LEAVES": 0.2724125385284424,
+        "medium_TRUNK_BRANCHES": 0.2683154046535492,
+        "sapling_LEAVES": 0.1288353055715561,
+        "sapling_TRUNK_BRANCHES": 0.12689557671546936,
+        "young_LEAVES": 0.20388264954090118,
+        "young_TRUNK_BRANCHES": 0.20081555843353271
+      }
+    },
+    {
+      "pose": 4.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3457866311073303,
+        "mature_TRUNK_BRANCHES": 0.34058311581611633,
+        "medium_LEAVES": 0.276226282119751,
+        "medium_TRUNK_BRANCHES": 0.2720724940299988,
+        "sapling_LEAVES": 0.13060878217220306,
+        "sapling_TRUNK_BRANCHES": 0.1286424696445465,
+        "young_LEAVES": 0.20671314001083374,
+        "young_TRUNK_BRANCHES": 0.2036038637161255
+      }
+    },
+    {
+      "pose": 5.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.35093724727630615,
+        "mature_TRUNK_BRANCHES": 0.3456568121910095,
+        "medium_LEAVES": 0.2803197205066681,
+        "medium_TRUNK_BRANCHES": 0.27610495686531067,
+        "sapling_LEAVES": 0.13251513242721558,
+        "sapling_TRUNK_BRANCHES": 0.13052022457122803,
+        "young_LEAVES": 0.20975331962108612,
+        "young_TRUNK_BRANCHES": 0.20659874379634857
+      }
+    },
+    {
+      "pose": 5.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.352760910987854,
+        "mature_TRUNK_BRANCHES": 0.3474535346031189,
+        "medium_LEAVES": 0.28176045417785645,
+        "medium_TRUNK_BRANCHES": 0.27752453088760376,
+        "sapling_LEAVES": 0.13317421078681946,
+        "sapling_TRUNK_BRANCHES": 0.13116954267024994,
+        "young_LEAVES": 0.2108139842748642,
+        "young_TRUNK_BRANCHES": 0.20764370262622833
+      }
+    },
+    {
+      "pose": 5.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3547844886779785,
+        "mature_TRUNK_BRANCHES": 0.3494471311569214,
+        "medium_LEAVES": 0.28336116671562195,
+        "medium_TRUNK_BRANCHES": 0.27910158038139343,
+        "sapling_LEAVES": 0.13390937447547913,
+        "sapling_TRUNK_BRANCHES": 0.13189376890659332,
+        "young_LEAVES": 0.21199464797973633,
+        "young_TRUNK_BRANCHES": 0.20880688726902008
+      }
+    },
+    {
+      "pose": 5.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3570047616958618,
+        "mature_TRUNK_BRANCHES": 0.35163432359695435,
+        "medium_LEAVES": 0.2851192355155945,
+        "medium_TRUNK_BRANCHES": 0.2808336019515991,
+        "sapling_LEAVES": 0.13471941649913788,
+        "sapling_TRUNK_BRANCHES": 0.13269171118736267,
+        "young_LEAVES": 0.21329328417778015,
+        "young_TRUNK_BRANCHES": 0.21008631587028503
+      }
+    },
+    {
+      "pose": 6.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.35941779613494873,
+        "mature_TRUNK_BRANCHES": 0.35401153564453125,
+        "medium_LEAVES": 0.2870315611362457,
+        "medium_TRUNK_BRANCHES": 0.28271761536598206,
+        "sapling_LEAVES": 0.13560286164283752,
+        "sapling_TRUNK_BRANCHES": 0.13356195390224457,
+        "young_LEAVES": 0.21470776200294495,
+        "young_TRUNK_BRANCHES": 0.2114797979593277
+      }
+    },
+    {
+      "pose": 6.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3577296733856201,
+        "mature_TRUNK_BRANCHES": 0.35234907269477844,
+        "medium_LEAVES": 0.28567302227020264,
+        "medium_TRUNK_BRANCHES": 0.2813798189163208,
+        "sapling_LEAVES": 0.13494694232940674,
+        "sapling_TRUNK_BRANCHES": 0.13291600346565247,
+        "young_LEAVES": 0.21368026733398438,
+        "young_TRUNK_BRANCHES": 0.2104678750038147
+      }
+    },
+    {
+      "pose": 6.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.35614198446273804,
+        "mature_TRUNK_BRANCHES": 0.35078558325767517,
+        "medium_LEAVES": 0.2843948006629944,
+        "medium_TRUNK_BRANCHES": 0.28012117743492126,
+        "sapling_LEAVES": 0.13432925939559937,
+        "sapling_TRUNK_BRANCHES": 0.13230764865875244,
+        "young_LEAVES": 0.21271304786205292,
+        "young_TRUNK_BRANCHES": 0.20951543748378754
+      }
+    },
+    {
+      "pose": 6.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.35465580224990845,
+        "mature_TRUNK_BRANCHES": 0.34932219982147217,
+        "medium_LEAVES": 0.2831979990005493,
+        "medium_TRUNK_BRANCHES": 0.2789425849914551,
+        "sapling_LEAVES": 0.13375037908554077,
+        "sapling_TRUNK_BRANCHES": 0.13173753023147583,
+        "young_LEAVES": 0.21180690824985504,
+        "young_TRUNK_BRANCHES": 0.20862309634685516
+      }
+    },
+    {
+      "pose": 7.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.35327276587486267,
+        "mature_TRUNK_BRANCHES": 0.34796014428138733,
+        "medium_LEAVES": 0.2820836305618286,
+        "medium_TRUNK_BRANCHES": 0.2778451442718506,
+        "sapling_LEAVES": 0.13321073353290558,
+        "sapling_TRUNK_BRANCHES": 0.13120609521865845,
+        "young_LEAVES": 0.2109626978635788,
+        "young_TRUNK_BRANCHES": 0.2077917456626892
+      }
+    },
+    {
+      "pose": 7.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.347419410943985,
+        "mature_TRUNK_BRANCHES": 0.34219497442245483,
+        "medium_LEAVES": 0.2774033546447754,
+        "medium_TRUNK_BRANCHES": 0.27323541045188904,
+        "sapling_LEAVES": 0.13099192082881927,
+        "sapling_TRUNK_BRANCHES": 0.12902069091796875,
+        "young_LEAVES": 0.20745547115802765,
+        "young_TRUNK_BRANCHES": 0.20433738827705383
+      }
+    },
+    {
+      "pose": 7.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3416139781475067,
+        "mature_TRUNK_BRANCHES": 0.3364769518375397,
+        "medium_LEAVES": 0.2727613151073456,
+        "medium_TRUNK_BRANCHES": 0.2686634063720703,
+        "sapling_LEAVES": 0.12879134714603424,
+        "sapling_TRUNK_BRANCHES": 0.12685327231884003,
+        "young_LEAVES": 0.20397700369358063,
+        "young_TRUNK_BRANCHES": 0.20091131329536438
+      }
+    },
+    {
+      "pose": 7.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.33585864305496216,
+        "mature_TRUNK_BRANCHES": 0.3308083415031433,
+        "medium_LEAVES": 0.26815956830978394,
+        "medium_TRUNK_BRANCHES": 0.26413092017173767,
+        "sapling_LEAVES": 0.12660996615886688,
+        "sapling_TRUNK_BRANCHES": 0.1247047632932663,
+        "young_LEAVES": 0.20052877068519592,
+        "young_TRUNK_BRANCHES": 0.19751499593257904
+      }
+    },
+    {
+      "pose": 8.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3301563262939453,
+        "mature_TRUNK_BRANCHES": 0.32519200444221497,
+        "medium_LEAVES": 0.2636002004146576,
+        "medium_TRUNK_BRANCHES": 0.2596402168273926,
+        "sapling_LEAVES": 0.12444879859685898,
+        "sapling_TRUNK_BRANCHES": 0.12257613241672516,
+        "young_LEAVES": 0.19711236655712128,
+        "young_TRUNK_BRANCHES": 0.19415010511875153
+      }
+    },
+    {
+      "pose": 8.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.32000958919525146,
+        "mature_TRUNK_BRANCHES": 0.31519782543182373,
+        "medium_LEAVES": 0.2554951310157776,
+        "medium_TRUNK_BRANCHES": 0.25165700912475586,
+        "sapling_LEAVES": 0.1206173375248909,
+        "sapling_TRUNK_BRANCHES": 0.11880233138799667,
+        "young_LEAVES": 0.19104763865470886,
+        "young_TRUNK_BRANCHES": 0.18817652761936188
+      }
+    },
+    {
+      "pose": 8.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3098836839199066,
+        "mature_TRUNK_BRANCHES": 0.3052244186401367,
+        "medium_LEAVES": 0.24740685522556305,
+        "medium_TRUNK_BRANCHES": 0.2436904013156891,
+        "sapling_LEAVES": 0.1167939156293869,
+        "sapling_TRUNK_BRANCHES": 0.1150365024805069,
+        "young_LEAVES": 0.18499553203582764,
+        "young_TRUNK_BRANCHES": 0.18221540749073029
+      }
+    },
+    {
+      "pose": 8.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.29978108406066895,
+        "mature_TRUNK_BRANCHES": 0.2952738404273987,
+        "medium_LEAVES": 0.23933714628219604,
+        "medium_TRUNK_BRANCHES": 0.2357420176267624,
+        "sapling_LEAVES": 0.11297935247421265,
+        "sapling_TRUNK_BRANCHES": 0.11127933114767075,
+        "young_LEAVES": 0.17895734310150146,
+        "young_TRUNK_BRANCHES": 0.1762680560350418
+      }
+    },
+    {
+      "pose": 9.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.28970417380332947,
+        "mature_TRUNK_BRANCHES": 0.28534838557243347,
+        "medium_LEAVES": 0.23128798604011536,
+        "medium_TRUNK_BRANCHES": 0.22781389951705933,
+        "sapling_LEAVES": 0.10917457193136215,
+        "sapling_TRUNK_BRANCHES": 0.1075318306684494,
+        "young_LEAVES": 0.17293456196784973,
+        "young_TRUNK_BRANCHES": 0.17033588886260986
+      }
+    },
+    {
+      "pose": 9.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.2755734920501709,
+        "mature_TRUNK_BRANCHES": 0.2714303433895111,
+        "medium_LEAVES": 0.22000469267368317,
+        "medium_TRUNK_BRANCHES": 0.21670016646385193,
+        "sapling_LEAVES": 0.10384590923786163,
+        "sapling_TRUNK_BRANCHES": 0.10228337347507477,
+        "young_LEAVES": 0.16449584066867828,
+        "young_TRUNK_BRANCHES": 0.16202408075332642
+      }
+    },
+    {
+      "pose": 9.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.26145094633102417,
+        "mature_TRUNK_BRANCHES": 0.2575201690196991,
+        "medium_LEAVES": 0.20872783660888672,
+        "medium_TRUNK_BRANCHES": 0.20559270679950714,
+        "sapling_LEAVES": 0.09852034598588943,
+        "sapling_TRUNK_BRANCHES": 0.09703800082206726,
+        "young_LEAVES": 0.1560620367527008,
+        "young_TRUNK_BRANCHES": 0.15371699631214142
+      }
+    },
+    {
+      "pose": 9.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.24733784794807434,
+        "mature_TRUNK_BRANCHES": 0.24361932277679443,
+        "medium_LEAVES": 0.19745853543281555,
+        "medium_TRUNK_BRANCHES": 0.19449268281459808,
+        "sapling_LEAVES": 0.09319838136434555,
+        "sapling_TRUNK_BRANCHES": 0.09179611504077911,
+        "young_LEAVES": 0.147633895277977,
+        "young_TRUNK_BRANCHES": 0.1454154998064041
+      }
+    },
+    {
+      "pose": 10.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.23323579132556915,
+        "mature_TRUNK_BRANCHES": 0.22972935438156128,
+        "medium_LEAVES": 0.1861981600522995,
+        "medium_TRUNK_BRANCHES": 0.18340153992176056,
+        "sapling_LEAVES": 0.0878806859254837,
+        "sapling_TRUNK_BRANCHES": 0.08655841648578644,
+        "young_LEAVES": 0.13921239972114563,
+        "young_TRUNK_BRANCHES": 0.13712063431739807
+      }
+    },
+    {
+      "pose": 10.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.21578934788703918,
+        "mature_TRUNK_BRANCHES": 0.2125452160835266,
+        "medium_LEAVES": 0.17226934432983398,
+        "medium_TRUNK_BRANCHES": 0.16968195140361786,
+        "sapling_LEAVES": 0.08130553364753723,
+        "sapling_TRUNK_BRANCHES": 0.08008221536874771,
+        "young_LEAVES": 0.1287975311279297,
+        "young_TRUNK_BRANCHES": 0.12686219811439514
+      }
+    },
+    {
+      "pose": 10.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.19834525883197784,
+        "mature_TRUNK_BRANCHES": 0.195363387465477,
+        "medium_LEAVES": 0.15834243595600128,
+        "medium_TRUNK_BRANCHES": 0.15596427023410797,
+        "sapling_LEAVES": 0.07473127543926239,
+        "sapling_TRUNK_BRANCHES": 0.07360684871673584,
+        "young_LEAVES": 0.11838402599096298,
+        "young_TRUNK_BRANCHES": 0.11660520732402802
+      }
+    },
+    {
+      "pose": 10.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.18090422451496124,
+        "mature_TRUNK_BRANCHES": 0.17818455398082733,
+        "medium_LEAVES": 0.144417867064476,
+        "medium_TRUNK_BRANCHES": 0.14224885404109955,
+        "sapling_LEAVES": 0.06815814226865768,
+        "sapling_TRUNK_BRANCHES": 0.0671326294541359,
+        "young_LEAVES": 0.10797233134508133,
+        "young_TRUNK_BRANCHES": 0.10634999722242355
+      }
+    },
+    {
+      "pose": 11.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.16346706449985504,
+        "mature_TRUNK_BRANCHES": 0.16100962460041046,
+        "medium_LEAVES": 0.13049648702144623,
+        "medium_TRUNK_BRANCHES": 0.1285366415977478,
+        "sapling_LEAVES": 0.06158653646707535,
+        "sapling_TRUNK_BRANCHES": 0.06065991520881653,
+        "young_LEAVES": 0.09756302833557129,
+        "young_TRUNK_BRANCHES": 0.09609711170196533
+      }
+    },
+    {
+      "pose": 11.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.1436503678560257,
+        "mature_TRUNK_BRANCHES": 0.1414908915758133,
+        "medium_LEAVES": 0.11467646807432175,
+        "medium_TRUNK_BRANCHES": 0.11295419186353683,
+        "sapling_LEAVES": 0.05412010848522186,
+        "sapling_TRUNK_BRANCHES": 0.053305838257074356,
+        "young_LEAVES": 0.08573528379201889,
+        "young_TRUNK_BRANCHES": 0.08444706350564957
+      }
+    },
+    {
+      "pose": 11.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.1238340511918068,
+        "mature_TRUNK_BRANCHES": 0.12197238951921463,
+        "medium_LEAVES": 0.09885670989751816,
+        "medium_TRUNK_BRANCHES": 0.09737210720777512,
+        "sapling_LEAVES": 0.046653833240270615,
+        "sapling_TRUNK_BRANCHES": 0.04595186188817024,
+        "young_LEAVES": 0.07390767335891724,
+        "young_TRUNK_BRANCHES": 0.07279721647500992
+      }
+    },
+    {
+      "pose": 11.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.10401823371648788,
+        "mature_TRUNK_BRANCHES": 0.10245442390441895,
+        "medium_LEAVES": 0.08303739130496979,
+        "medium_TRUNK_BRANCHES": 0.08179034292697906,
+        "sapling_LEAVES": 0.0391877181828022,
+        "sapling_TRUNK_BRANCHES": 0.03859812766313553,
+        "young_LEAVES": 0.06208043918013573,
+        "young_TRUNK_BRANCHES": 0.06114766746759415
+      }
+    },
+    {
+      "pose": 12.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.0842033103108406,
+        "mature_TRUNK_BRANCHES": 0.08293738961219788,
+        "medium_LEAVES": 0.06721890717744827,
+        "medium_TRUNK_BRANCHES": 0.06620924919843674,
+        "sapling_LEAVES": 0.031721968203783035,
+        "sapling_TRUNK_BRANCHES": 0.031244680285453796,
+        "young_LEAVES": 0.050253696739673615,
+        "young_TRUNK_BRANCHES": 0.049498677253723145
+      }
+    },
+    {
+      "pose": 12.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.06315240263938904,
+        "mature_TRUNK_BRANCHES": 0.06220301240682602,
+        "medium_LEAVES": 0.05041416734457016,
+        "medium_TRUNK_BRANCHES": 0.049657005816698074,
+        "sapling_LEAVES": 0.02379150129854679,
+        "sapling_TRUNK_BRANCHES": 0.023433556780219078,
+        "young_LEAVES": 0.037690285593271255,
+        "young_TRUNK_BRANCHES": 0.03712403401732445
+      }
+    },
+    {
+      "pose": 12.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.04210162162780762,
+        "mature_TRUNK_BRANCHES": 0.04146880283951759,
+        "medium_LEAVES": 0.03360937535762787,
+        "medium_TRUNK_BRANCHES": 0.03310471773147583,
+        "sapling_LEAVES": 0.015861010178923607,
+        "sapling_TRUNK_BRANCHES": 0.015622367151081562,
+        "young_LEAVES": 0.025126881897449493,
+        "young_TRUNK_BRANCHES": 0.02474937029182911
+      }
+    },
+    {
+      "pose": 12.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.02105078473687172,
+        "mature_TRUNK_BRANCHES": 0.020734330639243126,
+        "medium_LEAVES": 0.016804710030555725,
+        "medium_TRUNK_BRANCHES": 0.016552289947867393,
+        "sapling_LEAVES": 0.007930493913590908,
+        "sapling_TRUNK_BRANCHES": 0.007811189629137516,
+        "young_LEAVES": 0.012563404627144337,
+        "young_TRUNK_BRANCHES": 0.012374664656817913
+      }
+    },
+    {
+      "pose": 13.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.0,
+        "mature_TRUNK_BRANCHES": 0.0,
+        "medium_LEAVES": 0.0,
+        "medium_TRUNK_BRANCHES": 0.0,
+        "sapling_LEAVES": 0.0,
+        "sapling_TRUNK_BRANCHES": 0.0,
+        "young_LEAVES": 0.0,
+        "young_TRUNK_BRANCHES": 0.0
+      }
+    },
+    {
+      "pose": 13.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.021050790324807167,
+        "mature_TRUNK_BRANCHES": 0.020734330639243126,
+        "medium_LEAVES": 0.016804710030555725,
+        "medium_TRUNK_BRANCHES": 0.016552289947867393,
+        "sapling_LEAVES": 0.007930493913590908,
+        "sapling_TRUNK_BRANCHES": 0.007811189629137516,
+        "young_LEAVES": 0.012563404627144337,
+        "young_TRUNK_BRANCHES": 0.012374664656817913
+      }
+    },
+    {
+      "pose": 13.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.04210162162780762,
+        "mature_TRUNK_BRANCHES": 0.04146880283951759,
+        "medium_LEAVES": 0.03360937535762787,
+        "medium_TRUNK_BRANCHES": 0.03310471773147583,
+        "sapling_LEAVES": 0.015861010178923607,
+        "sapling_TRUNK_BRANCHES": 0.015622367151081562,
+        "young_LEAVES": 0.025126883760094643,
+        "young_TRUNK_BRANCHES": 0.02474937029182911
+      }
+    },
+    {
+      "pose": 13.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.06315240263938904,
+        "mature_TRUNK_BRANCHES": 0.06220301240682602,
+        "medium_LEAVES": 0.05041416734457016,
+        "medium_TRUNK_BRANCHES": 0.049657005816698074,
+        "sapling_LEAVES": 0.02379150129854679,
+        "sapling_TRUNK_BRANCHES": 0.023433556780219078,
+        "young_LEAVES": 0.037690285593271255,
+        "young_TRUNK_BRANCHES": 0.03712403401732445
+      }
+    },
+    {
+      "pose": 14.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.0842033177614212,
+        "mature_TRUNK_BRANCHES": 0.08293738961219788,
+        "medium_LEAVES": 0.06721891462802887,
+        "medium_TRUNK_BRANCHES": 0.06620924919843674,
+        "sapling_LEAVES": 0.031721971929073334,
+        "sapling_TRUNK_BRANCHES": 0.031244680285453796,
+        "young_LEAVES": 0.050253696739673615,
+        "young_TRUNK_BRANCHES": 0.04949868470430374
+      }
+    },
+    {
+      "pose": 14.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.10401822626590729,
+        "mature_TRUNK_BRANCHES": 0.10245442390441895,
+        "medium_LEAVES": 0.08303738385438919,
+        "medium_TRUNK_BRANCHES": 0.08179034292697906,
+        "sapling_LEAVES": 0.0391877181828022,
+        "sapling_TRUNK_BRANCHES": 0.03859812766313553,
+        "young_LEAVES": 0.06208043918013573,
+        "young_TRUNK_BRANCHES": 0.06114765629172325
+      }
+    },
+    {
+      "pose": 14.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.12383401393890381,
+        "mature_TRUNK_BRANCHES": 0.12197241187095642,
+        "medium_LEAVES": 0.09885670244693756,
+        "medium_TRUNK_BRANCHES": 0.09737210720777512,
+        "sapling_LEAVES": 0.046653833240270615,
+        "sapling_TRUNK_BRANCHES": 0.04595186188817024,
+        "young_LEAVES": 0.07390767335891724,
+        "young_TRUNK_BRANCHES": 0.07279720902442932
+      }
+    },
+    {
+      "pose": 14.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.1436503678560257,
+        "mature_TRUNK_BRANCHES": 0.1414909064769745,
+        "medium_LEAVES": 0.11467646807432175,
+        "medium_TRUNK_BRANCHES": 0.11295417696237564,
+        "sapling_LEAVES": 0.05412010848522186,
+        "sapling_TRUNK_BRANCHES": 0.053305838257074356,
+        "young_LEAVES": 0.08573528379201889,
+        "young_TRUNK_BRANCHES": 0.08444706350564957
+      }
+    },
+    {
+      "pose": 15.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.16346706449985504,
+        "mature_TRUNK_BRANCHES": 0.16100962460041046,
+        "medium_LEAVES": 0.13049648702144623,
+        "medium_TRUNK_BRANCHES": 0.1285366415977478,
+        "sapling_LEAVES": 0.06158653646707535,
+        "sapling_TRUNK_BRANCHES": 0.06065991520881653,
+        "young_LEAVES": 0.09756304323673248,
+        "young_TRUNK_BRANCHES": 0.09609713405370712
+      }
+    },
+    {
+      "pose": 15.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.18090420961380005,
+        "mature_TRUNK_BRANCHES": 0.1781845986843109,
+        "medium_LEAVES": 0.144417867064476,
+        "medium_TRUNK_BRANCHES": 0.14224885404109955,
+        "sapling_LEAVES": 0.06815814226865768,
+        "sapling_TRUNK_BRANCHES": 0.0671326294541359,
+        "young_LEAVES": 0.10797232389450073,
+        "young_TRUNK_BRANCHES": 0.10634999722242355
+      }
+    },
+    {
+      "pose": 15.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.19834525883197784,
+        "mature_TRUNK_BRANCHES": 0.19536343216896057,
+        "medium_LEAVES": 0.15834243595600128,
+        "medium_TRUNK_BRANCHES": 0.15596427023410797,
+        "sapling_LEAVES": 0.07473127543926239,
+        "sapling_TRUNK_BRANCHES": 0.07360684871673584,
+        "young_LEAVES": 0.11838405579328537,
+        "young_TRUNK_BRANCHES": 0.1166052296757698
+      }
+    },
+    {
+      "pose": 15.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.21578939259052277,
+        "mature_TRUNK_BRANCHES": 0.21254517138004303,
+        "medium_LEAVES": 0.17226934432983398,
+        "medium_TRUNK_BRANCHES": 0.16968195140361786,
+        "sapling_LEAVES": 0.08130553364753723,
+        "sapling_TRUNK_BRANCHES": 0.08008221536874771,
+        "young_LEAVES": 0.12879754602909088,
+        "young_TRUNK_BRANCHES": 0.12686219811439514
+      }
+    },
+    {
+      "pose": 16.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.23323579132556915,
+        "mature_TRUNK_BRANCHES": 0.22972935438156128,
+        "medium_LEAVES": 0.1861981600522995,
+        "medium_TRUNK_BRANCHES": 0.18340153992176056,
+        "sapling_LEAVES": 0.0878806859254837,
+        "sapling_TRUNK_BRANCHES": 0.08655841648578644,
+        "young_LEAVES": 0.13921241462230682,
+        "young_TRUNK_BRANCHES": 0.13712064921855927
+      }
+    },
+    {
+      "pose": 16.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.24733784794807434,
+        "mature_TRUNK_BRANCHES": 0.24361933767795563,
+        "medium_LEAVES": 0.19745853543281555,
+        "medium_TRUNK_BRANCHES": 0.19449268281459808,
+        "sapling_LEAVES": 0.09319838136434555,
+        "sapling_TRUNK_BRANCHES": 0.09179612249135971,
+        "young_LEAVES": 0.14763392508029938,
+        "young_TRUNK_BRANCHES": 0.1454155147075653
+      }
+    },
+    {
+      "pose": 16.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.2614508867263794,
+        "mature_TRUNK_BRANCHES": 0.2575201988220215,
+        "medium_LEAVES": 0.20872783660888672,
+        "medium_TRUNK_BRANCHES": 0.20559270679950714,
+        "sapling_LEAVES": 0.09852035343647003,
+        "sapling_TRUNK_BRANCHES": 0.09703800082206726,
+        "young_LEAVES": 0.156062051653862,
+        "young_TRUNK_BRANCHES": 0.15371696650981903
+      }
+    },
+    {
+      "pose": 16.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.2755734920501709,
+        "mature_TRUNK_BRANCHES": 0.2714303433895111,
+        "medium_LEAVES": 0.22000469267368317,
+        "medium_TRUNK_BRANCHES": 0.21670015156269073,
+        "sapling_LEAVES": 0.10384590923786163,
+        "sapling_TRUNK_BRANCHES": 0.10228337347507477,
+        "young_LEAVES": 0.16449585556983948,
+        "young_TRUNK_BRANCHES": 0.16202405095100403
+      }
+    },
+    {
+      "pose": 17.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.2897041141986847,
+        "mature_TRUNK_BRANCHES": 0.28534841537475586,
+        "medium_LEAVES": 0.23128798604011536,
+        "medium_TRUNK_BRANCHES": 0.22781389951705933,
+        "sapling_LEAVES": 0.10917457938194275,
+        "sapling_TRUNK_BRANCHES": 0.10753183811903,
+        "young_LEAVES": 0.17293456196784973,
+        "young_TRUNK_BRANCHES": 0.17033587396144867
+      }
+    },
+    {
+      "pose": 17.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.29978108406066895,
+        "mature_TRUNK_BRANCHES": 0.2952737808227539,
+        "medium_LEAVES": 0.23933714628219604,
+        "medium_TRUNK_BRANCHES": 0.23574203252792358,
+        "sapling_LEAVES": 0.11297935247421265,
+        "sapling_TRUNK_BRANCHES": 0.11127933114767075,
+        "young_LEAVES": 0.17895732820034027,
+        "young_TRUNK_BRANCHES": 0.1762680560350418
+      }
+    },
+    {
+      "pose": 17.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.309883713722229,
+        "mature_TRUNK_BRANCHES": 0.3052244186401367,
+        "medium_LEAVES": 0.24740685522556305,
+        "medium_TRUNK_BRANCHES": 0.24369041621685028,
+        "sapling_LEAVES": 0.1167939156293869,
+        "sapling_TRUNK_BRANCHES": 0.1150365024805069,
+        "young_LEAVES": 0.18499556183815002,
+        "young_TRUNK_BRANCHES": 0.18221540749073029
+      }
+    },
+    {
+      "pose": 17.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3200095295906067,
+        "mature_TRUNK_BRANCHES": 0.31519782543182373,
+        "medium_LEAVES": 0.2554951310157776,
+        "medium_TRUNK_BRANCHES": 0.25165700912475586,
+        "sapling_LEAVES": 0.1206173375248909,
+        "sapling_TRUNK_BRANCHES": 0.11880233883857727,
+        "young_LEAVES": 0.19104763865470886,
+        "young_TRUNK_BRANCHES": 0.18817652761936188
+      }
+    },
+    {
+      "pose": 18.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3301563262939453,
+        "mature_TRUNK_BRANCHES": 0.3251918852329254,
+        "medium_LEAVES": 0.2636002004146576,
+        "medium_TRUNK_BRANCHES": 0.2596402168273926,
+        "sapling_LEAVES": 0.12444879859685898,
+        "sapling_TRUNK_BRANCHES": 0.12257613986730576,
+        "young_LEAVES": 0.19711239635944366,
+        "young_TRUNK_BRANCHES": 0.19415010511875153
+      }
+    },
+    {
+      "pose": 18.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3358585834503174,
+        "mature_TRUNK_BRANCHES": 0.3308083117008209,
+        "medium_LEAVES": 0.26815956830978394,
+        "medium_TRUNK_BRANCHES": 0.26413092017173767,
+        "sapling_LEAVES": 0.12660996615886688,
+        "sapling_TRUNK_BRANCHES": 0.1247047558426857,
+        "young_LEAVES": 0.2005288153886795,
+        "young_TRUNK_BRANCHES": 0.19751498103141785
+      }
+    },
+    {
+      "pose": 18.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3416139781475067,
+        "mature_TRUNK_BRANCHES": 0.33647701144218445,
+        "medium_LEAVES": 0.2727613151073456,
+        "medium_TRUNK_BRANCHES": 0.2686634063720703,
+        "sapling_LEAVES": 0.12879134714603424,
+        "sapling_TRUNK_BRANCHES": 0.12685327231884003,
+        "young_LEAVES": 0.20397700369358063,
+        "young_TRUNK_BRANCHES": 0.20091132819652557
+      }
+    },
+    {
+      "pose": 18.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3474193811416626,
+        "mature_TRUNK_BRANCHES": 0.34219491481781006,
+        "medium_LEAVES": 0.2774033546447754,
+        "medium_TRUNK_BRANCHES": 0.27323541045188904,
+        "sapling_LEAVES": 0.13099192082881927,
+        "sapling_TRUNK_BRANCHES": 0.12902069091796875,
+        "young_LEAVES": 0.20745542645454407,
+        "young_TRUNK_BRANCHES": 0.20433735847473145
+      }
+    },
+    {
+      "pose": 19.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3532727062702179,
+        "mature_TRUNK_BRANCHES": 0.34796008467674255,
+        "medium_LEAVES": 0.282083660364151,
+        "medium_TRUNK_BRANCHES": 0.2778451442718506,
+        "sapling_LEAVES": 0.13321073353290558,
+        "sapling_TRUNK_BRANCHES": 0.13120609521865845,
+        "young_LEAVES": 0.21096271276474,
+        "young_TRUNK_BRANCHES": 0.2077917456626892
+      }
+    },
+    {
+      "pose": 19.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.35465580224990845,
+        "mature_TRUNK_BRANCHES": 0.34932219982147217,
+        "medium_LEAVES": 0.2831979990005493,
+        "medium_TRUNK_BRANCHES": 0.2789425849914551,
+        "sapling_LEAVES": 0.13375037908554077,
+        "sapling_TRUNK_BRANCHES": 0.13173753023147583,
+        "young_LEAVES": 0.21180689334869385,
+        "young_TRUNK_BRANCHES": 0.20862309634685516
+      }
+    },
+    {
+      "pose": 19.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3561421036720276,
+        "mature_TRUNK_BRANCHES": 0.35078558325767517,
+        "medium_LEAVES": 0.2843948006629944,
+        "medium_TRUNK_BRANCHES": 0.28012117743492126,
+        "sapling_LEAVES": 0.13432925939559937,
+        "sapling_TRUNK_BRANCHES": 0.13230763375759125,
+        "young_LEAVES": 0.21271300315856934,
+        "young_TRUNK_BRANCHES": 0.20951543748378754
+      }
+    },
+    {
+      "pose": 19.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3577296733856201,
+        "mature_TRUNK_BRANCHES": 0.35234910249710083,
+        "medium_LEAVES": 0.28567302227020264,
+        "medium_TRUNK_BRANCHES": 0.2813797891139984,
+        "sapling_LEAVES": 0.13494694232940674,
+        "sapling_TRUNK_BRANCHES": 0.13291600346565247,
+        "young_LEAVES": 0.21368026733398438,
+        "young_TRUNK_BRANCHES": 0.21046790480613708
+      }
+    },
+    {
+      "pose": 20.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3594178259372711,
+        "mature_TRUNK_BRANCHES": 0.3540114760398865,
+        "medium_LEAVES": 0.2870315611362457,
+        "medium_TRUNK_BRANCHES": 0.28271761536598206,
+        "sapling_LEAVES": 0.13560286164283752,
+        "sapling_TRUNK_BRANCHES": 0.13356195390224457,
+        "young_LEAVES": 0.21470780670642853,
+        "young_TRUNK_BRANCHES": 0.2114797830581665
+      }
+    },
+    {
+      "pose": 20.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3570047616958618,
+        "mature_TRUNK_BRANCHES": 0.35163432359695435,
+        "medium_LEAVES": 0.2851192355155945,
+        "medium_TRUNK_BRANCHES": 0.2808336019515991,
+        "sapling_LEAVES": 0.13471941649913788,
+        "sapling_TRUNK_BRANCHES": 0.13269171118736267,
+        "young_LEAVES": 0.21329332888126373,
+        "young_TRUNK_BRANCHES": 0.21008627116680145
+      }
+    },
+    {
+      "pose": 20.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3547845780849457,
+        "mature_TRUNK_BRANCHES": 0.3494471311569214,
+        "medium_LEAVES": 0.28336116671562195,
+        "medium_TRUNK_BRANCHES": 0.27910158038139343,
+        "sapling_LEAVES": 0.13390938937664032,
+        "sapling_TRUNK_BRANCHES": 0.1318937987089157,
+        "young_LEAVES": 0.21199467778205872,
+        "young_TRUNK_BRANCHES": 0.2088068723678589
+      }
+    },
+    {
+      "pose": 20.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.35276085138320923,
+        "mature_TRUNK_BRANCHES": 0.3474535346031189,
+        "medium_LEAVES": 0.28176045417785645,
+        "medium_TRUNK_BRANCHES": 0.27752453088760376,
+        "sapling_LEAVES": 0.13317421078681946,
+        "sapling_TRUNK_BRANCHES": 0.13116957247257233,
+        "young_LEAVES": 0.2108139842748642,
+        "young_TRUNK_BRANCHES": 0.20764368772506714
+      }
+    },
+    {
+      "pose": 21.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3509371280670166,
+        "mature_TRUNK_BRANCHES": 0.3456568121910095,
+        "medium_LEAVES": 0.2803196907043457,
+        "medium_TRUNK_BRANCHES": 0.27610495686531067,
+        "sapling_LEAVES": 0.1325151026248932,
+        "sapling_TRUNK_BRANCHES": 0.13052023947238922,
+        "young_LEAVES": 0.2097533792257309,
+        "young_TRUNK_BRANCHES": 0.20659871399402618
+      }
+    },
+    {
+      "pose": 21.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.34578657150268555,
+        "mature_TRUNK_BRANCHES": 0.34058311581611633,
+        "medium_LEAVES": 0.2762262523174286,
+        "medium_TRUNK_BRANCHES": 0.2720724940299988,
+        "sapling_LEAVES": 0.13060878217220306,
+        "sapling_TRUNK_BRANCHES": 0.1286424696445465,
+        "young_LEAVES": 0.20671316981315613,
+        "young_TRUNK_BRANCHES": 0.20360387861728668
+      }
+    },
+    {
+      "pose": 21.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3409857451915741,
+        "mature_TRUNK_BRANCHES": 0.3358539044857025,
+        "medium_LEAVES": 0.27241250872612,
+        "medium_TRUNK_BRANCHES": 0.2683154046535492,
+        "sapling_LEAVES": 0.1288353055715561,
+        "sapling_TRUNK_BRANCHES": 0.12689557671546936,
+        "young_LEAVES": 0.20388264954090118,
+        "young_TRUNK_BRANCHES": 0.2008156031370163
+      }
+    },
+    {
+      "pose": 21.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3365495502948761,
+        "mature_TRUNK_BRANCHES": 0.3314839005470276,
+        "medium_LEAVES": 0.268890380859375,
+        "medium_TRUNK_BRANCHES": 0.264845609664917,
+        "sapling_LEAVES": 0.12720024585723877,
+        "sapling_TRUNK_BRANCHES": 0.12528494000434875,
+        "young_LEAVES": 0.20127075910568237,
+        "young_TRUNK_BRANCHES": 0.19824250042438507
+      }
+    },
+    {
+      "pose": 22.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3324926197528839,
+        "mature_TRUNK_BRANCHES": 0.32748743891716003,
+        "medium_LEAVES": 0.26567140221595764,
+        "medium_TRUNK_BRANCHES": 0.2616744637489319,
+        "sapling_LEAVES": 0.12570896744728088,
+        "sapling_TRUNK_BRANCHES": 0.12381593137979507,
+        "young_LEAVES": 0.19888588786125183,
+        "young_TRUNK_BRANCHES": 0.19589315354824066
+      }
+    },
+    {
+      "pose": 22.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3262626528739929,
+        "mature_TRUNK_BRANCHES": 0.32135042548179626,
+        "medium_LEAVES": 0.2607206404209137,
+        "medium_TRUNK_BRANCHES": 0.2567974030971527,
+        "sapling_LEAVES": 0.12340495735406876,
+        "sapling_TRUNK_BRANCHES": 0.12154648452997208,
+        "young_LEAVES": 0.19520986080169678,
+        "young_TRUNK_BRANCHES": 0.1922718584537506
+      }
+    },
+    {
+      "pose": 22.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.3206350803375244,
+        "mature_TRUNK_BRANCHES": 0.31580689549446106,
+        "medium_LEAVES": 0.2562512457370758,
+        "medium_TRUNK_BRANCHES": 0.25239434838294983,
+        "sapling_LEAVES": 0.12132879346609116,
+        "sapling_TRUNK_BRANCHES": 0.11950135976076126,
+        "young_LEAVES": 0.19189411401748657,
+        "young_TRUNK_BRANCHES": 0.1890055239200592
+      }
+    },
+    {
+      "pose": 22.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.31564226746559143,
+        "mature_TRUNK_BRANCHES": 0.31088849902153015,
+        "medium_LEAVES": 0.2522886097431183,
+        "medium_TRUNK_BRANCHES": 0.248490571975708,
+        "sapling_LEAVES": 0.11949243396520615,
+        "sapling_TRUNK_BRANCHES": 0.11769242584705353,
+        "young_LEAVES": 0.18895752727985382,
+        "young_TRUNK_BRANCHES": 0.18611259758472443
+      }
+    },
+    {
+      "pose": 23.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.31131449341773987,
+        "mature_TRUNK_BRANCHES": 0.306625097990036,
+        "medium_LEAVES": 0.24885697662830353,
+        "medium_TRUNK_BRANCHES": 0.24510988593101501,
+        "sapling_LEAVES": 0.11790693551301956,
+        "sapling_TRUNK_BRANCHES": 0.11613064259290695,
+        "young_LEAVES": 0.18641814589500427,
+        "young_TRUNK_BRANCHES": 0.18361090123653412
+      }
+    },
+    {
+      "pose": 23.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.30622199177742004,
+        "mature_TRUNK_BRANCHES": 0.30160844326019287,
+        "medium_LEAVES": 0.24481651186943054,
+        "medium_TRUNK_BRANCHES": 0.24112936854362488,
+        "sapling_LEAVES": 0.11603711545467377,
+        "sapling_TRUNK_BRANCHES": 0.11428873240947723,
+        "young_LEAVES": 0.1834256798028946,
+        "young_TRUNK_BRANCHES": 0.1806628704071045
+      }
+    },
+    {
+      "pose": 23.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.30206358432769775,
+        "mature_TRUNK_BRANCHES": 0.2975119352340698,
+        "medium_LEAVES": 0.24152132868766785,
+        "medium_TRUNK_BRANCHES": 0.23788298666477203,
+        "sapling_LEAVES": 0.11451871693134308,
+        "sapling_TRUNK_BRANCHES": 0.1127929836511612,
+        "young_LEAVES": 0.18098992109298706,
+        "young_TRUNK_BRANCHES": 0.1782633364200592
+      }
+    },
+    {
+      "pose": 23.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.29887840151786804,
+        "mature_TRUNK_BRANCHES": 0.2943738102912903,
+        "medium_LEAVES": 0.2390022873878479,
+        "medium_TRUNK_BRANCHES": 0.23540103435516357,
+        "sapling_LEAVES": 0.11336580663919449,
+        "sapling_TRUNK_BRANCHES": 0.11165717989206314,
+        "young_LEAVES": 0.17913378775119781,
+        "young_TRUNK_BRANCHES": 0.17643451690673828
+      }
+    },
+    {
+      "pose": 24.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.296697735786438,
+        "mature_TRUNK_BRANCHES": 0.2922254800796509,
+        "medium_LEAVES": 0.23728406429290771,
+        "medium_TRUNK_BRANCHES": 0.23370788991451263,
+        "sapling_LEAVES": 0.11258960515260696,
+        "sapling_TRUNK_BRANCHES": 0.11089248210191727,
+        "young_LEAVES": 0.17787519097328186,
+        "young_TRUNK_BRANCHES": 0.17519442737102509
+      }
+    },
+    {
+      "pose": 24.25,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.29505547881126404,
+        "mature_TRUNK_BRANCHES": 0.290607213973999,
+        "medium_LEAVES": 0.23599480092525482,
+        "medium_TRUNK_BRANCHES": 0.23243743181228638,
+        "sapling_LEAVES": 0.11201552301645279,
+        "sapling_TRUNK_BRANCHES": 0.1103268563747406,
+        "young_LEAVES": 0.1769368052482605,
+        "young_TRUNK_BRANCHES": 0.17426970601081848
+      }
+    },
+    {
+      "pose": 24.5,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.29460057616233826,
+        "mature_TRUNK_BRANCHES": 0.290158748626709,
+        "medium_LEAVES": 0.23565170168876648,
+        "medium_TRUNK_BRANCHES": 0.23209893703460693,
+        "sapling_LEAVES": 0.111885666847229,
+        "sapling_TRUNK_BRANCHES": 0.11019871383905411,
+        "young_LEAVES": 0.17670391499996185,
+        "young_TRUNK_BRANCHES": 0.1740398406982422
+      }
+    },
+    {
+      "pose": 24.75,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.2953389883041382,
+        "mature_TRUNK_BRANCHES": 0.29088544845581055,
+        "medium_LEAVES": 0.23625895380973816,
+        "medium_TRUNK_BRANCHES": 0.2326965183019638,
+        "sapling_LEAVES": 0.1122015044093132,
+        "sapling_TRUNK_BRANCHES": 0.11050962656736374,
+        "young_LEAVES": 0.17717911303043365,
+        "young_TRUNK_BRANCHES": 0.1745074987411499
+      }
+    },
+    {
+      "pose": 25.0,
+      "max_neutral_displacement_m": {
+        "mature_LEAVES": 0.29726147651672363,
+        "mature_TRUNK_BRANCHES": 0.29277873039245605,
+        "medium_LEAVES": 0.2378091663122177,
+        "medium_TRUNK_BRANCHES": 0.23422296345233917,
+        "sapling_LEAVES": 0.11295934021472931,
+        "sapling_TRUNK_BRANCHES": 0.11125591397285461,
+        "young_LEAVES": 0.1783568561077118,
+        "young_TRUNK_BRANCHES": 0.17566722631454468
+      }
+    }
+  ],
+  "limits": "Not artistic acceptance, rendered binding, exported sprites or live timing proof"
+}

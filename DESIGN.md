@@ -321,3 +321,13 @@ idea; the broader palette selector is preferred for multiple future landscapes.
 Keep existing assets/install intact while developing that feature separately.
 Implementation plan and gaps: docs/research/mixed_landscape_palettes_plan.md;
 backlog L-18/L-19. This is a decision, not implemented or accepted runtime behaviour.
+
+## Oak variants and authored wind — 2026-10-08 (Astra)
+
+Author: “the oak trees look like clones. Did it not come with 3 variants?”
+Then: “the animation it came with isn't useful. We should do our own to
+match the ones we have”. Preserve all three source oak shapes and use our
+existing forest wind method rather than donor standing animation. New shapes
+need complete growth/fall/harvest/facing banks and stable per-tree selection;
+changing the editor palette must never recolor already placed trees.
+Preview one motion change at a time before release. L-26 tracks delivery.

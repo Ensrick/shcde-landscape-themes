@@ -46,3 +46,8 @@ runtime/out/landscape-repair-r4-installed.json -text whitespace=cr-at-eol
 
 runtime/releases/tree_identity_r5/** text eol=lf
 runtime/out/tree-repair-r5-installed.json -text
+
+# Authored oak wind recipes retain their registered LF byte hashes.
+tools/oak_forest_wind_r4.py text eol=lf
+tools/render_oak_wind_r4.py text eol=lf
+tools/preview_oak_wind_r4.py text eol=lf
