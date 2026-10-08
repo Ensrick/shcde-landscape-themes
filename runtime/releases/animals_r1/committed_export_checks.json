@@ -1,0 +1,17 @@
+{
+  "status": "PROPOSED, not installed",
+  "source_commit": "f3901c790bf4eb738f1ea3af91022281d3572cf5",
+  "compiled_from_git_archive": true,
+  "zero_warnings": true,
+  "kernel_checks": 30,
+  "installed_contract_checks": 27,
+  "export_dll_sha256": "11c544af1f36f2c575f799d47aecdebe2efc37c43ef586d3ced9c503b5c20839",
+  "working_dll_sha256": "959fa43a13433036a3df0146264384cc8d8adb5d72b78ed43787a81d1efb9c25",
+  "binary_hash_equal_across_build_paths": false,
+  "logs_sha256": {
+    "committed_build.log": "dcf3d40673eee1fd31c8a92dec377588a6a004301a0bd6b3c560fc481f388859",
+    "committed_kernel.log": "704be48e22f13372553d1907d91040ff87baa5686782ddbac4f6297ce4cc8100",
+    "committed_bindings.log": "78e1c038559ed965d0fb50d9f69fa33f5c9c8338f3e5e90ab0906754fcbae3b5"
+  },
+  "game_writes": false
+}

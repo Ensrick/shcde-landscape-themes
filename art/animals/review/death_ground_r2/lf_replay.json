@@ -1,0 +1,19 @@
+{
+  "status": "PROPOSED, not installed",
+  "failed_candidate_commit": "f3901c790b",
+  "before_recipe_sha256": "e44fc4a2541b259c618d2d328dc251bdbced77bd1ec3f44a1bfee4c0e96f6c27",
+  "replayed_recipe_sha256": "15eacd7e57c72408a3d7a5090eb53aa034531cbd0ed902c4e931da6312bb591e",
+  "complete_render_replayed": true,
+  "recipe_AST_and_normalized_bytes_exact": true,
+  "contact_samples_and_measured_lifts_exact": true,
+  "all_output_hashes_exact": false,
+  "outputs_before": {
+    "grounded_death_r2_contacts.png": "2e93af71eb9f0760e5856032aebf7ea8f8fbb94058bbedb18956ffc2b00a6703",
+    "grounded_death_r2.gif": "36f584bb7e6152b3dba12ecef1c6572813d962feab33014b30aafecbf1ad1e49"
+  },
+  "outputs_after": {
+    "grounded_death_r2_contacts.png": "2e93af71eb9f0760e5856032aebf7ea8f8fbb94058bbedb18956ffc2b00a6703",
+    "grounded_death_r2.gif": "c98293fbd05d7cafd4554541ea210f603c1d4cfb2f7c87c7e88e319c42d0d3e4"
+  },
+  "note": "Fresh GPU-render review hashes differ despite identical normalized recipe and measured contact geometry. Pixel-perfect rebake reproducibility is not established; new output receipt records actual replay. Original receipt/helper remain in history/local cache."
+}

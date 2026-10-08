@@ -1070,8 +1070,8 @@
       "files": [
         {
           "path": "tools/render_animal_deaths_r2.py",
-          "sha256": "e44fc4a2541b259c618d2d328dc251bdbced77bd1ec3f44a1bfee4c0e96f6c27",
-          "bytes": 6989
+          "sha256": "15eacd7e57c72408a3d7a5090eb53aa034531cbd0ed902c4e931da6312bb591e",
+          "bytes": 6906
         }
       ]
     },
