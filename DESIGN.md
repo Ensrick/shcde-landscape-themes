@@ -363,3 +363,6 @@ in art/animals/wolf_rest_r16/README.md and L-28; no new in-game approval implied
 ## Author animal rest direction — 2026-10-09
 
 Author approves shown wolf R16 upright head/neck rest with Good! and next asks to see deer/stag lie down. Separate folded-leg resting poses and complete lie/rest/rise reviews required; preserve models/source actions. Proposed R4 offline previews and native copies, art/animals/deer_rest_r1/README.md. No deployment request or full unit/game acceptance inferred.
+## Wildlife animation scope2026-10-09
+
+Author: start each animal and work through the checklist using as many pre-made animations as possible. No new corpse-removal animation/mechanic; retain grounded final corpses. No wolf juveniles are required by current wolf/hyena artwork. Gazelle fawns still require native age/sex coverage. All approved rests preserved;19 supplied bear/boar actions and1 full-body CC0 Pig Death donor are offline review candidates in art/animals/native_actions_r2. Do not rename boar wound to death/attack: viewed as standing hit reaction. Every missing action/native state/alternate/facing/shadow/live gate stays open; no install in this round.
