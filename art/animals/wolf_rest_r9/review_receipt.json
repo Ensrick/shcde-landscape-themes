@@ -1,0 +1,76 @@
+{
+  "status": "PROPOSED; full motion and canine anatomy author review pending",
+  "date": "2026-10-08",
+  "scene_sha256": "0351c14d87c1400b8eda7f0119e4b51297415956cb4a18432a9bc4eda29dbe71",
+  "pilot_scene_sha256": "0351c14d87c1400b8eda7f0119e4b51297415956cb4a18432a9bc4eda29dbe71",
+  "protected_source_sha256": "491f8e137b0405fce748932e5f459b675927ee035a9916643a0603e6bec453ad",
+  "preserved_actions": 84,
+  "quarter_frame_samples": 1595,
+  "rendered_frames": 802,
+  "pilot_frames": 60,
+  "outputs": [
+    {
+      "folder": "wolf_rest_r12",
+      "name": "liedown_phases.png",
+      "sha256": "c9dd4efb0922a80f89ab26835b4a8dc21c769f5eeea686113f0dcf8ac552fe9e",
+      "bytes": 375488
+    },
+    {
+      "folder": "wolf_rest_r12",
+      "name": "liedown_two_views.gif",
+      "sha256": "71860e720680df88489bd50f576446250cf8d12d44b8ed261b799246dd3604af",
+      "bytes": 9694406
+    },
+    {
+      "folder": "wolf_rest_r12",
+      "name": "lyingidle_phases.png",
+      "sha256": "cbd31370864394ef84db8b05c6b83cac60a20a91224d33a3543c2e329e0663a9",
+      "bytes": 247418
+    },
+    {
+      "folder": "wolf_rest_r12",
+      "name": "lyingidle_two_views.gif",
+      "sha256": "36dccc247008a42780f27f270620a47f26a3949de3ea57e86ee7622d1ed9c064",
+      "bytes": 8871876
+    },
+    {
+      "folder": "wolf_rest_r12",
+      "name": "rise_phases.png",
+      "sha256": "ef94677b2fe4275d9f78add468591e6b668de1417e7d0724d5902039d6aa1002",
+      "bytes": 408922
+    },
+    {
+      "folder": "wolf_rest_r12",
+      "name": "rise_two_views.gif",
+      "sha256": "3e2a39bb5ecf577ac0eba96021f2faf036c25d8aa1f0a24220a91d15a3c9fe66",
+      "bytes": 13283327
+    },
+    {
+      "folder": "wolf_rest_r12_pilot",
+      "name": "liedown_phases.png",
+      "sha256": "1663c3fda951bb56ddaf401acc435ca34f57921a46b7c01bb0214c2f6285fec8",
+      "bytes": 626344
+    },
+    {
+      "folder": "wolf_rest_r12_pilot",
+      "name": "lyingidle_phases.png",
+      "sha256": "12d125e9c62a28a8f708586833f4171251a18a9fbd575e55d336fc31e27d5f6c",
+      "bytes": 416496
+    },
+    {
+      "folder": "wolf_rest_r12_pilot",
+      "name": "rise_phases.png",
+      "sha256": "da65ffc749eabfe03912646f3d917270659b15dac234ccbd7a225fa60717f124",
+      "bytes": 686262
+    }
+  ],
+  "private_scene": {
+    "path": "Downloads/Byzantine Animal Review R2/wolf_rest_r12/wolf_rest_r12.blend",
+    "sha256": "0351c14d87c1400b8eda7f0119e4b51297415956cb4a18432a9bc4eda29dbe71",
+    "bytes": 74995478
+  },
+  "deer_stag_lying_states": "REQUIRED; not implemented",
+  "author_approved": false,
+  "installed": false,
+  "no_runtime_or_install_changes": true
+}

@@ -1556,6 +1556,120 @@
           "bytes": 3245
         }
       ]
+    },
+    {
+      "id": "animal_rest_source_review_r1_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original source-motion inspection for rejected wolf rest R8",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r9/REJECTED_R8.md"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/render_animal_rest_source_r1.py",
+          "sha256": "8f885cafddaf5610c4d49e4f32d7fa9fd45406b71e86318425c5a401ea8844ac",
+          "bytes": 3442
+        }
+      ]
+    },
+    {
+      "id": "wolf_side_rest_r9_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Complete human-authored bear rest adaptation on preserved wolf R8",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r9/REJECTED_R8.md"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/wolf_side_rest_r9.py",
+          "sha256": "2f63e50da53e1078a711fdcb5f75ab4571edcd45bce4a5a1eea75d66871ce1ac",
+          "bytes": 10132
+        }
+      ]
+    },
+    {
+      "id": "wolf_side_rest_r10_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R9 complete donor with coupled torso support, neck raise and tail target corrections",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r9/REJECTED_R8.md"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/wolf_side_rest_r10.py",
+          "sha256": "efb3422d3986d57b7fdb2e44aec269c1925bb8a907540da00172a00ac33c1ada",
+          "bytes": 11090
+        }
+      ]
+    },
+    {
+      "id": "wolf_side_rest_r11_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R10 complete donor with a raised neck direction target and level head; preserve failed low-head candidates",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r9/REJECTED_R8.md"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/wolf_side_rest_r11.py",
+          "sha256": "26c61de980986d8eefaaa7cbaf20c33508085dea81198ae84e16599fbc8127f6",
+          "bytes": 11165
+        }
+      ]
+    },
+    {
+      "id": "wolf_rest_audit_r1_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Reopened preservation and anatomical landmark/support diagnostic for resting correction",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r9/REJECTED_R8.md"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/audit_wolf_rest_r1.py",
+          "sha256": "c753d819ec6cb63318adca6d69192d4e537699b4b8b85d063affd8ca24b41103",
+          "bytes": 6541
+        }
+      ]
+    },
+    {
+      "id": "wolf_side_rest_r12_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R11 complete source-backed rest with native hierarchy/rigid rotation projection before keying",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r9/REJECTED_R8.md"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/wolf_side_rest_r12.py",
+          "sha256": "559cc5c579767aeeafa40e63ef982b1ed2233903261e4ee9fd1b9e59bc7f06a4",
+          "bytes": 11802
+        }
+      ]
     }
   ]
 }

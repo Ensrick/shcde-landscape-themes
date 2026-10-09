@@ -188,3 +188,16 @@ Realistic Animated Bear 3D Model by WildMesh 3D, [original](https://sketchfab.co
 Preserved model, maps and source rig; local fitting will adapt Quaternius motion.
 Credit required; deer demo is noncommercial only. Exact licence, archive and file
 hashes: art/animals/downloads_r2/source_receipts.json. No public source upload.
+## WildMesh bear motion donor for wolf rest R12 (2026-10-08)
+
+Human-authored Trans_Stand_to_Lying, Lying_Breathing_01 and Trans_Lying_to_Stand
+from WildMesh 3D, Realistic Animated Bear 3D Model, CC BY4.0, adapted to the
+protected realistic wolf demo (CC BY-NC4.0) for local review. Source links and
+exact input hashes are in the original intake credit and source_receipts.json.
+Changes: full-body rest-relative retarget, native-length paw/tail targets,
+distributed neck raise/head leveling, full-pose joins and native rigid projection
+before baking. Preserve complete original donor motions and original wolf skin,
+rig and all84 prior actions. No toe geometry edits or source texture changes.
+Original project recipes by Astra (ChatGPT Codex); public licence undecided.
+No third-party model binaries are added to Git. No sprite export/installation.
+

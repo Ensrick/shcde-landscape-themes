@@ -105,3 +105,11 @@ tools/animal_download_intake_r2.py text eol=lf
 tools/inspect_animal_sources_r2.py text eol=lf
 tools/chart_native_animals_r2.py text eol=lf
 tools/check_animal_round_commit_r2.py text eol=lf
+# Wolf R12 rest correction recipes preserve exact registered LF bytes.
+tools/render_animal_rest_source_r1.py text eol=lf
+tools/wolf_side_rest_r9.py text eol=lf
+tools/wolf_side_rest_r10.py text eol=lf
+tools/wolf_side_rest_r11.py text eol=lf
+tools/audit_wolf_rest_r1.py text eol=lf
+tools/wolf_side_rest_r12.py text eol=lf
+tools/check_wolf_rest_commit_r1.py text eol=lf

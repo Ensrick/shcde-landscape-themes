@@ -1,0 +1,43 @@
+{
+  "new_registry_ids": [
+    "animal_rest_source_review_r1_recipe",
+    "wolf_side_rest_r9_recipe",
+    "wolf_side_rest_r10_recipe",
+    "wolf_side_rest_r11_recipe",
+    "wolf_rest_audit_r1_recipe",
+    "wolf_side_rest_r12_recipe"
+  ],
+  "recipes": [
+    {
+      "path": "tools/render_animal_rest_source_r1.py",
+      "sha256": "8f885cafddaf5610c4d49e4f32d7fa9fd45406b71e86318425c5a401ea8844ac",
+      "bytes": 3442
+    },
+    {
+      "path": "tools/wolf_side_rest_r9.py",
+      "sha256": "2f63e50da53e1078a711fdcb5f75ab4571edcd45bce4a5a1eea75d66871ce1ac",
+      "bytes": 10132
+    },
+    {
+      "path": "tools/wolf_side_rest_r10.py",
+      "sha256": "efb3422d3986d57b7fdb2e44aec269c1925bb8a907540da00172a00ac33c1ada",
+      "bytes": 11090
+    },
+    {
+      "path": "tools/wolf_side_rest_r11.py",
+      "sha256": "26c61de980986d8eefaaa7cbaf20c33508085dea81198ae84e16599fbc8127f6",
+      "bytes": 11165
+    },
+    {
+      "path": "tools/audit_wolf_rest_r1.py",
+      "sha256": "c753d819ec6cb63318adca6d69192d4e537699b4b8b85d063affd8ca24b41103",
+      "bytes": 6541
+    },
+    {
+      "path": "tools/wolf_side_rest_r12.py",
+      "sha256": "559cc5c579767aeeafa40e63ef982b1ed2233903261e4ee9fd1b9e59bc7f06a4",
+      "bytes": 11802
+    }
+  ],
+  "status": "Frozen inputs for uninstalled side-rest candidate"
+}
