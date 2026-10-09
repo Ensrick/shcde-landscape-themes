@@ -360,3 +360,6 @@ resting torso and legs retain the existing pose. Prior numeric head-direction
 checks do not establish this neck silhouette. Candidate/approval details stay
 in art/animals/wolf_rest_r16/README.md and L-28; no new in-game approval implied.
 
+## Author animal rest direction — 2026-10-09
+
+Author approves shown wolf R16 upright head/neck rest with Good! and next asks to see deer/stag lie down. Separate folded-leg resting poses and complete lie/rest/rise reviews required; preserve models/source actions. Proposed R4 offline previews and native copies, art/animals/deer_rest_r1/README.md. No deployment request or full unit/game acceptance inferred.

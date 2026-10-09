@@ -217,3 +217,6 @@ the author. Existing WildMesh wolf BY-NC4.0, WildMesh bear motion BY4.0 and
 Quaternius CC0 attribution/terms retained. No new imported model/map/motion;
 public original project recipe licence undecided. Sources remain private.
 
+## Deer/stag rest prototype R4 — 2026-10-09
+
+No new imported assets. Existing WildMesh3D deer demo CC BY-NC4.0 body/maps/rig/antlers and Quaternius CC0 Deer/Stag full Idle remain exactly credited above. Original full-body folding/contact/audit/review recipes by Astra (ChatGPT Codex), directed by project author; public recipe licence undecided. No bear lying motion or photo pixels reused. Source signatures, final native hashes and retained failures in art/animals/deer_rest_r1/REVIEW_RECEIPT.json; local previews, no public asset publication/game installation.

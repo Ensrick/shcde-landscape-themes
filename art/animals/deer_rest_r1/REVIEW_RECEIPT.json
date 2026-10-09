@@ -1,0 +1,259 @@
+{
+  "status": "PROPOSED R4; author deer/stag rest approval pending; wolf shown R16 rest approved by preceding Good! only",
+  "installed": false,
+  "date": "2026-10-09",
+  "input_sha256": {
+    "tools/inspect_deer_rest_r1.py": "86062b3461bedbd46466c2417d7d9cffa1341396daaf58d6b4384359bbcaa0c0",
+    "tools/deer_rest_build_r1.py": "92a73e9602d50350d11162d602e614514f42e9014394d1dfb33c90fe6af2ab79",
+    "tools/deer_rest_build_r2.py": "cfafa7288608b1a254258e5d73cb35fa61fd78336f64c8177af2589dbb806235",
+    "tools/deer_rest_build_r3.py": "2c19bf44d45f80c33209a58359745a3d9e79cb8d28288c833c4a3079b51708c8",
+    "tools/deer_rest_audit_r1.py": "bc7fa78f3e4aa6009b1730102c614d1af1ef690a60b5ddd97ec677c59239ac22",
+    "tools/deer_rest_audit_r2.py": "fde470125221dd90b86e16c2fee43146a6705dcd52ff6ef5f24115ad36810553",
+    "tools/deer_rest_audit_r3.py": "9efc05aec6788f42d204f8fe3ab7d54b672d5d91a136fd53d28b88d1ab413311",
+    "tools/deer_rest_audit_r4.py": "b0a19d29e57dae857be59a58d2653ef6a58fd70d48f38c83b9905aa6d0aaa51c",
+    "tools/deer_rest_contact_r4.py": "fab7f9567e2aa206edd858508f53b2d7aef78e2edeeed571c1ba0ec937f183f2",
+    "tools/deer_rest_preview_r4.py": "0c03a7fc4fb449c2698d64caec99fc19e66e57039f9c3ef2d2372021bb691e9f",
+    "tools/check_deer_rest_commit_r1.py": "508d0dfdf94b45fca9866d2456960486edf142410aac9e7fee85feffaffbc709",
+    "tools/render_animal_reviews_r2.py": "9fc5d7c3c72724216595cee77c2ed3cc0940660c77b039503b0eee47d65130a3",
+    "tools/preview_animal_reviews_r3.py": "d28240a1f4501ded56c753061c6be341948206ec1d77a23c3b39bd4f3232b633",
+    "assets_src/deer_demo_r1/DEER_DEMO.fbx": "9471e10d68cd308aafc68c83c821124ef1b47c9b22586f1c1f51090dd8a71037",
+    "assets_src/deer_demo_r1/T_Deer.png": "d50ffaa09d177417cbbacf2883742da5ebbc782a3f2621ada5aa7bac204e86b2",
+    "assets_src/deer_demo_r1/T_Antler.png": "0f7b776dc5513cff9055514299b169440defe38e00c91ff31544495a22d0954e",
+    "assets_src/animals_quaternius/Deer.fbx": "caade87e4a074059f3add41429edc2a0ae7c2359c427d6957a917380953a86f6",
+    "assets_src/animals_quaternius/Stag.fbx": "3c4b6f5491ef07e89e7c66ac0d1fd10e169f400bd622c5558f4def866c7a5fbd"
+  },
+  "animals": [
+    {
+      "animal": "deer",
+      "source": {
+        "path": "work/deer_demo_fit_r1/deer_fit_r1.blend",
+        "sha256": "9d64c364b3ed46349d4293be2ead59af7f67db78b40a5455a549db60fdfc7787",
+        "bytes": 25352744
+      },
+      "scene": {
+        "path": "work/deer_rest_r4/deer_rest_r4.blend",
+        "sha256": "87778d4c7bf17b226514ed2e8fab1b3587cf178c59dfde2ccaac366d3845090a",
+        "bytes": 28301056
+      },
+      "audit": {
+        "path": "work/deer_rest_r4/rest_audit_r4.json",
+        "sha256": "5f83d427a8c3f32bbf1639b06d22be001c6ad5202b5c8e289b4b187f6ca80003",
+        "bytes": 281082
+      },
+      "render_manifest": {
+        "path": "work/deer_rest_r4/render_deer_rest_r4/manifest.json",
+        "sha256": "51101977755b8837594b2e7b43339df62adec542d9a74dbf0bd48d105402b098",
+        "bytes": 163790
+      },
+      "pilot_manifest": {
+        "path": "work/deer_rest_r4/render_deer_rest_r4_pilot/pilot.json",
+        "sha256": "511aa6738c62e4a1d0b405bbb66ca74757e5fa07429fab97f9d7a7fa7d1ffe7c",
+        "bytes": 16968
+      },
+      "original_actions_checked": 55,
+      "quarter_frame_checks": 1203,
+      "min_visible_z": 0.001999943284317851,
+      "max_edge_p95": 1.2817426751557264,
+      "max_edge_stretch": 9.117691627236438,
+      "whole_body_joins": {
+        "rest_loop": 0.0,
+        "down_rest": 0.0,
+        "rest_rise": 0.0,
+        "standing": 0.0
+      },
+      "png_bank_sha256": "b903ab9cfd5c43328c86325f273ae37629930b5f0b842119125f6b1fafaba65f",
+      "downloads": [
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/deer_rest_r4.blend",
+          "sha256": "87778d4c7bf17b226514ed2e8fab1b3587cf178c59dfde2ccaac366d3845090a",
+          "bytes": 28301056
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/liedown_phases.png",
+          "sha256": "edd77e5aa9aef5c2b10e68b27f7fcb5f7eb38f50be0b24f8d2ff853e716cd296",
+          "bytes": 346524
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/liedown_two_views.gif",
+          "sha256": "500e49076dbdcf181bc46bc096d32c96f24d329f228bc91967acf2be521c27a8",
+          "bytes": 7633946
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/lyingidle_phases.png",
+          "sha256": "3d7342d47b222fdbd1f7e6114138581a223f54020bd480d6e014b41c0e3c43f0",
+          "bytes": 218662
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/lyingidle_two_views.gif",
+          "sha256": "bd15e2a49077d984ce443c7ad7b259097f2aec9daf6766ff155d4918e50b229e",
+          "bytes": 6505082
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/rest_cycle_two_views.gif",
+          "sha256": "e7c190454ac9c63675b7744e0e734c68f2719d6054ec1e5eaf234443ce41694e",
+          "bytes": 31824468
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/rise_phases.png",
+          "sha256": "198c8a445b46552842985881152401aa81bc318a1cee3475dee816d97fdaacef",
+          "bytes": 346734
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/rise_two_views.gif",
+          "sha256": "bd1b762b05846ce1bbb33373948e3272cdb6087cb4ee184adae70d9b00dccd86",
+          "bytes": 7617913
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4_pilot/liedown_phases.png",
+          "sha256": "122683d28a161ce2218287f6d67ea5c79ffad1e15a9398180cca9bba0c1a3dc8",
+          "bytes": 576489
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4_pilot/lyingidle_phases.png",
+          "sha256": "f4f777ff3df90aa7b0bb8f696dff079a502306ee8711ec805c494a93b4e8d935",
+          "bytes": 363644
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4_pilot/rise_phases.png",
+          "sha256": "98c1d868af4ebd28fc415feaed0f28919303e8d8c84c6e15db8924762352b939",
+          "bytes": 575988
+        }
+      ]
+    },
+    {
+      "animal": "stag",
+      "source": {
+        "path": "work/stag_corpse_r2/stag_corpse_r2.blend",
+        "sha256": "a1e97d07f3a2cadad06f97a4649f2f7d3ff3dd777349262d64f29b2a28b0df28",
+        "bytes": 29577398
+      },
+      "scene": {
+        "path": "work/stag_rest_r4/stag_rest_r4.blend",
+        "sha256": "2737b91732fa300cd9cd69afcfe27d1fdc5eff00c74764b28dc75ac38a40d34c",
+        "bytes": 32540720
+      },
+      "audit": {
+        "path": "work/stag_rest_r4/rest_audit_r4.json",
+        "sha256": "8cfd96b7fce4d5828ee43e5a9212c9c8c2352621b68e458513ebc2e78919eb7b",
+        "bytes": 281112
+      },
+      "render_manifest": {
+        "path": "work/stag_rest_r4/render_stag_rest_r4/manifest.json",
+        "sha256": "04ee3b81abb99cca59fdf68315ebc8d3d6b4120872a0956b190a251858837ba2",
+        "bytes": 163766
+      },
+      "pilot_manifest": {
+        "path": "work/stag_rest_r4/render_stag_rest_r4_pilot/pilot.json",
+        "sha256": "bb5ee5816a202626c9df7edaacb316fe77be9ccea2b55d211e0ea98e3e37130a",
+        "bytes": 16940
+      },
+      "original_actions_checked": 57,
+      "quarter_frame_checks": 1203,
+      "min_visible_z": 0.0019999402575194836,
+      "max_edge_p95": 1.282142230008113,
+      "max_edge_stretch": 9.122653864057543,
+      "whole_body_joins": {
+        "rest_loop": 0.0,
+        "down_rest": 0.0,
+        "rest_rise": 0.0,
+        "standing": 0.0
+      },
+      "png_bank_sha256": "aa7e0c54edc05c8c4f7a1728a9e6f5c9de69cd088313bc3ba63824a9b413d8bb",
+      "downloads": [
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/liedown_phases.png",
+          "sha256": "5c61d83ba58af62cdf8fcc250352e24d1e4a111796bb335a6d9605aa55e8fc38",
+          "bytes": 391370
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/liedown_two_views.gif",
+          "sha256": "98bb3f68cc2a56aef20f9c51423e48c83344c5533d810d351d85ca71c23a84f8",
+          "bytes": 8614267
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/lyingidle_phases.png",
+          "sha256": "072c4cb5a727cc5f581e7481b2de009c44bb1dc386a1411df4719d3ae583b4d4",
+          "bytes": 263861
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/lyingidle_two_views.gif",
+          "sha256": "5f1509b2b52d6d9c3a4cb1139d33211046972f771f942d1b4673e182b13e1eb9",
+          "bytes": 7648100
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/rest_cycle_two_views.gif",
+          "sha256": "2ca97633457aa9d637d21e17574d73aa6837c1ea048b0d92f82a8cfc2ab4c5c4",
+          "bytes": 36330247
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/rise_phases.png",
+          "sha256": "4525455e4f3536fed03ec9615a75849cfa360c74e1c6ec9afb050eb818178b84",
+          "bytes": 391161
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/rise_two_views.gif",
+          "sha256": "5149eff73024b405f7deb07c6adadfe8c7655c6c392d58309139e690fddbbf42",
+          "bytes": 8598219
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/stag_rest_r4.blend",
+          "sha256": "2737b91732fa300cd9cd69afcfe27d1fdc5eff00c74764b28dc75ac38a40d34c",
+          "bytes": 32540720
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4_pilot/liedown_phases.png",
+          "sha256": "377873b107c1ff80b86407db7f7b1458ed4f689450d5efb8b63fc0e25dbe9b65",
+          "bytes": 651124
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4_pilot/lyingidle_phases.png",
+          "sha256": "e4c79c0a23e6a6ec02b2d7066c91da39574561f4d74f686170fdead261500f77",
+          "bytes": 439891
+        },
+        {
+          "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4_pilot/rise_phases.png",
+          "sha256": "58e5d944375d93794396be749209232299bf5f4df3082bf0e4ca1416da66a51d",
+          "bytes": 650728
+        }
+      ]
+    }
+  ],
+  "visual_review": "Actual complete down frame boards, rise two-angle phases and four-angle resting pilots inspected. Full source30fps GIF cycles provided for author judgment; not independent review or clinical/self-collision certification.",
+  "failure_evidence": [
+    "work/deer_rest_r1/deer_rest_r1_audit_r3.json",
+    "work/deer_rest_r2/audit_r1.log",
+    "work/deer_rest_r3/rest_audit_r3.json",
+    "work/stag_rest_r3/rest_audit_r3.json"
+  ],
+  "remaining": [
+    "Author complete-motion verdict",
+    "Localized hip skin stretching and full self-collision review",
+    "Native full sprite/variant/offspring/shadow state coverage",
+    "Arrow death and other pending animal states",
+    "Exact next-placement runtime routing and live hunting/predator/mixed-map QA"
+  ],
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/inspect_deer_rest_r1.py",
+      "tools/deer_rest_build_r1.py",
+      "tools/deer_rest_build_r2.py",
+      "tools/deer_rest_build_r3.py",
+      "tools/deer_rest_audit_r1.py",
+      "tools/deer_rest_audit_r2.py",
+      "tools/deer_rest_audit_r3.py",
+      "tools/deer_rest_audit_r4.py",
+      "tools/deer_rest_contact_r4.py",
+      "tools/deer_rest_preview_r4.py",
+      "tools/check_deer_rest_commit_r1.py",
+      "tools/render_animal_reviews_r2.py",
+      "tools/preview_animal_reviews_r3.py",
+      "assets_src/deer_demo_r1/DEER_DEMO.fbx",
+      "assets_src/deer_demo_r1/T_Deer.png",
+      "assets_src/deer_demo_r1/T_Antler.png",
+      "assets_src/animals_quaternius/Deer.fbx",
+      "assets_src/animals_quaternius/Stag.fbx"
+    ],
+    "registry_sha256": "f51b255527525797231efde73557ec7dca4fce145a4de2b22bc581e74285f002"
+  }
+}

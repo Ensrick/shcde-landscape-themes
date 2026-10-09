@@ -126,3 +126,17 @@ tools/audit_wolf_neck_r16.py text eol=lf
 tools/preview_wolf_neck_r16.py text eol=lf
 tools/preview_wolf_neck_r17.py text eol=lf
 tools/check_wolf_neck_commit_r1.py text eol=lf
+# Cervid rest immutable recipes2026-10-09
+tools/inspect_deer_rest_r1.py text eol=lf
+tools/deer_rest_build_r1.py text eol=lf
+tools/deer_rest_build_r2.py text eol=lf
+tools/deer_rest_build_r3.py text eol=lf
+tools/deer_rest_audit_r1.py text eol=lf
+tools/deer_rest_audit_r2.py text eol=lf
+tools/deer_rest_audit_r3.py text eol=lf
+tools/deer_rest_audit_r4.py text eol=lf
+tools/deer_rest_contact_r4.py text eol=lf
+tools/deer_rest_preview_r4.py text eol=lf
+tools/check_deer_rest_commit_r1.py text eol=lf
+art/animals/deer_rest_r1/*.md text eol=lf
+art/animals/deer_rest_r1/*.json text eol=lf

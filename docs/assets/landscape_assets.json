@@ -1841,6 +1841,215 @@
           "bytes": 2006
         }
       ]
+    },
+    {
+      "id": "deer_rest_inspection_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Read-only protected deer/stag anatomy inspection",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/inspect_deer_rest_r1.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/inspect_deer_rest_r1.py",
+          "sha256": "86062b3461bedbd46466c2417d7d9cffa1341396daaf58d6b4384359bbcaa0c0",
+          "bytes": 1943
+        }
+      ]
+    },
+    {
+      "id": "deer_rest_build_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Four-limb cervid rest prototype over original protected Quaternius Idle; no new imported motion",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_rest_build_r1.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/deer_rest_build_r1.py",
+          "sha256": "92a73e9602d50350d11162d602e614514f42e9014394d1dfb33c90fe6af2ab79",
+          "bytes": 7167
+        }
+      ]
+    },
+    {
+      "id": "deer_rest_build_r2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R1 floor regression correction: shallower body settling, measured raised ankle contacts and transition hoof clearance; complete protected Idle loop",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_rest_build_r2.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/deer_rest_build_r2.py",
+          "sha256": "cfafa7288608b1a254258e5d73cb35fa61fd78336f64c8177af2589dbb806235",
+          "bytes": 7380
+        }
+      ]
+    },
+    {
+      "id": "deer_rest_audit_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Exact saved source protection and quarter-frame cervid rest regression",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_rest_audit_r1.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/deer_rest_audit_r1.py",
+          "sha256": "bc7fa78f3e4aa6009b1730102c614d1af1ef690a60b5ddd97ec677c59239ac22",
+          "bytes": 6473
+        }
+      ]
+    },
+    {
+      "id": "deer_rest_build_r3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Cervid R3 planted-hoof first half and late carpal folding, or unchanged saved regression on R3",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_rest_build_r3.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/deer_rest_build_r3.py",
+          "sha256": "2c19bf44d45f80c33209a58359745a3d9e79cb8d28288c833c4a3079b51708c8",
+          "bytes": 7555
+        }
+      ]
+    },
+    {
+      "id": "deer_rest_audit_r2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Cervid R3 planted-hoof first half and late carpal folding, or unchanged saved regression on R3",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_rest_audit_r2.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/deer_rest_audit_r2.py",
+          "sha256": "fde470125221dd90b86e16c2fee43146a6705dcd52ff6ef5f24115ad36810553",
+          "bytes": 6521
+        }
+      ]
+    },
+    {
+      "id": "deer_rest_audit_r3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Saved R3 protection with authored attachment basis/inverse independent of current animated head transform",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_rest_audit_r3.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/deer_rest_audit_r3.py",
+          "sha256": "9efc05aec6788f42d204f8fe3ab7d54b672d5d91a136fd53d28b88d1ab413311",
+          "bytes": 6581
+        }
+      ]
+    },
+    {
+      "id": "deer_rest_contact_r4",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R3 transition floor regression contact-root-only correction or unchanged saved R4 verification; prior failures retained",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_rest_contact_r4.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/deer_rest_contact_r4.py",
+          "sha256": "fab7f9567e2aa206edd858508f53b2d7aef78e2edeeed571c1ba0ec937f183f2",
+          "bytes": 3132
+        }
+      ]
+    },
+    {
+      "id": "deer_rest_audit_r4",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R3 transition floor regression contact-root-only correction or unchanged saved R4 verification; prior failures retained",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_rest_audit_r4.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/deer_rest_audit_r4.py",
+          "sha256": "b0a19d29e57dae857be59a58d2653ef6a58fd70d48f38c83b9905aa6d0aaa51c",
+          "bytes": 6533
+        }
+      ]
+    },
+    {
+      "id": "deer_rest_preview_r4",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Unmodified rendered native PNG composition, full down/rest/rise sequence with verified GIF timing",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_rest_preview_r4.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/deer_rest_preview_r4.py",
+          "sha256": "0c03a7fc4fb449c2698d64caec99fc19e66e57039f9c3ef2d2372021bb691e9f",
+          "bytes": 2689
+        }
+      ]
+    },
+    {
+      "id": "check_deer_rest_commit_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Committed recipe byte and actual saved native/render/review evidence verification",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/check_deer_rest_commit_r1.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/check_deer_rest_commit_r1.py",
+          "sha256": "508d0dfdf94b45fca9866d2456960486edf142410aac9e7fee85feffaffbc709",
+          "bytes": 2142
+        }
+      ]
     }
   ]
 }
