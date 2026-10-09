@@ -3,6 +3,376 @@
   "scope": "All local assets_src ground models/materials plus original R13 stone source. Trees tracked separately in art/trees/README.md; native game assets excluded from distribution.",
   "assets": [
     {
+      "id": "native_animal_facings_r3_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Read-only native facing audit or unmodified rendered review packaging",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/chart_native_animal_facings_r3.py"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/chart_native_animal_facings_r3.py",
+          "sha256": "342d55cae4aaa4dfd53bae0dd77a4f7723341732e409a0ed20d6aa6360add494",
+          "bytes": 2780
+        }
+      ]
+    },
+    {
+      "id": "animal_preview_r3_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Read-only native facing audit or unmodified rendered review packaging",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/preview_animal_reviews_r3.py"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/preview_animal_reviews_r3.py",
+          "sha256": "d28240a1f4501ded56c753061c6be341948206ec1d77a23c3b39bd4f3232b633",
+          "bytes": 3578
+        }
+      ]
+    },
+    {
+      "id": "animal_corpse_contact_r1_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Complete source-backed fall with constrained tail settling or coupled neck/antler clearance",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/finish_animal_corpses_r1.py"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/finish_animal_corpses_r1.py",
+          "sha256": "3e9a8f70957438c2bf5ad823c3d6783973c537cebb98ef32cb2dba43ce13e9c9",
+          "bytes": 8164
+        }
+      ]
+    },
+    {
+      "id": "animal_fit_audit_r3_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Anatomical diagnostic correction with preserved prior failures",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_native_r5/FAILED_R5.md"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/audit_animal_fit_r3.py",
+          "sha256": "b7f7254cdd4419ed81a895b725105d9348b671ca200385b88dbe2212618dd22e",
+          "bytes": 6666
+        }
+      ]
+    },
+    {
+      "id": "wolf_native_r7_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Anatomical diagnostic correction with preserved prior failures",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_native_r5/FAILED_R5.md"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/wolf_native_states_r7.py",
+          "sha256": "761c02aac725dc721f030437f1f8800e099fbfec3d1c8c2fa77d9da7452956d5",
+          "bytes": 13840
+        }
+      ]
+    },
+    {
+      "id": "animal_fit_audit_r2_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Reopened animal skin/rest/native clip preservation and anatomical stretch/floor diagnostics",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/audit_animal_fit_r2.py"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/audit_animal_fit_r2.py",
+          "sha256": "94c39236e5eaae80aac1948fedb7ce8b7eaf829f87fbfe79b2c15cf024cfc98c",
+          "bytes": 6633
+        }
+      ]
+    },
+    {
+      "id": "wolf_native_r6_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Full-body rest feasibility and frozen arrow bind correction; preserved R5 failure",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_native_r5/FAILED_R5.md"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/wolf_native_states_r6.py",
+          "sha256": "75b7adb8934b0f00c700f810831767456c9e6a427cdd7b6f90eff68c4c08223b",
+          "bytes": 12616
+        }
+      ]
+    },
+    {
+      "id": "animal_review_preview_r2_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Unmodified rendered frame contact sheets and source-timed GIF packaging",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/preview_animal_reviews_r2.py"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/preview_animal_reviews_r2.py",
+          "sha256": "864adf83c11bbe8e286859ebb6a63b6f1200e38041a0a17347383a130df956e0",
+          "bytes": 3448
+        }
+      ]
+    },
+    {
+      "id": "animal_review_r2_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Fixed Cycles material review of frozen animal fit scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/render_animal_reviews_r2.py"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/render_animal_reviews_r2.py",
+          "sha256": "9fc5d7c3c72724216595cee77c2ed3cc0940660c77b039503b0eee47d65130a3",
+          "bytes": 5606
+        }
+      ]
+    },
+    {
+      "id": "wolf_native_r5_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Separate source-backed wolf rest/death variants with four original-length paw IK targets",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_native_states_r5.py"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/wolf_native_states_r5.py",
+          "sha256": "3c7eab75a2cf7ced5c1958155e252524864aa79849f3ddd56254d1e4d73f318f",
+          "bytes": 12163
+        }
+      ]
+    },
+    {
+      "id": "deer_fit_r1_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Rest-aware Quaternius deer/stag to WildMesh demo body adaptation",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/retarget_deer_fit_r1.py"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/retarget_deer_fit_r1.py",
+          "sha256": "1e4bc47e19e582778234dd5eabb6f986d2d2fccf50022a4609c77cf33d8145e9",
+          "bytes": 9703
+        }
+      ]
+    },
+    {
+      "id": "husky_rest_search_recipe_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Local read-only source action inventory",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/inspect_husky_native_r1.py"
+      ],
+      "verified_on": "2026-10-08",
+      "files": [
+        {
+          "path": "tools/inspect_husky_native_r1.py",
+          "sha256": "6edfa6fb96123f4c0703ada9a4c95877735ffb9f93ce9623446103e8e07b070c",
+          "bytes": 715
+        }
+      ]
+    },
+    {
+      "id": "quaternius_husky_rest_search_r1",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "Quaternius",
+      "source": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+      "license": "CC0-1.0",
+      "evidence": [
+        "art/animals/review/source_r1/source_inventory.json"
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Inspect actual canine rest clips; original archive byte identity matches previous animal receipt",
+      "files": [
+        {
+          "path": "assets_src/animals_quaternius/Husky.fbx",
+          "sha256": "2788212f4cb3c19af20bdd7e8cbbfae89c5c62d2e738e9bbfef84abc92f63c17",
+          "bytes": 6526540
+        }
+      ]
+    },
+    {
+      "id": "animal_sources_r2_recipes",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Local offline animal source intake and semantic inventory",
+      "license": "UNDECIDED - author retains public licence decision",
+      "evidence": [
+        "art/animals/downloads_r2/source_receipts.json"
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Intake/inventory only; no production sprites or installation",
+      "files": [
+        {
+          "path": "tools/animal_download_intake_r2.py",
+          "sha256": "8237f0e41eded58250a63682c9f8fdb6d2646cbc4a701aaaf3aa0d4e2efff844",
+          "bytes": 4796
+        },
+        {
+          "path": "tools/inspect_animal_sources_r2.py",
+          "sha256": "c55240d3b93cadaa963701d5b6ce4ad8e72972697ffab810fccbf3f45e60c561",
+          "bytes": 2617
+        }
+      ]
+    },
+    {
+      "id": "bear_wildmesh_r1",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "WildMesh 3D",
+      "source": "https://sketchfab.com/3d-models/bffc3c87d2d148ff8533e1cc8a11c9f1",
+      "license": "CC-BY-4.0",
+      "evidence": [
+        "https://api.sketchfab.com/v3/models/bffc3c87d2d148ff8533e1cc8a11c9f1",
+        "art/animals/downloads_r2/source_receipts.json"
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Offline noncommercial fitting and source animation review; attribution required",
+      "files": [
+        {
+          "path": "assets_src/bear_wildmesh_r1/Bear Animated.fbx",
+          "sha256": "dea803bd6efd12aa1d9a4e8e3ac09c2570f006e6a15efa559fb2c691b9bcbeaf",
+          "bytes": 44282128
+        },
+        {
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+          "sha256": "24e3122e6ac525b0fbbc5c9e065303170c4ae43002f424c4d2dd3f273946e443",
+          "bytes": 3057459
+        },
+        {
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+          "sha256": "680f38e43e2d3885925cca9ad29913994b02fffe536e6f9ff339ac4e1bda15ec",
+          "bytes": 2762200
+        },
+        {
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_nm.png",
+          "sha256": "6b114128ff0f8fe13b663741236e377c3cc48cee04a9509007f7325066bff24f",
+          "bytes": 55713
+        },
+        {
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_teef_001_c0_000_ab.png",
+          "sha256": "0c8303f1ab907f321bb475b6982f9034d9c6a5217a7029ae6bf726e43b77e0e5",
+          "bytes": 70944
+        },
+        {
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_nm.png",
+          "sha256": "a18c8d8af83d236c18251ff9d4353928e8efcaae283ea7c1a6e61c5d4e55154f",
+          "bytes": 62141
+        }
+      ]
+    },
+    {
+      "id": "deer_demo_wildmesh_r1",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "WildMesh 3D",
+      "source": "https://sketchfab.com/3d-models/3997d669818c4e0d8c8bcafb0a1ae2ee",
+      "license": "CC-BY-NC-4.0",
+      "evidence": [
+        "https://api.sketchfab.com/v3/models/3997d669818c4e0d8c8bcafb0a1ae2ee",
+        "art/animals/downloads_r2/source_receipts.json"
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Offline noncommercial fitting and source animation review; attribution required",
+      "files": [
+        {
+          "path": "assets_src/deer_demo_r1/DEER_DEMO.fbx",
+          "sha256": "9471e10d68cd308aafc68c83c821124ef1b47c9b22586f1c1f51090dd8a71037",
+          "bytes": 9887596
+        },
+        {
+          "path": "assets_src/deer_demo_r1/T_Antler.png",
+          "sha256": "0f7b776dc5513cff9055514299b169440defe38e00c91ff31544495a22d0954e",
+          "bytes": 3220819
+        },
+        {
+          "path": "assets_src/deer_demo_r1/T_Deer.png",
+          "sha256": "d50ffaa09d177417cbbacf2883742da5ebbc782a3f2621ada5aa7bac204e86b2",
+          "bytes": 4573057
+        }
+      ]
+    },
+    {
+      "id": "native_animals_chart_r2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Landscape Themes project (Astra / ChatGPT Codex)",
+      "source": "tools/chart_native_animals_r2.py",
+      "license": "Original recipe public licence undecided; extracted Firefly art local only",
+      "evidence": [
+        "docs/research/retained_animals_r1.md"
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Offline native phase/facing/death classification; no sprite redistribution",
+      "files": [
+        {
+          "path": "tools/chart_native_animals_r2.py",
+          "sha256": "cc772ace670318760438aedb23cefca5bac88b45a9cf3743185935d7b96b8707",
+          "bytes": 2586
+        }
+      ]
+    },
+    {
       "id": "wolf_demo_fit_r1_recipes",
       "kind": "original",
       "status": "VERIFIED",

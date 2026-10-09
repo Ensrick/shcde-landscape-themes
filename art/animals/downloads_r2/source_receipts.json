@@ -1,0 +1,166 @@
+{
+  "status": "INTAKE; not installed or approved",
+  "assets": [
+    {
+      "id": "deer_demo_wildmesh_r1",
+      "status": "VERIFIED",
+      "verified_on": "2026-10-08",
+      "name": "DEER - Realistic 3D Model (DEMO FREE)",
+      "author": "WildMesh 3D",
+      "source": "https://sketchfab.com/3d-models/3997d669818c4e0d8c8bcafb0a1ae2ee",
+      "source_uid": "3997d669818c4e0d8c8bcafb0a1ae2ee",
+      "license": "CC-BY-NC-4.0",
+      "license_evidence": {
+        "uri": "https://api.sketchfab.com/v3/licenses/bbfe3f7dbcdd4122b966b85b9786a989",
+        "label": "CC Attribution-NonCommercial",
+        "fullName": "Creative Commons Attribution-NonCommercial",
+        "requirements": "Author must be credited. No commercial use.",
+        "url": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "slug": "by-nc"
+      },
+      "description": "[**\u2b07 Download the full version with 100+ animations**](https://www.patreon.com/c/wildmesh/shop)\n\n\ud83c\udf81 FREE MODEL\u2014 yes, this model is available completely for free for one very honest reason:\nit exists purely to convince you to buy the **[Ultimate 3D Animal Pack](https://www.patreon.com/c/wildmesh/shop)**.\n\n\n**Features:**\nRealistic anatomy and textures\nFully rigged and animated\nClean topology and UV-unwrapped\nCompatible with major software (Blender, Unity, Unreal Engine, etc.)\nIncludes 100+ animations.\nAvailable in multiple formats: [.fbx, .obj, .blend, etc.]\n\n**Use Cases:**\nPerfect for realistic wildlife scenes, cinematics, documentaries, VR/AR applications, and high-end game development.\n\nFor any customization requests or additional formats, feel free to reach out!",
+      "api_animation_count": 2,
+      "archive": {
+        "name": "deer-realistic-3d-model-demo-free.zip",
+        "bytes": 25476082,
+        "sha256": "f6d79004fa2147e2a5b0e0369107bd5a702a33a1332680678cd20347f0918ae7",
+        "identity_evidence": "NTFS archive UID matches exact primary API; signed query discarded"
+      },
+      "nested_archive": {
+        "member": "source/source.zip",
+        "sha256": "7b60af38838cf6be367394c16ede23e849772842409e163ba1da20a0fc2f440c",
+        "bytes": 17681842
+      },
+      "files": [
+        {
+          "archive_member": "source/DEER_DEMO.fbx",
+          "sha256": "9471e10d68cd308aafc68c83c821124ef1b47c9b22586f1c1f51090dd8a71037",
+          "bytes": 9887596,
+          "path": "assets_src/deer_demo_r1/DEER_DEMO.fbx"
+        },
+        {
+          "archive_member": "textures/T_Antler.png",
+          "sha256": "0f7b776dc5513cff9055514299b169440defe38e00c91ff31544495a22d0954e",
+          "bytes": 3220819,
+          "path": "assets_src/deer_demo_r1/T_Antler.png"
+        },
+        {
+          "archive_member": "textures/T_Deer.png",
+          "sha256": "d50ffaa09d177417cbbacf2883742da5ebbc782a3f2621ada5aa7bac204e86b2",
+          "bytes": 4573057,
+          "path": "assets_src/deer_demo_r1/T_Deer.png"
+        }
+      ]
+    },
+    {
+      "id": "bear_wildmesh_r1",
+      "status": "VERIFIED",
+      "verified_on": "2026-10-08",
+      "name": "Realistic Animated Bear 3D Model",
+      "author": "WildMesh 3D",
+      "source": "https://sketchfab.com/3d-models/bffc3c87d2d148ff8533e1cc8a11c9f1",
+      "source_uid": "bffc3c87d2d148ff8533e1cc8a11c9f1",
+      "license": "CC-BY-4.0",
+      "license_evidence": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "description": "# [\ud83d\udd17DOWNLOAD THE ULTIMATE 3D ANIMAL PACK +100 ANIMALS 80% OFF](https://www.patreon.com/wildmesh/shop)\n\nThis model is now **free** because it is an older, outdated version and contains known rigging problems.\n\nFeel free to **download it, modify it, use it in personal or commercial projects, or do whatever you want with it.** No worries \u2014 enjoy it! \u2764\ufe0f\n\nIf you find it useful and would like a cleaner, updated version, consider checking out the **2.0 models on [Patreon](http://www.patreon.com/wildmesh/shop)**.\n\n[Get 100+ Updated Game-Ready Animal Models on Patreon](http://www.patreon.com/wildmesh/shop)\n\nThe Patreon collection includes:\n\n\u2705 Updated 2.0 versions\n\u2705 Improved rigs & cleaner files\n\u2705 Game-ready FBX / OBJ / BLEND formats\n\u2705 Optimized for Unity & Unreal\n\u2705 Realistic & stylized animals\n\u2705 100+ high-quality animal models\n\nIf this free model helps your project, supporting the project through Patreon would mean a lot. Thanks and have fun creating! \ud83d\ude4f",
+      "api_animation_count": 81,
+      "archive": {
+        "name": "realistic-animated-bear-3d-model.zip",
+        "bytes": 50291657,
+        "sha256": "6b2554d2bfcf096fedea0bee57c06cfc44e765fcbc1ced3cd3c02976fbeab170",
+        "identity_evidence": "NTFS archive UID matches exact primary API; signed query discarded"
+      },
+      "nested_archive": {},
+      "files": [
+        {
+          "archive_member": "source/Bear Animated.fbx",
+          "sha256": "dea803bd6efd12aa1d9a4e8e3ac09c2570f006e6a15efa559fb2c691b9bcbeaf",
+          "bytes": 44282128,
+          "path": "assets_src/bear_wildmesh_r1/Bear Animated.fbx"
+        },
+        {
+          "archive_member": "textures/a_c_bear_01_uppr_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+          "sha256": "24e3122e6ac525b0fbbc5c9e065303170c4ae43002f424c4d2dd3f273946e443",
+          "bytes": 3057459,
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png"
+        },
+        {
+          "archive_member": "textures/a_c_bear_01_head_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+          "sha256": "680f38e43e2d3885925cca9ad29913994b02fffe536e6f9ff339ac4e1bda15ec",
+          "bytes": 2762200,
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png"
+        },
+        {
+          "archive_member": "textures/a_c_bear_01_head_000_c0_000_nm.png",
+          "sha256": "6b114128ff0f8fe13b663741236e377c3cc48cee04a9509007f7325066bff24f",
+          "bytes": 55713,
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_nm.png"
+        },
+        {
+          "archive_member": "textures/a_c_bear_01_teef_001_c0_000_ab.png",
+          "sha256": "0c8303f1ab907f321bb475b6982f9034d9c6a5217a7029ae6bf726e43b77e0e5",
+          "bytes": 70944,
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_teef_001_c0_000_ab.png"
+        },
+        {
+          "archive_member": "textures/a_c_bear_01_uppr_000_c0_000_nm.png",
+          "sha256": "a18c8d8af83d236c18251ff9d4353928e8efcaae283ea7c1a6e61c5d4e55154f",
+          "bytes": 62141,
+          "path": "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_nm.png"
+        }
+      ]
+    },
+    {
+      "id": "boar_animalmesh_pending_r1",
+      "status": "UNVERIFIED",
+      "verified_on": "2026-10-08",
+      "name": "Animated Realistic Boar \u2013 3D Animal Model",
+      "author": "AnimalMesh 3D",
+      "source": "https://sketchfab.com/3d-models/f672a7fd93e84997b80a54ba30956111",
+      "source_uid": "f672a7fd93e84997b80a54ba30956111",
+      "license": "CC-BY-4.0",
+      "license_evidence": {
+        "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+        "label": "CC Attribution",
+        "fullName": "Creative Commons Attribution",
+        "requirements": "Author must be credited. Commercial use is allowed.",
+        "url": "http://creativecommons.org/licenses/by/4.0/",
+        "slug": "by"
+      },
+      "description": "# [\ud83d\udd17DOWNLOAD THE ULTIMATE 3D BUNDLE ](https://www.patreon.com/toonmesh3d/shop)\n\nIt has been made available with the clear intention of encouraging you to purchase the **[ULTIMATE 3D BUNDLE](https://www.patreon.com/toonmesh3d/shop)**, available on Patreon.\n\nThe pack includes a collection of animal models, some with rigging and ready-to-u animations, and is currently available at **50% OFF**.\n\n-----------------------------------------------------\n\u26a0\ufe0f License Notice\nThis version is for personal use only.\nCommercial use is allowed only for versions purchased on Fab or Patreon.\n\nHighly Detailed and Fully Animated Model\n\nThis is a highly detailed and fully animated model, perfect for bringing wildlife scenes, realistic forest environments, and nature projects to life.\n\nAnimated Realistic Boar \u2013 3D Animal Model",
+      "api_animation_count": 11,
+      "archive": {
+        "name": "animated-realistic-boar-3d-animal-model.zip",
+        "bytes": 29506104,
+        "sha256": "1b6a210b3a72f804ccf04629069e8a6e720d68c2ee78e9ae255c13f1a0c98693",
+        "identity_evidence": "NTFS archive UID matches exact primary API; signed query discarded"
+      },
+      "nested_archive": {},
+      "files": [
+        {
+          "archive_member": "source/Boar.fbx",
+          "sha256": "15a982a23c736b13b914d11e3c613c63543a9c96cb321f567b59fc52398bc9ca",
+          "bytes": 17325692
+        },
+        {
+          "archive_member": "textures/Boar_Hair.png",
+          "sha256": "97dc88fedd52a15ad4dc383bf1512e5c1519651dc41eeab2141284343abe4a1e",
+          "bytes": 4935154
+        },
+        {
+          "archive_member": "textures/Boar.png",
+          "sha256": "d711fdea7f5733789484efc00fa59983930a408948de5299329c0724ee8d5e69",
+          "bytes": 7244900
+        }
+      ],
+      "restriction": "API says CC BY4.0; description says personal use only. Record conflict; no import or redistribution until terms resolved."
+    }
+  ]
+}

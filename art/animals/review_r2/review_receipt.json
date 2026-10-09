@@ -1,0 +1,531 @@
+{
+  "status": "PROPOSED; author review, required native-state completion and release integration remain OPEN",
+  "date": "2026-10-08",
+  "new_registry_ids": [
+    "native_animal_facings_r3_recipe",
+    "animal_preview_r3_recipe",
+    "animal_corpse_contact_r1_recipe",
+    "animal_fit_audit_r3_recipe",
+    "wolf_native_r7_recipe",
+    "animal_fit_audit_r2_recipe",
+    "wolf_native_r6_recipe",
+    "animal_review_preview_r2_recipe",
+    "animal_review_r2_recipe",
+    "wolf_native_r5_recipe",
+    "deer_fit_r1_recipe",
+    "husky_rest_search_recipe_r1",
+    "quaternius_husky_rest_search_r1",
+    "animal_sources_r2_recipes",
+    "bear_wildmesh_r1",
+    "deer_demo_wildmesh_r1",
+    "native_animals_chart_r2"
+  ],
+  "recipe_files": [
+    {
+      "path": "tools/chart_native_animal_facings_r3.py",
+      "sha256": "342d55cae4aaa4dfd53bae0dd77a4f7723341732e409a0ed20d6aa6360add494",
+      "bytes": 2780
+    },
+    {
+      "path": "tools/preview_animal_reviews_r3.py",
+      "sha256": "d28240a1f4501ded56c753061c6be341948206ec1d77a23c3b39bd4f3232b633",
+      "bytes": 3578
+    },
+    {
+      "path": "tools/finish_animal_corpses_r1.py",
+      "sha256": "3e9a8f70957438c2bf5ad823c3d6783973c537cebb98ef32cb2dba43ce13e9c9",
+      "bytes": 8164
+    },
+    {
+      "path": "tools/audit_animal_fit_r3.py",
+      "sha256": "b7f7254cdd4419ed81a895b725105d9348b671ca200385b88dbe2212618dd22e",
+      "bytes": 6666
+    },
+    {
+      "path": "tools/wolf_native_states_r7.py",
+      "sha256": "761c02aac725dc721f030437f1f8800e099fbfec3d1c8c2fa77d9da7452956d5",
+      "bytes": 13840
+    },
+    {
+      "path": "tools/audit_animal_fit_r2.py",
+      "sha256": "94c39236e5eaae80aac1948fedb7ce8b7eaf829f87fbfe79b2c15cf024cfc98c",
+      "bytes": 6633
+    },
+    {
+      "path": "tools/wolf_native_states_r6.py",
+      "sha256": "75b7adb8934b0f00c700f810831767456c9e6a427cdd7b6f90eff68c4c08223b",
+      "bytes": 12616
+    },
+    {
+      "path": "tools/preview_animal_reviews_r2.py",
+      "sha256": "864adf83c11bbe8e286859ebb6a63b6f1200e38041a0a17347383a130df956e0",
+      "bytes": 3448
+    },
+    {
+      "path": "tools/render_animal_reviews_r2.py",
+      "sha256": "9fc5d7c3c72724216595cee77c2ed3cc0940660c77b039503b0eee47d65130a3",
+      "bytes": 5606
+    },
+    {
+      "path": "tools/wolf_native_states_r5.py",
+      "sha256": "3c7eab75a2cf7ced5c1958155e252524864aa79849f3ddd56254d1e4d73f318f",
+      "bytes": 12163
+    },
+    {
+      "path": "tools/retarget_deer_fit_r1.py",
+      "sha256": "1e4bc47e19e582778234dd5eabb6f986d2d2fccf50022a4609c77cf33d8145e9",
+      "bytes": 9703
+    },
+    {
+      "path": "tools/inspect_husky_native_r1.py",
+      "sha256": "6edfa6fb96123f4c0703ada9a4c95877735ffb9f93ce9623446103e8e07b070c",
+      "bytes": 715
+    },
+    {
+      "path": "tools/animal_download_intake_r2.py",
+      "sha256": "8237f0e41eded58250a63682c9f8fdb6d2646cbc4a701aaaf3aa0d4e2efff844",
+      "bytes": 4796
+    },
+    {
+      "path": "tools/inspect_animal_sources_r2.py",
+      "sha256": "c55240d3b93cadaa963701d5b6ce4ad8e72972697ffab810fccbf3f45e60c561",
+      "bytes": 2617
+    },
+    {
+      "path": "tools/chart_native_animals_r2.py",
+      "sha256": "cc772ace670318760438aedb23cefca5bac88b45a9cf3743185935d7b96b8707",
+      "bytes": 2586
+    }
+  ],
+  "no_runtime_or_install_changes": true,
+  "source_receipt": "art/animals/downloads_r2/source_receipts.json",
+  "native_chart": "art/animals/native_chart_r2/README.md",
+  "private_review_folder": "Downloads/Byzantine Animal Review R2",
+  "animals": [
+    {
+      "animal": "wolf",
+      "scene": "work/wolf_native_r8/wolf_native_r8.blend",
+      "scene_sha256": "491f8e137b0405fce748932e5f459b675927ee035a9916643a0603e6bec453ad",
+      "audit": "art/animals/review_r2/wolf_audit_r3.json",
+      "half_frame_samples": 1555,
+      "rendered_frames": 1566,
+      "clips": [
+        {
+          "clip": "LieDown",
+          "rendered_frames": 122,
+          "source_frames": 61,
+          "min_visible_z_at_render_scale": 0.0005223025218583643
+        },
+        {
+          "clip": "LyingIdle",
+          "rendered_frames": 202,
+          "source_frames": 101,
+          "min_visible_z_at_render_scale": 0.0005527600878849626
+        },
+        {
+          "clip": "Rise",
+          "rendered_frames": 122,
+          "source_frames": 61,
+          "min_visible_z_at_render_scale": 0.0005223025218583643
+        },
+        {
+          "clip": "ArrowDeath",
+          "rendered_frames": 164,
+          "source_frames": 82,
+          "min_visible_z_at_render_scale": 0.0003784246218856424
+        },
+        {
+          "clip": "DeathComplete",
+          "rendered_frames": 126,
+          "source_frames": 63,
+          "min_visible_z_at_render_scale": 0.0005938892136327922
+        },
+        {
+          "clip": "Idle",
+          "rendered_frames": 202,
+          "source_frames": 101,
+          "min_visible_z_at_render_scale": 0.0005939996335655451
+        },
+        {
+          "clip": "Idle_2",
+          "rendered_frames": 202,
+          "source_frames": 101,
+          "min_visible_z_at_render_scale": 0.0005939996335655451
+        },
+        {
+          "clip": "Idle_2_HeadLow",
+          "rendered_frames": 242,
+          "source_frames": 121,
+          "min_visible_z_at_render_scale": 0.0005939994589425623
+        },
+        {
+          "clip": "Walk",
+          "rendered_frames": 66,
+          "source_frames": 33,
+          "min_visible_z_at_render_scale": 0.0005939916591159999
+        },
+        {
+          "clip": "Gallop",
+          "rendered_frames": 36,
+          "source_frames": 18,
+          "min_visible_z_at_render_scale": 0.000593988283071667
+        },
+        {
+          "clip": "Attack",
+          "rendered_frames": 82,
+          "source_frames": 41,
+          "min_visible_z_at_render_scale": 0.000593996315728873
+        }
+      ],
+      "outputs": [
+        {
+          "name": "liedown_phases.png",
+          "sha256": "3ddaf25498b5577c51a890b509b30c5b14ceced42147b099f68f5bf948c7ef28"
+        },
+        {
+          "name": "liedown_two_views.gif",
+          "sha256": "88f0b45a4f04993c87d259c2989c144554ec23cd2037828ce89a127f7a20abc6"
+        },
+        {
+          "name": "lyingidle_phases.png",
+          "sha256": "ffc480a808100549443252f3a53b679698a61bccbfe34818919ae67f077fb610"
+        },
+        {
+          "name": "lyingidle_two_views.gif",
+          "sha256": "e0f6b0eaef3e36c1ad2ddb3c94945ec505be250e96d24744a20bd117c6efd60e"
+        },
+        {
+          "name": "rise_phases.png",
+          "sha256": "f87c24cfd642a4b98621dced58b6615cd18757e28e27afde2775f1f2af66924d"
+        },
+        {
+          "name": "rise_two_views.gif",
+          "sha256": "d66f108af111de6c21c852e78aa51fdeb8550475c879ae018705a6ea15cd5856"
+        },
+        {
+          "name": "arrowdeath_phases.png",
+          "sha256": "f895f7dda0c223e2d303f68c7c3a1a00cffeb0139e01b47b47cdc098e158447f"
+        },
+        {
+          "name": "arrowdeath_two_views.gif",
+          "sha256": "4f449c597af510e78c68d0b26cf44a3327f38547b3618a425e92b8c2b714c997"
+        },
+        {
+          "name": "deathcomplete_phases.png",
+          "sha256": "8ac375f91a11b50caa6350312bdaf9c43911ae24fc4aad779b253f4052137812"
+        },
+        {
+          "name": "deathcomplete_two_views.gif",
+          "sha256": "6f609bff63fc9eb5963f4737981dde0867620da183b9e8cf96f21fc1e431c0f6"
+        },
+        {
+          "name": "idle_phases.png",
+          "sha256": "c06ab53222c4a562b5d62836747fe91ea36ff7e4333b6e6fe989c2a169be373b"
+        },
+        {
+          "name": "idle_two_views.gif",
+          "sha256": "8ee07d18de22329c5413e5702756ae2effcced0d9209ee173eb8c1707c728fb7"
+        },
+        {
+          "name": "idle_2_phases.png",
+          "sha256": "347353a4ec30f01d97ff9e3289b12d35a19fca5f59db470510b1f7eef2bef266"
+        },
+        {
+          "name": "idle_2_two_views.gif",
+          "sha256": "4f0779fc0fc067986937497b611159f688b3500402b9a69efe35e185a3de9a25"
+        },
+        {
+          "name": "idle_2_headlow_phases.png",
+          "sha256": "c24b378d0da4edcfc1f3e49232dfa3fdc7308e7645ee6af05852594f75dd1050"
+        },
+        {
+          "name": "idle_2_headlow_two_views.gif",
+          "sha256": "2911f0a2509e989fd73d7cdd5df2a75cd666d75513272deb358292365157638d"
+        },
+        {
+          "name": "walk_phases.png",
+          "sha256": "95d028b35658053954c8799a3d8f93ad02b8a3de9ec2e2da3c149134aced2727"
+        },
+        {
+          "name": "walk_two_views.gif",
+          "sha256": "06f05a147d6129c3403244b1b99dfc6ed36d8a7333289b3b4b3a9f54628f15df"
+        },
+        {
+          "name": "gallop_phases.png",
+          "sha256": "cdc60f484016eaa4cabfe09c5e2a26640b4b39b042685b504772197a0d00e5cd"
+        },
+        {
+          "name": "gallop_two_views.gif",
+          "sha256": "117a2f7a11ceaedbf00ec419cd6c1a343a468ff393b2c2b40d6fe5f4f6622c6c"
+        },
+        {
+          "name": "attack_phases.png",
+          "sha256": "9f4f14cf5d4c44ce012991f264fcee27c0e65eb5689fb9d5a1d86a3da06508e6"
+        },
+        {
+          "name": "attack_two_views.gif",
+          "sha256": "bff41fbdef425f579cfe2f03a93f3d9e252a25e479c206ee5e00cd499bcea0ef"
+        }
+      ],
+      "render_manifest_sha256": "b0ddadbdf35d8879bf3088cff7a808c13f9db81dc51d9b55855fd9ea2436dd4d",
+      "preview_receipt_sha256": "0040b77cabde88e45c78011a2671d7692dc5d66353a0c7037ee3bb678ee3d636",
+      "author_approved": false,
+      "installed": false
+    },
+    {
+      "animal": "deer",
+      "scene": "work/deer_demo_fit_r1/deer_fit_r1.blend",
+      "scene_sha256": "9d64c364b3ed46349d4293be2ead59af7f67db78b40a5455a549db60fdfc7787",
+      "audit": "art/animals/review_r2/deer_audit_r3.json",
+      "half_frame_samples": 1119,
+      "rendered_frames": 1126,
+      "clips": [
+        {
+          "clip": "Idle",
+          "rendered_frames": 202,
+          "source_frames": 101,
+          "min_visible_z_at_render_scale": 0.0007699878769926727
+        },
+        {
+          "clip": "Idle_2",
+          "rendered_frames": 202,
+          "source_frames": 101,
+          "min_visible_z_at_render_scale": 0.0007699924753978848
+        },
+        {
+          "clip": "Idle_Headlow",
+          "rendered_frames": 202,
+          "source_frames": 101,
+          "min_visible_z_at_render_scale": 0.0007699664565734565
+        },
+        {
+          "clip": "Walk",
+          "rendered_frames": 72,
+          "source_frames": 36,
+          "min_visible_z_at_render_scale": 0.000769962789490819
+        },
+        {
+          "clip": "Gallop",
+          "rendered_frames": 34,
+          "source_frames": 17,
+          "min_visible_z_at_render_scale": 0.0007699478883296251
+        },
+        {
+          "clip": "Eating",
+          "rendered_frames": 362,
+          "source_frames": 181,
+          "min_visible_z_at_render_scale": 0.0007699831621721387
+        },
+        {
+          "clip": "Death",
+          "rendered_frames": 52,
+          "source_frames": 26,
+          "min_visible_z_at_render_scale": 0.0007699948619119823
+        }
+      ],
+      "outputs": [
+        {
+          "name": "idle_phases.png",
+          "sha256": "dc97b6db01af09c45eb9fd28fa48c8365e257cfafcdee78c83ec11273c20145a"
+        },
+        {
+          "name": "idle_two_views.gif",
+          "sha256": "dd86967d6c6ccb6ce83d6fa7c60a4614d31319f224a76bc68cd13bea6dcfb2e5"
+        },
+        {
+          "name": "idle_2_phases.png",
+          "sha256": "36dd1e0154c5c61fbf5e6a9f565638226da9f4d970d82d8261de5130704c1728"
+        },
+        {
+          "name": "idle_2_two_views.gif",
+          "sha256": "98d27cfc3bf406c66f64475e49203aa82b3304855549f76e1433f6124a8894ce"
+        },
+        {
+          "name": "idle_headlow_phases.png",
+          "sha256": "4c3106e612e9d3c95e8ec0edb402e511e082d8872f7d4b7d415e365ec7f5b885"
+        },
+        {
+          "name": "idle_headlow_two_views.gif",
+          "sha256": "d7cb8d4c899f55183072c620370e59f102f2eec8993c974236b40a706d9a39dd"
+        },
+        {
+          "name": "walk_phases.png",
+          "sha256": "05cfa6e8f4ad3506ebbf6e36b85b38222e31d8eb8a242a76a8879a4c82f1107f"
+        },
+        {
+          "name": "walk_two_views.gif",
+          "sha256": "4dcae226a1bb5bff82b7141b9a39240e0e7af3886c214d1b0ce017fa22d55a85"
+        },
+        {
+          "name": "gallop_phases.png",
+          "sha256": "aaa9222914bba4bfded255d292e31b4e162139fc321effb2003cac4297532a7b"
+        },
+        {
+          "name": "gallop_two_views.gif",
+          "sha256": "da7cfc81b392ae2189ead963d73e276b21392a0204e29c2e8f176a498f0771e4"
+        },
+        {
+          "name": "eating_phases.png",
+          "sha256": "03892d12de16f1b47b87fa55282dc7b288ccff0b02eb87b24f5434fd7625e870"
+        },
+        {
+          "name": "eating_two_views.gif",
+          "sha256": "e13dea245e91685db5e9ea9f79edd0f02e9507707ae1b358fce7f05691a93644"
+        },
+        {
+          "name": "death_phases.png",
+          "sha256": "29c318f8811c384446137173d8f3725bdab4a2af1e2a9cc1f3fb846f0e765219"
+        },
+        {
+          "name": "death_two_views.gif",
+          "sha256": "bb61b23fad2ac22329530158adffd41c60f13c6268b2a3faa2ee53bdb24a9e85"
+        }
+      ],
+      "render_manifest_sha256": "aee97418a01c6a25e36e3b800c5c890de009955177d840be17c1f0729c0af96b",
+      "preview_receipt_sha256": "11a5663900ef52cdc6a1926a491e6016de1b123fe6162849db3d6b6e31c19dd2",
+      "author_approved": false,
+      "installed": false
+    },
+    {
+      "animal": "stag",
+      "scene": "work/stag_corpse_r2/stag_corpse_r2.blend",
+      "scene_sha256": "a1e97d07f3a2cadad06f97a4649f2f7d3ff3dd777349262d64f29b2a28b0df28",
+      "audit": "art/animals/review_r2/stag_audit_r3.json",
+      "half_frame_samples": 1501,
+      "rendered_frames": 1508,
+      "clips": [
+        {
+          "clip": "Idle",
+          "rendered_frames": 202,
+          "source_frames": 101,
+          "min_visible_z_at_render_scale": 0.0007699921261519194
+        },
+        {
+          "clip": "Idle_2",
+          "rendered_frames": 202,
+          "source_frames": 101,
+          "min_visible_z_at_render_scale": 0.0007699906127527356
+        },
+        {
+          "clip": "Idle_Headlow",
+          "rendered_frames": 202,
+          "source_frames": 101,
+          "min_visible_z_at_render_scale": 0.0007699625566601753
+        },
+        {
+          "clip": "Walk",
+          "rendered_frames": 72,
+          "source_frames": 36,
+          "min_visible_z_at_render_scale": 0.0007699666311964393
+        },
+        {
+          "clip": "Gallop",
+          "rendered_frames": 34,
+          "source_frames": 17,
+          "min_visible_z_at_render_scale": 0.000769971520639956
+        },
+        {
+          "clip": "Eating",
+          "rendered_frames": 728,
+          "source_frames": 364,
+          "min_visible_z_at_render_scale": 0.0007699545240029693
+        },
+        {
+          "clip": "Death",
+          "rendered_frames": 68,
+          "source_frames": 34,
+          "min_visible_z_at_render_scale": 0.00076997687574476
+        }
+      ],
+      "outputs": [
+        {
+          "name": "idle_phases.png",
+          "sha256": "d1a7c263c4c5bbbc202866fc33f6ae56af6b6c972566ac3cbdc2a81999d58a36"
+        },
+        {
+          "name": "idle_two_views.gif",
+          "sha256": "8a029889ef1c5a2299139ca1dc1f177fca09501d5f47fa60d5556f0f8f746276"
+        },
+        {
+          "name": "idle_2_phases.png",
+          "sha256": "b95996a30d009066659784feb5c100f1028192015bdd514f9fbeea9e84ae2a23"
+        },
+        {
+          "name": "idle_2_two_views.gif",
+          "sha256": "434751ddebe9c02d2317108c9e6a840a1a8b5aa6cda2dfb48b593e8f833b687d"
+        },
+        {
+          "name": "idle_headlow_phases.png",
+          "sha256": "eb539cd6e068448f9656cdf0afa7c8e6249324ab18661958a178cdfccaafe03f"
+        },
+        {
+          "name": "idle_headlow_two_views.gif",
+          "sha256": "42d388fcee3a4e9f861569b939d37645868fec7ec333445175c33ad9fb724dd5"
+        },
+        {
+          "name": "walk_phases.png",
+          "sha256": "9c8fc7bbf2563bff6241d5182fdd00c145391edb4485823293516d748d04aa67"
+        },
+        {
+          "name": "walk_two_views.gif",
+          "sha256": "c33f32de9f790aa559598f5d281bbe4f00611f9f517b435183e7878c9df01150"
+        },
+        {
+          "name": "gallop_phases.png",
+          "sha256": "89546d992c735fa41a6c7df3b104abda7a348d502d86f16606583a2f54a2010a"
+        },
+        {
+          "name": "gallop_two_views.gif",
+          "sha256": "4c6a3ef2c9243b3e67ec018a710820f581100648407e8059ad4350ed147b6617"
+        },
+        {
+          "name": "eating_phases.png",
+          "sha256": "861442b7e8f0fc985547360bf33d40c78e819c8ab7629b8f3dda5b0c31d325b6"
+        },
+        {
+          "name": "eating_two_views.gif",
+          "sha256": "fbf946dd337e10603b4f225ddd9ad52949e3dc8c6c9f64460627ab1672f5b1d1"
+        },
+        {
+          "name": "death_phases.png",
+          "sha256": "a95c7ced5411fb4c53f9d9dd6385e365a05adbd312f39a589b10201b6845c5c1"
+        },
+        {
+          "name": "death_two_views.gif",
+          "sha256": "dfe488845b785a42dcc9dd3974cbc9eea65fbda5e0c558bdc55c6a6b91396b4f"
+        }
+      ],
+      "render_manifest_sha256": "f319e727f7e4d3a7aa58f2cb8c441b862dbb86b5a2bd4f5b6ee3cc76800e77df",
+      "preview_receipt_sha256": "5cd2ba6e115afdbf273d31d68d62938e816a2130f7c8b025858439f2c8148071",
+      "author_approved": false,
+      "installed": false
+    }
+  ],
+  "private_scenes": [
+    {
+      "source": "work/wolf_native_r8/wolf_native_r8.blend",
+      "name": "wolf_native_r8.blend",
+      "bytes": 35492003,
+      "sha256": "491f8e137b0405fce748932e5f459b675927ee035a9916643a0603e6bec453ad"
+    },
+    {
+      "source": "work/deer_demo_fit_r1/deer_fit_r1.blend",
+      "name": "deer_fit_r1.blend",
+      "bytes": 25352744,
+      "sha256": "9d64c364b3ed46349d4293be2ead59af7f67db78b40a5455a549db60fdfc7787"
+    },
+    {
+      "source": "work/stag_corpse_r2/stag_corpse_r2.blend",
+      "name": "stag_corpse_r2.blend",
+      "bytes": 29577398,
+      "sha256": "a1e97d07f3a2cadad06f97a4649f2f7d3ff3dd777349262d64f29b2a28b0df28"
+    },
+    {
+      "source": "work/wolf_demo_fit_r1/wolf_retarget_r4.blend",
+      "name": "wolf_retarget_r4.blend",
+      "sha256": "830348bbfa980b7fb0d287cc7ce5a444ff519d5c697c390db54439ecdf9ed7a5",
+      "bytes": 31403443,
+      "role": "Protected R4 exact input, not current proposal"
+    }
+  ]
+}

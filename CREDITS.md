@@ -174,3 +174,17 @@ Changes in this local proposal: fit/adapt Quaternius CC0 wolf motion; original
 model, texture and rig preserved. Requires attribution; noncommercial use only.
 Exact archive identity/licence/file hashes: art/animals/wolf_demo_fit_r1/source_receipt.json.
 No public redistribution or installed game changes in this review round.
+## DEER - Realistic 3D Model (DEMO FREE) intake (2026-10-08)
+
+DEER - Realistic 3D Model (DEMO FREE) by WildMesh 3D, [original](https://sketchfab.com/3d-models/3997d669818c4e0d8c8bcafb0a1ae2ee),
+[CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/).
+Preserved model, maps and source rig; local fitting will adapt Quaternius motion.
+Credit required; deer demo is noncommercial only. Exact licence, archive and file
+hashes: art/animals/downloads_r2/source_receipts.json. No public source upload.
+## Realistic Animated Bear 3D Model intake (2026-10-08)
+
+Realistic Animated Bear 3D Model by WildMesh 3D, [original](https://sketchfab.com/3d-models/bffc3c87d2d148ff8533e1cc8a11c9f1),
+[CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+Preserved model, maps and source rig; local fitting will adapt Quaternius motion.
+Credit required; deer demo is noncommercial only. Exact licence, archive and file
+hashes: art/animals/downloads_r2/source_receipts.json. No public source upload.
