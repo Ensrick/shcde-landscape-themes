@@ -1,0 +1,700 @@
+{
+  "status": "PASS; original channels/skin and head direction verified; visual/author review pending",
+  "source_scene_sha256": "a49d00860f787f486034aea9c19e4cf06ed5e43c2a8b35a481f4b0f77cf4bfab",
+  "scene_sha256": "623b1a9aa7636a1f083b2a66576e0cc062ae36036fcd881d85b854c2174095bc",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/audit_wolf_neck_r16.py",
+      "assets_src/wolf_demo_r1/WOLF_DEMO.fbx",
+      "assets_src/wolf_demo_r1/T_Wolf.png",
+      "assets_src/bear_wildmesh_r1/Bear Animated.fbx"
+    ],
+    "registry_sha256": "389092636b360a4bd8cc9b7253de86390bbb042ad3b70c5a602227e0eed01203"
+  },
+  "original_actions_checked": 174,
+  "pose_samples": 63,
+  "max_non_neck_matrix_error": 0,
+  "baseline_rest_head_paw_degrees": [
+    0.4893895640554663,
+    0.44367276006304374,
+    0.4845678773882604,
+    0.6065179168110761,
+    0.7433580887896372,
+    0.8329824970572222,
+    0.9013548784440183,
+    0.9571575239630224,
+    1.0058043723876746,
+    1.0610938999452817,
+    1.1189010992639787,
+    1.1528394554761259,
+    1.0820938501570148,
+    0.9679321473787176,
+    0.8543210752413998,
+    0.7712634669739589,
+    0.7063753358375155,
+    0.636121664221204,
+    0.5489397956338389,
+    0.475189494049304,
+    0.47229824295712586
+  ],
+  "candidate_rest_head_paw_degrees": [
+    0.4893895640554663,
+    0.44367276006304374,
+    0.4845678773882604,
+    0.6065179168110761,
+    0.7433580887896372,
+    0.8329824970572222,
+    0.9013548784440183,
+    0.9571575239630224,
+    1.0058043723876746,
+    1.0610938999452817,
+    1.1189010992639787,
+    1.1528394554761259,
+    1.0820938501570148,
+    0.9679321473787176,
+    0.8543210752413998,
+    0.7712634669739589,
+    0.7063753358375155,
+    0.636121664221204,
+    0.5489397956338389,
+    0.475189494049304,
+    0.47229824295712586
+  ],
+  "head_min_z": 0.46856608986854553,
+  "baseline_rest_neck": [
+    {
+      "clip": "LyingIdle",
+      "frame": 1.0,
+      "head_paw_degrees": 0.4893895640554663,
+      "head_z": 0.41721585392951965,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2607415854930878,
+      "neck_skin_min_z": 0.17729124426841736,
+      "neck_skin_mean_z": 0.37691731630551695,
+      "neck_inclination_degrees": {
+        "Neck1": 57.39899321428733,
+        "Neck2": 51.55644116945242,
+        "Neck3": 36.28226408243447
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 7.3,
+      "head_paw_degrees": 0.44367276006304374,
+      "head_z": 0.41764402389526367,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2610988557338715,
+      "neck_skin_min_z": 0.17764101922512054,
+      "neck_skin_mean_z": 0.37730543511082426,
+      "neck_inclination_degrees": {
+        "Neck1": 57.38969580842996,
+        "Neck2": 51.56148381346555,
+        "Neck3": 36.28219206190002
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 13.6,
+      "head_paw_degrees": 0.4845678773882604,
+      "head_z": 0.4186873435974121,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2619694709777832,
+      "neck_skin_min_z": 0.17849545180797577,
+      "neck_skin_mean_z": 0.37825121677885154,
+      "neck_inclination_degrees": {
+        "Neck1": 57.36693440640447,
+        "Neck2": 51.57384010573425,
+        "Neck3": 36.28213275092155
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 19.9,
+      "head_paw_degrees": 0.6065179168110761,
+      "head_z": 0.42019128799438477,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2632250964641571,
+      "neck_skin_min_z": 0.1797332763671875,
+      "neck_skin_mean_z": 0.37961417587116514,
+      "neck_inclination_degrees": {
+        "Neck1": 57.333929174167835,
+        "Neck2": 51.59161950057367,
+        "Neck3": 36.28205649401545
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 26.2,
+      "head_paw_degrees": 0.7433580887896372,
+      "head_z": 0.42200160026550293,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2647381484508514,
+      "neck_skin_min_z": 0.1812334954738617,
+      "neck_skin_mean_z": 0.3812548013949635,
+      "neck_inclination_degrees": {
+        "Neck1": 57.29377925305122,
+        "Neck2": 51.61295846480938,
+        "Neck3": 36.281929399337535
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 32.5,
+      "head_paw_degrees": 0.8329824970572222,
+      "head_z": 0.4239627420902252,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.266379302740097,
+      "neck_skin_min_z": 0.1828717440366745,
+      "neck_skin_mean_z": 0.38303215320062156,
+      "neck_inclination_degrees": {
+        "Neck1": 57.24981576016253,
+        "Neck2": 51.63591963775503,
+        "Neck3": 36.28179383190919
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 38.8,
+      "head_paw_degrees": 0.9013548784440183,
+      "head_z": 0.42591965198516846,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.26801914572715757,
+      "neck_skin_min_z": 0.18451964855194092,
+      "neck_skin_mean_z": 0.38480585602798845,
+      "neck_inclination_degrees": {
+        "Neck1": 57.20575332186247,
+        "Neck2": 51.65881536867271,
+        "Neck3": 36.281632845893874
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 45.1,
+      "head_paw_degrees": 0.9571575239630224,
+      "head_z": 0.4277181029319763,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2695270001888275,
+      "neck_skin_min_z": 0.18604469299316406,
+      "neck_skin_mean_z": 0.38643536588760335,
+      "neck_inclination_degrees": {
+        "Neck1": 57.16555376756799,
+        "Neck2": 51.67992160739919,
+        "Neck3": 36.28148456959457
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 51.4,
+      "head_paw_degrees": 1.0058043723876746,
+      "head_z": 0.4291897118091583,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2707602083683014,
+      "neck_skin_min_z": 0.18729890882968903,
+      "neck_skin_mean_z": 0.387768101210546,
+      "neck_inclination_degrees": {
+        "Neck1": 57.13345199741821,
+        "Neck2": 51.69732940361356,
+        "Neck3": 36.28133205712344
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 57.7,
+      "head_paw_degrees": 1.0610938999452817,
+      "head_z": 0.430006742477417,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2714452862739563,
+      "neck_skin_min_z": 0.18799832463264465,
+      "neck_skin_mean_z": 0.3885079724620087,
+      "neck_inclination_degrees": {
+        "Neck1": 57.11540815915534,
+        "Neck2": 51.706989211721194,
+        "Neck3": 36.28124732810159
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 64.0,
+      "head_paw_degrees": 1.1189010992639787,
+      "head_z": 0.43013301491737366,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.27155186533927916,
+      "neck_skin_min_z": 0.18810713291168213,
+      "neck_skin_mean_z": 0.3886224829187297,
+      "neck_inclination_degrees": {
+        "Neck1": 57.11209352825033,
+        "Neck2": 51.70830085639405,
+        "Neck3": 36.28123038230826
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 70.3,
+      "head_paw_degrees": 1.1528394554761259,
+      "head_z": 0.4296610653400421,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2711574137210846,
+      "neck_skin_min_z": 0.18770378828048706,
+      "neck_skin_mean_z": 0.3881955804547878,
+      "neck_inclination_degrees": {
+        "Neck1": 57.1219124905085,
+        "Neck2": 51.70256957980485,
+        "Neck3": 36.28127698324877
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 76.6,
+      "head_paw_degrees": 1.0820938501570148,
+      "head_z": 0.4286918640136719,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.27034567594528197,
+      "neck_skin_min_z": 0.1868758499622345,
+      "neck_skin_mean_z": 0.3873180147975382,
+      "neck_inclination_degrees": {
+        "Neck1": 57.142747880011925,
+        "Neck2": 51.69096045856468,
+        "Neck3": 36.281374421668865
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 82.9,
+      "head_paw_degrees": 0.9679321473787176,
+      "head_z": 0.4273211359977722,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.26919737458229065,
+      "neck_skin_min_z": 0.18570950627326965,
+      "neck_skin_mean_z": 0.38607657648096183,
+      "neck_inclination_degrees": {
+        "Neck1": 57.17235040034888,
+        "Neck2": 51.67462347404562,
+        "Neck3": 36.28153117068686
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 89.2,
+      "head_paw_degrees": 0.8543210752413998,
+      "head_z": 0.42564377188682556,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2677923381328583,
+      "neck_skin_min_z": 0.18428993225097656,
+      "neck_skin_mean_z": 0.38455705329625295,
+      "neck_inclination_degrees": {
+        "Neck1": 57.20874845562353,
+        "Neck2": 51.654637135972536,
+        "Neck3": 36.28165826471632
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 95.5,
+      "head_paw_degrees": 0.7712634669739589,
+      "head_z": 0.4237590432167053,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.26621453166007997,
+      "neck_skin_min_z": 0.18270543217658997,
+      "neck_skin_mean_z": 0.3828493883513441,
+      "neck_inclination_degrees": {
+        "Neck1": 57.24984101147373,
+        "Neck2": 51.63220567515434,
+        "Neck3": 36.28177688599721
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 101.8,
+      "head_paw_degrees": 0.7063753358375155,
+      "head_z": 0.4217849373817444,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.26456235647201537,
+      "neck_skin_min_z": 0.18105727434158325,
+      "neck_skin_mean_z": 0.3810601714584563,
+      "neck_inclination_degrees": {
+        "Neck1": 57.29343163450316,
+        "Neck2": 51.60883944511676,
+        "Neck3": 36.28195058176948
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 108.1,
+      "head_paw_degrees": 0.636121664221204,
+      "head_z": 0.41997942328453064,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.263051700592041,
+      "neck_skin_min_z": 0.17956048250198364,
+      "neck_skin_mean_z": 0.37942345470491085,
+      "neck_inclination_degrees": {
+        "Neck1": 57.333872228751424,
+        "Neck2": 51.587590360371664,
+        "Neck3": 36.28207343998815
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 114.4,
+      "head_paw_degrees": 0.5489397956338389,
+      "head_z": 0.41852420568466187,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.26183438301086426,
+      "neck_skin_min_z": 0.17836149036884308,
+      "neck_skin_mean_z": 0.37810399029592073,
+      "neck_inclination_degrees": {
+        "Neck1": 57.366985070154314,
+        "Neck2": 51.57062571809756,
+        "Neck3": 36.282141223915715
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 120.7,
+      "head_paw_degrees": 0.475189494049304,
+      "head_z": 0.4175672233104706,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2610341489315033,
+      "neck_skin_min_z": 0.17757737636566162,
+      "neck_skin_mean_z": 0.37723674391857304,
+      "neck_inclination_degrees": {
+        "Neck1": 57.389220544294936,
+        "Neck2": 51.559522718798384,
+        "Neck3": 36.28223442691224
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 127.0,
+      "head_paw_degrees": 0.47229824295712586,
+      "head_z": 0.4172576367855072,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.2607750535011292,
+      "neck_skin_min_z": 0.1773250699043274,
+      "neck_skin_mean_z": 0.3769566725299816,
+      "neck_inclination_degrees": {
+        "Neck1": 57.39695861100041,
+        "Neck2": 51.5560072425537,
+        "Neck3": 36.28223442691224
+      }
+    }
+  ],
+  "candidate_rest_neck": [
+    {
+      "clip": "LyingIdle",
+      "frame": 1.0,
+      "head_paw_degrees": 0.4893895640554663,
+      "head_z": 0.4719102680683136,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.31931501626968384,
+      "neck_skin_min_z": 0.22187313437461853,
+      "neck_skin_mean_z": 0.39945761483125014,
+      "neck_inclination_degrees": {
+        "Neck1": 81.99996841463339,
+        "Neck2": 82.00004203008297,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 7.3,
+      "head_paw_degrees": 0.44367276006304374,
+      "head_z": 0.4723411500453949,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.31972604990005493,
+      "neck_skin_min_z": 0.22223784029483795,
+      "neck_skin_mean_z": 0.3998502628369765,
+      "neck_inclination_degrees": {
+        "Neck1": 81.9999929530418,
+        "Neck2": 82.000017491525,
+        "Neck3": 74.9999838015361
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 13.6,
+      "head_paw_degrees": 0.4845678773882604,
+      "head_z": 0.4733910858631134,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.3207265377044678,
+      "neck_skin_min_z": 0.22312888503074646,
+      "neck_skin_mean_z": 0.4008072145057447,
+      "neck_inclination_degrees": {
+        "Neck1": 81.9999929530418,
+        "Neck2": 82.000017491525,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 19.9,
+      "head_paw_degrees": 0.6065179168110761,
+      "head_z": 0.4749045968055725,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.3221651792526245,
+      "neck_skin_min_z": 0.2244197130203247,
+      "neck_skin_mean_z": 0.40218638560988684,
+      "neck_inclination_degrees": {
+        "Neck1": 82.000017491525,
+        "Neck2": 82.00004203008297,
+        "Neck3": 75.00002338628208
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 26.2,
+      "head_paw_degrees": 0.7433580887896372,
+      "head_z": 0.4767269194126129,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.32389214634895325,
+      "neck_skin_min_z": 0.225984126329422,
+      "neck_skin_mean_z": 0.4038469538544164,
+      "neck_inclination_degrees": {
+        "Neck1": 82.00004203008297,
+        "Neck2": 82.00004203008297,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 32.5,
+      "head_paw_degrees": 0.8329824970572222,
+      "head_z": 0.4787016808986664,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.3257570743560791,
+      "neck_skin_min_z": 0.22769203782081604,
+      "neck_skin_mean_z": 0.40564646955692407,
+      "neck_inclination_degrees": {
+        "Neck1": 81.99996841463339,
+        "Neck2": 81.99996841463339,
+        "Neck3": 74.9999838015361
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 38.8,
+      "head_paw_degrees": 0.9013548784440183,
+      "head_z": 0.48067235946655273,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.32761149406433104,
+      "neck_skin_min_z": 0.22940973937511444,
+      "neck_skin_mean_z": 0.40744237842583897,
+      "neck_inclination_degrees": {
+        "Neck1": 81.99996841463339,
+        "Neck2": 81.9999929530418,
+        "Neck3": 74.9999838015361
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 45.1,
+      "head_paw_degrees": 0.9571575239630224,
+      "head_z": 0.4824833571910858,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.329308420419693,
+      "neck_skin_min_z": 0.23099865019321442,
+      "neck_skin_mean_z": 0.4090923060371418,
+      "neck_inclination_degrees": {
+        "Neck1": 81.99996841463339,
+        "Neck2": 82.000017491525,
+        "Neck3": 75.00002338628208
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 51.4,
+      "head_paw_degrees": 1.0058043723876746,
+      "head_z": 0.48396435379981995,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.33069048523902894,
+      "neck_skin_min_z": 0.2323048710823059,
+      "neck_skin_mean_z": 0.41044113642037516,
+      "neck_inclination_degrees": {
+        "Neck1": 81.9999929530418,
+        "Neck2": 81.9999929530418,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 57.7,
+      "head_paw_degrees": 1.0610938999452817,
+      "head_z": 0.4847869277000427,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.33145650625228884,
+      "neck_skin_min_z": 0.23303349316120148,
+      "neck_skin_mean_z": 0.4111902161379053,
+      "neck_inclination_degrees": {
+        "Neck1": 82.000017491525,
+        "Neck2": 81.99996841463339,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 64.0,
+      "head_paw_degrees": 1.1189010992639787,
+      "head_z": 0.48491451144218445,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.3315761208534241,
+      "neck_skin_min_z": 0.23314723372459412,
+      "neck_skin_mean_z": 0.4113065166906877,
+      "neck_inclination_degrees": {
+        "Neck1": 81.99996841463339,
+        "Neck2": 81.9999929530418,
+        "Neck3": 75.0000101913554
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 70.3,
+      "head_paw_degrees": 1.1528394554761259,
+      "head_z": 0.4844401478767395,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.33113662600517274,
+      "neck_skin_min_z": 0.23272788524627686,
+      "neck_skin_mean_z": 0.41087484028604293,
+      "neck_inclination_degrees": {
+        "Neck1": 81.9999929530418,
+        "Neck2": 81.99996841463339,
+        "Neck3": 75.0000101913554
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 76.6,
+      "head_paw_degrees": 1.0820938501570148,
+      "head_z": 0.48346495628356934,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.3302294254302979,
+      "neck_skin_min_z": 0.23186630010604858,
+      "neck_skin_mean_z": 0.40998686473779006,
+      "neck_inclination_degrees": {
+        "Neck1": 81.9999929530418,
+        "Neck2": 81.9999929530418,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 82.9,
+      "head_paw_degrees": 0.9679321473787176,
+      "head_z": 0.48208561539649963,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.32894214391708376,
+      "neck_skin_min_z": 0.23065228760242462,
+      "neck_skin_mean_z": 0.40873068586142375,
+      "neck_inclination_degrees": {
+        "Neck1": 82.000017491525,
+        "Neck2": 81.99996841463339,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 89.2,
+      "head_paw_degrees": 0.8543210752413998,
+      "head_z": 0.48039788007736206,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.3273611068725586,
+      "neck_skin_min_z": 0.22917430102825165,
+      "neck_skin_mean_z": 0.40719319729491915,
+      "neck_inclination_degrees": {
+        "Neck1": 82.00004203008297,
+        "Neck2": 81.99996841463339,
+        "Neck3": 75.0000101913554
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 95.5,
+      "head_paw_degrees": 0.7712634669739589,
+      "head_z": 0.4785010516643524,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.3255771338939667,
+      "neck_skin_min_z": 0.22752389311790466,
+      "neck_skin_mean_z": 0.4054650646267515,
+      "neck_inclination_degrees": {
+        "Neck1": 81.99996841463339,
+        "Neck2": 81.99996841463339,
+        "Neck3": 74.99997060664346
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 101.8,
+      "head_paw_degrees": 0.7063753358375155,
+      "head_z": 0.47651422023773193,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.3236999571323395,
+      "neck_skin_min_z": 0.22580651938915253,
+      "neck_skin_mean_z": 0.4036543346715696,
+      "neck_inclination_degrees": {
+        "Neck1": 82.000017491525,
+        "Neck2": 81.99996841463339,
+        "Neck3": 75.0000101913554
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 108.1,
+      "head_paw_degrees": 0.636121664221204,
+      "head_z": 0.4746963083744049,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.32197452783584596,
+      "neck_skin_min_z": 0.22424568235874176,
+      "neck_skin_mean_z": 0.40199745408814364,
+      "neck_inclination_degrees": {
+        "Neck1": 82.000017491525,
+        "Neck2": 82.000017491525,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 114.4,
+      "head_paw_degrees": 0.5489397956338389,
+      "head_z": 0.4732305705547333,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.3205770313739777,
+      "neck_skin_min_z": 0.22299426794052124,
+      "neck_skin_mean_z": 0.40066138331336204,
+      "neck_inclination_degrees": {
+        "Neck1": 81.9999929530418,
+        "Neck2": 82.000017491525,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 120.7,
+      "head_paw_degrees": 0.475189494049304,
+      "head_z": 0.4722665846347809,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.31965346336364747,
+      "neck_skin_min_z": 0.22217486798763275,
+      "neck_skin_mean_z": 0.3997829457124074,
+      "neck_inclination_degrees": {
+        "Neck1": 82.000017491525,
+        "Neck2": 82.000017491525,
+        "Neck3": 74.99999699644009
+      }
+    },
+    {
+      "clip": "LyingIdle",
+      "frame": 127.0,
+      "head_paw_degrees": 0.47229824295712586,
+      "head_z": 0.4719540476799011,
+      "neck_vertices": 99,
+      "neck_skin_p10_z": 0.31935015320777893,
+      "neck_skin_min_z": 0.22190970182418823,
+      "neck_skin_mean_z": 0.3994985981421037,
+      "neck_inclination_degrees": {
+        "Neck1": 81.9999929530418,
+        "Neck2": 82.000017491525,
+        "Neck3": 74.99999699644009
+      }
+    }
+  ],
+  "scope": "Geometry/native curves and horizontal anatomical landmark agreement; not clinical ROM or full self-collision"
+}

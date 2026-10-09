@@ -1,0 +1,113 @@
+{
+  "status": "PROPOSED; upright neck/head review pending",
+  "date": "2026-10-09",
+  "scene_sha256": "623b1a9aa7636a1f083b2a66576e0cc062ae36036fcd881d85b854c2174095bc",
+  "pilot_scene_sha256": "623b1a9aa7636a1f083b2a66576e0cc062ae36036fcd881d85b854c2174095bc",
+  "private_scene": {
+    "path": "Downloads/Byzantine Animal Review R2/wolf_rest_r16/wolf_rest_r16.blend",
+    "sha256": "623b1a9aa7636a1f083b2a66576e0cc062ae36036fcd881d85b854c2174095bc",
+    "bytes": 83639086
+  },
+  "outputs": [
+    {
+      "folder": "wolf_rest_r16",
+      "name": "liedown_phases.png",
+      "sha256": "ec62d87bd5fa2cbbe3d0025b47bca2e5150a049b91ce0e83a200553b18cf7b11",
+      "bytes": 371991
+    },
+    {
+      "folder": "wolf_rest_r16",
+      "name": "liedown_two_views.gif",
+      "sha256": "92ec2232377f95801605621a0f30e1b62d0d73441eae90c13227b9114a0c657d",
+      "bytes": 9602871
+    },
+    {
+      "folder": "wolf_rest_r16",
+      "name": "lyingidle_phases.png",
+      "sha256": "fd71e993cbd0ab9220594a1c174f62be79a4673d99d7e97ae0bc49dab0d60906",
+      "bytes": 241268
+    },
+    {
+      "folder": "wolf_rest_r16",
+      "name": "lyingidle_two_views.gif",
+      "sha256": "3da89d87b439dc3d2b44b2fa10920ce615a91cf2ec3a052fab7da82862f5537b",
+      "bytes": 8723540
+    },
+    {
+      "folder": "wolf_rest_r16",
+      "name": "rise_phases.png",
+      "sha256": "a303520a712132234ecd9ca975a32f86038d32cbeeea318cf207615b2ac53434",
+      "bytes": 407976
+    },
+    {
+      "folder": "wolf_rest_r16",
+      "name": "rise_two_views.gif",
+      "sha256": "f729e91e3e5e1865deaea833d9311d82ee91d25dde7fb3ea0dcce3d0d7db22fa",
+      "bytes": 13257025
+    },
+    {
+      "folder": "wolf_rest_r16_pilot",
+      "name": "liedown_phases.png",
+      "sha256": "70dcf8e9eb4339c095034e7f16302001175b9368ddf6faf5bdec57a6dffa8ccd",
+      "bytes": 621734
+    },
+    {
+      "folder": "wolf_rest_r16_pilot",
+      "name": "lyingidle_phases.png",
+      "sha256": "eed79e19b76750dde739734b6e2dfebd41212fd88e390f1aa9bb377bb286f917",
+      "bytes": 409243
+    },
+    {
+      "folder": "wolf_rest_r16_pilot",
+      "name": "rise_phases.png",
+      "sha256": "035f413088a140022e9b44ba29281faed4312d9b1f15b4427949a4cd9395420e",
+      "bytes": 685194
+    },
+    {
+      "folder": "wolf_rest_r16",
+      "name": "neck_before_after.png",
+      "sha256": "56e2c989644259e6b8a45845f417230779c2a71fbacd9ea818e634b4ae17f0b6",
+      "bytes": 829936
+    }
+  ],
+  "comparison_inputs": [
+    {
+      "path": "work/wolf_rest_r14_pilot/render_wolf_rest_r14_pilot/lyingidle_a45_000.png",
+      "sha256": "b80cc0ec84976dc5ec66ae0e43accc600e22ccc7d03eb82ab19aee85699b1a7e"
+    },
+    {
+      "path": "work/wolf_rest_r16_pilot/render_wolf_rest_r16_pilot/lyingidle_a45_000.png",
+      "sha256": "1528c4e816ffba71adddc631707197090c1a128131301e6ae3703b1411e70530"
+    },
+    {
+      "path": "work/wolf_rest_r14_pilot/render_wolf_rest_r14_pilot/lyingidle_a135_000.png",
+      "sha256": "b7f12c851e3e329b9d63f648b47e01af45a9e4b06b2cc670ad4fed4e9ec1b8bd"
+    },
+    {
+      "path": "work/wolf_rest_r16_pilot/render_wolf_rest_r16_pilot/lyingidle_a135_000.png",
+      "sha256": "04a90c086cfd0ce3a239295017c36b2e57bbf0ba7aa5aa6384472f697e6b450b"
+    },
+    {
+      "path": "work/wolf_rest_r14_pilot/render_wolf_rest_r14_pilot/lyingidle_a225_000.png",
+      "sha256": "51ad45157309e2573603322e69955d959582d709f4305b7bcabe7b45d6f69b6f"
+    },
+    {
+      "path": "work/wolf_rest_r16_pilot/render_wolf_rest_r16_pilot/lyingidle_a225_000.png",
+      "sha256": "51ec2ae46e7224761c4f84eafb5be717ae87df6840b182c15deda6bced5dad1f"
+    },
+    {
+      "path": "work/wolf_rest_r14_pilot/render_wolf_rest_r14_pilot/lyingidle_a315_000.png",
+      "sha256": "56c208b2f7335a6cc2a2aefbe2c6e601b9be478ed250ffd94e18f3617c5d58ca"
+    },
+    {
+      "path": "work/wolf_rest_r16_pilot/render_wolf_rest_r16_pilot/lyingidle_a315_000.png",
+      "sha256": "15625d290ceca8950cae11693fe61218857f667764af73a240fb127af4ce6db1"
+    }
+  ],
+  "rendered_frames": 802,
+  "pilot_frames": 60,
+  "author_approved": false,
+  "installed": false,
+  "no_runtime_or_install_changes": true,
+  "review": "All3 complete first-view frame boards,4-angle phase sheets and before/after comparison visually inspected; actual GIF playback not claimed"
+}

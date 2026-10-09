@@ -209,3 +209,11 @@ CC BY4.0 and Quaternius CC0 sources unchanged. Change only4 neck/head rotation
 tracks in3 rest actions; hemisphere-continuous quaternion keys. No new model,
 texture or motion-source import; original project recipe licence undecided.
 
+## Upright wolf neck overlay R16 (2026-10-09)
+
+Original elevation-target overlay, actual neck-surface preservation diagnostics
+and unmodified same-camera review assembly by Astra (ChatGPT Codex), directed by
+the author. Existing WildMesh wolf BY-NC4.0, WildMesh bear motion BY4.0 and
+Quaternius CC0 attribution/terms retained. No new imported model/map/motion;
+public original project recipe licence undecided. Sources remain private.
+

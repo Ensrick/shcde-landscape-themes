@@ -351,3 +351,12 @@ Production animal art covers the actual native carrier states and facings only,
 including its death/corpse alternatives. Source-library jumps, howl, extra
 idles/hit reactions are optional unless used natively; a source inventory is
 not a mandatory animation checklist. Native state routing must be verified.
+## Resting wolf head and neck (author, 2026-10-09)
+
+The side-lying wolf keeps its head facing in the direction of its paws.
+“Have it's head upright a bit it's neck is on the ground right now, head is up,
+both head and neck.” Both neck and head must be visibly raised, while the
+resting torso and legs retain the existing pose. Prior numeric head-direction
+checks do not establish this neck silhouette. Candidate/approval details stay
+in art/animals/wolf_rest_r16/README.md and L-28; no new in-game approval implied.
+

@@ -120,3 +120,9 @@ tools/wolf_rest_head_r14.py text eol=lf
 tools/audit_wolf_head_r14.py text eol=lf
 tools/audit_wolf_head_r15.py text eol=lf
 tools/check_wolf_head_commit_r1.py text eol=lf
+# Upright wolf neck correction uses frozen LF recipe bytes.
+tools/wolf_rest_neck_r16.py text eol=lf
+tools/audit_wolf_neck_r16.py text eol=lf
+tools/preview_wolf_neck_r16.py text eol=lf
+tools/preview_wolf_neck_r17.py text eol=lf
+tools/check_wolf_neck_commit_r1.py text eol=lf

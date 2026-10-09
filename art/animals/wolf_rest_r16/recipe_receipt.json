@@ -1,0 +1,31 @@
+{
+  "status": "Frozen neck/head correction and review helpers; R16 comparison failure retained",
+  "new_registry_ids": [
+    "wolf_rest_neck_r16_recipe",
+    "wolf_neck_audit_r16_recipe",
+    "wolf_neck_preview_r16_recipe",
+    "wolf_neck_preview_r17_recipe"
+  ],
+  "recipes": [
+    {
+      "path": "tools/wolf_rest_neck_r16.py",
+      "sha256": "fcde893c7e6346e404eabf8e81b2ba0b0b1b6fbeffdf7a7351542544f719cbea",
+      "bytes": 6277
+    },
+    {
+      "path": "tools/audit_wolf_neck_r16.py",
+      "sha256": "16c9a38071bef6964fa4cc27c74e9d26417ab79fcf8dd8b7eba7567b1168d9b2",
+      "bytes": 6530
+    },
+    {
+      "path": "tools/preview_wolf_neck_r16.py",
+      "sha256": "4ce4619de45c2cb1fcbb32e50828ceedb3664ed9128a7153bcfc4af2d8452c39",
+      "bytes": 1910
+    },
+    {
+      "path": "tools/preview_wolf_neck_r17.py",
+      "sha256": "a0373e0cd5ddf9b312cfe44556a77dc9fa2f71017196a2b330dd348612eda584",
+      "bytes": 2006
+    }
+  ]
+}

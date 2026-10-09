@@ -1765,6 +1765,82 @@
           "bytes": 5128
         }
       ]
+    },
+    {
+      "id": "wolf_rest_neck_r16_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R14 preserved rest body with neck-segment and head elevation targets",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r16/changes.md"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_rest_neck_r16.py",
+          "sha256": "fcde893c7e6346e404eabf8e81b2ba0b0b1b6fbeffdf7a7351542544f719cbea",
+          "bytes": 6277
+        }
+      ]
+    },
+    {
+      "id": "wolf_neck_audit_r16_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex)",
+      "source": "Saved R14/R16 source and body preservation plus actual neck surface elevation check",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r16/changes.md"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/audit_wolf_neck_r16.py",
+          "sha256": "16c9a38071bef6964fa4cc27c74e9d26417ab79fcf8dd8b7eba7567b1168d9b2",
+          "bytes": 6530
+        }
+      ]
+    },
+    {
+      "id": "wolf_neck_preview_r16_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex)",
+      "source": "Unmodified actual R14/R16 material-render frame comparison, matched four cameras",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r16/changes.md"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/preview_wolf_neck_r16.py",
+          "sha256": "4ce4619de45c2cb1fcbb32e50828ceedb3664ed9128a7153bcfc4af2d8452c39",
+          "bytes": 1910
+        }
+      ]
+    },
+    {
+      "id": "wolf_neck_preview_r17_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex)",
+      "source": "R16 actual-frame comparison with exact before/after scale identity and float-safe expected scale calibration",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r16/changes.md"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/preview_wolf_neck_r17.py",
+          "sha256": "a0373e0cd5ddf9b312cfe44556a77dc9fa2f71017196a2b330dd348612eda584",
+          "bytes": 2006
+        }
+      ]
     }
   ]
 }
