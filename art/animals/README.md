@@ -94,3 +94,6 @@ Production animal art covers the actual native carrier states and facings only,
 including its death/corpse alternatives. Source-library jumps, howl, extra
 idles/hit reactions are optional unless used natively; a source inventory is
 not a mandatory animation checklist. Native state routing must be verified.
+## Current per-game animal animation checklist (2026-10-09)
+
+Use [ANIMATION_CHECKLIST.md](ANIMATION_CHECKLIST.md) for the five current animal types, native-required versus conditional actions, per-action source/preview/author-review coverage, directional/juvenile/shadow requirements and unresolved carrier/frame mapping. Bear/boar shown native rest cycles are author-approved offline; approval is scoped in bear_boar_r1/AUTHOR_APPROVAL_2026-10-09.json. L-28 and technical/export/live acceptance remain open. Earlier intake-only bear/boar descriptions above are historical.

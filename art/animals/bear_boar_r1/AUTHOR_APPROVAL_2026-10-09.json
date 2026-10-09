@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-09",
+  "status": "3D-APPROVED shown offline native rest cycles only",
+  "author_words": "Great! Build a checklist of all animations we need per the game",
+  "source_commit": "8781ac1a1f2f6dba78d23be79f926822e0ad425b",
+  "scope": "Shown bear/boar complete down-rest-rise cycles from two opposite angles only. No other action, sprite export, game integration, licence clearance or technical-gate waiver. L-28 and child issue remain OPEN.",
+  "scenes": [
+    {
+      "path": "work/bear_boar_r1/bear_rest_r1.blend",
+      "sha256": "5d7d05d179f34b4e21b7b6b793ff8b15119816ffb66b3fd4e2dabfcad6a92032"
+    },
+    {
+      "path": "work/bear_boar_r1/boar_rest_r1.blend",
+      "sha256": "83d96b2dc32f0974410738111365d8ed0b76161e48d3c590e167b420a11e890c"
+    }
+  ],
+  "shown_reviews": [
+    {
+      "path": "Downloads/Byzantine Animal Review R3/bear_native_rest_r1/rest_cycle_two_views.gif",
+      "sha256": "194c37cf88f536322e9df13bb56a8b701ca71120215aa0a1b3dc363dccf82b57"
+    },
+    {
+      "path": "Downloads/Byzantine Animal Review R3/bear_native_rest_r1/rest_phases_two_views.png",
+      "sha256": "23ff24a5592d0719b1e0baef1dae36e617caa1af76b850ade1ca42540ad2c871"
+    },
+    {
+      "path": "Downloads/Byzantine Animal Review R3/boar_native_rest_r1/rest_cycle_two_views.gif",
+      "sha256": "aa4894ef5685576734e243afc61427758c4870b944b5993fe94182b69bc18da4"
+    },
+    {
+      "path": "Downloads/Byzantine Animal Review R3/boar_native_rest_r1/rest_phases_two_views.png",
+      "sha256": "58c12b56e8433c1b9fcd2dc3cfdee3a15eabb489401b1c517eef475e0af29609"
+    }
+  ],
+  "boar_public_release": "BLOCKED licence conflict",
+  "remaining": "Original source12cm root/contact-bound failure retained; other states/native routing/shadow/age/export/live QA pending."
+}

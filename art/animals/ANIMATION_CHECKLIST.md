@@ -1,0 +1,167 @@
+# Wildlife animation checklist for Crusader DE
+
+2026-10-09. Scope: grey wolf, deer, stag, brown bear and wild boar.
+Parent issue L-28 remains OPEN. Art approval does not mean exported, installed or
+accepted in-game. This is the working checklist for the actual game, not a list
+of every motion supplied by a model download.
+
+## What the game evidence establishes
+
+[Native artwork audit](native_chart_r2/README.md) and its frozen inventories
+identify walking, faster movement, sitting/resting, predator attack artwork and
+separate arrow/non-arrow death bands. Deer artwork is gazelles in Crusader DE,
+with large horned, medium antlerless and juvenile banks plus grazing/rest/deaths.
+Eight interleaved facings are visually confirmed in sampled native groups.
+These artwork landmarks are NOT exact executable state boundaries, frame
+cadence or a proved mapping of every animation. Approximate atlas ranges must
+never become a production frame table without the remaining native audit.
+
+Current candidate carriers: deer/stag -> gazelles; wolf -> hyenas provisionally.
+Bear -> lion is a possible carrier, not an approved/mapped implementation. Boar
+has no chosen carrier. The current animal runtime only handles deer/hyena, so
+bear/boar art availability does not make them selectable/recruitable predators.
+Native wolves/dogs and desert animals must remain intact. No SH1DE models used.
+Lion artwork/state classification still needs its own audit; do not inherit
+wolf/gazelle frame counts for it. A new carrier requires an explicit state list.
+
+## Required common action set
+
+Every unchecked item below remains a production requirement. Current source/
+preview/approval coverage is recorded separately in the matrix; none is checked
+off merely because a file exists or an offline clip was approved.
+
+- [ ] **Standing idle:** neutral breathing and the native look-around/head-low
+  variations actually used by the carrier. No forward-only idle.
+- [ ] **Walk:** complete continuous loop, correct foot contact and native speed.
+- [ ] **Run / gallop:** fleeing/chasing gait, continuous loop and correct speed.
+  Trot/sprint need separate clips only if the selected native states use them.
+- [ ] **Lie down:** complete standing-to-ground transition, where native rest
+  phases require it; no abrupt pop into the lying pose.
+- [ ] **Lying rest:** natural species-specific breathing/settling loop.
+- [ ] **Get up:** full ground-to-standing transition, including recovery.
+- [ ] **Non-arrow death:** complete fall and settling, then the final corpse.
+  Follow the carrier's actual non-arrow death requests; do not assume all causes
+  have separate melee/fire animations merely from their names.
+- [ ] **Arrow death:** full hit/fall/settle sequence and its arrow-bearing corpse
+  where native art calls for this. Arrow position/size must follow the body.
+- [ ] **Corpse hold:** stable, grounded final pose for both death routes; correct
+  blood/arrow/shadow visibility and correct removal. This is a render state, not
+  necessarily another moving clip.
+
+Lie-down/get-up/corpse hold are art segments which may share native groups, not
+proof of three extra simulation states. A full clip must cover the exact native
+requests, even when the engine does not give that segment a separate name.
+
+## Species/carrier-specific requirements
+
+- [ ] **Grazing:** deer and stag; native gazelle eating/feeding artwork must be
+  covered. Complete lower-head, feed and return poses if those frames are used.
+- [ ] **Predator attack:** wolf and bear; windup, lunge/swipe/bite, contact and
+  recovery. Match every native attack variant the chosen carrier uses.
+- [ ] **Boar attack:** needed for the proposed dangerous/hostile boar role, after
+  carrier/behavior is defined. The download has no action explicitly named
+  attack. Do not rename `wound` to attack without inspecting what it does.
+- [ ] **Upright sitting:** wolf/hyena artwork includes sitting. Map those requests
+  and prepare an appropriate sitting sequence if required. The approved side-
+  lying rest is not evidence that this separate native artwork is covered.
+- [ ] **Juvenile/fawn coverage:** native gazelle young have their own artwork,
+  including death bands. Supply every requested juvenile action with suitable
+  proportions and no adult antlers; prove how native age/sex maps to deer/stag.
+  Do not use the current provisional two-entry cosmetic bag as that proof.
+- [ ] **Any observed feeding/corpse-consumption/harvest stages:** classify the
+  actual carrier requests. Bear/boar feeding source clips are available, but
+  feeding is not yet proved mandatory for their unchosen carriers. Do not invent
+  chopped carcass stages, eating states or birthing animations.
+
+## Current coverage — offline only
+
+A = author approved the shown complete offline rest cycle; P = proposed preview
+exists; S = source clip exists, not yet prepared/reviewed for this use;
+M = missing candidate; V = verify native requirement; — = not currently required.
+None of these letters means installed/live accepted. Source names in older
+receipts can be superseded by later correction rounds; follow the links below.
+
+| Action | Wolf | Deer | Stag | Bear | Boar |
+|---|---|---|---|---|---|
+| Standing idle / native variations | P | P | P | S | S |
+| Walk | P | P | P | S | S |
+| Run / gallop | P | P | P | S | S |
+| Lie down | A R16 | A R4 | A R4 | A R1 | A R1 |
+| Lying rest | A R16 | A R4 | A R4 | A R1 | A R1 |
+| Get up | A R16 | A R4 | A R4 | A R1 | A R1 |
+| Grazing / feeding | P; carrier V | P | P | S; carrier V | S; carrier V |
+| Attack | P | — | — | S; carrier V | M; behavior/carrier V |
+| Non-arrow death + corpse | P | P | P | S | M; inspect `wound` |
+| Arrow death + corpse | P | M | M | M adaptation | M adaptation |
+| Upright sit / native sit coverage | M/V | — | — | S/V | V |
+| Juvenile/sex-native artwork coverage | V | M | V adult/juvenile role | V | V |
+
+Source availability is not completeness: bear has81 native clips at30fps; boar
+has11 at60fps. Boar supplies walk, run, trot, alerted, observing, sniffing,
+digging feeding, laydown, sleeping, wake up and wound. No action is literally
+called attack/death. Quaternius Wolf/Deer/Stag do not supply native sit/lie clips;
+our approved rest actions are separate authored adaptations, not found clips.
+
+## Directional export and technical completion — every required action
+
+- [ ] Explicit **eight facings** matching the native direction convention and
+  interleaving, including every idle, rest, attack, fall and corpse request.
+  Facing angles/order must be proved against native art, not assumed compass IDs.
+- [ ] Exact native group/image/alternate-bank mapping; no guessed modulo indices
+  or standing-idle substitutions for an unsupported attack/death frame.
+- [ ] Match native cadence/action length; source30/60fps is not game playback
+  rate. Show the complete action/recovery at intended speed before export.
+- [ ] Stable scale, camera, ground anchor, pivot and crop in every facing/state.
+- [ ] Grounded paws/body/antlers and stable final corpse; check fractional frames,
+  join boundaries and loop closure. No visible slide, stretch, flip or popping.
+- [ ] Correct directional shadows for alive, transition and corpse states;
+  determine separate native shadow support before baking to avoid double shadows.
+- [ ] Cover native normal and `x` alternative artwork independently; their purpose
+  is still to be classified, not automatically treated as a color/death variant.
+- [ ] Correct render state for arrows/blood and every attached prop; hide them in
+  living/other death actions. Frozen inputs, licences and exact output manifest.
+- [ ] Placement preview/ghost where the actual animal editor uses one; no native
+  carrier accidentally displayed in a custom animal preview.
+- [ ] Complete approved native frame table and bounds/pivots/coverage checks.
+  Missing entries must keep safe native behavior, but do not count as finished art.
+
+## In-game verification — kept separate from animation approval
+
+- [ ] Native-group/frame/AI-state trace proves each action and every facing;
+  current `ANIMALS_FRAME` tracing can collect this when the author tests.
+- [ ] Walk, turn, graze/rest, flee and predator chase/attack in actual play.
+- [ ] Arrow/non-arrow kills through settled corpse, hunting/consumption where
+  applicable and corpse removal; no carrier-frame flash or wrong body/prop.
+- [ ] Young/birth/sex routing and saved identity where the carrier uses them.
+- [ ] Greek/desert animals coexist; dropdown affects future placements only.
+- [ ] Save map/load Skirmish/save/reload, pooled renderer/slot reuse and map change.
+- [ ] Release from frozen sources, dependency/coexistence checks, recorded install
+  and rollback; author's corrected-version verdict before closing issues.
+
+Boar remains local personal preview only; conflicting licence terms block public
+assets/release. Approval of its motion does not remove that restriction. Bear/
+boar root fitting still exceeds the original12cm source bound; keep that FAIL
+and its scope visible, rather than using rest approval to waive technical gates.
+
+## Evidence and next priorities
+
+1. Exact carrier/state/facing/alternate/shadow audit, including lion and the boar
+   carrier decision. This fixes the real export checklist and frame counts.
+2. Bear and boar walk/run/standing-idle previews from native human-authored clips.
+3. Bear attack/death review; a genuine boar attack/death candidate.
+4. Deer/stag arrow death, wolf sitting-slot coverage and fawn art.
+5. Directional exports/native integration, then author in-game QA.
+
+- [Native art chart](native_chart_r2/README.md), frozen normal/facing inventories.
+- [Wolf current approved-rest source](wolf_rest_r16/README.md); historical full
+  other-state proposals in [review R2](review_r2/README.md).
+- [Deer/stag rest R4](deer_rest_r1/README.md) and its
+  [author approval](deer_rest_r1/AUTHOR_APPROVAL_2026-10-09.json).
+- [Bear/boar native rest R1](bear_boar_r1/README.md), source/geometry/review receipt
+  and [scoped author approval](bear_boar_r1/AUTHOR_APPROVAL_2026-10-09.json).
+- [Animal runtime contract](../../runtime/releases/animals_r1/README.md): exact
+  frame-table keys and diagnostic limits; PROPOSED, not installed.
+
+Update only the action reviewed/exported/installed/accepted. Retain prior
+failure evidence and approvals. Never close L-28 or a child on preview approval
+alone; unresolved native/age/alternate/shadow/live conditions remain open.
