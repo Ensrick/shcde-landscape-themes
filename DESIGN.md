@@ -341,3 +341,6 @@ next-placement-only mixed-landscape rule. Do not import Stronghold1DE animal art
 Downloaded farm pig/boar conversion and other animal models are later work.
 Candidate details and unresolved carrier/lifecycle decisions belong to L-28,
 not confirmed design. Keep existing animals and earlier landscape work intact.
+## Realistic wolf animation fitting -2026-10-08
+
+Author: "I downloaded a demo wolf model. Can you maybe try fixing it to the animated quarternions one?" Completed archive identified by author as wolf-realistic-3d-model-demo-free(1).zip. Work is a separate source/motion proposal; preserved CC0 animals and installed landscape remain unchanged. No approval of donor source, native sprites or new gameplay is implied. See art/animals/wolf_demo_fit_r1/README.md; L-28 stays open.

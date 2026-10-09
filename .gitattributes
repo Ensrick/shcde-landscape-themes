@@ -76,3 +76,15 @@ tools/preview_animal_deaths_r2.py text eol=lf
 runtime/releases/animals_r1/** text eol=lf
 tests/animals_r1/** text eol=lf
 art/animals/** text eol=lf
+# Realistic wolf fit recipes preserve registered LF bytes.
+tools/wolf_demo_intake_r1.py text eol=lf
+tools/inspect_wolf_fit_r1.py text eol=lf
+tools/retarget_wolf_fit_r1.py text eol=lf
+tools/retarget_wolf_fit_r2.py text eol=lf
+tools/contact_wolf_fit_r3.py text eol=lf
+tools/ground_wolf_fit_r4.py text eol=lf
+tools/render_wolf_fit_r1.py text eol=lf
+tools/render_wolf_fit_r4.py text eol=lf
+tools/audit_wolf_fit_r4.py text eol=lf
+tools/preview_wolf_fit_r4.py text eol=lf
+tools/check_wolf_fit_commit.py text eol=lf

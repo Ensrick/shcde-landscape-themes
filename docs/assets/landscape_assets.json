@@ -3,6 +3,98 @@
   "scope": "All local assets_src ground models/materials plus original R13 stone source. Trees tracked separately in art/trees/README.md; native game assets excluded from distribution.",
   "assets": [
     {
+      "id": "wolf_demo_fit_r1_recipes",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Landscape Themes project (Astra / ChatGPT Codex)",
+      "source": "tools/inspect_wolf_fit_r1.py",
+      "license": "Project recipe; public art licence undecided; imported sources retain their licences",
+      "evidence": [
+        "art/animals/wolf_demo_fit_r1/source_receipt.json"
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Preserved-source anatomy inventory and local rig fitting review",
+      "files": [
+        {
+          "path": "tools/wolf_demo_intake_r1.py",
+          "sha256": "34a19e018b69354514d14191d3c4e0c33509dbdb15c87b918885f7c5a11a5545",
+          "bytes": 4798
+        },
+        {
+          "path": "tools/inspect_wolf_fit_r1.py",
+          "sha256": "efd869c6940eec3bdc0cabdf0abe3def1a5d1b747f45898b56ca4a9a113fb239",
+          "bytes": 2896
+        },
+        {
+          "path": "tools/retarget_wolf_fit_r1.py",
+          "sha256": "1bfc6f7b249b8e3eb2775167b1d4bf041157734f7eb8bb375b5cfe3c3c5baccb",
+          "bytes": 6444
+        },
+        {
+          "path": "tools/retarget_wolf_fit_r2.py",
+          "sha256": "5bb4908cc6ff026d05b7995a221ed472eee7f9b0dbaed9347a907cd20403352f",
+          "bytes": 6677
+        },
+        {
+          "path": "tools/render_wolf_fit_r1.py",
+          "sha256": "24da2553f45aa6365b389a4285dd21b36cf4f5e47175383f479c8c6d94e6f5a9",
+          "bytes": 4781
+        },
+        {
+          "path": "tools/contact_wolf_fit_r3.py",
+          "sha256": "0c23a7e9945876ff81145611cdba651703174c039178f9f315fa604f7c87bfb6",
+          "bytes": 4862
+        },
+        {
+          "path": "tools/ground_wolf_fit_r4.py",
+          "sha256": "2a43b56cd9edaceeeb7310d121c590bf2c3a3757f4b636eabf299e60df81eb2d",
+          "bytes": 3575
+        },
+        {
+          "path": "tools/render_wolf_fit_r4.py",
+          "sha256": "5307b371ebfea1424361632693d6da057d868ff086525f01413382a4efbac5bf",
+          "bytes": 4886
+        },
+        {
+          "path": "tools/audit_wolf_fit_r4.py",
+          "sha256": "efcc8cf6cd952baafab56b6f832f02089b5d50d7347512a8aa662e4a7d4391d9",
+          "bytes": 4575
+        },
+        {
+          "path": "tools/preview_wolf_fit_r4.py",
+          "sha256": "c652cd31e3fc0064020d271d5efafd1a11b3462157cf61282c52c636622df5e3",
+          "bytes": 4235
+        }
+      ]
+    },
+    {
+      "id": "wolf_demo_wildmesh_r1",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "WildMesh 3D",
+      "source": "https://sketchfab.com/3d-models/wolf-realistic-3d-model-demo-free-8840b859a566485c874a27b1731e1db8",
+      "license": "CC-BY-NC-4.0",
+      "evidence": [
+        "https://api.sketchfab.com/v3/models/8840b859a566485c874a27b1731e1db8",
+        "https://creativecommons.org/licenses/by-nc/4.0/",
+        "art/animals/wolf_demo_fit_r1/source_receipt.json"
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Noncommercial realistic wolf rig fit R1; source model/UV/material preserved; credit required",
+      "files": [
+        {
+          "path": "assets_src/wolf_demo_r1/WOLF_DEMO.fbx",
+          "sha256": "6b30b489e482001fd865c84f6f49465b14f35d2f1c4267b419a905ead7d2666a",
+          "bytes": 8681996
+        },
+        {
+          "path": "assets_src/wolf_demo_r1/T_Wolf.png",
+          "sha256": "afc1710cba1cfc3854c425ae64d097dbd5ef294b2ade37c7666352df4809ebd6",
+          "bytes": 5214123
+        }
+      ]
+    },
+    {
       "id": "dirt",
       "kind": "third_party",
       "status": "VERIFIED",

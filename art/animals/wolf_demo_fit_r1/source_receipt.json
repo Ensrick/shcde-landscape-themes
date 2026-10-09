@@ -1,0 +1,40 @@
+{
+  "status": "VERIFIED",
+  "verified_on": "2026-10-08",
+  "author": "WildMesh 3D",
+  "source": "https://sketchfab.com/3d-models/wolf-realistic-3d-model-demo-free-8840b859a566485c874a27b1731e1db8",
+  "source_uid": "8840b859a566485c874a27b1731e1db8",
+  "license": "CC-BY-NC-4.0",
+  "license_evidence": {
+    "uri": "https://api.sketchfab.com/v3/licenses/bbfe3f7dbcdd4122b966b85b9786a989",
+    "label": "CC Attribution-NonCommercial",
+    "fullName": "Creative Commons Attribution-NonCommercial",
+    "requirements": "Author must be credited. No commercial use.",
+    "url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "slug": "by-nc"
+  },
+  "archive": {
+    "name": "wolf-realistic-3d-model-demo-free(1).zip",
+    "sha256": "e29153e77d4ae25121710dcbffa364f32a535a2ae33671b4610fcbcc3d33cbb4",
+    "bytes": 19110740,
+    "identity_evidence": "NTFS HostUrl archive UID matches primary Sketchfab API; query/signature discarded"
+  },
+  "inner_archive": {
+    "member": "source/source.zip",
+    "sha256": "9aab5a5e3ae5e943b2eaee301233e65a91b4148951832861b08b56b6f84e0dd9"
+  },
+  "files": [
+    {
+      "path": "assets_src/wolf_demo_r1/WOLF_DEMO.fbx",
+      "sha256": "6b30b489e482001fd865c84f6f49465b14f35d2f1c4267b419a905ead7d2666a",
+      "bytes": 8681996
+    },
+    {
+      "path": "assets_src/wolf_demo_r1/T_Wolf.png",
+      "sha256": "afc1710cba1cfc3854c425ae64d097dbd5ef294b2ade37c7666352df4809ebd6",
+      "bytes": 5214123
+    }
+  ],
+  "api_animation_count": 2,
+  "note": "Demo has two advertised clips. Full-version 100+ claim is not demo coverage. Local noncommercial fitting/motion review; attribution required. No model publication or game install in this round."
+}

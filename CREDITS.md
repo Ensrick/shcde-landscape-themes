@@ -166,3 +166,11 @@ licensing undecided. Source hashes and exact checks accompany the local preview.
 ## Quaternius deer, stag and wolf intake R1 (2026-10-08)
 
 Quaternius, Ultimate Animated Animal Pack, [primary source](https://quaternius.com/packs/ultimateanimatedanimals.html), [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/), verified2026-10-08. Local archive Animated Animal Pack-zip.zip contains Deer.fbx, Stag.fbx and Wolf.fbx with embedded materials and animation. Original author meshes/rigs/clips preserved for review; no Stronghold1DE animal art. Exact archive/source hashes and intended use recorded in docs/assets/animals_quaternius_intake_r1.json before Blender import. Pig/boar and other animals remain later scope. Original intake and review helpers by Astra (ChatGPT Codex); original project recipe public licence undecided.
+## Realistic wolf demo fit R1 (2026-10-08)
+
+"WOLF - Realistic 3D Model (DEMO FREE)" by WildMesh 3D, [original](https://sketchfab.com/3d-models/wolf-realistic-3d-model-demo-free-8840b859a566485c874a27b1731e1db8),
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+Changes in this local proposal: fit/adapt Quaternius CC0 wolf motion; original
+model, texture and rig preserved. Requires attribution; noncommercial use only.
+Exact archive identity/licence/file hashes: art/animals/wolf_demo_fit_r1/source_receipt.json.
+No public redistribution or installed game changes in this review round.

@@ -1,0 +1,6080 @@
+{
+  "status": "PROPOSED IK plus bounded root contact; author review pending",
+  "scene": "wolf_retarget_r4.blend",
+  "scene_sha256": "830348bbfa980b7fb0d287cc7ce5a444ff519d5c697c390db54439ecdf9ed7a5",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "assets_src/wolf_demo_r1/WOLF_DEMO.fbx",
+      "assets_src/wolf_demo_r1/T_Wolf.png",
+      "assets_src/animals_quaternius/Wolf.fbx",
+      "tools/render_wolf_fit_r4.py"
+    ],
+    "registry_sha256": "e685c546e51cd262ccecfc56be48a8ca5cef8cdb036cfab111b9127178ca45be"
+  },
+  "camera_elevation": 30,
+  "ortho_scale": 2.3,
+  "uniform_scale": 0.594,
+  "frames": [
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_000.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_001.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002156421542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_002.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_003.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_004.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_005.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_006.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_007.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_008.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_009.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_010.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_011.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_012.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005066804588,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_013.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_014.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_015.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_016.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_017.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_018.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_019.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_020.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007395111024,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_021.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_022.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_023.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_024.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940013215877116,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_025.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_026.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_027.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940008559264243,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_028.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_029.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_030.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_031.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594001030549407,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_032.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 34.0,
+      "phase": 33,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_033.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 35.0,
+      "phase": 34,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594001030549407,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_034.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 36.0,
+      "phase": 35,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_035.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 37.0,
+      "phase": 36,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_036.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 38.0,
+      "phase": 37,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_037.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 39.0,
+      "phase": 38,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_038.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 40.0,
+      "phase": 39,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594000332057476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_039.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 41.0,
+      "phase": 40,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_040.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 42.0,
+      "phase": 41,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007977187634,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_041.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 43.0,
+      "phase": 42,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594001030549407,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_042.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 44.0,
+      "phase": 43,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940014962106943,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_043.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 45.0,
+      "phase": 44,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940014962106943,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_044.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 46.0,
+      "phase": 45,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007977187634,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_045.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 47.0,
+      "phase": 46,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_046.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 48.0,
+      "phase": 47,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594001030549407,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_047.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 49.0,
+      "phase": 48,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940014962106943,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_048.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 50.0,
+      "phase": 49,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594000332057476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_049.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 51.0,
+      "phase": 50,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_050.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 52.0,
+      "phase": 51,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007977187634,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_051.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 53.0,
+      "phase": 52,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_052.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 54.0,
+      "phase": 53,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_053.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 55.0,
+      "phase": 54,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_054.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 56.0,
+      "phase": 55,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_055.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 57.0,
+      "phase": 56,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_056.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 58.0,
+      "phase": 57,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940013215877116,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_057.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 59.0,
+      "phase": 58,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940015544183552,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_058.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 60.0,
+      "phase": 59,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_059.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 61.0,
+      "phase": 60,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_060.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 62.0,
+      "phase": 61,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940008559264243,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_061.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 63.0,
+      "phase": 62,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940008559264243,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_062.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 64.0,
+      "phase": 63,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_063.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 65.0,
+      "phase": 64,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_064.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 66.0,
+      "phase": 65,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_065.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 67.0,
+      "phase": 66,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940004484727979,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_066.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 68.0,
+      "phase": 67,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_067.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 69.0,
+      "phase": 68,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940009141340852,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_068.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 70.0,
+      "phase": 69,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_069.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 71.0,
+      "phase": 70,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_070.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 72.0,
+      "phase": 71,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005066804588,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_071.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 73.0,
+      "phase": 72,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_072.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 74.0,
+      "phase": 73,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_073.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 75.0,
+      "phase": 74,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007395111024,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_074.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 76.0,
+      "phase": 75,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_075.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 77.0,
+      "phase": 76,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007395111024,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_076.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 78.0,
+      "phase": 77,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_077.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 79.0,
+      "phase": 78,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005066804588,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_078.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 80.0,
+      "phase": 79,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_079.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 81.0,
+      "phase": 80,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_080.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 82.0,
+      "phase": 81,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_081.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 83.0,
+      "phase": 82,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_082.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 84.0,
+      "phase": 83,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_083.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 85.0,
+      "phase": 84,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_084.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 86.0,
+      "phase": 85,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_085.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 87.0,
+      "phase": 86,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_086.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 88.0,
+      "phase": 87,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_087.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 89.0,
+      "phase": 88,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_088.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 90.0,
+      "phase": 89,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_089.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 91.0,
+      "phase": 90,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005066804588,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_090.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 92.0,
+      "phase": 91,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_091.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 93.0,
+      "phase": 92,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_092.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 94.0,
+      "phase": 93,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002156421542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_093.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 95.0,
+      "phase": 94,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_094.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 96.0,
+      "phase": 95,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_095.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 97.0,
+      "phase": 96,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002156421542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_096.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 98.0,
+      "phase": 97,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_097.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 99.0,
+      "phase": 98,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_098.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 100.0,
+      "phase": 99,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_099.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 45,
+      "frame": 101.0,
+      "phase": 100,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a45_100.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_000.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_001.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002156421542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_002.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_003.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_004.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_005.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_006.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_007.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_008.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_009.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_010.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_011.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_012.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005066804588,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_013.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_014.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_015.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_016.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_017.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_018.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_019.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_020.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007395111024,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_021.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_022.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_023.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_024.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940013215877116,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_025.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_026.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_027.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940008559264243,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_028.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_029.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_030.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_031.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594001030549407,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_032.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 34.0,
+      "phase": 33,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_033.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 35.0,
+      "phase": 34,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594001030549407,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_034.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 36.0,
+      "phase": 35,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_035.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 37.0,
+      "phase": 36,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_036.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 38.0,
+      "phase": 37,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_037.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 39.0,
+      "phase": 38,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_038.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 40.0,
+      "phase": 39,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594000332057476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_039.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 41.0,
+      "phase": 40,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_040.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 42.0,
+      "phase": 41,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007977187634,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_041.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 43.0,
+      "phase": 42,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594001030549407,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_042.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 44.0,
+      "phase": 43,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940014962106943,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_043.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 45.0,
+      "phase": 44,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940014962106943,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_044.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 46.0,
+      "phase": 45,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007977187634,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_045.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 47.0,
+      "phase": 46,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_046.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 48.0,
+      "phase": 47,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594001030549407,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_047.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 49.0,
+      "phase": 48,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940014962106943,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_048.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 50.0,
+      "phase": 49,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.000594000332057476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_049.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 51.0,
+      "phase": 50,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_050.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 52.0,
+      "phase": 51,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007977187634,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_051.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 53.0,
+      "phase": 52,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_052.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 54.0,
+      "phase": 53,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_053.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 55.0,
+      "phase": 54,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_054.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 56.0,
+      "phase": 55,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_055.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 57.0,
+      "phase": 56,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_056.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 58.0,
+      "phase": 57,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940013215877116,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_057.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 59.0,
+      "phase": 58,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940015544183552,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_058.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 60.0,
+      "phase": 59,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_059.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 61.0,
+      "phase": 60,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_060.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 62.0,
+      "phase": 61,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940008559264243,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_061.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 63.0,
+      "phase": 62,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940008559264243,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_062.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 64.0,
+      "phase": 63,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_063.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 65.0,
+      "phase": 64,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_064.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 66.0,
+      "phase": 65,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_065.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 67.0,
+      "phase": 66,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940004484727979,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_066.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 68.0,
+      "phase": 67,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_067.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 69.0,
+      "phase": 68,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940009141340852,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_068.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 70.0,
+      "phase": 69,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_069.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 71.0,
+      "phase": 70,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_070.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 72.0,
+      "phase": 71,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005066804588,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_071.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 73.0,
+      "phase": 72,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_072.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 74.0,
+      "phase": 73,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_073.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 75.0,
+      "phase": 74,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007395111024,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_074.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 76.0,
+      "phase": 75,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_075.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 77.0,
+      "phase": 76,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940007395111024,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_076.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 78.0,
+      "phase": 77,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_077.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 79.0,
+      "phase": 78,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005066804588,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_078.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 80.0,
+      "phase": 79,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_079.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 81.0,
+      "phase": 80,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_080.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 82.0,
+      "phase": 81,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_081.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 83.0,
+      "phase": 82,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_082.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 84.0,
+      "phase": 83,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_083.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 85.0,
+      "phase": 84,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_084.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 86.0,
+      "phase": 85,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_085.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 87.0,
+      "phase": 86,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_086.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 88.0,
+      "phase": 87,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_087.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 89.0,
+      "phase": 88,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_088.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 90.0,
+      "phase": 89,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_089.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 91.0,
+      "phase": 90,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940005066804588,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_090.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 92.0,
+      "phase": 91,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_091.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 93.0,
+      "phase": 92,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_092.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 94.0,
+      "phase": 93,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002156421542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_093.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 95.0,
+      "phase": 94,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_094.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 96.0,
+      "phase": 95,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_095.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 97.0,
+      "phase": 96,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005940002156421542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_096.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 98.0,
+      "phase": 97,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_097.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 99.0,
+      "phase": 98,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_098.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 100.0,
+      "phase": 99,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_099.png"
+    },
+    {
+      "clip": "Idle",
+      "azimuth": 225,
+      "frame": 101.0,
+      "phase": 100,
+      "count": 101,
+      "duration": 3.3333333333333335,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/idle_a225_100.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940065602771938,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_000.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940059199929237,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_001.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940279806964099,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_002.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940116825513542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_003.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940267583355308,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_004.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000594054814428091,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_005.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940039991401136,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_006.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940061528235674,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_007.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000594007084146142,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_008.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940083065070212,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_009.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000594007084146142,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_010.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939969560131431,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_011.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939967813901603,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_012.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939932307228446,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_013.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939958500675857,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_014.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939971888437867,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_015.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000594007084146142,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_016.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940152914263308,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_017.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940246628597379,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_018.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940255941823125,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_019.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.00059405347565189,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_020.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_021.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940034752711654,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_022.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940031842328608,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_023.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940045812167227,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_024.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940060946159065,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_025.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940071423538029,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_026.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939916591159999,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_027.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939960828982294,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_028.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939957336522639,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_029.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939964903518558,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_030.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939969560131431,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_031.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 45,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940065602771938,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a45_032.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940065602771938,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_000.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940059199929237,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_001.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940279806964099,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_002.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940116825513542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_003.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940267583355308,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_004.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000594054814428091,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_005.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940039991401136,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_006.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940061528235674,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_007.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000594007084146142,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_008.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940083065070212,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_009.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000594007084146142,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_010.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939969560131431,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_011.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939967813901603,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_012.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939932307228446,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_013.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939958500675857,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_014.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939971888437867,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_015.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000594007084146142,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_016.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940152914263308,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_017.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940246628597379,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_018.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940255941823125,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_019.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.00059405347565189,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_020.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_021.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940034752711654,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_022.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940031842328608,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_023.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940045812167227,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_024.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940060946159065,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_025.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940071423538029,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_026.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939916591159999,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_027.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939960828982294,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_028.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939957336522639,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_029.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939964903518558,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_030.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939969560131431,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_031.png"
+    },
+    {
+      "clip": "Walk",
+      "azimuth": 225,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940065602771938,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/walk_a225_032.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.006528636906296015,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_000.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.002071614842861891,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_001.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_002.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005940126720815897,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_003.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005940085393376648,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_004.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.000594011158682406,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_005.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005940132541581988,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_006.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939986440353096,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_007.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939995171502233,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_008.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939905531704426,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_009.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939966649748385,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_010.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.000593988283071667,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_011.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939904367551208,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_012.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939921829849482,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_013.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.010838303714990616,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_014.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.052672378718853,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_015.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.03305531293153763,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_016.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 45,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.00652861874550581,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a45_017.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.006528636906296015,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_000.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.002071614842861891,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_001.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_002.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005940126720815897,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_003.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005940085393376648,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_004.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.000594011158682406,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_005.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005940132541581988,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_006.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939986440353096,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_007.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939995171502233,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_008.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939905531704426,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_009.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939966649748385,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_010.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.000593988283071667,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_011.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939904367551208,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_012.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.0005939921829849482,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_013.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.010838303714990616,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_014.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.052672378718853,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_015.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.03305531293153763,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_016.png"
+    },
+    {
+      "clip": "Gallop",
+      "azimuth": 225,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 18,
+      "duration": 0.5666666666666667,
+      "min_z": 0.00652861874550581,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/gallop_a225_017.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_000.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_001.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940030096098781,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_002.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_003.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_004.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_005.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940271075814962,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_006.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0006676974589936435,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_007.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0008668274967931211,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_008.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0011000954546034336,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_009.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0012623186921700835,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_010.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.001110266544856131,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_011.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939973052591085,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_012.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.000593996315728873,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_013.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.000593996315728873,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_014.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939980037510395,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_015.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939985858276486,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_016.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940000992268324,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_017.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_018.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940031842328608,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_019.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940043483860791,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_020.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940023111179471,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_021.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940072005614638,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_022.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940065020695329,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_023.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940072005614638,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_024.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940137198194861,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_025.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.000594027282204479,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_026.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940530681982636,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_027.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940033006481826,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_028.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940016126260161,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_029.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_030.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940550472587347,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_031.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940008559264243,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_032.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 34.0,
+      "phase": 33,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940269329585135,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_033.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 35.0,
+      "phase": 34,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940136034041643,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_034.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 36.0,
+      "phase": 35,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940058617852628,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_035.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 37.0,
+      "phase": 36,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940039991401136,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_036.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 38.0,
+      "phase": 37,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940032424405217,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_037.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 39.0,
+      "phase": 38,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940013797953725,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_038.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 40.0,
+      "phase": 39,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_039.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 45,
+      "frame": 41.0,
+      "phase": 40,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a45_040.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_000.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_001.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940030096098781,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_002.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940012633800507,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_003.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_004.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_005.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940271075814962,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_006.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0006676974589936435,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_007.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0008668274967931211,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_008.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0011000954546034336,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_009.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0012623186921700835,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_010.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.001110266544856131,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_011.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939973052591085,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_012.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.000593996315728873,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_013.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.000593996315728873,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_014.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939980037510395,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_015.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939985858276486,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_016.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940000992268324,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_017.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_018.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940031842328608,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_019.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940043483860791,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_020.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940023111179471,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_021.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940072005614638,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_022.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940065020695329,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_023.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940072005614638,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_024.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940137198194861,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_025.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.000594027282204479,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_026.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940530681982636,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_027.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940033006481826,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_028.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940016126260161,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_029.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_030.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940550472587347,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_031.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940008559264243,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_032.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 34.0,
+      "phase": 33,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940269329585135,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_033.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 35.0,
+      "phase": 34,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940136034041643,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_034.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 36.0,
+      "phase": 35,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940058617852628,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_035.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 37.0,
+      "phase": 36,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940039991401136,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_036.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 38.0,
+      "phase": 37,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940032424405217,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_037.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 39.0,
+      "phase": 38,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005940013797953725,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_038.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 40.0,
+      "phase": 39,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_039.png"
+    },
+    {
+      "clip": "Attack",
+      "azimuth": 225,
+      "frame": 41.0,
+      "phase": 40,
+      "count": 41,
+      "duration": 1.3333333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/attack_a225_040.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_000.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_001.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_002.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940000992268324,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_003.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_004.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_005.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_006.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_007.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_008.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_009.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_010.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940002156421542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_011.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_012.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_013.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_014.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_015.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000332057476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_016.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_017.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_018.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_019.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940012051723897,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_020.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_021.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_022.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_023.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940009723417461,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_024.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_025.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_026.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_027.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_028.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940027767792344,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_029.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940060364082456,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_030.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940048140473664,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_031.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940066766925156,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_032.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 34.0,
+      "phase": 33,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594006385654211,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_033.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 35.0,
+      "phase": 34,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940038827247918,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_034.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 36.0,
+      "phase": 35,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940013797953725,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_035.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 37.0,
+      "phase": 36,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594001670833677,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_036.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 38.0,
+      "phase": 37,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940030096098781,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_037.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 39.0,
+      "phase": 38,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_038.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 40.0,
+      "phase": 39,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940016126260161,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_039.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 41.0,
+      "phase": 40,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940009723417461,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_040.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 42.0,
+      "phase": 41,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940019618719816,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_041.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 43.0,
+      "phase": 42,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_042.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 44.0,
+      "phase": 43,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_043.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 45.0,
+      "phase": 44,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_044.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 46.0,
+      "phase": 45,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_045.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 47.0,
+      "phase": 46,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_046.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 48.0,
+      "phase": 47,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_047.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 49.0,
+      "phase": 48,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939994589425623,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_048.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 50.0,
+      "phase": 49,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_049.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 51.0,
+      "phase": 50,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_050.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 52.0,
+      "phase": 51,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000332057476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_051.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 53.0,
+      "phase": 52,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_052.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 54.0,
+      "phase": 53,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939998663961887,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_053.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 55.0,
+      "phase": 54,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_054.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 56.0,
+      "phase": 55,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_055.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 57.0,
+      "phase": 56,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_056.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 58.0,
+      "phase": 57,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_057.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 59.0,
+      "phase": 58,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939998663961887,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_058.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 60.0,
+      "phase": 59,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_059.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 61.0,
+      "phase": 60,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_060.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 62.0,
+      "phase": 61,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_061.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 63.0,
+      "phase": 62,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_062.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 64.0,
+      "phase": 63,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939994007349014,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_063.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 65.0,
+      "phase": 64,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_064.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 66.0,
+      "phase": 65,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940018454566598,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_065.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 67.0,
+      "phase": 66,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940063274465501,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_066.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 68.0,
+      "phase": 67,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940010887570679,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_067.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 69.0,
+      "phase": 68,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940062110312283,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_068.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 70.0,
+      "phase": 69,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940044648014009,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_069.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 71.0,
+      "phase": 70,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940023111179471,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_070.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 72.0,
+      "phase": 71,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940016126260161,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_071.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 73.0,
+      "phase": 72,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940009723417461,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_072.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 74.0,
+      "phase": 73,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940014962106943,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_073.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 75.0,
+      "phase": 74,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_074.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 76.0,
+      "phase": 75,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_075.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 45,
+      "frame": 77.0,
+      "phase": 76,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a45_076.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_000.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_001.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_002.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940000992268324,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_003.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_004.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_005.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940002738498151,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_006.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_007.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_008.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_009.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_010.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940002156421542,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_011.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_012.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_013.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_014.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_015.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000332057476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_016.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_017.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_018.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_019.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940012051723897,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_020.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_021.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_022.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_023.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940009723417461,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_024.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940000410191715,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_025.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_026.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_027.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_028.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940027767792344,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_029.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940060364082456,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_030.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940048140473664,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_031.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940066766925156,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_032.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 34.0,
+      "phase": 33,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594006385654211,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_033.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 35.0,
+      "phase": 34,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940038827247918,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_034.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 36.0,
+      "phase": 35,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940013797953725,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_035.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 37.0,
+      "phase": 36,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594001670833677,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_036.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 38.0,
+      "phase": 37,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940030096098781,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_037.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 39.0,
+      "phase": 38,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_038.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 40.0,
+      "phase": 39,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940016126260161,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_039.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 41.0,
+      "phase": 40,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940009723417461,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_040.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 42.0,
+      "phase": 41,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940019618719816,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_041.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 43.0,
+      "phase": 42,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940006230957806,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_042.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 44.0,
+      "phase": 43,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_043.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 45.0,
+      "phase": 44,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000390265137,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_044.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 46.0,
+      "phase": 45,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_045.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 47.0,
+      "phase": 46,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_046.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 48.0,
+      "phase": 47,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_047.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 49.0,
+      "phase": 48,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939994589425623,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_048.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 50.0,
+      "phase": 49,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_049.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 51.0,
+      "phase": 50,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_050.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 52.0,
+      "phase": 51,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000594000332057476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_051.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 53.0,
+      "phase": 52,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_052.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 54.0,
+      "phase": 53,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939998663961887,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_053.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 55.0,
+      "phase": 54,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_054.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 56.0,
+      "phase": 55,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939997499808669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_055.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 57.0,
+      "phase": 56,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999246038496,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_056.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 58.0,
+      "phase": 57,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.000593999691773206,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_057.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 59.0,
+      "phase": 58,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939998663961887,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_058.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 60.0,
+      "phase": 59,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_059.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 61.0,
+      "phase": 60,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_060.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 62.0,
+      "phase": 61,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_061.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 63.0,
+      "phase": 62,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939996335655451,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_062.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 64.0,
+      "phase": 63,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939994007349014,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_063.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 65.0,
+      "phase": 64,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940001574344933,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_064.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 66.0,
+      "phase": 65,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940018454566598,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_065.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 67.0,
+      "phase": 66,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940063274465501,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_066.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 68.0,
+      "phase": 67,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940010887570679,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_067.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 69.0,
+      "phase": 68,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940062110312283,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_068.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 70.0,
+      "phase": 69,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940044648014009,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_069.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 71.0,
+      "phase": 70,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940023111179471,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_070.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 72.0,
+      "phase": 71,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940016126260161,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_071.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 73.0,
+      "phase": 72,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940009723417461,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_072.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 74.0,
+      "phase": 73,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940014962106943,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_073.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 75.0,
+      "phase": 74,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005940006813034415,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_074.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 76.0,
+      "phase": 75,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939998081885278,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_075.png"
+    },
+    {
+      "clip": "Eating",
+      "azimuth": 225,
+      "frame": 77.0,
+      "phase": 76,
+      "count": 77,
+      "duration": 2.533333333333333,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/eating_a225_076.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_000.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_001.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939989350736141,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_002.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939985858276486,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_003.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940062110312283,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_004.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940075498074293,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_005.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939948605373502,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_006.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940066766925156,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_007.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940095288679004,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_008.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940076080150902,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_009.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940055125392973,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_010.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940112168900669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_011.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940049886703491,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_012.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940016126260161,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_013.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939943948760629,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_014.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940020200796425,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_015.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940022529102862,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_016.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939973634667695,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_017.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005938945105299354,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_018.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940004484727979,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_019.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939424154348671,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_020.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005938892136327922,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_021.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939457332715392,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_022.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939972470514476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_023.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000593997014220804,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_024.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939988768659532,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_025.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939424154348671,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_026.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940021364949644,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_027.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939982947893441,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_028.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000593990960624069,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_029.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940059199929237,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_030.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939464899711311,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_031.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 45,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940062110312283,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a45_032.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 1.0,
+      "phase": 0,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939999828115106,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_000.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 2.0,
+      "phase": 1,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940005648881197,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_001.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 3.0,
+      "phase": 2,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939989350736141,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_002.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 4.0,
+      "phase": 3,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939985858276486,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_003.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 5.0,
+      "phase": 4,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940062110312283,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_004.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 6.0,
+      "phase": 5,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940075498074293,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_005.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 7.0,
+      "phase": 6,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939948605373502,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_006.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 8.0,
+      "phase": 7,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940066766925156,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_007.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 9.0,
+      "phase": 8,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940095288679004,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_008.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 10.0,
+      "phase": 9,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940076080150902,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_009.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 11.0,
+      "phase": 10,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940055125392973,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_010.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 12.0,
+      "phase": 11,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940112168900669,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_011.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 13.0,
+      "phase": 12,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940049886703491,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_012.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 14.0,
+      "phase": 13,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940016126260161,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_013.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 15.0,
+      "phase": 14,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939943948760629,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_014.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 16.0,
+      "phase": 15,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940020200796425,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_015.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 17.0,
+      "phase": 16,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940022529102862,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_016.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 18.0,
+      "phase": 17,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939973634667695,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_017.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 19.0,
+      "phase": 18,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005938945105299354,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_018.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 20.0,
+      "phase": 19,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940004484727979,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_019.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 21.0,
+      "phase": 20,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939424154348671,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_020.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 22.0,
+      "phase": 21,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005938892136327922,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_021.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 23.0,
+      "phase": 22,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939457332715392,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_022.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 24.0,
+      "phase": 23,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939972470514476,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_023.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 25.0,
+      "phase": 24,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000593997014220804,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_024.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 26.0,
+      "phase": 25,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939988768659532,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_025.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 27.0,
+      "phase": 26,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939424154348671,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_026.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 28.0,
+      "phase": 27,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940021364949644,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_027.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 29.0,
+      "phase": 28,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939982947893441,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_028.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 30.0,
+      "phase": 29,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.000593990960624069,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_029.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 31.0,
+      "phase": 30,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940059199929237,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_030.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 32.0,
+      "phase": 31,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005939464899711311,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_031.png"
+    },
+    {
+      "clip": "Death",
+      "azimuth": 225,
+      "frame": 33.0,
+      "phase": 32,
+      "count": 33,
+      "duration": 1.0666666666666667,
+      "min_z": 0.0005940062110312283,
+      "image": "work/wolf_demo_fit_r1/render_wolf_retarget_r4/death_a225_032.png"
+    }
+  ]
+}
