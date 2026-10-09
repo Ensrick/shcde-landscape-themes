@@ -1,0 +1,29 @@
+{
+  "status": "REJECTED internally; saved quarter-frame floor check fails",
+  "audit_sha256": "e9c79866ce66813826b543881582160232e7de0d766da162acd9dad7d5fefefc",
+  "scene_sha256": "e721b17f745da402c1208000024dc08f13c9d738be3e5c56d331b351bd3d9a84",
+  "actions": [
+    {
+      "clip": "LieDown",
+      "status": "FAILED",
+      "samples": 489,
+      "min_z": -0.2102852761745453,
+      "head_min_z": 0.10592082887887955
+    },
+    {
+      "clip": "LyingIdle",
+      "status": "FAILED",
+      "samples": 505,
+      "min_z": -0.2093360275030136,
+      "head_min_z": 0.05797404423356056
+    },
+    {
+      "clip": "Rise",
+      "status": "FAILED",
+      "samples": 601,
+      "min_z": -0.27725327014923096,
+      "head_min_z": 0.11557011306285858
+    }
+  ],
+  "cause": "Quaternion sign discontinuity during native linear interpolation; R14 enforces hemisphere continuity. R13 head-preservation audit also contains unrelated Nose world-protection scope bug."
+}

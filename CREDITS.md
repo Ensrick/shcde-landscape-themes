@@ -201,3 +201,11 @@ rig and all84 prior actions. No toe geometry edits or source texture changes.
 Original project recipes by Astra (ChatGPT Codex); public licence undecided.
 No third-party model binaries are added to Git. No sprite export/installation.
 
+## Wolf raised-head direction overlay R14 (2026-10-09)
+
+Original neck-only overlay and preservation diagnostics by Astra (ChatGPT Codex),
+directed by the author. Keep credited WildMesh wolf CC BY-NC4.0, bear motion
+CC BY4.0 and Quaternius CC0 sources unchanged. Change only4 neck/head rotation
+tracks in3 rest actions; hemisphere-continuous quaternion keys. No new model,
+texture or motion-source import; original project recipe licence undecided.
+

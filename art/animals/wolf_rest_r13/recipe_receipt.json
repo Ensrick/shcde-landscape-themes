@@ -1,0 +1,37 @@
+{
+  "new_registry_ids": [
+    "wolf_rest_head_r13_recipe",
+    "wolf_head_audit_r13_recipe",
+    "wolf_rest_head_r14_recipe",
+    "wolf_head_audit_r14_recipe",
+    "wolf_head_audit_r15_recipe"
+  ],
+  "recipes": [
+    {
+      "path": "tools/wolf_rest_head_r13.py",
+      "sha256": "c85b64a9e83a0fa2b98c88cd61c3697900b64371020e76bc06ea397347432532",
+      "bytes": 5338
+    },
+    {
+      "path": "tools/audit_wolf_head_r13.py",
+      "sha256": "11a025c28e8bf9186f8009a7b004cb4b34a017bd98db201a8c48848411c872a0",
+      "bytes": 5117
+    },
+    {
+      "path": "tools/wolf_rest_head_r14.py",
+      "sha256": "4ba98328b3c9a8c1268655d609f585572e178088d896826d08d5b02dbd5f850a",
+      "bytes": 5655
+    },
+    {
+      "path": "tools/audit_wolf_head_r14.py",
+      "sha256": "74414dd199bd7d3da35b79ddebccce4fdf99e6ed7be476dec14e7f11af19eb7d",
+      "bytes": 5117
+    },
+    {
+      "path": "tools/audit_wolf_head_r15.py",
+      "sha256": "2400eb4f06c7c1362b7a764146f27974cee2f93b4751a411ab847dc0636ede63",
+      "bytes": 5128
+    }
+  ],
+  "status": "Frozen R13 failed and R14/R15 correction helpers; audit R14 unused"
+}

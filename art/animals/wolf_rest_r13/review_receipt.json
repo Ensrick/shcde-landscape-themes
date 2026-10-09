@@ -1,0 +1,74 @@
+{
+  "status": "PROPOSED; head direction correction awaiting author review",
+  "date": "2026-10-09",
+  "scene_sha256": "a49d00860f787f486034aea9c19e4cf06ed5e43c2a8b35a481f4b0f77cf4bfab",
+  "pilot_scene_sha256": "a49d00860f787f486034aea9c19e4cf06ed5e43c2a8b35a481f4b0f77cf4bfab",
+  "source_scene_sha256": "0351c14d87c1400b8eda7f0119e4b51297415956cb4a18432a9bc4eda29dbe71",
+  "private_scene": {
+    "path": "Downloads/Byzantine Animal Review R2/wolf_rest_r14/wolf_rest_r14.blend",
+    "sha256": "a49d00860f787f486034aea9c19e4cf06ed5e43c2a8b35a481f4b0f77cf4bfab",
+    "bytes": 79310508
+  },
+  "outputs": [
+    {
+      "folder": "wolf_rest_r14",
+      "name": "liedown_phases.png",
+      "sha256": "05c99dec28515fdf646f438ae11e7e047299607844a3b22f3f488eea92379fa5",
+      "bytes": 370732
+    },
+    {
+      "folder": "wolf_rest_r14",
+      "name": "liedown_two_views.gif",
+      "sha256": "c08fb9b3e195658d5ca8470518dcd90b95d7b277edaa1eeca753c9fa8de71d42",
+      "bytes": 9578014
+    },
+    {
+      "folder": "wolf_rest_r14",
+      "name": "lyingidle_phases.png",
+      "sha256": "4df9628dbf2fb90f91bcc5d48501a878139263e06d76f95b77e5b934ed0e56a0",
+      "bytes": 240235
+    },
+    {
+      "folder": "wolf_rest_r14",
+      "name": "lyingidle_two_views.gif",
+      "sha256": "09c122d875c12aa65c912056a500de90382e7f6b07442217bd634d00ecd5a12d",
+      "bytes": 8683948
+    },
+    {
+      "folder": "wolf_rest_r14",
+      "name": "rise_phases.png",
+      "sha256": "66862450387d886a644f8bcdfe91da8a8a759ac87e9b054de004b5a7ee33caba",
+      "bytes": 407367
+    },
+    {
+      "folder": "wolf_rest_r14",
+      "name": "rise_two_views.gif",
+      "sha256": "0dbcb4b9243d275f0be0c402cedce05d454b96905a8ccd75059dc77cbe581352",
+      "bytes": 13242570
+    },
+    {
+      "folder": "wolf_rest_r14_pilot",
+      "name": "liedown_phases.png",
+      "sha256": "bf3a3879fc9e60b62f839b7f8e82bfee472329362df74da3512338719c596b8d",
+      "bytes": 619952
+    },
+    {
+      "folder": "wolf_rest_r14_pilot",
+      "name": "lyingidle_phases.png",
+      "sha256": "b8757489db15a6af219d8aeaceef54680e5c8ff970e97ef25e3684d39d57a085",
+      "bytes": 407672
+    },
+    {
+      "folder": "wolf_rest_r14_pilot",
+      "name": "rise_phases.png",
+      "sha256": "20f5815914791b3fdd58fd92ebba01a2d5db1281d28a5125f592ba6dd4c4c373",
+      "bytes": 683492
+    }
+  ],
+  "rendered_frames": 802,
+  "pilot_frames": 60,
+  "author_approved": false,
+  "installed": false,
+  "no_runtime_or_install_changes": true,
+  "review": "All3 full first-view complete-frame boards and4-angle phase sheets visually inspected; actual GIF motion playback not claimed"
+}

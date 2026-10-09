@@ -113,3 +113,10 @@ tools/wolf_side_rest_r11.py text eol=lf
 tools/audit_wolf_rest_r1.py text eol=lf
 tools/wolf_side_rest_r12.py text eol=lf
 tools/check_wolf_rest_commit_r1.py text eol=lf
+# R14 resting head recipes retain their frozen LF input hashes.
+tools/wolf_rest_head_r13.py text eol=lf
+tools/audit_wolf_head_r13.py text eol=lf
+tools/wolf_rest_head_r14.py text eol=lf
+tools/audit_wolf_head_r14.py text eol=lf
+tools/audit_wolf_head_r15.py text eol=lf
+tools/check_wolf_head_commit_r1.py text eol=lf

@@ -1670,6 +1670,101 @@
           "bytes": 11802
         }
       ]
+    },
+    {
+      "id": "wolf_rest_head_r13_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R12 preserved body with neck/head-only direction overlay toward resting paws",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r13/changes.md"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_rest_head_r13.py",
+          "sha256": "c85b64a9e83a0fa2b98c88cd61c3697900b64371020e76bc06ea397347432532",
+          "bytes": 5338
+        }
+      ]
+    },
+    {
+      "id": "wolf_head_audit_r13_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex)",
+      "source": "Saved R12/R13 original channels and head/paw horizontal direction preservation audit",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r13/changes.md"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/audit_wolf_head_r13.py",
+          "sha256": "11a025c28e8bf9186f8009a7b004cb4b34a017bd98db201a8c48848411c872a0",
+          "bytes": 5117
+        }
+      ]
+    },
+    {
+      "id": "wolf_rest_head_r14_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R12 head/paw direction overlay with quaternion hemisphere-continuous keys",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r13/changes.md"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_rest_head_r14.py",
+          "sha256": "4ba98328b3c9a8c1268655d609f585572e178088d896826d08d5b02dbd5f850a",
+          "bytes": 5655
+        }
+      ]
+    },
+    {
+      "id": "wolf_head_audit_r14_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Saved R12/R14 protected channel and head/paw direction checks",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r13/changes.md"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/audit_wolf_head_r14.py",
+          "sha256": "74414dd199bd7d3da35b79ddebccce4fdf99e6ed7be476dec14e7f11af19eb7d",
+          "bytes": 5117
+        }
+      ]
+    },
+    {
+      "id": "wolf_head_audit_r15_recipe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex)",
+      "source": "R12/R14 original channels and body-world checks excluding only actual neck descendants; nasal bones move naturally with head",
+      "license": "UNDECIDED",
+      "evidence": [
+        "art/animals/wolf_rest_r13/changes.md"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/audit_wolf_head_r15.py",
+          "sha256": "2400eb4f06c7c1362b7a764146f27974cee2f93b4751a411ab847dc0636ede63",
+          "bytes": 5128
+        }
+      ]
     }
   ]
 }
