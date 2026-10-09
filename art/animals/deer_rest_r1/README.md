@@ -120,3 +120,16 @@ and all4 whole-body joins exactly0.0m per animal. Full1212 rendered frames plus
 120 four-camera pilot frames; each complete review GIF is301 frames/10.03s.
 Native private-copy byte hashes verified. Hip maximum stretch remains explicitly
 unresolved; source weights unchanged. Author verdict pending, not installed.
+
+## Committed-byte failure and correction
+
+Post-commit check of150f02a55a refused four recipes: Python write_text had
+produced CRLF before execution, while rowcommit normalized the Git blobs to LF.
+The actual working sources, registered hashes, native scenes and render inputs
+were unchanged. Failure log is preserved in work/deer_rest_r4/
+commit_check_150f02a55a_failed.log. Do not call that commit reproducible.
+Keep the exact executed bytes of those4 frozen historical helpers with explicit
+-text attributes; restore them in a separate correction commit and rerun the
+unchanged committed-byte gate. Other recipes remain LF. Future derived recipes
+must be written with write_bytes and checked for CRLF before first execution.
+No rendered pixels, source signatures or numerical thresholds change.
