@@ -1,0 +1,43 @@
+{
+  "status": "VERIFIED local personal preview permission ONLY; NOT release cleared",
+  "source": "https://sketchfab.com/3d-models/f672a7fd93e84997b80a54ba30956111",
+  "primary_api": "https://api.sketchfab.com/v3/models/f672a7fd93e84997b80a54ba30956111",
+  "verified_on": "2026-10-09",
+  "creator": "AnimalMesh 3D",
+  "name": "Animated Realistic Boar \u2013 3D Animal Model",
+  "description": "# [\ud83d\udd17DOWNLOAD THE ULTIMATE 3D BUNDLE ](https://www.patreon.com/toonmesh3d/shop)\n\nIt has been made available with the clear intention of encouraging you to purchase the **[ULTIMATE 3D BUNDLE](https://www.patreon.com/toonmesh3d/shop)**, available on Patreon.\n\nThe pack includes a collection of animal models, some with rigging and ready-to-u animations, and is currently available at **50% OFF**.\n\n-----------------------------------------------------\n\u26a0\ufe0f License Notice\nThis version is for personal use only.\nCommercial use is allowed only for versions purchased on Fab or Patreon.\n\nHighly Detailed and Fully Animated Model\n\nThis is a highly detailed and fully animated model, perfect for bringing wildlife scenes, realistic forest environments, and nature projects to life.\n\nAnimated Realistic Boar \u2013 3D Animal Model",
+  "metadata_license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "source_uid": "f672a7fd93e84997b80a54ba30956111",
+  "archive": {
+    "name": "animated-realistic-boar-3d-animal-model.zip",
+    "bytes": 29506104,
+    "sha256": "1b6a210b3a72f804ccf04629069e8a6e720d68c2ee78e9ae255c13f1a0c98693",
+    "identity_evidence": "NTFS archive UID matches exact primary API; signed query discarded"
+  },
+  "files": [
+    {
+      "path": "assets_src/boar_personal_review_r1/Boar.fbx",
+      "sha256": "15a982a23c736b13b914d11e3c613c63543a9c96cb321f567b59fc52398bc9ca",
+      "bytes": 17325692
+    },
+    {
+      "path": "assets_src/boar_personal_review_r1/Boar_Hair.png",
+      "sha256": "97dc88fedd52a15ad4dc383bf1512e5c1519651dc41eeab2141284343abe4a1e",
+      "bytes": 4935154
+    },
+    {
+      "path": "assets_src/boar_personal_review_r1/Boar.png",
+      "sha256": "d711fdea7f5733789484efc00fa59983930a408948de5299329c0724ee8d5e69",
+      "bytes": 7244900
+    }
+  ],
+  "permitted_intended_use": "Local personal model/animation review in this chat only; no public sharing, shipping atlas or mod distribution",
+  "release_block": "Personal-only page text conflicts with CC BY metadata. Do not treat local-review verification as distribution/commercial permission. Public usage remains unresolved."
+}

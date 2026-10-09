@@ -1,0 +1,30 @@
+{
+  "status": "3D-APPROVED shown deer/stag R4 rest cycles",
+  "author_words": "That's a good sit animation for both. Next how about the bear and boar animations?",
+  "source_commit": "d55c09d4db",
+  "scope": "Shown deer/stag complete down/rest/rise previews and poses only; no native sprite/live integration approval",
+  "approved_scenes": [
+    {
+      "path": "work/deer_rest_r4/deer_rest_r4.blend",
+      "sha256": "87778d4c7bf17b226514ed2e8fab1b3587cf178c59dfde2ccaac366d3845090a",
+      "bytes": 28301056
+    },
+    {
+      "path": "work/stag_rest_r4/stag_rest_r4.blend",
+      "sha256": "2737b91732fa300cd9cd69afcfe27d1fdc5eff00c74764b28dc75ac38a40d34c",
+      "bytes": 32540720
+    }
+  ],
+  "approved_gifs": [
+    {
+      "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/rest_cycle_two_views.gif",
+      "sha256": "e7c190454ac9c63675b7744e0e734c68f2719d6054ec1e5eaf234443ce41694e",
+      "bytes": 31824468
+    },
+    {
+      "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/rest_cycle_two_views.gif",
+      "sha256": "2ca97633457aa9d637d21e17574d73aa6837c1ea048b0d92f82a8cfc2ab4c5c4",
+      "bytes": 36330247
+    }
+  ]
+}

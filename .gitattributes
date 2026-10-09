@@ -145,3 +145,9 @@ tools/deer_rest_build_r2.py -text
 tools/deer_rest_build_r3.py -text
 tools/deer_rest_audit_r2.py -text
 tools/deer_rest_audit_r3.py -text
+# Bear/boar frozen LF native review recipes2026-10-09
+tools/bear_boar_*.py text eol=lf
+tools/check_bear_boar_commit_r1.py text eol=lf
+art/animals/bear_boar_r1/*.md text eol=lf
+art/animals/bear_boar_r1/*.json text eol=lf
+art/animals/deer_rest_r1/AUTHOR_APPROVAL_2026-10-09.json text eol=lf

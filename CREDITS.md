@@ -220,3 +220,6 @@ public original project recipe licence undecided. Sources remain private.
 ## Deer/stag rest prototype R4 — 2026-10-09
 
 No new imported assets. Existing WildMesh3D deer demo CC BY-NC4.0 body/maps/rig/antlers and Quaternius CC0 Deer/Stag full Idle remain exactly credited above. Original full-body folding/contact/audit/review recipes by Astra (ChatGPT Codex), directed by project author; public recipe licence undecided. No bear lying motion or photo pixels reused. Source signatures, final native hashes and retained failures in art/animals/deer_rest_r1/REVIEW_RECEIPT.json; local previews, no public asset publication/game installation.
+## Boar local personal preview only â€” 2026-10-09
+
+Animated Realistic Boar â€“ 3D Animal Model by AnimalMesh 3D, https://sketchfab.com/3d-models/f672a7fd93e84997b80a54ba30956111. Exact original archive/FBX/2maps verified; primary description explicitly permits personal use. Metadata says CC BY4.0 but conflicts with page. Use limited to local personal animation previews; NO public release, sharing or shipped sprites. art/animals/bear_boar_r1/BOAR_PERSONAL_INTAKE.json retains both statements and hashes. No permission to redistribute inferred. Bear remains WildMesh3D CC BY4.0 as credited above.
