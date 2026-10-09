@@ -87,3 +87,10 @@ the full lifecycle approved merely because the initial standing pose looks good.
 5. Build from the candidate commit, fresh dependency/coexistence checks, then
    gated installation and author mixed-palette save/reload/hunting/predator QA.
    Keep L-28 open until actual in-game acceptance. No boar/bear scope creep.
+## Animal animation scope -2026-10-08
+
+Author: "Good, we only need animations to match what they have in-game".
+Production animal art covers the actual native carrier states and facings only,
+including its death/corpse alternatives. Source-library jumps, howl, extra
+idles/hit reactions are optional unless used natively; a source inventory is
+not a mandatory animation checklist. Native state routing must be verified.

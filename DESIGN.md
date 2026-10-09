@@ -344,3 +344,10 @@ not confirmed design. Keep existing animals and earlier landscape work intact.
 ## Realistic wolf animation fitting -2026-10-08
 
 Author: "I downloaded a demo wolf model. Can you maybe try fixing it to the animated quarternions one?" Completed archive identified by author as wolf-realistic-3d-model-demo-free(1).zip. Work is a separate source/motion proposal; preserved CC0 animals and installed landscape remain unchanged. No approval of donor source, native sprites or new gameplay is implied. See art/animals/wolf_demo_fit_r1/README.md; L-28 stays open.
+## Animal animation scope -2026-10-08
+
+Author: "Good, we only need animations to match what they have in-game".
+Production animal art covers the actual native carrier states and facings only,
+including its death/corpse alternatives. Source-library jumps, howl, extra
+idles/hit reactions are optional unless used natively; a source inventory is
+not a mandatory animation checklist. Native state routing must be verified.

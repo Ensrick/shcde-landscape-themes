@@ -106,3 +106,25 @@ paw reach/sliding and final corpse/tail; add jaw adaptation only if requested.
 Then review every remaining transferred clip, final scale/light/loops and
 native carrier phases/ages/shadows. Source approval precedes sprite export.
 This trial alone does not finish L-28 or make animal replacements installed.
+## Native-only production animation scope -2026-10-08
+
+Author: "Good, we only need animations to match what they have in-game".
+The12 transferred source clips are an inventory and fitting test, **not twelve
+production requirements**. Export only states/facings actually used by each
+selected native carrier, including its death/corpse variants and alternate
+frames. Jumps, howl, extra hit reactions or extra idles do not block release
+unless the native state/frame audit establishes that they are used.
+
+Next: finish the carrier frame chart and map its actual idle, locomotion,
+combat and death/corpse states. Choose/adapt source motion to those slots;
+match native cadence and facing coverage. Feeding is required only if used.
+The sampled native hyena board visibly contains arrow-bearing deaths and
+unarrowed collapses/blood-pool corpses; preserve those visual requirements
+when their exact ranges/state selection are verified. Sampled artwork alone
+does not establish the runtime frame table. Existing mapping remains
+UNVERIFIED; do not manufacture a modulo route or substitute idle.
+
+This supersedes any implication above that every donor clip needs approval
+before export. Approval is still required for every **used** production action.
+The author’s positive response is not recorded as approval of all12 clips or
+permission to install this unfinished trial. L-28 stays open.
