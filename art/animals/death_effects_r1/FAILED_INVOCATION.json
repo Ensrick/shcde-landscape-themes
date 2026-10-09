@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-09",
+  "status": "FAILED command invocation before scene load; corrected run retained separately",
+  "failure_log": "work/animal_death_effects_r1/full_invocation_failed.log",
+  "failure_log_sha256": "12bb9eb44195942d354fde4477bc50f6b53fcf92f0db36ebf0475c6fd014cf72",
+  "recipe": "tools/animal_death_effects_r1_render.py",
+  "recipe_sha256": "38687031161d24a8175d1fba05c425ea6579dc4a249c8532cc5515e929a640f2",
+  "observed_error": "ValueError: '--' is not in list",
+  "correction": "Unchanged recipe invoked with -- --animals wolf deer stag bear boar",
+  "source_or_game_written_by_failed_invocation": false
+}

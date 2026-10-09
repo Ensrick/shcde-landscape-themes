@@ -226,3 +226,6 @@ Animated Realistic Boar â€“ 3D Animal Model by AnimalMesh 3D, https://sketc
 ## Quaternius farm pig animation donor inspection2026-10-09
 
 Farm Animal Pack - Pig by Quaternius, CC0-1.0, https://quaternius.com/packs/farmanimal.html. Primary author page and included original licence verified before import. Exact archive/FBX/Blender/licence hashes in art/animals/native_actions_r2/PIG_INTAKE.json. Read-only donor inventory first; no asserted attack/death availability or rig compatibility. Pig geometry is not a replacement for the current boar.
+## Original wildlife death effects R1 — 2026-10-09
+
+Procedural wooden arrow/feather fins and grounded blood splatter: Astra (ChatGPT Codex), directed by the project author; exact original recipes tools/animal_death_effects_r1_prepare.py and frozen review helpers, hashes/provenance in art/animals/death_effects_r1/REVIEW_RECEIPT.json. No imported arrow/blood texture. Bear tint preserves credited WildMesh3D maps; Quaternius Pig Death donor and all five original animal licences/restrictions remain unchanged. Original project art public licensing UNDECIDED; AnimalMesh3D boar remains local personal preview only, public release BLOCKED.

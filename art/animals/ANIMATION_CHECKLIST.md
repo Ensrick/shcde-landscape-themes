@@ -95,7 +95,7 @@ receipts can be superseded by later correction rounds; follow the links below.
 | Grazing / feeding | P; carrier V | P | P | P R2; carrier V | P R2; carrier V |
 | Attack | P | — | — | P R2;2 native clips; carrier V | M; behavior/carrier V |
 | Non-arrow death + corpse | P | P | P | P R2 native fall | P R2 separate Pig Death donor probe |
-| Arrow death + corpse | P | M | M | M adaptation | M adaptation |
+| Arrow death + corpse | P R1 effects | P R1 effects | P R1 effects | P R1 effects | P R1 effects |
 | Upright sit / native sit coverage | M/V | — | — | P R2; down/idle/rise; carrier V | V |
 | Juvenile/sex-native artwork coverage | — no native pup evidence | M fawns | V adult/juvenile role | — not established | — not established |
 
@@ -153,7 +153,7 @@ and its scope visible, rather than using rest approval to waive technical gates.
    carrier decision. This fixes the real export checklist and frame counts.
 2. Bear/boar native-action R2 author review:12 bear and7 boar complete supplied clips, plus a separate full-body Pig Death boar donor candidate. All5260 displayed frames/views replay-checked; approved rest scenes unchanged.
 3. Author verdict on shown bear attacks/death and boar donor death; genuine boar attack candidate still missing.
-4. Deer/stag arrow death, wolf sitting-slot coverage and fawn art.
+4. Author review of all five R1 ordinary/arrow death effects; wolf sitting-slot coverage and fawn art.
 5. Directional exports/native integration, then author in-game QA.
 
 - [Native art chart](native_chart_r2/README.md), frozen normal/facing inventories.
@@ -185,3 +185,7 @@ in native_actions_r2 before directional production export or integration.
 ## Native action batch R2 — prepared2026-10-09, author review PENDING
 
 [Round guide](native_actions_r2/README.md) and [exact receipt](native_actions_r2/REVIEW_RECEIPT.json) record19 intact supplied clips plus1 full-body donor candidate, complete two-angle GIFs/five-phase sheets, exact frame ranges and preserved failures. Bear/boar original87/17 saved actions (including approved rest copies) and body/skin/rest geometry were checked again after reopening; source12cm penetration-bound failures remain recorded. Boar `wound` was viewed and is a standing hit reaction, NOT death/attack. CC0 Pig original Blender supplies a genuine Death omitted by its FBX; isolated full-body retarget preserves original target modes/lengths/skin and source rests. No sprites/install, wolf pups or corpse-removal work. Remaining per-action approval, native/fawn/shadow/routing/live requirements stay unchecked.
+
+## Death effects R1 and darker bear — proposed2026-10-09
+
+Author requests the same ordinary body motion for arrow deaths, with an arrow stuck in the body, and blood splatter on all deaths; darker brown bear. [R1 guide](death_effects_r1/README.md) and exact receipt cover five separate species candidates, ten ordinary/arrow reviews and unchanged original source scenes/rests. Both routes share exact body/contact-root actions and blood; arrow-only visibility differs. Bear fur tint changes head/body albedo via shader, retaining source texture detail and original lighting. All candidates remain PENDING author review; no sprites/native routing/install or issue closure. Alive-state effect suppression and eventual native export must be verified. Boar public-release restriction remains BLOCKED.

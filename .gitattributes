@@ -154,3 +154,8 @@ art/animals/deer_rest_r1/AUTHOR_APPROVAL_2026-10-09.json text eol=lf
 # Frozen complete animal native-action review recipes2026-10-09
 tools/animal_native_actions_r*.py text eol=lf
 tools/check_animal_native_actions_commit_r2.py text eol=lf
+# Frozen wildlife death effect recipes2026-10-09
+tools/animal_death_effects_r1_*.py text eol=lf
+tools/check_animal_death_effects_commit_r1.py text eol=lf
+art/animals/death_effects_r1/*.md text eol=lf
+art/animals/death_effects_r1/*.json text eol=lf

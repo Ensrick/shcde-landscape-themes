@@ -2081,6 +2081,139 @@
           "bytes": 2142
         }
       ]
+    },
+    {
+      "id": "animal_death_effects_r1_inventory",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Read-only five preserved animal death scenes inventory",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_death_effects_r1_inventory.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_death_effects_r1_inventory.py",
+          "sha256": "984b334571ea32d09005977c8f9dbec2e8cadd0cca8476aeea18fc44a7dd4064",
+          "bytes": 2627
+        }
+      ]
+    },
+    {
+      "id": "animal_death_effects_r1_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Preserved complete death motions plus original bone-bound arrow, grounded blood splatter and bear fur shader tint",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_death_effects_r1_prepare.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_death_effects_r1_prepare.py",
+          "sha256": "469e00c8a05a5ca06892ab7b4dbe17e64238d7dfec9a3becdbb74613f80f788d",
+          "bytes": 10419
+        }
+      ]
+    },
+    {
+      "id": "animal_death_effects_r1_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Reopened original actions and geometry protection, quarter-frame floor audit and full four-angle framing for separate death effect reviews",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_death_effects_r1_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_death_effects_r1_render.py",
+          "sha256": "38687031161d24a8175d1fba05c425ea6579dc4a249c8532cc5515e929a640f2",
+          "bytes": 8006
+        }
+      ]
+    },
+    {
+      "id": "animal_death_effects_r1_package",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Composition of real render frames, complete death GIFs with final corpse holds and matched bear material comparison",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_death_effects_r1_package.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_death_effects_r1_package.py",
+          "sha256": "7e66d49e38fb316cbc6d6216de1c23e5fe06d224a853012a54aa459612778bc8",
+          "bytes": 5001
+        }
+      ]
+    },
+    {
+      "id": "check_animal_death_effects_commit_r1",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Committed death-review recipe/registry byte gate against exact source, candidate, raw image and output evidence",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/check_animal_death_effects_commit_r1.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/check_animal_death_effects_commit_r1.py",
+          "sha256": "1d692597de22a1bf1d0575d9584981632d66d25db1c4f99d99cd6f29a70f0e76",
+          "bytes": 1572
+        }
+      ]
+    },
+    {
+      "id": "animal_death_effects_r1_pilots",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Unmodified actual Blender frames arranged into four-angle five-phase pilot review sheets",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_death_effects_r1_pilots.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_death_effects_r1_pilots.py",
+          "sha256": "d993246a169ec1291f7045f33b0443fbf656c10543ffb287ac013ca87a7ee308",
+          "bytes": 1748
+        }
+      ]
+    },
+    {
+      "id": "animal_death_effects_r1_finalize",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Final provenance, exact action/view/frame coverage, actual alpha bounds and source/candidate/output evidence freeze",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_death_effects_r1_finalize.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_death_effects_r1_finalize.py",
+          "sha256": "c6e8b2a38c3c2d0755fa36d566cd11b36e71b99fbeab3520933a2cae38610220",
+          "bytes": 4147
+        }
+      ]
     }
   ]
 }
