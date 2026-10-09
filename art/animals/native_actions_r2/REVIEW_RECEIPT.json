@@ -1,0 +1,1599 @@
+{
+  "date": "2026-10-09",
+  "status": "PROPOSED complete offline native action batch; author approval PENDING; no export/runtime/install/live acceptance",
+  "scope": "19 intact native clips (12 bear,7 boar) plus1 complete full-body Pig Death boar donor candidate. No wolf juveniles or corpse-removal action/mechanic.",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/animal_native_actions_r2_boar_death_probe.py",
+      "tools/animal_native_actions_r2_camera_regression.py",
+      "tools/animal_native_actions_r2_finalize.py",
+      "tools/animal_native_actions_r2_package.py",
+      "tools/animal_native_actions_r2_pig_inventory.py",
+      "tools/animal_native_actions_r2_prepare.py",
+      "tools/animal_native_actions_r2_render.py",
+      "tools/animal_native_actions_r3_boar_death_probe.py",
+      "tools/animal_native_actions_r3_camera_regression.py",
+      "tools/animal_native_actions_r3_package.py",
+      "tools/animal_native_actions_r3_render.py",
+      "tools/animal_native_actions_r4_audit.py",
+      "tools/animal_native_actions_r4_render.py",
+      "tools/animal_native_actions_r5_audit.py",
+      "tools/animal_native_actions_r5_render.py",
+      "tools/animal_native_actions_r6_audit.py",
+      "tools/animal_native_actions_r6_render.py",
+      "tools/animal_native_actions_r7_render.py",
+      "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+      "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_nm.png",
+      "assets_src/bear_wildmesh_r1/a_c_bear_01_teef_001_c0_000_ab.png",
+      "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+      "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_nm.png",
+      "assets_src/bear_wildmesh_r1/Bear Animated.fbx",
+      "assets_src/boar_personal_review_r1/Boar.fbx",
+      "assets_src/boar_personal_review_r1/Boar.png",
+      "assets_src/boar_personal_review_r1/Boar_Hair.png",
+      "assets_src/pig_quaternius_r1/LICENSE.txt",
+      "assets_src/pig_quaternius_r1/Pig.blend",
+      "assets_src/pig_quaternius_r1/Pig.fbx"
+    ],
+    "registry_sha256": "2eb95af0550efb2e83346a93cfe7309d0159d256617dfcc54580add85141df1c"
+  },
+  "recipes_sha256": {
+    "tools/animal_native_actions_r2_boar_death_probe.py": "5af78de21f4b0020f8e1282c878103cf18741607f11dc80d9bdc474152ca4041",
+    "tools/animal_native_actions_r2_camera_regression.py": "8696d50cd082ba8812d424f25a9cf19b54a798d73b019286d795d3f9fdc56c47",
+    "tools/animal_native_actions_r2_finalize.py": "6bbb026b00d8d8abd5f6910c4d57ae87ed984bb00ca0f6d67828b33d9da460ad",
+    "tools/animal_native_actions_r2_package.py": "1e94a558e523313e3eebbcd187ce34aabb143b356999411b43cdf20d95ca97da",
+    "tools/animal_native_actions_r2_pig_inventory.py": "855ce42b943951c7393bb46b6f999264feab120f127eeab83e2e37497392de16",
+    "tools/animal_native_actions_r2_prepare.py": "63350cc159b8f8f87189185f1caac90d43eece17784f03515097f55525d1e238",
+    "tools/animal_native_actions_r2_render.py": "49bbd92459ed69d180ae6cf42f849f4e1827f724882d772210a2827721a4f864",
+    "tools/animal_native_actions_r3_boar_death_probe.py": "104ac8b2f5a1ac503c2f4a5bdd85807dd3d51098633542b45ea4f3e9d5785e65",
+    "tools/animal_native_actions_r3_camera_regression.py": "50ffb29174ea1dd898078f811983747238308405e9a1bcb3ae407c96e2d1e65e",
+    "tools/animal_native_actions_r3_package.py": "aa2d9fa4a437439a9212945fd5e45f37db0028854dff7e79c4ace84002a792a3",
+    "tools/animal_native_actions_r3_render.py": "b1ba1df832eba036eed83b8cb4e5402acacd5446d6b7d9742f69a8c2c072b23a",
+    "tools/animal_native_actions_r4_audit.py": "cd01783fa79df4b24174961854da5f648ded6ce923e5c2e00e81376e8c639f79",
+    "tools/animal_native_actions_r4_render.py": "67f6c93e61b174a67e88c28235eda5e2ba8486c281027daf1250313b94994210",
+    "tools/animal_native_actions_r5_audit.py": "5c0962e60a960ff17aad2d367c2d6b2a437fca9820245301bdd99420e8df107c",
+    "tools/animal_native_actions_r5_render.py": "87239da158e6338f310628ec89cd311ef1a4d1bf86788eec905f28fe545b44a6",
+    "tools/animal_native_actions_r6_audit.py": "9e858ab032f2fc2c79a0c1eefaafa003704eff942597abe3100ac5db7f962463",
+    "tools/animal_native_actions_r6_render.py": "b89c7a858ede7552ac0df498cb5747701e6d01bf4b0c28200ed3380bd55b22f3",
+    "tools/animal_native_actions_r7_render.py": "1ad2083935aae01ca7dc336856a772a9f0d8a64a95adb46f8614a4dd105d95ad"
+  },
+  "approved_scenes_unchanged": [
+    {
+      "path": "work/bear_boar_r1/bear_rest_r1.blend",
+      "sha256": "5d7d05d179f34b4e21b7b6b793ff8b15119816ffb66b3fd4e2dabfcad6a92032"
+    },
+    {
+      "path": "work/bear_boar_r1/boar_rest_r1.blend",
+      "sha256": "83d96b2dc32f0974410738111365d8ed0b76161e48d3c590e167b420a11e890c"
+    },
+    {
+      "path": "work/wolf_rest_r16/wolf_rest_r16.blend",
+      "sha256": "623b1a9aa7636a1f083b2a66576e0cc062ae36036fcd881d85b854c2174095bc"
+    },
+    {
+      "path": "work/deer_rest_r4/deer_rest_r4.blend",
+      "sha256": "87778d4c7bf17b226514ed2e8fab1b3587cf178c59dfde2ccaac366d3845090a"
+    },
+    {
+      "path": "work/stag_rest_r4/stag_rest_r4.blend",
+      "sha256": "2737b91732fa300cd9cd69afcfe27d1fdc5eff00c74764b28dc75ac38a40d34c"
+    }
+  ],
+  "native_preparation": {
+    "bear": {
+      "animal": "bear",
+      "provenance": {
+        "pass": true,
+        "checked_art_inputs": [
+          "tools/animal_native_actions_r2_prepare.py",
+          "tools/bear_boar_prepare_r1.py",
+          "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+          "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_nm.png",
+          "assets_src/bear_wildmesh_r1/a_c_bear_01_teef_001_c0_000_ab.png",
+          "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+          "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_nm.png",
+          "assets_src/bear_wildmesh_r1/Bear Animated.fbx"
+        ],
+        "registry_sha256": "a4cc927b51e128774d82e6358e99f77a7a32ed161bc9713b48194b8048916bdd"
+      },
+      "source": "work/bear_boar_r1/bear_rest_r1.blend",
+      "source_sha256": "5d7d05d179f34b4e21b7b6b793ff8b15119816ffb66b3fd4e2dabfcad6a92032",
+      "scene": "work/animal_native_actions_r2/bear_native_actions_r2.blend",
+      "scene_sha256": "68c27f924d89d9bbd33ba10779461c79725c6bcb84a3965324c5bd5c420c2b61",
+      "geometry_sha256": "f5302addb7dcfccb6dafe054734411a188134ee7fbb55ffb0cd923bb71e0aaee",
+      "original_actions": {
+        "GROUND_LieDown": "7bb0b003cb1f3c1ed4faf4075e053fb7400fa28581a64cd8df4d6b91c2ad280b",
+        "GROUND_LyingIdle": "f4cd994697687901dd7ce2eb963774df1362174f978ac1bdfa6c1f125eba9ee0",
+        "GROUND_Rise": "f1cb9101c313d0f542e268aba91dc186e8380a9b12fbef6518aafaa63aa228b1",
+        "NATIVE_LieDown": "48a31e365dffa6173f5cda12395af0270dd97f66c3671176efbc0c0a34957795",
+        "NATIVE_LyingIdle": "a1e51492abe63923ad99b7fcc1cc5406065997a89faf082cd8e34c7d1a18f02a",
+        "NATIVE_Rise": "6b93a4554a4ed0340adb6c4148e96629dfdb97ce4bee783384b1589ed48c02be",
+        "RigRoot|Attack_Run_01_AttackF|Animation Base Layer": "c1ce157f9faa060970ff3c47ea04b9d311b02fcd491a9397179cc93422e73ac6",
+        "RigRoot|Attack_Run_01_Turn|Animation Base Layer": "1967bec66ad59e16ad30b1c91e917ddb4cfa365be09c1d8891e575ef67a5d365",
+        "RigRoot|Attack_StandAngry_01_High|Animation Base Layer": "8d3a4dc3b846c6b2a20b40dd7bc5b9f5489dd871f2ad01080044463f5b26d37e",
+        "RigRoot|Attack_StandAngry_01_Low|Animation Base Layer": "e396bcef02385d1afb8738ca454387aa08c7b68e7456714252845ae2700d11b4",
+        "RigRoot|Attack_StandAngry_02_High|Animation Base Layer": "8d3a4dc3b846c6b2a20b40dd7bc5b9f5489dd871f2ad01080044463f5b26d37e",
+        "RigRoot|CanonBall|Animation Base Layer": "bc3e170c0ba6303b9f1082528675c6c6bc25045ad0b92ec0a68f9321baa438f0",
+        "RigRoot|Death_Lying_R01_DeathPose|Animation Base Layer": "a1bf043d016193faf14d64a5e41254e4cbc3f759a59bf98eb5aabd46d65b61ab",
+        "RigRoot|Death_Lying_R01|Animation Base Layer": "c2434776529daf705c9861bc3a8d5070bed401e29d78fdbd54bf24ec36ad7ee3",
+        "RigRoot|Death_Sitting_R01_poses|Animation Base Layer": "b2f4d1608e198dcc9cc453ea097a159ed3adb2a56017d78421606399b3b7b971",
+        "RigRoot|Death_Sitting_R01|Animation Base Layer": "eb330d5da623cc0930db63ad09d6414c4622d1f504b3f14d252431094c2c75c3",
+        "RigRoot|Death_Stand_R01_poses|Animation Base Layer": "caec16e80e3ecd91d78355f7491a5cd7af2bdadb2dc5e56c3f14490f625fc9a5",
+        "RigRoot|Death_Stand_R01|Animation Base Layer": "09acdb28985b851080a19265d2f673c3d0275840fb5327a333afc2212bd013d4",
+        "RigRoot|Death_StandHind_F01_poses|Animation Base Layer": "d6d70ca229219217443ad892e76180dbc463022373f8c4b42fe67dea40e180f6",
+        "RigRoot|Death_StandHind_F01|Animation Base Layer": "9186cf4aad27d0f0eb6c31fb9cdf0e2ad0bdf33e458e90898d8e01009a603296",
+        "RigRoot|Hit_Lying_R01|Animation Base Layer": "87bf53884e049082b1a138d6011ae2000156d980c2dde02ae4e64a4152bbc270",
+        "RigRoot|Hit_Sitting_F01|Animation Base Layer": "fca8fa2bbe4215bb215d959b7fc661386a3e4760be8c2efd480006f655bdefdd",
+        "RigRoot|Hit_Stand_F01|Animation Base Layer": "ca10040033c7bfdf5f0d1ebbc8fa95d17322ca9f6c2a1a3b5038e30669b65e15",
+        "RigRoot|Hit_StandHind_F01|Animation Base Layer": "60787493a757e94c6f277e4443244987f332086b5531558bf1f172151228c162",
+        "RigRoot|Hit_Walk_L01|Animation Base Layer": "25719aaeb68459084effd9f6e900cf9359e4017fcd9cc45e2fa6b09aee327fc6",
+        "RigRoot|Loco_RunL|Animation Base Layer": "58adba3c521d04c11e7cbb8b365dfefa961c1e776c921a5885bf1374cdc4187a",
+        "RigRoot|Lying_Breathing_01|Animation Base Layer": "a1e51492abe63923ad99b7fcc1cc5406065997a89faf082cd8e34c7d1a18f02a",
+        "RigRoot|Lying_Idle_01|Animation Base Layer": "f30bebcc81e14ea4c32839e3a2e62477f13cd19f391fa69935a24a5bfcce24dc",
+        "RigRoot|Lying_Idle_02|Animation Base Layer": "7e625dc9f90584b3ba108584858451a0990369766ad2e075d36092d94379de3b",
+        "RigRoot|RunR|Animation Base Layer": "96760b8519a7ccb3e879db4b031671ba07a64e75f73dcdcb04a4bd453b6c622c",
+        "RigRoot|Run|Animation Base Layer": "e4fd8d675161d795903d51bef3caa4e8c599de8ed026a278dc984b8cd2e1b21f",
+        "RigRoot|Sitting_Breathing_01|Animation Base Layer": "f113595d4f3d658c7c19266a580a674a42edfcc4762a84aba12c39a48b31822a",
+        "RigRoot|Sitting_Idle_01|Animation Base Layer": "829f70b662917af25010a2f7806b49363d723ee4a0c03e64cd8ba4c9f7029f30",
+        "RigRoot|Sitting_Idle_02|Animation Base Layer": "ee5fbddbb79ebb03a3e6b4bab1af199f977c76007acc88ad3c386dfb8b6c840a",
+        "RigRoot|SittingSpec_Breathing01|Animation Base Layer": "7fcd84d7bddfdfad11bc900ed722e796a48c93ba58877a88d01aad1e4273e0bf",
+        "RigRoot|SneakL|Animation Base Layer": "d96861023da2824572c4aa0994aceb0bb231563d18ee5f5b641d00846c360d58",
+        "RigRoot|SneakR|Animation Base Layer": "a7f44877e0d681495efa7e2746be302fa81be5c7e64ee85af5dbf2dbbb883535",
+        "RigRoot|Sneak|Animation Base Layer": "01ffe0a19facc351714867f4e3f828f6445b190d2c0db16ce0726bb11b597ed0",
+        "RigRoot|SprintL|Animation Base Layer": "3282d38d4253711f29b8f51911b0d9222e4f3993a6f9a2964afd0f96c0ae6276",
+        "RigRoot|SprintR|Animation Base Layer": "d58f663a540c7f7800ec060dd600211e698fcbab879b5d291076957c911832c2",
+        "RigRoot|Sprint|Animation Base Layer": "f4920bc4b1cd97ec84803f619f2817be012acd69c9248fb95e3b538afc601e1a",
+        "RigRoot|Stand_Breathing_01|Animation Base Layer": "dc04e235d1f2aa7e67be43a30c41f41083d1feaf5aa41f048c87bb505ea0f06a",
+        "RigRoot|Stand_Eating_01|Animation Base Layer": "6c959e7e0486ce1c2273eb599a5cf5d58b7c990f78f9e169528a41e892b281cd",
+        "RigRoot|Stand_Idle_01|Animation Base Layer": "ae4697be8d0a941a5c0387d9c19acdcc8ee4af4d46ab968341559bbef58ecb77",
+        "RigRoot|Stand_Idle_02|Animation Base Layer": "925c0215d72fb8b35e21db49ea0fa0306dfdab8d5635f1f150b632ddc18bf17b",
+        "RigRoot|StandAngry_Breathing_01|Animation Base Layer": "f926bf3192f05ac77ca0acedb2b5b4b2b2e07786f392125193414c6b40047ec3",
+        "RigRoot|StandAngry_Breathing_02|Animation Base Layer": "e1f3829936e0dde3e719dac719c03b3dabe0305903cbd90f39fb7c67e5d42f83",
+        "RigRoot|StandHind_Breathing_01|Animation Base Layer": "535a9f29db4761bec0d42d30ca9e61409bd3b5d8f8b8ffb8b2cc3c2398e4b1f5",
+        "RigRoot|StandHind_Idle_01|Animation Base Layer": "c62f762fd932ccb2b0251317b75eeb2fc92380f78cd79213f80c00ddf41f0d5b",
+        "RigRoot|StandHind_Idle_02|Animation Base Layer": "bd50ad7f079476ee6ed0ac240b248263ff377ce7d671585f4a8c49b52b98dc5d",
+        "RigRoot|Trans_Lying_to_Sitting|Animation Base Layer": "bba54f8d014f70eedde4bc24b3aaec37586a42a3b0b7d396bd10f2eed32e92cc",
+        "RigRoot|Trans_Lying_to_StandHind|Animation Base Layer": "49c57cb34f19272894c1bbf1f208ed42fe497a92fb764e8c1c951dae01369753",
+        "RigRoot|Trans_Lying_to_Stand|Animation Base Layer": "6b93a4554a4ed0340adb6c4148e96629dfdb97ce4bee783384b1589ed48c02be",
+        "RigRoot|Trans_Sitting_to_Lying|Animation Base Layer": "ac13b51495021dcd3b6cee9b1b613248071c09e0cc2fb5f2e469eab38f88c302",
+        "RigRoot|Trans_Sitting_to_StandHind|Animation Base Layer": "17aa8193844f48bd8ead5f8397f64c5bcaa0696cb3e484541d81815315c68f70",
+        "RigRoot|Trans_Sitting_to_Stand|Animation Base Layer": "1d2482085877bf2a5f60867deb324c7b7260696c759938311443d97c79f0b5fd",
+        "RigRoot|Trans_Stand_to_Lying|Animation Base Layer": "48a31e365dffa6173f5cda12395af0270dd97f66c3671176efbc0c0a34957795",
+        "RigRoot|Trans_Stand_to_Run_3f|Animation Base Layer": "c6adc07316e12dfb710ea1f5373a0d6ab14a4c6e53d8fe1a24a0ce845eaa265b",
+        "RigRoot|Trans_Stand_to_Run|Animation Base Layer": "8464831567a5eed3cd7f97848ef7cd925240ab16e97f1241af7eac2a42ee80e4",
+        "RigRoot|Trans_Stand_to_Sitting|Animation Base Layer": "b0e8c6a404545149623b241229fbdc000af7f16a4d8e934c6f93db82efe40cd3",
+        "RigRoot|Trans_Stand_to_Sneak_3f|Animation Base Layer": "6e312e52f48c4bf8e33260ab9346bac82bf8192fd50ffbfaa3142afcd3969401",
+        "RigRoot|Trans_Stand_to_Sneak|Animation Base Layer": "7d2b5683d0f610a9d67c24d33f265edc42ca8e29938dfac6853d8513c90c0c27",
+        "RigRoot|Trans_Stand_to_Sprint_3f|Animation Base Layer": "0ca66b83c3672373ffc46adf7c774b5f75b38393d08e793b1a7b62b9a586eb0e",
+        "RigRoot|Trans_Stand_to_Sprint|Animation Base Layer": "fe3a5b86c43b5e105f9910a43691f209ec9f34de46cc41f1dce68321c8cdbe52",
+        "RigRoot|Trans_Stand_to_StandAngry|Animation Base Layer": "cdcce2441d72df8e971efd9c7692e528fa096d2c9150c51dac2f3bd265e0ba89",
+        "RigRoot|Trans_Stand_to_StandHind|Animation Base Layer": "8bbd9798ecdff6c35969aaabaadbe06230fb2b20cb4984d8a85cb543a1a78fcc",
+        "RigRoot|Trans_Stand_to_Trot_3f|Animation Base Layer": "7a871587385d153362aafc40f14ad8c4f88b980221d3f736476c81994337074d",
+        "RigRoot|Trans_Stand_to_Trot|Animation Base Layer": "ada121a0035bcc7d94a0968a43b5a3a2f4fdea8e7acb8d3013d4f4c06da7660e",
+        "RigRoot|Trans_Stand_to_Walk_3f|Animation Base Layer": "14f84d3e5a179483d80af70558129790b7e1f29d49fe855b679dc875b5372008",
+        "RigRoot|Trans_Stand_to_WalkSlow_3f|Animation Base Layer": "c50f621277c2b5dd53f89bcc0d853376b1be90e3b207b444e2d648be03bd6be2",
+        "RigRoot|Trans_Stand_to_WalkSlow|Animation Base Layer": "ef7da4208e79d29e18fe887165c9a691bf827d01d7b197eb74244376ee91b46c",
+        "RigRoot|Trans_Stand_to_Walk|Animation Base Layer": "632698ff4f2c477f06fef4812ccefd1338285096651644c637ae58c96e2689b7",
+        "RigRoot|Trans_StandAngry_to_Stand|Animation Base Layer": "1f52d304d396888b2260f0c2ef28ce1eadb73f2153b129cdd9c7832f529a1a34",
+        "RigRoot|Trans_StandHind_to_Lying|Animation Base Layer": "aaccfb9d4e6515ff87304e209322baf20c4a178f7db3b47b4e75ff8fedad23ec",
+        "RigRoot|Trans_StandHind_to_Sitting|Animation Base Layer": "635203999aac1765aab796c490da4853a753777516cbd8fadada4617c6c685dd",
+        "RigRoot|Trans_StandHind_to_Stand|Animation Base Layer": "e6d7e2f9986ec6e3cba3793c9b1bef1887f5920bbada2bfd5d6f088d21d799db",
+        "RigRoot|Trans_TurnL|Animation Base Layer": "7c1be97cf9048780e6e8b26d6fe541fe6124254de50f741cc0a5bc629a1c2a49",
+        "RigRoot|Trans_TurnR|Animation Base Layer": "3d9828f4e0be3b5b63ebf290812a1a9fb4ee9bc52c7756dcb963631a7a0909d2",
+        "RigRoot|TrotL|Animation Base Layer": "e93f0b299a7eb7d1b67498a6265c15b96e190c8095219812a81fd637ab73bab3",
+        "RigRoot|TrotR|Animation Base Layer": "c4056354aeea7bbded9f76dc0a09d43daa6afd07ba011c275c9cf2afbeaafb78",
+        "RigRoot|Trot|Animation Base Layer": "94fdf47e026ef29a19b640d95f57db6bc43e6b3b9150d979083c1c2a8b492c69",
+        "RigRoot|WalkL|Animation Base Layer": "60091fb689f7d312db81b258a5c63f38ba94038f48fb6fd1e95db71cfc890624",
+        "RigRoot|WalkR|Animation Base Layer": "f1337ffe4e30a56006ca7ecb9c5190c32e8112d0f93406e8f71eab1974d19ea5",
+        "RigRoot|WalkSlowL|Animation Base Layer": "c60196c0c2ed7861772e60f5649da66b510de0feb14e0a37c8acb56f13d8fc98",
+        "RigRoot|WalkSlowR|Animation Base Layer": "0373a29c01f99ded301c4628550d862ae6ad835717e72752cd6a4287676eb7c2",
+        "RigRoot|WalkSlow|Animation Base Layer": "234059cc6bf167cd53c57948a7ff64cafde9d0784da27336a31ea66f5ad49cdb",
+        "RigRoot|Walk|Animation Base Layer": "5f93babe16b553f34ab92b76d4b0e8909ac29ff5ccab1e634d8ae25e5bee4b7d"
+      },
+      "source_original_action_count": 81,
+      "clips": [
+        {
+          "clip": "StandIdle",
+          "source_action": "RigRoot|Stand_Breathing_01|Animation Base Layer",
+          "source_action_sha256": "dc04e235d1f2aa7e67be43a30c41f41083d1feaf5aa41f048c87bb505ea0f06a",
+          "review_action": "REVIEW_StandIdle",
+          "ground_action": "REVIEW_GROUND_StandIdle",
+          "first": 1,
+          "last": 102,
+          "source_fps": 30.0,
+          "quarter_samples": 405,
+          "source_min_z": -0.007253452204167843,
+          "max_root_lift": 0.009253452204167843,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "LookAround",
+          "source_action": "RigRoot|Stand_Idle_01|Animation Base Layer",
+          "source_action_sha256": "ae4697be8d0a941a5c0387d9c19acdcc8ee4af4d46ab968341559bbef58ecb77",
+          "review_action": "REVIEW_LookAround",
+          "ground_action": "REVIEW_GROUND_LookAround",
+          "first": 1,
+          "last": 202,
+          "source_fps": 30.0,
+          "quarter_samples": 805,
+          "source_min_z": -0.014696827158331871,
+          "max_root_lift": 0.016696827158331873,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "LookAround2",
+          "source_action": "RigRoot|Stand_Idle_02|Animation Base Layer",
+          "source_action_sha256": "925c0215d72fb8b35e21db49ea0fa0306dfdab8d5635f1f150b632ddc18bf17b",
+          "review_action": "REVIEW_LookAround2",
+          "ground_action": "REVIEW_GROUND_LookAround2",
+          "first": 1,
+          "last": 202,
+          "source_fps": 30.0,
+          "quarter_samples": 805,
+          "source_min_z": -0.017001183703541756,
+          "max_root_lift": 0.019001183703541757,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "Walk",
+          "source_action": "RigRoot|Walk|Animation Base Layer",
+          "source_action_sha256": "5f93babe16b553f34ab92b76d4b0e8909ac29ff5ccab1e634d8ae25e5bee4b7d",
+          "review_action": "REVIEW_Walk",
+          "ground_action": "REVIEW_GROUND_Walk",
+          "first": 1,
+          "last": 52,
+          "source_fps": 30.0,
+          "quarter_samples": 205,
+          "source_min_z": -0.07164250314235687,
+          "max_root_lift": 0.07364250314235687,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "Run",
+          "source_action": "RigRoot|Run|Animation Base Layer",
+          "source_action_sha256": "e4fd8d675161d795903d51bef3caa4e8c599de8ed026a278dc984b8cd2e1b21f",
+          "review_action": "REVIEW_Run",
+          "ground_action": "REVIEW_GROUND_Run",
+          "first": 1,
+          "last": 18,
+          "source_fps": 30.0,
+          "quarter_samples": 69,
+          "source_min_z": -0.09837087988853455,
+          "max_root_lift": 0.10037087988853455,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "Feeding",
+          "source_action": "RigRoot|Stand_Eating_01|Animation Base Layer",
+          "source_action_sha256": "6c959e7e0486ce1c2273eb599a5cf5d58b7c990f78f9e169528a41e892b281cd",
+          "review_action": "REVIEW_Feeding",
+          "ground_action": "REVIEW_GROUND_Feeding",
+          "first": 1,
+          "last": 222,
+          "source_fps": 30.0,
+          "quarter_samples": 885,
+          "source_min_z": -0.09300927072763443,
+          "max_root_lift": 0.09500927072763443,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "AttackHigh",
+          "source_action": "RigRoot|Attack_StandAngry_01_High|Animation Base Layer",
+          "source_action_sha256": "8d3a4dc3b846c6b2a20b40dd7bc5b9f5489dd871f2ad01080044463f5b26d37e",
+          "review_action": "REVIEW_AttackHigh",
+          "ground_action": "REVIEW_GROUND_AttackHigh",
+          "first": 1,
+          "last": 92,
+          "source_fps": 30.0,
+          "quarter_samples": 365,
+          "source_min_z": -0.031716201454401016,
+          "max_root_lift": 0.03371620145440102,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "AttackLow",
+          "source_action": "RigRoot|Attack_StandAngry_01_Low|Animation Base Layer",
+          "source_action_sha256": "e396bcef02385d1afb8738ca454387aa08c7b68e7456714252845ae2700d11b4",
+          "review_action": "REVIEW_AttackLow",
+          "ground_action": "REVIEW_GROUND_AttackLow",
+          "first": 1,
+          "last": 121,
+          "source_fps": 30.0,
+          "quarter_samples": 481,
+          "source_min_z": -0.04491814225912094,
+          "max_root_lift": 0.04691814225912094,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "DeathSource",
+          "source_action": "RigRoot|Death_Stand_R01|Animation Base Layer",
+          "source_action_sha256": "09acdb28985b851080a19265d2f673c3d0275840fb5327a333afc2212bd013d4",
+          "review_action": "REVIEW_DeathSource",
+          "ground_action": "REVIEW_GROUND_DeathSource",
+          "first": 1,
+          "last": 42,
+          "source_fps": 30.0,
+          "quarter_samples": 165,
+          "source_min_z": -0.2428974211215973,
+          "max_root_lift": 0.2448974211215973,
+          "contact_bound_status": "FAILED_SOURCE_BOUND_RETAINED",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "SitDown",
+          "source_action": "RigRoot|Trans_Stand_to_Sitting|Animation Base Layer",
+          "source_action_sha256": "b0e8c6a404545149623b241229fbdc000af7f16a4d8e934c6f93db82efe40cd3",
+          "review_action": "REVIEW_SitDown",
+          "ground_action": "REVIEW_GROUND_SitDown",
+          "first": 1,
+          "last": 121,
+          "source_fps": 30.0,
+          "quarter_samples": 481,
+          "source_min_z": -0.39269620180130005,
+          "max_root_lift": 0.39469620180130005,
+          "contact_bound_status": "FAILED_SOURCE_BOUND_RETAINED",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "SittingIdle",
+          "source_action": "RigRoot|Sitting_Breathing_01|Animation Base Layer",
+          "source_action_sha256": "f113595d4f3d658c7c19266a580a674a42edfcc4762a84aba12c39a48b31822a",
+          "review_action": "REVIEW_SittingIdle",
+          "ground_action": "REVIEW_GROUND_SittingIdle",
+          "first": 1,
+          "last": 152,
+          "source_fps": 30.0,
+          "quarter_samples": 605,
+          "source_min_z": -0.3919978141784668,
+          "max_root_lift": 0.3939978141784668,
+          "contact_bound_status": "FAILED_SOURCE_BOUND_RETAINED",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "SitRise",
+          "source_action": "RigRoot|Trans_Sitting_to_Stand|Animation Base Layer",
+          "source_action_sha256": "1d2482085877bf2a5f60867deb324c7b7260696c759938311443d97c79f0b5fd",
+          "review_action": "REVIEW_SitRise",
+          "ground_action": "REVIEW_GROUND_SitRise",
+          "first": 1,
+          "last": 152,
+          "source_fps": 30.0,
+          "quarter_samples": 605,
+          "source_min_z": -0.3932405710220337,
+          "max_root_lift": 0.3952405710220337,
+          "contact_bound_status": "FAILED_SOURCE_BOUND_RETAINED",
+          "status": "PROPOSED original full library action"
+        }
+      ],
+      "status": "PROPOSED offline human-authored library review; approved rest unchanged",
+      "boar_public_release": "BLOCKED"
+    },
+    "boar": {
+      "animal": "boar",
+      "provenance": {
+        "pass": true,
+        "checked_art_inputs": [
+          "tools/animal_native_actions_r2_prepare.py",
+          "tools/bear_boar_prepare_r1.py",
+          "assets_src/boar_personal_review_r1/Boar.fbx",
+          "assets_src/boar_personal_review_r1/Boar.png",
+          "assets_src/boar_personal_review_r1/Boar_Hair.png"
+        ],
+        "registry_sha256": "a4cc927b51e128774d82e6358e99f77a7a32ed161bc9713b48194b8048916bdd"
+      },
+      "source": "work/bear_boar_r1/boar_rest_r1.blend",
+      "source_sha256": "83d96b2dc32f0974410738111365d8ed0b76161e48d3c590e167b420a11e890c",
+      "scene": "work/animal_native_actions_r2/boar_native_actions_r2.blend",
+      "scene_sha256": "41bc69b8dd25dc0c13ea322b88b22e6c5787dd2c33dc94ebeadf874d1f42c145",
+      "geometry_sha256": "7a9678b242447ea2ae291a29fd951344d442249fcb6709de8a9e88ac7b344cc9",
+      "original_actions": {
+        "Armature|Armature|alerted": "d6e96e8dde7c6ab30e1b66bf8e3f4ad2d0b0a4ed819e680aeb188b10a5408eef",
+        "Armature|Armature|digging feeding": "fcb8a5854e236a48a73fba601d548dc850e5d6204fb6f200f9b3e895ea4c0713",
+        "Armature|Armature|laydown": "882c9d027d832a7aaadf7a05d23c20380ed40528531a8e31a08fecae3b96295c",
+        "Armature|Armature|observing": "2dae8749065e0e25d32288a85ffd0c81115474a16e006cd6f0462fcdfda52152",
+        "Armature|Armature|run": "71336809f3008203f2b02d70e85f829f7760b19f451cce6f431242e72b687483",
+        "Armature|Armature|sleeping": "eb1fbaf007d56b727107a3682cf5edd0c409d0b2b60ba53b46c1d0e52984241b",
+        "Armature|Armature|sniffing": "a220e02b35fede92e5c734f07eeef9fd6a5334d3690d08b3ceea196806d7e0ff",
+        "Armature|Armature|trot": "c2e290a3bff4b4e1f3a35715baa152996f53b061400cf8f352eb2782db7543f2",
+        "Armature|Armature|wake up": "1d5b87bd4ddbd0d91163b0db1e2d22f7a90b4bfb6dc539ff3c44dcc7858fc3d2",
+        "Armature|Armature|walk": "3a1b21fea6c5f3bef11fb467f4780891e3fcac89729f653d675de049818d44f0",
+        "Armature|Armature|wound": "9f9d887e33cc4cfea261619e22279a04f4816ed3d1e3c26e07995fb6ee9721cb",
+        "GROUND_LieDown": "b2492f175c41aa20ca5956f244abc9ca1cbd85c06d28fd92dcf88d9ef7632a0c",
+        "GROUND_LyingIdle": "858d709c27dfafb7c0e4a36951c2d501a2f1863be2af858b28144b0361e2ef3a",
+        "GROUND_Rise": "c5cbbf8300fd7667f43d228de577d4d420ecfd5deb9326a82b1abdd55c6df75f",
+        "NATIVE_LieDown": "882c9d027d832a7aaadf7a05d23c20380ed40528531a8e31a08fecae3b96295c",
+        "NATIVE_LyingIdle": "eb1fbaf007d56b727107a3682cf5edd0c409d0b2b60ba53b46c1d0e52984241b",
+        "NATIVE_Rise": "1d5b87bd4ddbd0d91163b0db1e2d22f7a90b4bfb6dc539ff3c44dcc7858fc3d2"
+      },
+      "source_original_action_count": 11,
+      "clips": [
+        {
+          "clip": "StandIdle",
+          "source_action": "Armature|Armature|observing",
+          "source_action_sha256": "2dae8749065e0e25d32288a85ffd0c81115474a16e006cd6f0462fcdfda52152",
+          "review_action": "REVIEW_StandIdle",
+          "ground_action": "REVIEW_GROUND_StandIdle",
+          "first": 1,
+          "last": 421,
+          "source_fps": 60.0,
+          "quarter_samples": 1681,
+          "source_min_z": -0.004213281907141209,
+          "max_root_lift": 0.006213281907141209,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "AlertIdle",
+          "source_action": "Armature|Armature|alerted",
+          "source_action_sha256": "d6e96e8dde7c6ab30e1b66bf8e3f4ad2d0b0a4ed819e680aeb188b10a5408eef",
+          "review_action": "REVIEW_AlertIdle",
+          "ground_action": "REVIEW_GROUND_AlertIdle",
+          "first": 1,
+          "last": 601,
+          "source_fps": 60.0,
+          "quarter_samples": 2401,
+          "source_min_z": -0.002765900921076536,
+          "max_root_lift": 0.004765900921076536,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "Walk",
+          "source_action": "Armature|Armature|walk",
+          "source_action_sha256": "3a1b21fea6c5f3bef11fb467f4780891e3fcac89729f653d675de049818d44f0",
+          "review_action": "REVIEW_Walk",
+          "ground_action": "REVIEW_GROUND_Walk",
+          "first": 1,
+          "last": 51,
+          "source_fps": 60.0,
+          "quarter_samples": 201,
+          "source_min_z": -0.0113222636282444,
+          "max_root_lift": 0.0133222636282444,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "Run",
+          "source_action": "Armature|Armature|run",
+          "source_action_sha256": "71336809f3008203f2b02d70e85f829f7760b19f451cce6f431242e72b687483",
+          "review_action": "REVIEW_Run",
+          "ground_action": "REVIEW_GROUND_Run",
+          "first": 1,
+          "last": 33,
+          "source_fps": 60.0,
+          "quarter_samples": 129,
+          "source_min_z": -0.10841637849807739,
+          "max_root_lift": 0.1104163784980774,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "Feeding",
+          "source_action": "Armature|Armature|digging feeding",
+          "source_action_sha256": "fcb8a5854e236a48a73fba601d548dc850e5d6204fb6f200f9b3e895ea4c0713",
+          "review_action": "REVIEW_Feeding",
+          "ground_action": "REVIEW_GROUND_Feeding",
+          "first": 1,
+          "last": 441,
+          "source_fps": 60.0,
+          "quarter_samples": 1761,
+          "source_min_z": -0.09323079138994217,
+          "max_root_lift": 0.09523079138994217,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "Sniffing",
+          "source_action": "Armature|Armature|sniffing",
+          "source_action_sha256": "a220e02b35fede92e5c734f07eeef9fd6a5334d3690d08b3ceea196806d7e0ff",
+          "review_action": "REVIEW_Sniffing",
+          "ground_action": "REVIEW_GROUND_Sniffing",
+          "first": 1,
+          "last": 431,
+          "source_fps": 60.0,
+          "quarter_samples": 1721,
+          "source_min_z": -0.002429298125207424,
+          "max_root_lift": 0.004429298125207424,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "PROPOSED original full library action"
+        },
+        {
+          "clip": "WoundInspect",
+          "source_action": "Armature|Armature|wound",
+          "source_action_sha256": "9f9d887e33cc4cfea261619e22279a04f4816ed3d1e3c26e07995fb6ee9721cb",
+          "review_action": "REVIEW_WoundInspect",
+          "ground_action": "REVIEW_GROUND_WoundInspect",
+          "first": 1,
+          "last": 251,
+          "source_fps": 60.0,
+          "quarter_samples": 1001,
+          "source_min_z": -0.015327384695410728,
+          "max_root_lift": 0.01732738469541073,
+          "contact_bound_status": "PASS_BELOW_12CM",
+          "status": "INSPECT_ONLY not classified as death/attack"
+        }
+      ],
+      "status": "PROPOSED offline human-authored library review; approved rest unchanged",
+      "boar_public_release": "BLOCKED"
+    }
+  },
+  "boar_donor_preparation": {
+    "animal": "boar",
+    "provenance": {
+      "pass": true,
+      "checked_art_inputs": [
+        "tools/animal_native_actions_r3_boar_death_probe.py",
+        "tools/bear_boar_prepare_r1.py",
+        "assets_src/pig_quaternius_r1/LICENSE.txt",
+        "assets_src/pig_quaternius_r1/Pig.blend",
+        "assets_src/pig_quaternius_r1/Pig.fbx",
+        "assets_src/boar_personal_review_r1/Boar.fbx",
+        "assets_src/boar_personal_review_r1/Boar.png",
+        "assets_src/boar_personal_review_r1/Boar_Hair.png"
+      ],
+      "registry_sha256": "c1d5c7627cfaf97b318914b18b560caecb6561c821effaca25895a67b9452ae3"
+    },
+    "scene": "work/animal_native_actions_r2/boar_death_probe_r3/boar_pig_death_probe.blend",
+    "scene_sha256": "9a967015c4125754017b375bfd9071b62dbc97728ad63b0e2ffb72c1af5ca0e4",
+    "original_scene": "work/animal_native_actions_r2/boar_native_actions_r2.blend",
+    "original_scene_sha256": "41bc69b8dd25dc0c13ea322b88b22e6c5787dd2c33dc94ebeadf874d1f42c145",
+    "geometry_sha256": "7a9678b242447ea2ae291a29fd951344d442249fcb6709de8a9e88ac7b344cc9",
+    "original_actions": {
+      "Armature|Armature|alerted": "d6e96e8dde7c6ab30e1b66bf8e3f4ad2d0b0a4ed819e680aeb188b10a5408eef",
+      "Armature|Armature|digging feeding": "fcb8a5854e236a48a73fba601d548dc850e5d6204fb6f200f9b3e895ea4c0713",
+      "Armature|Armature|laydown": "882c9d027d832a7aaadf7a05d23c20380ed40528531a8e31a08fecae3b96295c",
+      "Armature|Armature|observing": "2dae8749065e0e25d32288a85ffd0c81115474a16e006cd6f0462fcdfda52152",
+      "Armature|Armature|run": "71336809f3008203f2b02d70e85f829f7760b19f451cce6f431242e72b687483",
+      "Armature|Armature|sleeping": "eb1fbaf007d56b727107a3682cf5edd0c409d0b2b60ba53b46c1d0e52984241b",
+      "Armature|Armature|sniffing": "a220e02b35fede92e5c734f07eeef9fd6a5334d3690d08b3ceea196806d7e0ff",
+      "Armature|Armature|trot": "c2e290a3bff4b4e1f3a35715baa152996f53b061400cf8f352eb2782db7543f2",
+      "Armature|Armature|wake up": "1d5b87bd4ddbd0d91163b0db1e2d22f7a90b4bfb6dc539ff3c44dcc7858fc3d2",
+      "Armature|Armature|walk": "3a1b21fea6c5f3bef11fb467f4780891e3fcac89729f653d675de049818d44f0",
+      "Armature|Armature|wound": "9f9d887e33cc4cfea261619e22279a04f4816ed3d1e3c26e07995fb6ee9721cb",
+      "GROUND_LieDown": "b2492f175c41aa20ca5956f244abc9ca1cbd85c06d28fd92dcf88d9ef7632a0c",
+      "GROUND_LyingIdle": "858d709c27dfafb7c0e4a36951c2d501a2f1863be2af858b28144b0361e2ef3a",
+      "GROUND_Rise": "c5cbbf8300fd7667f43d228de577d4d420ecfd5deb9326a82b1abdd55c6df75f",
+      "NATIVE_LieDown": "882c9d027d832a7aaadf7a05d23c20380ed40528531a8e31a08fecae3b96295c",
+      "NATIVE_LyingIdle": "eb1fbaf007d56b727107a3682cf5edd0c409d0b2b60ba53b46c1d0e52984241b",
+      "NATIVE_Rise": "1d5b87bd4ddbd0d91163b0db1e2d22f7a90b4bfb6dc539ff3c44dcc7858fc3d2",
+      "REVIEW_AlertIdle": "d6e96e8dde7c6ab30e1b66bf8e3f4ad2d0b0a4ed819e680aeb188b10a5408eef",
+      "REVIEW_Feeding": "fcb8a5854e236a48a73fba601d548dc850e5d6204fb6f200f9b3e895ea4c0713",
+      "REVIEW_GROUND_AlertIdle": "290a0d3b1e357812d4207b21216255c248e61190da5c82c6616c0b0e15d944a3",
+      "REVIEW_GROUND_Feeding": "bdbb0bea77ad681b54cffc674c8337aded705d3bbe4af0e3647635e9a671c2f1",
+      "REVIEW_GROUND_Run": "f1a85d675da229483adc1806bb52f45eca035f14cce6d32f64e27b0697c7d568",
+      "REVIEW_GROUND_Sniffing": "076dd2e6afb49471a63bb313dc12106800dd6ed0562713c58285d35e98d8e20b",
+      "REVIEW_GROUND_StandIdle": "5f20372fb6f2ff2ed62ea0d632cdbbb866b7a8fdbebcb279750720984a36b7dd",
+      "REVIEW_GROUND_Walk": "356b037479140d8dcb4d69643bd068f1dbcc741bf1c87115e00357623eecc5fc",
+      "REVIEW_GROUND_WoundInspect": "dcb069afe2222104e3687cac4109d2fb042dfdc8d7d2881cc7c1c8941b92a380",
+      "REVIEW_Run": "71336809f3008203f2b02d70e85f829f7760b19f451cce6f431242e72b687483",
+      "REVIEW_Sniffing": "a220e02b35fede92e5c734f07eeef9fd6a5334d3690d08b3ceea196806d7e0ff",
+      "REVIEW_StandIdle": "2dae8749065e0e25d32288a85ffd0c81115474a16e006cd6f0462fcdfda52152",
+      "REVIEW_Walk": "3a1b21fea6c5f3bef11fb467f4780891e3fcac89729f653d675de049818d44f0",
+      "REVIEW_WoundInspect": "9f9d887e33cc4cfea261619e22279a04f4816ed3d1e3c26e07995fb6ee9721cb"
+    },
+    "donor": {
+      "source": "assets_src/pig_quaternius_r1/Pig.blend",
+      "sha256": "8aec801123f31ca475000c738287dcd075dda6be4c5650c03b5657d801a847ef",
+      "action": "Death",
+      "action_sha256": "fa7e8fbfa98e227306ec7d7063b9d7bad2decba5480525c5e8ac0dd9d1ce05bf",
+      "fps": 24,
+      "first": 0,
+      "last": 26,
+      "evaluated_bones": [
+        "root",
+        "FrontFoot.R",
+        "Body",
+        "FrontLeg.R",
+        "FrontUpLeg.R",
+        "FrontLowLeg.R",
+        "BackLeg.R",
+        "BackUpLeg.R",
+        "BackLowLeg.R",
+        "FrontLeg.L",
+        "FrontUpLeg.L",
+        "FrontLowLeg.L",
+        "BackLeg.L",
+        "BackUpLeg.L",
+        "BackLowLeg.L",
+        "Back",
+        "Shoulders",
+        "Neck",
+        "Head",
+        "Hips",
+        "Torso",
+        "BackFoot.R",
+        "FrontFoot.L",
+        "BackFoot.L"
+      ],
+      "mapping": {
+        "Hips": "Body",
+        "Spine": "Back",
+        "Spine1": "Shoulders",
+        "Neck": "Neck",
+        "Head": "Head",
+        "LEFT_Clavicle_AuxSHJnt": "FrontLeg.L",
+        "LEFT_FrontLeg_HipSHJnt": "FrontUpLeg.L",
+        "LEFT_FrontLeg_KneeSHJnt": "FrontLowLeg.L",
+        "LEFT_FrontLeg_AnkleSHJnt": "FrontFoot.L",
+        "LEFT_HindLeg_HipSHJnt": "BackUpLeg.L",
+        "LEFT_HindLeg_Knee1SHJnt": "BackLowLeg.L",
+        "LEFT_HindLeg_AnkleSHJnt": "BackFoot.L",
+        "RIGHT_Clavicle_AuxSHJnt": "FrontLeg.R",
+        "RIGHT_FrontLeg_HipSHJnt": "FrontUpLeg.R",
+        "RIGHT_FrontLeg_KneeSHJnt": "FrontLowLeg.R",
+        "RIGHT_FrontLeg_AnkleSHJnt": "FrontFoot.R",
+        "RIGHT_HindLeg_HipSHJnt": "BackUpLeg.R",
+        "RIGHT_HindLeg_Knee1SHJnt": "BackLowLeg.R",
+        "RIGHT_HindLeg_AnkleSHJnt": "BackFoot.R"
+      },
+      "translation_scale": 0.31195277409570144
+    },
+    "rotation_modes_preserved": {
+      "RL_BoneRoot": "QUATERNION",
+      "RootNode_0": "QUATERNION",
+      "SK_Boar_LOD0": "QUATERNION",
+      "Hips": "QUATERNION",
+      "Spine": "QUATERNION",
+      "Spine1": "QUATERNION",
+      "LEFT_Clavicle_AuxSHJnt": "QUATERNION",
+      "LEFT_FrontLeg_HipSHJnt": "QUATERNION",
+      "LEFT_FrontLeg_KneeSHJnt": "QUATERNION",
+      "LEFT_FrontLeg_AnkleSHJnt": "QUATERNION",
+      "LEFT_FrontLeg_BallSHJnt": "QUATERNION",
+      "LEFT_FrontLeg_BallSHJnt_end": "QUATERNION",
+      "RIGHT_Clavicle_AuxSHJnt": "QUATERNION",
+      "RIGHT_FrontLeg_HipSHJnt": "QUATERNION",
+      "RIGHT_FrontLeg_KneeSHJnt": "QUATERNION",
+      "RIGHT_FrontLeg_AnkleSHJnt": "QUATERNION",
+      "RIGHT_FrontLeg_BallSHJnt": "QUATERNION",
+      "RIGHT_FrontLeg_BallSHJnt_end": "QUATERNION",
+      "Neck": "QUATERNION",
+      "Neck_TopSHJnt": "QUATERNION",
+      "Head_JawSHJnt": "QUATERNION",
+      "Head_JawEndSHJnt": "QUATERNION",
+      "Head_JawEndSHJnt_end": "QUATERNION",
+      "Head": "QUATERNION",
+      "LEFT_Eye_01SHJnt": "QUATERNION",
+      "LEFT_Eye_01SHJnt_end": "QUATERNION",
+      "RIGHT_Eye_01SHJnt": "QUATERNION",
+      "RIGHT_Eye_01SHJnt_end": "QUATERNION",
+      "LEFT_UpperLip_AuxSHJnt": "QUATERNION",
+      "LEFT_UpperLip_AuxSHJnt_end": "QUATERNION",
+      "RIGHT_UpperLip_AuxSHJnt": "QUATERNION",
+      "RIGHT_UpperLip_AuxSHJnt_end": "QUATERNION",
+      "LEFT_Cheek_AuxSHJnt": "QUATERNION",
+      "LEFT_Cheek_AuxSHJnt_end": "QUATERNION",
+      "RIGHT_Cheek_AuxSHJnt": "QUATERNION",
+      "RIGHT_Cheek_AuxSHJnt_end": "QUATERNION",
+      "LEFT_Ear_01_01SHJnt": "QUATERNION",
+      "LEFT_Ear_01_02SHJnt": "QUATERNION",
+      "LEFT_Ear_01_03SHJnt": "QUATERNION",
+      "LEFT_Ear_01_03SHJnt_end": "QUATERNION",
+      "RIGHT_Ear_01_01SHJnt": "QUATERNION",
+      "RIGHT_Ear_01_02SHJnt": "QUATERNION",
+      "RIGHT_Ear_01_03SHJnt": "QUATERNION",
+      "RIGHT_Ear_01_03SHJnt_end": "QUATERNION",
+      "Nostril_01_01SHJnt": "QUATERNION",
+      "Nostril_01_02SHJnt": "QUATERNION",
+      "Nostril_01_03SHJnt": "QUATERNION",
+      "Nostril_01_03SHJnt_end": "QUATERNION",
+      "NeckWiggle_01_01SHJnt": "QUATERNION",
+      "NeckWiggle_01_02SHJnt": "QUATERNION",
+      "NeckWiggle_01_02SHJnt_end": "QUATERNION",
+      "SpineCrest_01_01SHJnt": "QUATERNION",
+      "SpineCrest_01_02SHJnt": "QUATERNION",
+      "SpineCrest_01_02SHJnt_end": "QUATERNION",
+      "LEFT_HindLeg_HipSHJnt": "QUATERNION",
+      "LEFT_HindLeg_Knee1SHJnt": "QUATERNION",
+      "LEFT_HindLeg_Knee2SHJnt": "QUATERNION",
+      "LEFT_HindLeg_AnkleSHJnt": "QUATERNION",
+      "LEFT_HindLeg_BallSHJnt": "QUATERNION",
+      "LEFT_HindLeg_BallSHJnt_end": "QUATERNION",
+      "RIGHT_HindLeg_HipSHJnt": "QUATERNION",
+      "RIGHT_HindLeg_Knee1SHJnt": "QUATERNION",
+      "RIGHT_HindLeg_Knee2SHJnt": "QUATERNION",
+      "RIGHT_HindLeg_AnkleSHJnt": "QUATERNION",
+      "RIGHT_HindLeg_BallSHJnt": "QUATERNION",
+      "RIGHT_HindLeg_BallSHJnt_end": "QUATERNION",
+      "Tail_01_01SHJnt": "QUATERNION",
+      "Tail_01_02SHJnt": "QUATERNION",
+      "Tail_01_03SHJnt": "QUATERNION",
+      "Tail_01_04SHJnt": "QUATERNION",
+      "Tail_01_05SHJnt": "QUATERNION",
+      "Tail_01_05SHJnt_end": "QUATERNION"
+    },
+    "scale_error": 0,
+    "non_root_translation_error": 0,
+    "status": "UNREVIEWED full-body donor probe; no replacement or motion acceptance; boar personal preview only",
+    "clips": [
+      {
+        "clip": "DeathSource",
+        "source_action": "Quaternius Pig.blend::Death (full-body retarget probe)",
+        "review_action": "PROBE_PIG_DEATH_COMPLETE",
+        "ground_action": "PROBE_PIG_DEATH_CONTACT",
+        "first": 1,
+        "last": 66,
+        "source_fps": 60,
+        "quarter_samples": 261,
+        "source_min_z": -0.03397733345627785,
+        "max_root_lift": 0.03597733345627785,
+        "contact_bound_status": "PASS_BELOW_12CM"
+      }
+    ]
+  },
+  "original_donor_probe_hash_equivalence": "R2 and mode-preserving R3 scenes byte-identical; all original target modes were already quaternion. R3 adds a preservation guard, not a claim of an observed R2 defect.",
+  "reopened_checks": [
+    {
+      "status": "PASS reopened saved scene at every displayed source-frame/view; original geometry/actions exact. No live/native-state acceptance.",
+      "provenance": {
+        "pass": true,
+        "checked_art_inputs": [
+          "tools/animal_native_actions_r6_audit.py",
+          "tools/bear_boar_prepare_r1.py"
+        ],
+        "registry_sha256": "63aef8d272c0f90f95cb7923ba14db6c2c21c1b090a63eec53fb981956ea5e8a"
+      },
+      "recipe_sha256": "9e858ab032f2fc2c79a0c1eefaafa003704eff942597abe3100ac5db7f962463",
+      "scene": "work/animal_native_actions_r2/bear_native_actions_r2.blend",
+      "scene_sha256": "68c27f924d89d9bbd33ba10779461c79725c6bcb84a3965324c5bd5c420c2b61",
+      "original_geometry_sha256": "f5302addb7dcfccb6dafe054734411a188134ee7fbb55ffb0cd923bb71e0aaee",
+      "original_actions_checked": 87,
+      "candidate_type": "exact original action copy",
+      "actions": [
+        {
+          "clip": "StandIdle",
+          "render_bank": "render_bear_r3_locomotion_full",
+          "manifest_sha256": "ba159533ed2ecdcd54af4488a1804d82349f3a600c315bffe2f799497a1f417b",
+          "rendered_view_samples_checked": 204,
+          "min_z": 0.001999995205551386,
+          "uv_min": [
+            0.248296320438385,
+            0.2225181758403778
+          ],
+          "uv_max": [
+            0.7517033219337463,
+            0.840595543384552
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "Walk",
+          "render_bank": "render_bear_r3_locomotion_full",
+          "manifest_sha256": "ba159533ed2ecdcd54af4488a1804d82349f3a600c315bffe2f799497a1f417b",
+          "rendered_view_samples_checked": 104,
+          "min_z": 0.0019999947398900986,
+          "uv_min": [
+            0.1902431845664978,
+            0.21472838521003723
+          ],
+          "uv_max": [
+            0.8097564578056335,
+            0.8033925294876099
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "Run",
+          "render_bank": "render_bear_r3_locomotion_full",
+          "manifest_sha256": "ba159533ed2ecdcd54af4488a1804d82349f3a600c315bffe2f799497a1f417b",
+          "rendered_view_samples_checked": 36,
+          "min_z": 0.001999989151954651,
+          "uv_min": [
+            0.1568649560213089,
+            0.20700831711292267
+          ],
+          "uv_max": [
+            0.8431346416473389,
+            0.8950806260108948
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "LookAround",
+          "render_bank": "render_bear_r5_secondary_full",
+          "manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+          "rendered_view_samples_checked": 404,
+          "min_z": 0.001999993808567524,
+          "uv_min": [
+            0.18182334303855896,
+            0.22180478274822235
+          ],
+          "uv_max": [
+            0.81817626953125,
+            0.8500505685806274
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "LookAround2",
+          "render_bank": "render_bear_r5_secondary_full",
+          "manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+          "rendered_view_samples_checked": 404,
+          "min_z": 0.0019999947398900986,
+          "uv_min": [
+            0.2511257827281952,
+            0.2219344973564148
+          ],
+          "uv_max": [
+            0.7488738298416138,
+            0.8774842023849487
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "Feeding",
+          "render_bank": "render_bear_r5_secondary_full",
+          "manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+          "rendered_view_samples_checked": 444,
+          "min_z": 0.001999981701374054,
+          "uv_min": [
+            0.22479429841041565,
+            0.21815185248851776
+          ],
+          "uv_max": [
+            0.7752052545547485,
+            0.8416494131088257
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "AttackHigh",
+          "render_bank": "render_bear_r5_secondary_full",
+          "manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+          "rendered_view_samples_checked": 184,
+          "min_z": 0.0019999919459223747,
+          "uv_min": [
+            0.050000011920928955,
+            0.3165004253387451
+          ],
+          "uv_max": [
+            0.9499996900558472,
+            0.8849536180496216
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "AttackLow",
+          "render_bank": "render_bear_r5_secondary_full",
+          "manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+          "rendered_view_samples_checked": 242,
+          "min_z": 0.001999990548938513,
+          "uv_min": [
+            0.18930119276046753,
+            0.20747290551662445
+          ],
+          "uv_max": [
+            0.8106985092163086,
+            0.9068737030029297
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "DeathSource",
+          "render_bank": "render_bear_r5_secondary_full",
+          "manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+          "rendered_view_samples_checked": 84,
+          "min_z": 0.001999996602535248,
+          "uv_min": [
+            0.05132302641868591,
+            0.17467781901359558
+          ],
+          "uv_max": [
+            0.948676586151123,
+            0.8299504518508911
+          ],
+          "source_bound_status": "FAILED_SOURCE_BOUND_RETAINED"
+        },
+        {
+          "clip": "SitDown",
+          "render_bank": "render_bear_r5_secondary_full",
+          "manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+          "rendered_view_samples_checked": 242,
+          "min_z": 0.001999884843826294,
+          "uv_min": [
+            0.14509114623069763,
+            0.22275550663471222
+          ],
+          "uv_max": [
+            0.8549084663391113,
+            0.9498605728149414
+          ],
+          "source_bound_status": "FAILED_SOURCE_BOUND_RETAINED"
+        },
+        {
+          "clip": "SittingIdle",
+          "render_bank": "render_bear_r5_secondary_full",
+          "manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+          "rendered_view_samples_checked": 304,
+          "min_z": 0.0020000040531158447,
+          "uv_min": [
+            0.3143571615219116,
+            0.29632991552352905
+          ],
+          "uv_max": [
+            0.6856424808502197,
+            0.9353072643280029
+          ],
+          "source_bound_status": "FAILED_SOURCE_BOUND_RETAINED"
+        },
+        {
+          "clip": "SitRise",
+          "render_bank": "render_bear_r5_secondary_full",
+          "manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+          "rendered_view_samples_checked": 304,
+          "min_z": 0.0019999146461486816,
+          "uv_min": [
+            0.13394203782081604,
+            0.19281074404716492
+          ],
+          "uv_max": [
+            0.8660576343536377,
+            0.9411371946334839
+          ],
+          "source_bound_status": "FAILED_SOURCE_BOUND_RETAINED"
+        }
+      ],
+      "preserved_source_bound_failures": [
+        "DeathSource",
+        "SitDown",
+        "SittingIdle",
+        "SitRise"
+      ],
+      "coverage_limit": "Native eight-facings export, all fractional contacts, cadence/age/alternate mapping and live behavior remain open."
+    },
+    {
+      "status": "PASS reopened saved scene at every displayed source-frame/view; original geometry/actions exact. No live/native-state acceptance.",
+      "provenance": {
+        "pass": true,
+        "checked_art_inputs": [
+          "tools/animal_native_actions_r4_audit.py",
+          "tools/bear_boar_prepare_r1.py"
+        ],
+        "registry_sha256": "344b3ece384e114e74fb3b04506b944ddead922fe059adfe8d478f9743ed7cf2"
+      },
+      "recipe_sha256": "cd01783fa79df4b24174961854da5f648ded6ce923e5c2e00e81376e8c639f79",
+      "scene": "work/animal_native_actions_r2/boar_native_actions_r2.blend",
+      "scene_sha256": "41bc69b8dd25dc0c13ea322b88b22e6c5787dd2c33dc94ebeadf874d1f42c145",
+      "original_geometry_sha256": "7a9678b242447ea2ae291a29fd951344d442249fcb6709de8a9e88ac7b344cc9",
+      "original_actions_checked": 17,
+      "actions": [
+        {
+          "clip": "StandIdle",
+          "render_bank": "render_boar_locomotion_wound_full",
+          "manifest_sha256": "e0e75d8cce1b79c2b80d2a5048e2ce38bea2dc894c59b06a42171b498da9e3bf",
+          "rendered_view_samples_checked": 422,
+          "min_z": 0.0019999993965029716,
+          "uv_min": [
+            0.23131060600280762,
+            0.2778776288032532
+          ],
+          "uv_max": [
+            0.7686886787414551,
+            0.7313802242279053
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "Walk",
+          "render_bank": "render_boar_locomotion_wound_full",
+          "manifest_sha256": "e0e75d8cce1b79c2b80d2a5048e2ce38bea2dc894c59b06a42171b498da9e3bf",
+          "rendered_view_samples_checked": 52,
+          "min_z": 0.0019999993965029716,
+          "uv_min": [
+            0.24788853526115417,
+            0.2396833896636963
+          ],
+          "uv_max": [
+            0.7521108388900757,
+            0.7205978631973267
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "Run",
+          "render_bank": "render_boar_locomotion_wound_full",
+          "manifest_sha256": "e0e75d8cce1b79c2b80d2a5048e2ce38bea2dc894c59b06a42171b498da9e3bf",
+          "rendered_view_samples_checked": 34,
+          "min_z": 0.0019999854266643524,
+          "uv_min": [
+            0.17506280541419983,
+            0.22868727147579193
+          ],
+          "uv_max": [
+            0.8249364495277405,
+            0.7663326263427734
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "WoundInspect",
+          "render_bank": "render_boar_locomotion_wound_full",
+          "manifest_sha256": "e0e75d8cce1b79c2b80d2a5048e2ce38bea2dc894c59b06a42171b498da9e3bf",
+          "rendered_view_samples_checked": 252,
+          "min_z": 0.001999998465180397,
+          "uv_min": [
+            0.23148232698440552,
+            0.2053920030593872
+          ],
+          "uv_max": [
+            0.7685170769691467,
+            0.7542153596878052
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "AlertIdle",
+          "render_bank": "render_boar_r3_secondary_full",
+          "manifest_sha256": "c4eb70b957d764e4181bd63fca77ae26dbf3e111770fdae5aa6f44870b457202",
+          "rendered_view_samples_checked": 602,
+          "min_z": 0.0019999996293336153,
+          "uv_min": [
+            0.246687650680542,
+            0.27836331725120544
+          ],
+          "uv_max": [
+            0.7533116936683655,
+            0.7341604828834534
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "Feeding",
+          "render_bank": "render_boar_r3_secondary_full",
+          "manifest_sha256": "c4eb70b957d764e4181bd63fca77ae26dbf3e111770fdae5aa6f44870b457202",
+          "rendered_view_samples_checked": 442,
+          "min_z": 0.001999925822019577,
+          "uv_min": [
+            0.2554049789905548,
+            0.2755071222782135
+          ],
+          "uv_max": [
+            0.7445944547653198,
+            0.727725625038147
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        },
+        {
+          "clip": "Sniffing",
+          "render_bank": "render_boar_r3_secondary_full",
+          "manifest_sha256": "c4eb70b957d764e4181bd63fca77ae26dbf3e111770fdae5aa6f44870b457202",
+          "rendered_view_samples_checked": 432,
+          "min_z": 0.0019999996293336153,
+          "uv_min": [
+            0.21549269556999207,
+            0.27824971079826355
+          ],
+          "uv_max": [
+            0.7845066785812378,
+            0.8401862382888794
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        }
+      ],
+      "preserved_source_bound_failures": [],
+      "coverage_limit": "Native eight-facings export, all fractional contacts, cadence/age/alternate mapping and live behavior remain open."
+    },
+    {
+      "status": "PASS reopened saved scene at every displayed source-frame/view; original geometry/actions exact. No live/native-state acceptance.",
+      "provenance": {
+        "pass": true,
+        "checked_art_inputs": [
+          "tools/animal_native_actions_r6_audit.py",
+          "tools/bear_boar_prepare_r1.py"
+        ],
+        "registry_sha256": "63aef8d272c0f90f95cb7923ba14db6c2c21c1b090a63eec53fb981956ea5e8a"
+      },
+      "recipe_sha256": "9e858ab032f2fc2c79a0c1eefaafa003704eff942597abe3100ac5db7f962463",
+      "scene": "work/animal_native_actions_r2/boar_death_probe_r3/boar_pig_death_probe.blend",
+      "scene_sha256": "9a967015c4125754017b375bfd9071b62dbc97728ad63b0e2ffb72c1af5ca0e4",
+      "original_geometry_sha256": "7a9678b242447ea2ae291a29fd951344d442249fcb6709de8a9e88ac7b344cc9",
+      "original_actions_checked": 31,
+      "candidate_type": "full-body donor retarget, not original action copy",
+      "actions": [
+        {
+          "clip": "DeathSource",
+          "render_bank": "render_boar_r7_donor_probe_full",
+          "manifest_sha256": "0fee075df6685702f2063a4255e075506760c0578bc095aa0e2d0ea68e7bbe11",
+          "rendered_view_samples_checked": 68,
+          "min_z": 0.0019999993965029716,
+          "uv_min": [
+            0.18281763792037964,
+            0.2696050703525543
+          ],
+          "uv_max": [
+            0.8171817064285278,
+            0.7801691293716431
+          ],
+          "source_bound_status": "PASS_BELOW_12CM"
+        }
+      ],
+      "preserved_source_bound_failures": [],
+      "coverage_limit": "Native eight-facings export, all fractional contacts, cadence/age/alternate mapping and live behavior remain open."
+    }
+  ],
+  "review_storage": "Downloads/Byzantine Animal Actions R2",
+  "review_batches": [
+    {
+      "folder": "bear_locomotion",
+      "review_manifest_sha256": "0e8ed175a19889f1eb9a6e8564a45233365d012ccca65333d865703eccc2c200",
+      "source_manifest": "work/animal_native_actions_r2/render_bear_r3_locomotion_full/manifest.json",
+      "source_manifest_sha256": "ba159533ed2ecdcd54af4488a1804d82349f3a600c315bffe2f799497a1f417b",
+      "scene_sha256": "68c27f924d89d9bbd33ba10779461c79725c6bcb84a3965324c5bd5c420c2b61",
+      "frames": 344,
+      "outputs": [
+        {
+          "clip": "StandIdle",
+          "source_action": "RigRoot|Stand_Breathing_01|Animation Base Layer",
+          "source_frames_per_view": 102,
+          "gif": "standidle_two_views.gif",
+          "gif_sha256": "80748b15816ee013c61896873ef690964289c668535e5db8b1ca561fbb08daeb",
+          "decoded_frames": 102,
+          "decoded_ms": 3400,
+          "review_repeat_cycles": 1,
+          "board": "standidle_phases.jpg",
+          "board_sha256": "b6e37bf7b9959e810183b58112ff63357f0f3458cce8f60ed2dcb1eb4505d2e4",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "Walk",
+          "source_action": "RigRoot|Walk|Animation Base Layer",
+          "source_frames_per_view": 52,
+          "gif": "walk_two_views.gif",
+          "gif_sha256": "3cd479939982db154296a1c0abbf09d2bd8093f92fbbf522f2cb4abc8e33cbc9",
+          "decoded_frames": 104,
+          "decoded_ms": 3470,
+          "review_repeat_cycles": 2,
+          "board": "walk_phases.jpg",
+          "board_sha256": "21e81d8d086e762e8a00a5d58b2cb7b57fc38420964f309f88ac766501fbaae8",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "Run",
+          "source_action": "RigRoot|Run|Animation Base Layer",
+          "source_frames_per_view": 18,
+          "gif": "run_two_views.gif",
+          "gif_sha256": "897343e6f2b0cedc941a7270d6e28115ec3ce4387e85b2a1d046d2207ca69501",
+          "decoded_frames": 90,
+          "decoded_ms": 3000,
+          "review_repeat_cycles": 5,
+          "board": "run_phases.jpg",
+          "board_sha256": "f35f95fd5d8fa76338b4457f4d10c0a0fec4bd5387658f3a449bd69cbc587ee0",
+          "classification": "PROPOSED native action"
+        }
+      ]
+    },
+    {
+      "folder": "bear_secondary",
+      "review_manifest_sha256": "dad84cbfb885938f74fd6a3e9182712cf90998ea0ebc579dc6e63a10a523fdea",
+      "source_manifest": "work/animal_native_actions_r2/render_bear_r5_secondary_full/manifest.json",
+      "source_manifest_sha256": "217c8f2a679a98eeeba154180ae71b16fbba34902f51f252bb04476330e426e2",
+      "scene_sha256": "68c27f924d89d9bbd33ba10779461c79725c6bcb84a3965324c5bd5c420c2b61",
+      "frames": 2612,
+      "outputs": [
+        {
+          "clip": "LookAround",
+          "source_action": "RigRoot|Stand_Idle_01|Animation Base Layer",
+          "source_frames_per_view": 202,
+          "gif": "lookaround_two_views.gif",
+          "gif_sha256": "5d207b9b84eeeb6acc790bed5f5efb155bf7c40433a7e9925fcd062763f83922",
+          "decoded_frames": 202,
+          "decoded_ms": 6730,
+          "review_repeat_cycles": 1,
+          "board": "lookaround_phases.jpg",
+          "board_sha256": "aac7d91c51934d71aad6d6670d7cc19173eee205f7a8130919d610096297ad65",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "LookAround2",
+          "source_action": "RigRoot|Stand_Idle_02|Animation Base Layer",
+          "source_frames_per_view": 202,
+          "gif": "lookaround2_two_views.gif",
+          "gif_sha256": "ef269973294f87786ac334e5e9580922c6a1ef450e1886b8e6787d20463a36af",
+          "decoded_frames": 202,
+          "decoded_ms": 6730,
+          "review_repeat_cycles": 1,
+          "board": "lookaround2_phases.jpg",
+          "board_sha256": "c99cb1053e05073fd125b9eec3cb3cd4c56d78b36e8f55fd6e383b2b307ac53c",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "Feeding",
+          "source_action": "RigRoot|Stand_Eating_01|Animation Base Layer",
+          "source_frames_per_view": 222,
+          "gif": "feeding_two_views.gif",
+          "gif_sha256": "c2e12f325b965b8826662b1142474ab0698ef5015b8b59e2b4bd04c2c2296e0c",
+          "decoded_frames": 222,
+          "decoded_ms": 7400,
+          "review_repeat_cycles": 1,
+          "board": "feeding_phases.jpg",
+          "board_sha256": "92bd354a8f88c03ab55747f63513f18f75b054ddcebd767aaee87676e3971f74",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "AttackHigh",
+          "source_action": "RigRoot|Attack_StandAngry_01_High|Animation Base Layer",
+          "source_frames_per_view": 92,
+          "gif": "attackhigh_two_views.gif",
+          "gif_sha256": "cf67d94b0a68c7c49e78ade578492193b96c01d57c480e9f0d6b709a9ddb2fe1",
+          "decoded_frames": 92,
+          "decoded_ms": 3070,
+          "review_repeat_cycles": 1,
+          "board": "attackhigh_phases.jpg",
+          "board_sha256": "ba5c6d44ae5ae8e06cad7908b689d5868d4a149976fb735a31226d7eb9255f51",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "AttackLow",
+          "source_action": "RigRoot|Attack_StandAngry_01_Low|Animation Base Layer",
+          "source_frames_per_view": 121,
+          "gif": "attacklow_two_views.gif",
+          "gif_sha256": "1914d305ce588b2b70641c03a63ba4f36ab09cd48693b9b7f9eec1014ee4af5c",
+          "decoded_frames": 121,
+          "decoded_ms": 4030,
+          "review_repeat_cycles": 1,
+          "board": "attacklow_phases.jpg",
+          "board_sha256": "3727d853deefd729811c892850661fd173bc0a82fe46de95e752f78757063131",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "DeathSource",
+          "source_action": "RigRoot|Death_Stand_R01|Animation Base Layer",
+          "source_frames_per_view": 42,
+          "gif": "deathsource_two_views.gif",
+          "gif_sha256": "e3c13c9b083b07d1e04ff1941e20eb716bd879fb5ad2183c9e5c3e8f2fd3d9ac",
+          "decoded_frames": 72,
+          "decoded_ms": 2400,
+          "review_repeat_cycles": 1,
+          "board": "deathsource_phases.jpg",
+          "board_sha256": "b9d57b81ddc12c709cf641a3986246cf4b1c8d3a43d4b8f34e7052c0a15b3292",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "SitDown",
+          "source_action": "RigRoot|Trans_Stand_to_Sitting|Animation Base Layer",
+          "source_frames_per_view": 121,
+          "gif": "sitdown_two_views.gif",
+          "gif_sha256": "ff843865d70c7c5729c76ce00f812090ba73ee2778c308f12608665b6295f8bc",
+          "decoded_frames": 121,
+          "decoded_ms": 4030,
+          "review_repeat_cycles": 1,
+          "board": "sitdown_phases.jpg",
+          "board_sha256": "fb53f68d1208828334677b207b27a2aa71d6e2948b0693835c58ced82244c804",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "SittingIdle",
+          "source_action": "RigRoot|Sitting_Breathing_01|Animation Base Layer",
+          "source_frames_per_view": 152,
+          "gif": "sittingidle_two_views.gif",
+          "gif_sha256": "2798fd2d56ff9a8309e945df6b237108ca516c48c97d9f21f41691aaa1f5295b",
+          "decoded_frames": 152,
+          "decoded_ms": 5070,
+          "review_repeat_cycles": 1,
+          "board": "sittingidle_phases.jpg",
+          "board_sha256": "12f909502586ce6f2fed18a6a0cb9a85bb288f84983d8cda57d0285cd631e3de",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "SitRise",
+          "source_action": "RigRoot|Trans_Sitting_to_Stand|Animation Base Layer",
+          "source_frames_per_view": 152,
+          "gif": "sitrise_two_views.gif",
+          "gif_sha256": "6ff519e59ae1dec5b8b8778cadf7652a2601191574d323c0acab00a782204244",
+          "decoded_frames": 152,
+          "decoded_ms": 5070,
+          "review_repeat_cycles": 1,
+          "board": "sitrise_phases.jpg",
+          "board_sha256": "83119ed53e2b98e2e001f95ef82569df345772b066c95e3166cffd3c55fe2d58",
+          "classification": "PROPOSED native action"
+        }
+      ]
+    },
+    {
+      "folder": "boar_locomotion",
+      "review_manifest_sha256": "da37630936298ea0004776f47223f79d9cd3c345c61bfaeaac2b819d69339824",
+      "source_manifest": "work/animal_native_actions_r2/render_boar_locomotion_wound_full/manifest.json",
+      "source_manifest_sha256": "e0e75d8cce1b79c2b80d2a5048e2ce38bea2dc894c59b06a42171b498da9e3bf",
+      "scene_sha256": "41bc69b8dd25dc0c13ea322b88b22e6c5787dd2c33dc94ebeadf874d1f42c145",
+      "frames": 760,
+      "outputs": [
+        {
+          "clip": "StandIdle",
+          "source_action": "Armature|Armature|observing",
+          "source_frames_per_view": 211,
+          "gif": "standidle_two_views.gif",
+          "gif_sha256": "b657c10093a856a40885345ed0a518ab177884305becb0420b77f3f6029d7440",
+          "decoded_frames": 211,
+          "decoded_ms": 7030,
+          "review_repeat_cycles": 1,
+          "board": "standidle_phases.jpg",
+          "board_sha256": "724a3c0ab60a03a6445c8594393a7b51fca2d46a9515488f6c8de477d0d6f07e",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "Walk",
+          "source_action": "Armature|Armature|walk",
+          "source_frames_per_view": 26,
+          "gif": "walk_two_views.gif",
+          "gif_sha256": "32c3ed359d61a4701da26dbb68610c16bf674b844645938de0d9dd2c3dba9707",
+          "decoded_frames": 78,
+          "decoded_ms": 2600,
+          "review_repeat_cycles": 3,
+          "board": "walk_phases.jpg",
+          "board_sha256": "185800e3311c455a84fb79fde449c48b469f73aabbbcb9f2b1985d201a374b2e",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "Run",
+          "source_action": "Armature|Armature|run",
+          "source_frames_per_view": 17,
+          "gif": "run_two_views.gif",
+          "gif_sha256": "95a3d3e64c70341442cbba0ccc1630af91b8b9fed07b561070555e4bdcb6e02f",
+          "decoded_frames": 85,
+          "decoded_ms": 2830,
+          "review_repeat_cycles": 5,
+          "board": "run_phases.jpg",
+          "board_sha256": "df7773f050e5650aada5c369d57835595045a613a679c83b684358dab7e9dd86",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "WoundInspect",
+          "source_action": "Armature|Armature|wound",
+          "source_frames_per_view": 126,
+          "gif": "woundinspect_two_views.gif",
+          "gif_sha256": "d027191bbd59751bef75c59e37d2c567071ac764b60b0feb4813a8222e02e448",
+          "decoded_frames": 126,
+          "decoded_ms": 4200,
+          "review_repeat_cycles": 1,
+          "board": "woundinspect_phases.jpg",
+          "board_sha256": "6ea268aae589cfa928d1de29bfb23ab244515a3fd53643025016b62087dab55f",
+          "classification": "standing hit reaction, NOT death or attack"
+        }
+      ]
+    },
+    {
+      "folder": "boar_secondary",
+      "review_manifest_sha256": "8c02f018eea4df7f1579d57e453b2734216a8d672aa9d78abe06f4f502db135d",
+      "source_manifest": "work/animal_native_actions_r2/render_boar_r3_secondary_full/manifest.json",
+      "source_manifest_sha256": "c4eb70b957d764e4181bd63fca77ae26dbf3e111770fdae5aa6f44870b457202",
+      "scene_sha256": "41bc69b8dd25dc0c13ea322b88b22e6c5787dd2c33dc94ebeadf874d1f42c145",
+      "frames": 1476,
+      "outputs": [
+        {
+          "clip": "AlertIdle",
+          "source_action": "Armature|Armature|alerted",
+          "source_frames_per_view": 301,
+          "gif": "alertidle_two_views.gif",
+          "gif_sha256": "644ac2fb73a82222528849e697a1701cd6d207139cff243681a182decc3047c2",
+          "decoded_frames": 301,
+          "decoded_ms": 10030,
+          "review_repeat_cycles": 1,
+          "board": "alertidle_phases.jpg",
+          "board_sha256": "15a6f24481f1b16a46549296ed6524f2aa4b0d156f16ebb0c8b8a297d004d891",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "Feeding",
+          "source_action": "Armature|Armature|digging feeding",
+          "source_frames_per_view": 221,
+          "gif": "feeding_two_views.gif",
+          "gif_sha256": "697c01fe62764af30f1ef5203cf6b31985d4472c58cc75779ebce5ddecbb3b5e",
+          "decoded_frames": 221,
+          "decoded_ms": 7370,
+          "review_repeat_cycles": 1,
+          "board": "feeding_phases.jpg",
+          "board_sha256": "894313d98f485feaecbfb4e3cc617591d662a63d6f76267bd90c6fb4ff5578c5",
+          "classification": "PROPOSED native action"
+        },
+        {
+          "clip": "Sniffing",
+          "source_action": "Armature|Armature|sniffing",
+          "source_frames_per_view": 216,
+          "gif": "sniffing_two_views.gif",
+          "gif_sha256": "912a0c639ee57584b704784491cb9692271ef00eef6e7f3f6223c8e9dbe7be24",
+          "decoded_frames": 216,
+          "decoded_ms": 7200,
+          "review_repeat_cycles": 1,
+          "board": "sniffing_phases.jpg",
+          "board_sha256": "b2b3c474e0d8678b6a109822fafcb7d33e25c9e64ccb67595e44f222c3442b69",
+          "classification": "PROPOSED native action"
+        }
+      ]
+    },
+    {
+      "folder": "boar_death_probe",
+      "review_manifest_sha256": "7a445a3ddcc57aac61f4605a4b0238f12d37706b3f2d22cf07a7b8d1d571a8b9",
+      "source_manifest": "work/animal_native_actions_r2/render_boar_r7_donor_probe_full/manifest.json",
+      "source_manifest_sha256": "0fee075df6685702f2063a4255e075506760c0578bc095aa0e2d0ea68e7bbe11",
+      "scene_sha256": "9a967015c4125754017b375bfd9071b62dbc97728ad63b0e2ffb72c1af5ca0e4",
+      "frames": 68,
+      "outputs": [
+        {
+          "clip": "DeathSource",
+          "source_action": "Quaternius Pig.blend::Death (full-body retarget probe)",
+          "source_frames_per_view": 34,
+          "gif": "deathsource_two_views.gif",
+          "gif_sha256": "b7bcf6199c535fc010963fe43d5df55db6bdb019acd4d894627019dd292b00c2",
+          "decoded_frames": 64,
+          "decoded_ms": 2130,
+          "review_repeat_cycles": 1,
+          "board": "deathsource_phases.jpg",
+          "board_sha256": "9934a5fe591969c7fab450a493077b0af4a3983798fb9c68f15518f5786ce1c0",
+          "classification": "PROPOSED native action"
+        }
+      ]
+    }
+  ],
+  "full_native_render_frames": 5192,
+  "full_donor_render_frames": 68,
+  "raw_rgba_frames_hashed_and_pixel_crop_checked": 5260,
+  "retained_failures": [
+    {
+      "path": "work/animal_native_actions_r2/bear_locomotion.log",
+      "sha256": "2a08d5208ebd4b730b221614dd3beb4b498a414750f2f661e451532a682071b0"
+    },
+    {
+      "path": "work/animal_native_actions_r2/bear_secondary_r3.log",
+      "sha256": "bd878110037217b2be557f532b2a4122d426c28c138a8b7d6dcfec76d6ae83ce"
+    },
+    {
+      "path": "work/animal_native_actions_r2/camera_red_green.log",
+      "sha256": "28d667f9b87fb0eff848a1f2cba627145c1ee167c0e78602de7027b82c579669"
+    }
+  ],
+  "retained_partial_banks": [
+    {
+      "folder": "work/animal_native_actions_r2/render_bear_locomotion_full",
+      "partial_frames": 248,
+      "inventory": "work/animal_native_actions_r2/render_bear_locomotion_full_retained_inventory.json",
+      "inventory_sha256": "3938a70dab0b187dbe1d742452d89cb9e3ef186a1903ff1ee84742c4436a5d44",
+      "status": "FAILED crop; incomplete bank, not delivered as complete"
+    },
+    {
+      "folder": "work/animal_native_actions_r2/render_bear_r3_secondary_full",
+      "partial_frames": 880,
+      "inventory": "work/animal_native_actions_r2/render_bear_r3_secondary_full_retained_inventory.json",
+      "inventory_sha256": "1fc6a67e5200d826664553a9121abba79960d8d6a4e49d27348610bbe47922e0",
+      "status": "FAILED crop; incomplete bank, not delivered as complete"
+    }
+  ],
+  "camera_regression": {
+    "provenance": {
+      "pass": true,
+      "checked_art_inputs": [
+        "tools/animal_native_actions_r3_camera_regression.py",
+        "tools/animal_native_actions_r2_render.py",
+        "tools/animal_native_actions_r4_render.py"
+      ],
+      "registry_sha256": "86d0fd65cf39e04857dd6646c86c938231a19a5f8fa61c6e7e8350d0c189855e"
+    },
+    "status": "PASS actual renderer expression regression; no native/live acceptance",
+    "witness": "Bear Walk source frame45",
+    "original_scene_sha256": "68c27f924d89d9bbd33ba10779461c79725c6bcb84a3965324c5bd5c420c2b61",
+    "horizontal_native_motion": [
+      0.04588095098733902,
+      -1.5532712936401367,
+      0.0
+    ],
+    "views": [
+      {
+        "azimuth": 45,
+        "baseline_r2": {
+          "crop_pass": false,
+          "uv_min": [
+            0.0027245283126831055,
+            0.16558514535427094
+          ],
+          "uv_max": [
+            0.5168830156326294,
+            0.6583468317985535
+          ]
+        },
+        "candidate_r3": {
+          "crop_pass": true,
+          "uv_min": [
+            0.24497142434120178,
+            0.2940819263458252
+          ],
+          "uv_max": [
+            0.7591299414634705,
+            0.7868435978889465
+          ]
+        }
+      },
+      {
+        "azimuth": 135,
+        "baseline_r2": {
+          "crop_pass": true,
+          "uv_min": [
+            0.019859399646520615,
+            0.3557245135307312
+          ],
+          "uv_max": [
+            0.482401579618454,
+            0.9102948904037476
+          ]
+        },
+        "candidate_r3": {
+          "crop_pass": true,
+          "uv_min": [
+            0.2768528461456299,
+            0.23460114002227783
+          ],
+          "uv_max": [
+            0.7393950819969177,
+            0.789171576499939
+          ]
+        }
+      },
+      {
+        "azimuth": 225,
+        "baseline_r2": {
+          "crop_pass": false,
+          "uv_min": [
+            0.48311659693717957,
+            0.3979058861732483
+          ],
+          "uv_max": [
+            0.9972749948501587,
+            0.9023954272270203
+          ]
+        },
+        "candidate_r3": {
+          "crop_pass": true,
+          "uv_min": [
+            0.2408698946237564,
+            0.2694091200828552
+          ],
+          "uv_max": [
+            0.7550283074378967,
+            0.7738986611366272
+          ]
+        }
+      },
+      {
+        "azimuth": 315,
+        "baseline_r2": {
+          "crop_pass": true,
+          "uv_min": [
+            0.517598569393158,
+            0.17451749742031097
+          ],
+          "uv_max": [
+            0.9801408052444458,
+            0.665031373500824
+          ]
+        },
+        "candidate_r3": {
+          "crop_pass": true,
+          "uv_min": [
+            0.26060494780540466,
+            0.29564082622528076
+          ],
+          "uv_max": [
+            0.7231472134590149,
+            0.7861546874046326
+          ]
+        }
+      }
+    ]
+  },
+  "boar_release": "BLOCKED personal-use-only page/CC-BY metadata conflict remains. No public assets shipped.",
+  "review_method": "Complete two-angle GIFs plus inspected five-phase sheets, decoded frame/duration and raw-pixel hashes. Native cadence, eight-facings coverage, all fractional contacts, loop seams, anatomy and author verdict are separate gates.",
+  "next_gaps": [
+    "Boar attack/behavior and carrier decision",
+    "Deer/stag arrow deaths",
+    "Wolf native upright-sitting coverage",
+    "Native gazelle fawn/sex routing and art",
+    "Exact carrier/state/facing/alternate/shadow mapping, approved sprite export and author live QA"
+  ]
+}

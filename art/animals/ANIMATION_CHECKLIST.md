@@ -45,7 +45,7 @@ off merely because a file exists or an offline clip was approved.
 - [ ] **Arrow death:** full hit/fall/settle sequence and its arrow-bearing corpse
   where native art calls for this. Arrow position/size must follow the body.
 - [ ] **Corpse hold:** stable, grounded final pose for both death routes; correct
-  blood/arrow/shadow visibility and correct removal. This is a render state, not
+  blood/arrow/shadow visibility. No corpse-removal animation is in scope. This is a render state, not
   necessarily another moving clip.
 
 Lie-down/get-up/corpse hold are art segments which may share native groups, not
@@ -68,6 +68,9 @@ requests, even when the engine does not give that segment a separate name.
   including death bands. Supply every requested juvenile action with suitable
   proportions and no adult antlers; prove how native age/sex maps to deer/stag.
   Do not use the current provisional two-entry cosmetic bag as that proof.
+  Wolf juvenile animation is NOT required by current audited wolf/hyena artwork;
+  do not create pups without new evidence and author direction. Bear/boar young
+  likewise have no established requirement. This item applies to gazelle young.
 - [ ] **Any observed feeding/corpse-consumption/harvest stages:** classify the
   actual carrier requests. Bear/boar feeding source clips are available, but
   feeding is not yet proved mandatory for their unchosen carriers. Do not invent
@@ -83,18 +86,18 @@ receipts can be superseded by later correction rounds; follow the links below.
 
 | Action | Wolf | Deer | Stag | Bear | Boar |
 |---|---|---|---|---|---|
-| Standing idle / native variations | P | P | P | S | S |
-| Walk | P | P | P | S | S |
-| Run / gallop | P | P | P | S | S |
+| Standing idle / native variations | P | P | P | P R2;3 clips | P R2; observe/alert |
+| Walk | P | P | P | P R2 | P R2 |
+| Run / gallop | P | P | P | P R2 | P R2 |
 | Lie down | A R16 | A R4 | A R4 | A R1 | A R1 |
 | Lying rest | A R16 | A R4 | A R4 | A R1 | A R1 |
 | Get up | A R16 | A R4 | A R4 | A R1 | A R1 |
-| Grazing / feeding | P; carrier V | P | P | S; carrier V | S; carrier V |
-| Attack | P | — | — | S; carrier V | M; behavior/carrier V |
-| Non-arrow death + corpse | P | P | P | S | M; inspect `wound` |
+| Grazing / feeding | P; carrier V | P | P | P R2; carrier V | P R2; carrier V |
+| Attack | P | — | — | P R2;2 native clips; carrier V | M; behavior/carrier V |
+| Non-arrow death + corpse | P | P | P | P R2 native fall | P R2 separate Pig Death donor probe |
 | Arrow death + corpse | P | M | M | M adaptation | M adaptation |
-| Upright sit / native sit coverage | M/V | — | — | S/V | V |
-| Juvenile/sex-native artwork coverage | V | M | V adult/juvenile role | V | V |
+| Upright sit / native sit coverage | M/V | — | — | P R2; down/idle/rise; carrier V | V |
+| Juvenile/sex-native artwork coverage | — no native pup evidence | M fawns | V adult/juvenile role | — not established | — not established |
 
 Source availability is not completeness: bear has81 native clips at30fps; boar
 has11 at60fps. Boar supplies walk, run, trot, alerted, observing, sniffing,
@@ -131,7 +134,8 @@ our approved rest actions are separate authored adaptations, not found clips.
   current `ANIMALS_FRAME` tracing can collect this when the author tests.
 - [ ] Walk, turn, graze/rest, flee and predator chase/attack in actual play.
 - [ ] Arrow/non-arrow kills through settled corpse, hunting/consumption where
-  applicable and corpse removal; no carrier-frame flash or wrong body/prop.
+  applicable; no carrier-frame flash or wrong body/prop. Existing native lifetime
+  logic remains; no new corpse-removal animation or mechanic is requested.
 - [ ] Young/birth/sex routing and saved identity where the carrier uses them.
 - [ ] Greek/desert animals coexist; dropdown affects future placements only.
 - [ ] Save map/load Skirmish/save/reload, pooled renderer/slot reuse and map change.
@@ -147,8 +151,8 @@ and its scope visible, rather than using rest approval to waive technical gates.
 
 1. Exact carrier/state/facing/alternate/shadow audit, including lion and the boar
    carrier decision. This fixes the real export checklist and frame counts.
-2. Bear and boar walk/run/standing-idle previews from native human-authored clips.
-3. Bear attack/death review; a genuine boar attack/death candidate.
+2. Bear/boar native-action R2 author review:12 bear and7 boar complete supplied clips, plus a separate full-body Pig Death boar donor candidate. All5260 displayed frames/views replay-checked; approved rest scenes unchanged.
+3. Author verdict on shown bear attacks/death and boar donor death; genuine boar attack candidate still missing.
 4. Deer/stag arrow death, wolf sitting-slot coverage and fawn art.
 5. Directional exports/native integration, then author in-game QA.
 
@@ -165,3 +169,19 @@ and its scope visible, rather than using rest approval to waive technical gates.
 Update only the action reviewed/exported/installed/accepted. Retain prior
 failure evidence and approvals. Never close L-28 or a child on preview approval
 alone; unresolved native/age/alternate/shadow/live conditions remain open.
+
+## Current author direction — 2026-10-09
+
+"Ok, start doing each one and go through the checklist. We don't need to do
+corpse removal. We don't need juvenile states for wolves do we? Use as many
+pre-made animations as you can."
+
+Use complete native downloaded clips first, preserving original skin/rig/keys.
+Custom/retargeted motion only for genuine gaps. Begin bear/boar standing idles,
+walking/running; then native feeding, bear attacks/death/sitting and inspection
+of boar `wound`. Existing approved rest clips stay untouched. Track candidates
+in native_actions_r2 before directional production export or integration.
+
+## Native action batch R2 — prepared2026-10-09, author review PENDING
+
+[Round guide](native_actions_r2/README.md) and [exact receipt](native_actions_r2/REVIEW_RECEIPT.json) record19 intact supplied clips plus1 full-body donor candidate, complete two-angle GIFs/five-phase sheets, exact frame ranges and preserved failures. Bear/boar original87/17 saved actions (including approved rest copies) and body/skin/rest geometry were checked again after reopening; source12cm penetration-bound failures remain recorded. Boar `wound` was viewed and is a standing hit reaction, NOT death/attack. CC0 Pig original Blender supplies a genuine Death omitted by its FBX; isolated full-body retarget preserves original target modes/lengths/skin and source rests. No sprites/install, wolf pups or corpse-removal work. Remaining per-action approval, native/fawn/shadow/routing/live requirements stay unchecked.

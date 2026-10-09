@@ -1,0 +1,34 @@
+{
+  "creator": "Quaternius",
+  "title": "Farm Animal Pack - Pig",
+  "source": "https://quaternius.com/packs/farmanimal.html",
+  "license": "CC0-1.0",
+  "verified_on": "2026-10-09",
+  "evidence": "Primary author page lists seven animated farm animals and CC0; exact included licence CC0 matches model archive membership. No inferred clip counts.",
+  "archive": {
+    "name": "Farm Animals by @Quaternius-20261008T215848Z-1-001.zip",
+    "sha256": "c4feca95538a3d1317b742bfda2f81db653bbcdb37494d98c3e669fc7c8d1036",
+    "bytes": 7081461
+  },
+  "files": [
+    {
+      "path": "assets_src/pig_quaternius_r1/Pig.fbx",
+      "archive_member": "Farm Animals by @Quaternius/FBX/Pig.fbx",
+      "sha256": "bdf5e149a974ffc2431546f30ea568d7c41f916d7bd87187f1532c45778a9a23",
+      "bytes": 360156
+    },
+    {
+      "path": "assets_src/pig_quaternius_r1/Pig.blend",
+      "archive_member": "Farm Animals by @Quaternius/Blends/Pig.blend",
+      "sha256": "8aec801123f31ca475000c738287dcd075dda6be4c5650c03b5657d801a847ef",
+      "bytes": 904380
+    },
+    {
+      "path": "assets_src/pig_quaternius_r1/LICENSE.txt",
+      "archive_member": "Farm Animals by @Quaternius/License.txt",
+      "sha256": "551ec32f604f57be7eca26fc6e6331b3c6d765804726ac259bc7891276634353",
+      "bytes": 581
+    }
+  ],
+  "intended_use": "Read-only complete native clip inventory and potential complete quadruped motion donor for boar gaps; no pig geometry substitution."
+}

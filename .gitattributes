@@ -151,3 +151,6 @@ tools/check_bear_boar_commit_r1.py text eol=lf
 art/animals/bear_boar_r1/*.md text eol=lf
 art/animals/bear_boar_r1/*.json text eol=lf
 art/animals/deer_rest_r1/AUTHOR_APPROVAL_2026-10-09.json text eol=lf
+# Frozen complete animal native-action review recipes2026-10-09
+tools/animal_native_actions_r*.py text eol=lf
+tools/check_animal_native_actions_commit_r2.py text eol=lf
