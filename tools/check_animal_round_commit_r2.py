@@ -37,7 +37,13 @@ sources = document(receipt['source_receipt'])['assets']
 for source in sources:
     if source['status'] == 'VERIFIED':
         entry = registry[source['id']]
-        assert source['files'] == entry['files']
+        # Intake retains archive-member paths; registry stores deployed input identity.
+        # Verify the entire ordered identity set without dropping path/hash/byte checks.
+        fields = ('path', 'sha256', 'bytes')
+        assert [{k: f[k] for k in fields} for f in source['files']] == entry['files']
+        assert all(f['archive_member'] and
+                   Path(f['archive_member']).name == Path(f['path']).name
+                   for f in source['files'])
         assert source['license'] == entry['license']
 assert registry['deer_demo_wildmesh_r1']['license'] == 'CC-BY-NC-4.0'
 assert registry['bear_wildmesh_r1']['license'] == 'CC-BY-4.0'
