@@ -195,3 +195,12 @@ Author requests the same ordinary body motion for arrow deaths, with an arrow st
 ## Complete offline review2026-10-10
 
 Downloads/Byzantine Animals Complete Review R2/index.html groups74 complete videos for five adults plus fawn. New fawn R2 actual ground-controller/contact repair, boar native composite attack prototype, wolf whole Eating and consistent darker bear are proposed.5600 newly rendered phase/views,3867 saved quarter samples and six approved source hashes verified; no native integration/export/install or issue closure. All production checkboxes remain unchecked. See [completion review](completion_r1/README.md), exact receipt and retained failure review.
+## Deer foreleg rejection — 2026-10-10
+
+L-28-LEG is OPEN: author reports abrupt front-leg return across deer animations,
+specifically Idle and Walk in the review app. R3 corrects only those two adult
+deer clips in an isolated before/candidate review. Numeric continuity/contact
+gate passes; author motion verdict pending. Other idles/grazing/gallop/falls,
+stag/fawn and native integration remain OPEN. Existing R4 resting approvals
+remain scoped and their source hashes unchanged. No installed-game claim.
+See [incident and current candidate](deer_leg_timing_r1/README.md).
