@@ -1,0 +1,211 @@
+{
+  "status": "Frozen run evidence; stopped/superseded runs are not approval",
+  "logs": {
+    "audit.log": {
+      "sha256": "c8170fc114c6d1df93442ae4e49e352c513086fc3646beede9fe38b3d8a79784",
+      "bytes": 1989,
+      "tail": [
+        "00:03.625  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_demo_fit_r1\\deer_fit_r1.blend\"",
+        "SAVED_FORELEG_AUDIT before Idle p95 1.0140654107367775 worst 5.037445739956469 floor 0.000999955227598548 rotation {'LegFRCollarbone': 0, 'LegFR1': 0, 'LegFR2': 0, 'LegFR3': 0, 'LegFRAnkle': 360.00001001791264, 'LegFLCollarbone': 0, 'LegFL1': 5.808145702708254, 'LegFL2': 1.8825685421072373, 'LegFL3': 359.84174087446513, 'LegFLAnkle': 360.00001001791264}",
+        "SAVED_FORELEG_AUDIT before Walk p95 1.1175768227403842 worst 7.652862586620677 floor 0.000999914132989943 rotation {'LegFRCollarbone': 0.055952909680744456, 'LegFR1': 6.99811022453116, 'LegFR2': 1.5210660526889146, 'LegFR3': 359.75611762302987, 'LegFRAnkle': 359.34032302711614, 'LegFLCollarbone': 0.055952909680744456, 'LegFL1': 4.86376404758774, 'LegFL2': 2.7423288491663476, 'LegFL3': 359.41182144734785, 'LegFLAnkle': 360.00001001791264}",
+        "00:18.594  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\deer_foreleg_stable_r1.blend\"",
+        "SAVED_FORELEG_AUDIT candidate Idle p95 1.0156171150972615 worst 1.4254438470786277 floor 0.0009999985340982676 rotation {'LegFRCollarbone': 0, 'LegFR1': 0, 'LegFR2': 0, 'LegFR3': 0, 'LegFRAnkle': 360.00001001791264, 'LegFLCollarbone': 0, 'LegFL1': 0.6078048738610947, 'LegFL2': 1.4644377013322794, 'LegFL3': 1.4450686722282984, 'LegFLAnkle': 360.00001001791264}",
+        "SAVED_FORELEG_AUDIT candidate Walk p95 1.0921286297132433 worst 7.652862586620677 floor 0.0009999850299209356 rotation {'LegFRCollarbone': 0.055952909680744456, 'LegFR1': 0.9691357547765208, 'LegFR2': 1.6212001477375924, 'LegFR3': 1.4940685560556757, 'LegFRAnkle': 359.3391482345789, 'LegFLCollarbone': 0.055952909680744456, 'LegFL1': 0.7121654152629823, 'LegFL2': 1.3475322902200468, 'LegFL3': 1.3602507427848454, 'LegFLAnkle': 360.00001001791264}",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "audit_v2.log": {
+      "sha256": "6ef0d0e12776dfe2743ab81e8a0aeb1c32be3a6de334597ff19a9a2ccbc8c2a1",
+      "bytes": 506,
+      "tail": [
+        "Traceback (most recent call last):",
+        "  File \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\tools\\deer_leg_timing_r1_audit_v2.py\", line 12, in <module>",
+        "    out=ROOT/'work/deer_leg_timing_r1/saved_audit.json';assert not out.exists();reports=[]",
+        "                                                               ^^^^^^^^^^^^^^^^",
+        "AssertionError",
+        "",
+        "Error: script failed, file: 'tools/deer_leg_timing_r1_audit_v2.py', exiting.",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "audit_v3.log": {
+      "sha256": "f687374f27a44304a9810a3ce8cc171089d5411ba1f94aac5b56bb550e993242",
+      "bytes": 2162,
+      "tail": [
+        "00:03.266  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_demo_fit_r1\\deer_fit_r1.blend\"",
+        "SAVED_FORELEG_AUDIT before Idle p95 1.0140654107367775 worst 5.037445739956469 floor 0.000999955227598548 rotation {'LegFRCollarbone': 0.05595291023658669, 'LegFR1': 0.05595291023658669, 'LegFR2': 0.05595291023658669, 'LegFR3': 0.05595291023658669, 'LegFRAnkle': 0.05595291023658669, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 5.808145600903475, 'LegFL2': 1.8829841623421006, 'LegFL3': 7.752521687452189, 'LegFLAnkle': 7.126526828025762}",
+        "SAVED_FORELEG_AUDIT before Walk p95 1.1175768227403842 worst 7.652862586620677 floor 0.000999914132989943 rotation {'LegFRCollarbone': 0.07912936529690494, 'LegFR1': 6.998110097121931, 'LegFR2': 1.5210660859383833, 'LegFR3': 7.7341114117151495, 'LegFRAnkle': 8.155501946761785, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 4.8637641829848075, 'LegFL2': 2.7423289023336794, 'LegFL3': 6.6522736865275, 'LegFLAnkle': 6.3407945601800675}",
+        "00:15.344  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\deer_foreleg_stable_r1.blend\"",
+        "SAVED_FORELEG_AUDIT candidate Idle p95 1.0156171150972615 worst 1.4254438470786277 floor 0.0009999985340982676 rotation {'LegFRCollarbone': 0.05595291023658669, 'LegFR1': 0.05595291023658669, 'LegFR2': 0.05595291023658669, 'LegFR3': 0.05595291023658669, 'LegFRAnkle': 0.05595291023658669, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 0.6078048881911894, 'LegFL2': 1.4655063119739462, 'LegFL3': 1.4456101559483434, 'LegFLAnkle': 7.08165751580247}",
+        "SAVED_FORELEG_AUDIT candidate Walk p95 1.0921286297132433 worst 7.652862586620677 floor 0.0009999850299209356 rotation {'LegFRCollarbone': 0.07912936529690494, 'LegFR1': 0.9691357122477454, 'LegFR2': 1.6216829210271528, 'LegFR3': 1.4940685254753963, 'LegFRAnkle': 8.120367822702347, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 0.7143600865367621, 'LegFL2': 1.3475322720222984, 'LegFL3': 1.3614010563370194, 'LegFLAnkle': 6.2956806089748305}",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "audit_v4.log": {
+      "sha256": "36b04163fa511c2ff5ac0c15d01631d589621c42d697270384b5519339278626",
+      "bytes": 2166,
+      "tail": [
+        "00:03.063  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_demo_fit_r1\\deer_fit_r1.blend\"",
+        "SAVED_FORELEG_AUDIT before Idle p95 1.0140654107367775 worst 5.037445739956469 floor 0.000999955227598548 rotation {'LegFRCollarbone': 0.05595291023658669, 'LegFR1': 0.05595291023658669, 'LegFR2': 0.05595291023658669, 'LegFR3': 0.05595291023658669, 'LegFRAnkle': 0.05595291023658669, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 5.808145600903475, 'LegFL2': 1.8829841623421006, 'LegFL3': 7.752521687452189, 'LegFLAnkle': 7.126526828025762}",
+        "SAVED_FORELEG_AUDIT before Walk p95 1.1175768227403842 worst 7.652862586620677 floor 0.000999914132989943 rotation {'LegFRCollarbone': 0.07912936529690494, 'LegFR1': 6.998110097121931, 'LegFR2': 1.5210660859383833, 'LegFR3': 7.7341114117151495, 'LegFRAnkle': 8.155501946761785, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 4.8637641829848075, 'LegFL2': 2.7423289023336794, 'LegFL3': 6.6522736865275, 'LegFLAnkle': 6.3407945601800675}",
+        "00:17.063  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\deer_foreleg_stable_r2.blend\"",
+        "SAVED_FORELEG_AUDIT candidate Idle p95 1.0141339661560178 worst 1.4254438470786277 floor 0.0009999999310821295 rotation {'LegFRCollarbone': 0.05595291023658669, 'LegFR1': 0.05595291023658669, 'LegFR2': 0.05595291023658669, 'LegFR3': 0.05595291023658669, 'LegFRAnkle': 0.03956468205889273, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 0.6078048881911894, 'LegFL2': 1.4655063119739462, 'LegFL3': 1.4456101559483434, 'LegFLAnkle': 0.05595291023658669}",
+        "SAVED_FORELEG_AUDIT candidate Walk p95 1.089733035888696 worst 7.652862586620677 floor 0.0009999850299209356 rotation {'LegFRCollarbone': 0.07912936529690494, 'LegFR1': 0.9691357122477454, 'LegFR2': 1.6216829210271528, 'LegFR3': 1.4940685254753963, 'LegFRAnkle': 5.007949493972694, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 0.7143600865367621, 'LegFL2': 1.3475322720222984, 'LegFL3': 1.3614010563370194, 'LegFLAnkle': 4.713680025876089}",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "audit_v5.log": {
+      "sha256": "71b57523954c0c39fdbc8a38fab1cedf0da7655c1696dcdb6272c006eff2b7e4",
+      "bytes": 2168,
+      "tail": [
+        "00:04.141  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_demo_fit_r1\\deer_fit_r1.blend\"",
+        "SAVED_FORELEG_AUDIT before Idle p95 1.0140654107367775 worst 5.037445739956469 floor 0.000999955227598548 rotation {'LegFRCollarbone': 0.05595291023658669, 'LegFR1': 0.05595291023658669, 'LegFR2': 0.05595291023658669, 'LegFR3': 0.05595291023658669, 'LegFRAnkle': 0.05595291023658669, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 5.808145600903475, 'LegFL2': 1.8829841623421006, 'LegFL3': 7.752521687452189, 'LegFLAnkle': 7.126526828025762}",
+        "SAVED_FORELEG_AUDIT before Walk p95 1.1175768227403842 worst 7.652862586620677 floor 0.000999914132989943 rotation {'LegFRCollarbone': 0.07912936529690494, 'LegFR1': 6.998110097121931, 'LegFR2': 1.5210660859383833, 'LegFR3': 7.7341114117151495, 'LegFRAnkle': 8.155501946761785, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 4.8637641829848075, 'LegFL2': 2.7423289023336794, 'LegFL3': 6.6522736865275, 'LegFLAnkle': 6.3407945601800675}",
+        "00:19.625  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\deer_foreleg_stable_r3.blend\"",
+        "SAVED_FORELEG_AUDIT candidate Idle p95 1.0141339661560178 worst 1.4254438470786277 floor 0.0009999999310821295 rotation {'LegFRCollarbone': 0.05595291023658669, 'LegFR1': 0.05595291023658669, 'LegFR2': 0.05595291023658669, 'LegFR3': 0.05595291023658669, 'LegFRAnkle': 0.03956468205889273, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 0.6078048881911894, 'LegFL2': 1.4655063119739462, 'LegFL3': 1.4456101559483434, 'LegFLAnkle': 0.05595291023658669}",
+        "SAVED_FORELEG_AUDIT candidate Walk p95 1.0846751951402334 worst 7.652862586620677 floor 0.0009999850299209356 rotation {'LegFRCollarbone': 0.07912936529690494, 'LegFR1': 0.9691357122477454, 'LegFR2': 1.6216829210271528, 'LegFR3': 1.4940685254753963, 'LegFRAnkle': 1.502427135416442, 'LegFLCollarbone': 0.05595291023658669, 'LegFL1': 0.7143600865367621, 'LegFL2': 1.3475322720222984, 'LegFL3': 1.3614010563370194, 'LegFLAnkle': 1.4144117702787153}",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "build_v2.log": {
+      "sha256": "f349ae060e198cd6a95f45c97413430dfcd822a48cf2e16b291513e78a646f8b",
+      "bytes": 499,
+      "tail": [
+        "00:03.063  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_demo_fit_r1\\deer_fit_r1.blend\"",
+        "STABLE_FORELEG Idle max_rotation_step 2.9004682190196527 floor_min 0.0009949987288564444 max_down -0.712820291519165",
+        "STABLE_FORELEG Walk max_rotation_step 4.504412427427736 floor_min 0.0008825830300338566 max_down -1.461324691772461",
+        "Info: Saved as \"deer_foreleg_stable_r2.blend\"",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "build_v3.log": {
+      "sha256": "cb06701f339ba4b776643f2f17d7af8e3d6f6f0ca043405b31ae41742a00de01",
+      "bytes": 499,
+      "tail": [
+        "00:03.782  blend            | Read blend: \"C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_demo_fit_r1\\deer_fit_r1.blend\"",
+        "STABLE_FORELEG Idle max_rotation_step 2.9004682190196527 floor_min 0.000994999660179019 max_down -0.712820291519165",
+        "STABLE_FORELEG Walk max_rotation_step 3.1051034613175847 floor_min 0.0008825830300338566 max_down -1.461324691772461",
+        "Info: Saved as \"deer_foreleg_stable_r3.blend\"",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "render_complete.log": {
+      "sha256": "2420ac6dbdac7ba8644e715b40d16085038e5b39045793e4f6f021284148acc7",
+      "bytes": 44542,
+      "tail": [
+        "00:49.594  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f021.png'",
+        "00:49.766  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f022.png'",
+        "00:49.922  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f023.png'",
+        "00:50.094  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f024.png'",
+        "00:50.266  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f025.png'",
+        "00:50.438  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f026.png'",
+        "00:50.609  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f027.png'",
+        "00:50.781  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f028.png'",
+        "00:50.953  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f029.png'",
+        "00:51.125  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f030.png'",
+        "00:51.281  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f031.png'",
+        "00:51.453  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f032.png'",
+        "00:51.625  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f033.png'",
+        "00:51.781  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f034.png'",
+        "00:51.938  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f035.png'",
+        "00:52.094  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_complete\\walk_a225_f036.png'",
+        "FORELEG_RENDER Walk 225 36",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "render_pilot.log": {
+      "sha256": "773cd37f31ebfe0b79b75443e4296fe8a4188bf4cb98f9fede769325a1776aec",
+      "bytes": 7097,
+      "tail": [
+        "00:08.766  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a45_f015.png'",
+        "00:08.922  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a45_f016.png'",
+        "00:09.094  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a45_f022.png'",
+        "00:09.266  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a45_f030.png'",
+        "00:09.453  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a45_f036.png'",
+        "FORELEG_RENDER Walk 45 10",
+        "00:09.609  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f001.png'",
+        "00:09.781  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f009.png'",
+        "00:09.969  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f012.png'",
+        "00:10.141  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f013.png'",
+        "00:10.312  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f014.png'",
+        "00:10.484  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f015.png'",
+        "00:10.656  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f016.png'",
+        "00:10.844  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f022.png'",
+        "00:11.000  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f030.png'",
+        "00:11.156  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate\\render_pilot\\walk_a225_f036.png'",
+        "FORELEG_RENDER Walk 225 10",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "render_v2_complete.log": {
+      "sha256": "fcaf953f5b6bdbdf41fbcf3a18ca5afa627f244911801ca96018d17622b0c74c",
+      "bytes": 45370,
+      "tail": [
+        "00:48.046  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f021.png'",
+        "00:48.203  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f022.png'",
+        "00:48.343  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f023.png'",
+        "00:48.484  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f024.png'",
+        "00:48.640  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f025.png'",
+        "00:48.796  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f026.png'",
+        "00:48.937  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f027.png'",
+        "00:49.078  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f028.png'",
+        "00:49.218  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f029.png'",
+        "00:49.375  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f030.png'",
+        "00:49.531  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f031.png'",
+        "00:49.671  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f032.png'",
+        "00:49.812  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f033.png'",
+        "00:49.953  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f034.png'",
+        "00:50.093  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f035.png'",
+        "00:50.250  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v2\\render_complete\\walk_a225_f036.png'",
+        "FORELEG_RENDER Walk 225 36",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    },
+    "render_v3_complete.log": {
+      "sha256": "76045e160892693df7b8ef2c57f868cbd67479e81501d7fe6d3d7e75d4c192a5",
+      "bytes": 45370,
+      "tail": [
+        "00:53.766  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f021.png'",
+        "00:53.938  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f022.png'",
+        "00:54.125  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f023.png'",
+        "00:54.313  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f024.png'",
+        "00:54.485  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f025.png'",
+        "00:54.688  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f026.png'",
+        "00:54.875  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f027.png'",
+        "00:55.047  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f028.png'",
+        "00:55.219  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f029.png'",
+        "00:55.407  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f030.png'",
+        "00:55.594  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f031.png'",
+        "00:55.766  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f032.png'",
+        "00:55.938  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f033.png'",
+        "00:56.125  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f034.png'",
+        "00:56.313  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f035.png'",
+        "00:56.500  render           | Saved: 'C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\work\\deer_leg_timing_r1\\candidate_v3\\render_complete\\walk_a225_f036.png'",
+        "FORELEG_RENDER Walk 225 36",
+        "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)",
+        "",
+        "Blender quit"
+      ]
+    }
+  }
+}

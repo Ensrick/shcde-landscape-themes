@@ -1,0 +1,554 @@
+{
+  "date": "2026-10-10T21:22:57.470716+00:00",
+  "issue": "L-28-LEG",
+  "state": "OPEN; corrected idle/walk candidate, author review and broader coverage pending",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/deer_leg_timing_r1_audit.py",
+      "tools/deer_leg_timing_r1_audit_v2.py",
+      "tools/deer_leg_timing_r1_audit_v3.py",
+      "tools/deer_leg_timing_r1_audit_v4.py",
+      "tools/deer_leg_timing_r1_audit_v5.py",
+      "tools/deer_leg_timing_r1_build.py",
+      "tools/deer_leg_timing_r1_build_v2.py",
+      "tools/deer_leg_timing_r1_build_v3.py",
+      "tools/deer_leg_timing_r1_inspect.py",
+      "tools/deer_leg_timing_r1_joints.py",
+      "tools/deer_leg_timing_r1_package.py",
+      "tools/deer_leg_timing_r1_package_v2.py",
+      "tools/deer_leg_timing_r1_package_v3.py",
+      "tools/deer_leg_timing_r1_package_v4.py",
+      "tools/deer_leg_timing_r1_render.py",
+      "tools/deer_leg_timing_r1_render_v2.py",
+      "tools/deer_leg_timing_r1_render_v3.py",
+      "tools/deer_leg_timing_r1_verify.py",
+      "assets_src/deer_demo_r1/DEER_DEMO.fbx",
+      "assets_src/deer_demo_r1/T_Deer.png",
+      "assets_src/deer_demo_r1/T_Antler.png",
+      "assets_src/animals_quaternius/Deer.fbx",
+      "assets_src/animals_quaternius/Stag.fbx"
+    ],
+    "registry_sha256": "c6a703639d92d5726966ad03897967306157994b279a2dfccadb81c1ab8c7481"
+  },
+  "candidate_scene": "work/deer_leg_timing_r1/candidate_v3/deer_foreleg_stable_r3.blend",
+  "candidate_sha256": "3fb61d90aaed30fcb05be63a03e02d6b9e31b2f35d0d7cb9973c0c04408c51da",
+  "preserved_original_action_count": 55,
+  "preserved_mesh_rest_signature": "25d3ebee95b30f6ae77c8c82dbf4bdf351bdfef92d5d45531d48715a5ce98eb6",
+  "results": [
+    {
+      "clip": "Idle",
+      "baseline": "RED",
+      "baseline_failures": [
+        "local foreleg stretch",
+        "rapid foreleg/hoof turn",
+        "rapid hoof return"
+      ],
+      "candidate_numeric": "PASS",
+      "author_verdict": "PENDING",
+      "before": {
+        "version": "before",
+        "clip": "Idle",
+        "scene_sha256": "9d64c364b3ed46349d4293be2ead59af7f67db78b40a5455a549db60fdfc7787",
+        "skeleton_samples": 801,
+        "geometry_samples": 401,
+        "max_world_rotation_step_deg_per_eighth_frame": {
+          "LegFRCollarbone": 0.05595291023658669,
+          "LegFR1": 0.05595291023658669,
+          "LegFR2": 0.05595291023658669,
+          "LegFR3": 0.05595291023658669,
+          "LegFRAnkle": 0.05595291023658669,
+          "LegFLCollarbone": 0.05595291023658669,
+          "LegFL1": 5.808145600903475,
+          "LegFL2": 1.8829841623421006,
+          "LegFL3": 7.752521687452189,
+          "LegFLAnkle": 7.126526828025762
+        },
+        "minimum_skin_height_m": 0.000999955227598548,
+        "edge_stretch_p95": 1.0140654107367775,
+        "edge_stretch_max": 5.037445739956469,
+        "foreleg_edge_stretch_max": 5.037445739956469,
+        "worst_edge": {
+          "frame": 82.0,
+          "vertices": [
+            1505,
+            2197
+          ],
+          "weights": {
+            "1505": [
+              [
+                "Spine2",
+                0.27843138575553894
+              ],
+              [
+                "Chest",
+                0.0784313753247261
+              ],
+              [
+                "LegFLCollarbone",
+                0.19215688109397888
+              ],
+              [
+                "LegFL1",
+                0.45098042488098145
+              ]
+            ],
+            "2197": [
+              [
+                "Spine2",
+                0.16470588743686676
+              ],
+              [
+                "LegFLCollarbone",
+                0.14509804546833038
+              ],
+              [
+                "LegFL1",
+                0.6117647290229797
+              ],
+              [
+                "LegFL2",
+                0.0784313753247261
+              ]
+            ]
+          }
+        },
+        "unit_scale_error": 3.814697265625e-06,
+        "speeds": {
+          "L1": {
+            "max_down": -1.4205551147460938,
+            "max_speed": 1.4205551885016179
+          },
+          "L2": {
+            "max_down": -3.268589973449707,
+            "max_speed": 6.8514671364698465
+          },
+          "L3": {
+            "max_down": -3.1009840965270996,
+            "max_speed": 8.444624052272907
+          },
+          "LAnkle": {
+            "max_down": -6.157400608062744,
+            "max_speed": 6.638746204995356
+          },
+          "R1": {
+            "max_down": -1.4205551147460938,
+            "max_speed": 1.420555179570285
+          },
+          "R2": {
+            "max_down": -1.4249467849731445,
+            "max_speed": 1.4249593685324156
+          },
+          "R3": {
+            "max_down": -1.4249825477600098,
+            "max_speed": 1.4249960179038013
+          },
+          "RAnkle": {
+            "max_down": -1.4249396324157715,
+            "max_speed": 1.4249396335747533
+          }
+        }
+      },
+      "candidate": {
+        "version": "candidate",
+        "clip": "Idle",
+        "scene_sha256": "3fb61d90aaed30fcb05be63a03e02d6b9e31b2f35d0d7cb9973c0c04408c51da",
+        "skeleton_samples": 801,
+        "geometry_samples": 401,
+        "max_world_rotation_step_deg_per_eighth_frame": {
+          "LegFRCollarbone": 0.05595291023658669,
+          "LegFR1": 0.05595291023658669,
+          "LegFR2": 0.05595291023658669,
+          "LegFR3": 0.05595291023658669,
+          "LegFRAnkle": 0.03956468205889273,
+          "LegFLCollarbone": 0.05595291023658669,
+          "LegFL1": 0.6078048881911894,
+          "LegFL2": 1.4655063119739462,
+          "LegFL3": 1.4456101559483434,
+          "LegFLAnkle": 0.05595291023658669
+        },
+        "minimum_skin_height_m": 0.0009999999310821295,
+        "edge_stretch_p95": 1.0141339661560178,
+        "edge_stretch_max": 1.4254438470786277,
+        "foreleg_edge_stretch_max": 1.4254438470786277,
+        "worst_edge": {
+          "frame": 82.0,
+          "vertices": [
+            1560,
+            1562
+          ],
+          "weights": {
+            "1560": [
+              [
+                "Chest",
+                0.25882354378700256
+              ],
+              [
+                "ChestL",
+                0.2352941334247589
+              ],
+              [
+                "LegFL1",
+                0.3607843220233917
+              ],
+              [
+                "LegFL2",
+                0.14509804546833038
+              ]
+            ],
+            "1562": [
+              [
+                "Chest",
+                0.3490196168422699
+              ],
+              [
+                "ChestL",
+                0.29019609093666077
+              ],
+              [
+                "LegFL1",
+                0.3607843220233917
+              ]
+            ]
+          }
+        },
+        "unit_scale_error": 3.814697265625e-06,
+        "speeds": {
+          "L1": {
+            "max_down": -0.0063228607177734375,
+            "max_speed": 0.00639509130758036
+          },
+          "L2": {
+            "max_down": -0.24978160858154297,
+            "max_speed": 0.7098968989053287
+          },
+          "L3": {
+            "max_down": -0.5141901969909668,
+            "max_speed": 1.934222370311898
+          },
+          "LAnkle": {
+            "max_down": -0.712820291519165,
+            "max_speed": 1.438591089652809
+          },
+          "R1": {
+            "max_down": -0.006351470947265625,
+            "max_speed": 0.006421263902865535
+          },
+          "R2": {
+            "max_down": -0.00274658203125,
+            "max_speed": 0.005346296218901637
+          },
+          "R3": {
+            "max_down": -0.0008153915405273438,
+            "max_speed": 0.015243268699599322
+          },
+          "RAnkle": {
+            "max_down": -0.0008368492126464844,
+            "max_speed": 0.0008369733797781448
+          }
+        }
+      }
+    },
+    {
+      "clip": "Walk",
+      "baseline": "RED",
+      "baseline_failures": [
+        "local foreleg stretch",
+        "rapid foreleg/hoof turn",
+        "rapid hoof return"
+      ],
+      "candidate_numeric": "PASS",
+      "author_verdict": "PENDING",
+      "before": {
+        "version": "before",
+        "clip": "Walk",
+        "scene_sha256": "9d64c364b3ed46349d4293be2ead59af7f67db78b40a5455a549db60fdfc7787",
+        "skeleton_samples": 281,
+        "geometry_samples": 141,
+        "max_world_rotation_step_deg_per_eighth_frame": {
+          "LegFRCollarbone": 0.07912936529690494,
+          "LegFR1": 6.998110097121931,
+          "LegFR2": 1.5210660859383833,
+          "LegFR3": 7.7341114117151495,
+          "LegFRAnkle": 8.155501946761785,
+          "LegFLCollarbone": 0.05595291023658669,
+          "LegFL1": 4.8637641829848075,
+          "LegFL2": 2.7423289023336794,
+          "LegFL3": 6.6522736865275,
+          "LegFLAnkle": 6.3407945601800675
+        },
+        "minimum_skin_height_m": 0.000999914132989943,
+        "edge_stretch_p95": 1.1175768227403842,
+        "edge_stretch_max": 7.652862586620677,
+        "foreleg_edge_stretch_max": 6.663553002410835,
+        "worst_edge": {
+          "frame": 5.0,
+          "vertices": [
+            1304,
+            1306
+          ],
+          "weights": {
+            "1304": [
+              [
+                "Pelvis",
+                0.3294117748737335
+              ],
+              [
+                "Spine1",
+                0.1568627506494522
+              ],
+              [
+                "LegBL1",
+                0.27450981736183167
+              ],
+              [
+                "LegBL2",
+                0.2392157018184662
+              ]
+            ],
+            "1306": [
+              [
+                "Pelvis",
+                0.4784314036369324
+              ],
+              [
+                "Spine1",
+                0.2392157018184662
+              ],
+              [
+                "LegBL1",
+                0.21176472306251526
+              ],
+              [
+                "LegBR1",
+                0.07058823853731155
+              ]
+            ]
+          }
+        },
+        "unit_scale_error": 5.7220458984375e-06,
+        "speeds": {
+          "L1": {
+            "max_down": -2.337827682495117,
+            "max_speed": 2.339322606233069
+          },
+          "L2": {
+            "max_down": -3.5375547409057617,
+            "max_speed": 5.795541370073796
+          },
+          "L3": {
+            "max_down": -2.3656582832336426,
+            "max_speed": 7.094203188261189
+          },
+          "LAnkle": {
+            "max_down": -5.180014371871948,
+            "max_speed": 5.198331714928825
+          },
+          "R1": {
+            "max_down": -2.337827682495117,
+            "max_speed": 2.339909152680705
+          },
+          "R2": {
+            "max_down": -3.227419853210449,
+            "max_speed": 8.359816632605012
+          },
+          "R3": {
+            "max_down": -3.2078003883361816,
+            "max_speed": 8.418320493719788
+          },
+          "RAnkle": {
+            "max_down": -7.6600635051727295,
+            "max_speed": 7.6778035097960196
+          }
+        }
+      },
+      "candidate": {
+        "version": "candidate",
+        "clip": "Walk",
+        "scene_sha256": "3fb61d90aaed30fcb05be63a03e02d6b9e31b2f35d0d7cb9973c0c04408c51da",
+        "skeleton_samples": 281,
+        "geometry_samples": 141,
+        "max_world_rotation_step_deg_per_eighth_frame": {
+          "LegFRCollarbone": 0.07912936529690494,
+          "LegFR1": 0.9691357122477454,
+          "LegFR2": 1.6216829210271528,
+          "LegFR3": 1.4940685254753963,
+          "LegFRAnkle": 1.502427135416442,
+          "LegFLCollarbone": 0.05595291023658669,
+          "LegFL1": 0.7143600865367621,
+          "LegFL2": 1.3475322720222984,
+          "LegFL3": 1.3614010563370194,
+          "LegFLAnkle": 1.4144117702787153
+        },
+        "minimum_skin_height_m": 0.0009999850299209356,
+        "edge_stretch_p95": 1.0846751951402334,
+        "edge_stretch_max": 7.652862586620677,
+        "foreleg_edge_stretch_max": 1.8985957026855407,
+        "worst_edge": {
+          "frame": 5.0,
+          "vertices": [
+            1304,
+            1306
+          ],
+          "weights": {
+            "1304": [
+              [
+                "Pelvis",
+                0.3294117748737335
+              ],
+              [
+                "Spine1",
+                0.1568627506494522
+              ],
+              [
+                "LegBL1",
+                0.27450981736183167
+              ],
+              [
+                "LegBL2",
+                0.2392157018184662
+              ]
+            ],
+            "1306": [
+              [
+                "Pelvis",
+                0.4784314036369324
+              ],
+              [
+                "Spine1",
+                0.2392157018184662
+              ],
+              [
+                "LegBL1",
+                0.21176472306251526
+              ],
+              [
+                "LegBR1",
+                0.07058823853731155
+              ]
+            ]
+          }
+        },
+        "unit_scale_error": 5.7220458984375e-06,
+        "speeds": {
+          "L1": {
+            "max_down": -0.60882568359375,
+            "max_speed": 0.615687012550682
+          },
+          "L2": {
+            "max_down": -0.6056785583496094,
+            "max_speed": 0.8775707854186562
+          },
+          "L3": {
+            "max_down": -1.7699003219604492,
+            "max_speed": 1.9754293492590016
+          },
+          "LAnkle": {
+            "max_down": -1.461324691772461,
+            "max_speed": 2.015804433193916
+          },
+          "R1": {
+            "max_down": -0.6087112426757812,
+            "max_speed": 0.6183811346678209
+          },
+          "R2": {
+            "max_down": -0.7674980163574219,
+            "max_speed": 1.0825251851956559
+          },
+          "R3": {
+            "max_down": -1.7433571815490723,
+            "max_speed": 2.103409689297
+          },
+          "RAnkle": {
+            "max_down": -1.156933307647705,
+            "max_speed": 2.082942227135467
+          }
+        }
+      }
+    }
+  ],
+  "approved_rest_sources_unchanged": [
+    {
+      "path": "work/deer_rest_r4/deer_rest_r4.blend",
+      "sha256": "87778d4c7bf17b226514ed2e8fab1b3587cf178c59dfde2ccaac366d3845090a",
+      "unchanged": true
+    },
+    {
+      "path": "work/stag_rest_r4/stag_rest_r4.blend",
+      "sha256": "2737b91732fa300cd9cd69afcfe27d1fdc5eff00c74764b28dc75ac38a40d34c",
+      "unchanged": true
+    },
+    {
+      "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/rest_cycle_two_views.gif",
+      "sha256": "e7c190454ac9c63675b7744e0e734c68f2719d6054ec1e5eaf234443ce41694e",
+      "unchanged": true
+    },
+    {
+      "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/rest_cycle_two_views.gif",
+      "sha256": "2ca97633457aa9d637d21e17574d73aa6837c1ea048b0d92f82a8cfc2ab4c5c4",
+      "unchanged": true
+    }
+  ],
+  "old_app_files_and_media_verified": 182,
+  "raw_candidate_frame_views": 274,
+  "videos": [
+    {
+      "clip": "Idle",
+      "video": "idle.mp4",
+      "sha256": "03fdade5b0988f15d90ff1d81393dff9084efd9faf4713b55ddd4a75ce044da4",
+      "bytes": 541413,
+      "frames": 101,
+      "fps": 30,
+      "seconds": 3.3666666666666667,
+      "poster": "idle_poster.jpg",
+      "phases": "idle_phases.jpg"
+    },
+    {
+      "clip": "Walk",
+      "video": "walk.mp4",
+      "sha256": "e549d569fcd0e2b0ee9979c9181f7f6bcd6a2572a3b2bcef06126d54386d1b67",
+      "bytes": 630644,
+      "frames": 36,
+      "fps": 30,
+      "seconds": 1.2,
+      "poster": "walk_poster.jpg",
+      "phases": "walk_phases.jpg"
+    }
+  ],
+  "receipt_hashes": {
+    "work/deer_leg_timing_r1/candidate_v3/candidate_report.json": "0676bcddf1febbba573ce5dd16afe75bc06ab76211b27f2fe5b426715c98376f",
+    "work/deer_leg_timing_r1/saved_audit_v5.json": "3da82f439782152d8573eae920823080c28989d37a61a8af2cbc1326d22cced3",
+    "work/deer_leg_timing_r1/candidate_v3/render_complete/manifest.json": "b0635e720cc55d1a0e203dfba3a028ea3361a7c4db11be4e396cfb3d7fc02076",
+    "work/deer_leg_timing_r1/package_receipt.json": "82a6a9ef5fc6fc5f20c41fa552c2f28ba6d5dd75a2eae7a0ec6c410c5aa23b44"
+  },
+  "package_receipt_sha256": "82a6a9ef5fc6fc5f20c41fa552c2f28ba6d5dd75a2eae7a0ec6c410c5aa23b44",
+  "input_sha256": {
+    "tools/deer_leg_timing_r1_audit.py": "4755ac3e9a4859fc65b077d630b3b738628d860055e4c45bf7e3648e4774dea4",
+    "tools/deer_leg_timing_r1_audit_v2.py": "23d2a248c6f88174e4419feaa640144019cd94fd5808d0cb80b49c7ef2fee0c3",
+    "tools/deer_leg_timing_r1_audit_v3.py": "4fac4368ad646044a9a9cb7f25579c1c75026d79563833c2105d0ab4e7115b91",
+    "tools/deer_leg_timing_r1_audit_v4.py": "42a61070a7c64961c30a485a8a566f58f7bbe2a4b4a5a39cb6959ef31a0dca81",
+    "tools/deer_leg_timing_r1_audit_v5.py": "10bf2d296fa4c2598d0e241d6c4843acc314965c4da16a3e0f224230a4e4dbd0",
+    "tools/deer_leg_timing_r1_build.py": "53053365a52dcc6dd20a660772a3ad041c4e912a516db489b2ea230205fa95a4",
+    "tools/deer_leg_timing_r1_build_v2.py": "cbde1c4cbee2b334b6f6b1806391fc7cd35359c007c839e0eed713610de7e98f",
+    "tools/deer_leg_timing_r1_build_v3.py": "1cabd28bd1e46e6b2d2d067c43b16d84121eb49a3f0d9b28641dd4b383495dd7",
+    "tools/deer_leg_timing_r1_inspect.py": "ece3036f6449d6ed19a1e01fe4a70c8b3e3bb1e6e3ca65d365254413bb7d24aa",
+    "tools/deer_leg_timing_r1_joints.py": "d2003666140800b5cb2dddfdf9c571159b6675ff11ea3693ad86d9288a964f41",
+    "tools/deer_leg_timing_r1_package.py": "841148fed8f41cf5d8d11d34ad24b8d278b7252d51275b9fa4c74c0646a0a9a9",
+    "tools/deer_leg_timing_r1_package_v2.py": "2f888a4a4d5e38b621d656b29aca4e25390e29269a1ca43e012825afb69442fa",
+    "tools/deer_leg_timing_r1_package_v3.py": "a0e38009e9e747189e887e7b9dd6cc1b131a64e9419b6587189677fe59fbb39a",
+    "tools/deer_leg_timing_r1_package_v4.py": "cd6e9c3ab6173157e3808ee14fbedb6ee7640b2de6e22b3d65a967b4c9b101b0",
+    "tools/deer_leg_timing_r1_render.py": "12215abff3080fa4cfd539352549648daf86b161d376a0a8d67429c4d2a1c135",
+    "tools/deer_leg_timing_r1_render_v2.py": "ba1f9124bf79996c1f259a3bdefacccf06b88d5d28a0cf151742bdc299c325da",
+    "tools/deer_leg_timing_r1_render_v3.py": "de20d9a13c16a7d78d446524cd8af805b3e7158256fd6bd9e9c66222d566a54a",
+    "tools/deer_leg_timing_r1_verify.py": "7b353c7dbd2889c6c9bca14436d8127eba537b15547c85f299eec43f84b8413d",
+    "assets_src/deer_demo_r1/DEER_DEMO.fbx": "9471e10d68cd308aafc68c83c821124ef1b47c9b22586f1c1f51090dd8a71037",
+    "assets_src/deer_demo_r1/T_Deer.png": "d50ffaa09d177417cbbacf2883742da5ebbc782a3f2621ada5aa7bac204e86b2",
+    "assets_src/deer_demo_r1/T_Antler.png": "0f7b776dc5513cff9055514299b169440defe38e00c91ff31544495a22d0954e",
+    "assets_src/animals_quaternius/Deer.fbx": "caade87e4a074059f3add41429edc2a0ae7c2359c427d6957a917380953a86f6",
+    "assets_src/animals_quaternius/Stag.fbx": "3c4b6f5491ef07e89e7c66ac0d1fd10e169f400bd622c5558f4def866c7a5fbd"
+  },
+  "scope": "adult deer Idle/Walk only; no installation, author acceptance, stag/fawn or other clip correction",
+  "self_review": "Astra (ChatGPT Codex); no independent reviewer",
+  "regression_limits": "2.5 degree shortest world arc per eighth-frame and 1.1/2.0 m/s downward Idle/Walk caps are specific continuity tripwires, not universal anatomical bounds; actual baseline and saved candidate compared",
+  "negative_fixture": "validator report only; does not prove a mutated real-rig pipeline"
+}
