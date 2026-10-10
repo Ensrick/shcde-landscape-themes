@@ -96,7 +96,7 @@ receipts can be superseded by later correction rounds; follow the links below.
 | Attack | P | — | — | P R2;2 native clips; carrier V | M; behavior/carrier V |
 | Non-arrow death + corpse | P | P | P | P R2 native fall | P R2 separate Pig Death donor probe |
 | Arrow death + corpse | P R1 effects | P R1 effects | P R1 effects | P R1 effects | P R1 effects |
-| Upright sit / native sit coverage | P R7; native request V | — | — | P R2; down/idle/rise; carrier V | V |
+| Upright sit / native sit coverage | A R7; native request V | — | — | P R2; down/idle/rise; carrier V | V |
 | Juvenile/sex-native artwork coverage | — no native pup evidence | M fawns | V adult/juvenile role | — not established | — not established |
 
 Source availability is not completeness: bear has81 native clips at30fps; boar

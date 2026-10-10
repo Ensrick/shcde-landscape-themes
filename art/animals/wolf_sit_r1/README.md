@@ -134,3 +134,6 @@ The pinned R4_BASELINE_METADATA.json intentionally has a -text Git attribute:
 its original CRLF bytes are part of the historical SHA, so automatic LF
 normalization would invalidate the reproduction cache. Recipes use frozen LF;
 current result receipts are parsed records, not byte-pinned source caches.
+## Current author verdict — 2026-10-09
+
+“That looks good. What’s next?” approves the shown complete R7 upright sit-down, calm seated idle and get-up sequence. Exact scene/GIF hashes and scope: AUTHOR_APPROVAL_2026-10-09.json. State3D-APPROVED; native export/routing, installation and live acceptance are still open. Frozen proposal receipts and previous failure records remain unchanged.

@@ -1,0 +1,40 @@
+{
+  "status": "3D-APPROVED shown complete wolf R7 upright sitting cycle",
+  "author_words": "That looks good. What's next?",
+  "source_commit": "314aba831010f8a6569902b6c276447c2bb3ce21",
+  "scope": "Shown complete sit-down, calm upright seated idle and get-up sequence only; no native sprite/export/install/live approval",
+  "approved_scene": {
+    "path": "work/wolf_sit_r7/wolf_sit_r7.blend",
+    "sha256": "7da103b5c978ac12e5183106957386bbc6650dbe1e937de44d2f487f813555ed",
+    "bytes": 87763811
+  },
+  "approved_gif": {
+    "path": "Downloads/Byzantine Wolf Sitting R2/complete_sitting_sequence.gif",
+    "file": "complete_sitting_sequence.gif",
+    "sha256": "30d654c5599daf69d8368d09f6f12224c90b802557f9bb66fa849a76397b9bd6",
+    "frames": 491,
+    "duration_ms": 16370,
+    "bytes": 88702200
+  },
+  "actions": [
+    {
+      "clip": "SitDown",
+      "frames": 134
+    },
+    {
+      "clip": "SittingIdle",
+      "frames": 152
+    },
+    {
+      "clip": "SitRise",
+      "frames": 205
+    }
+  ],
+  "preserved": "Approved R16 side-lying rest and all177 original actions unchanged",
+  "open": [
+    "native state/facing/alternate/shadow mapping",
+    "directional production export",
+    "installation and author live acceptance",
+    "remaining boar attack and fawn coverage"
+  ]
+}
