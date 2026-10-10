@@ -1,0 +1,14 @@
+{
+  "native_hunter_frames": 256,
+  "deer_facings": 8,
+  "gazelle_facings": 8,
+  "frames_each_facing": 16,
+  "decoded_frames_all_gifs": 128,
+  "all_packaged_hashes": "PASS",
+  "native_crop_pivot_guards": "PASS all256 frames",
+  "sh1_cross_game_comparison": "Observed0/128 identical pixels; no identity claim",
+  "offline_animal_app": "74 clips/191 media exact hashes PASS",
+  "boar_policy": "19 pure kernel cases PASS; native behavior not exercised",
+  "installation": "NONE",
+  "self_review": "Astra, single-agent"
+}

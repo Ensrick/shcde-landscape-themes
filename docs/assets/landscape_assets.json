@@ -3715,6 +3715,101 @@
           "bytes": 6689
         }
       ]
+    },
+    {
+      "id": "hunter_native_r1_preview",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Read-only installed Firefly native tables and hunter sprite extraction; local private evidence only",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/hunter_native_r1_preview.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/hunter_native_r1_preview.py",
+          "sha256": "75782b16cdacfee74a5b7d4e9345e98f8e1b618b584fc8e0273f571ebb427370",
+          "bytes": 6761
+        }
+      ]
+    },
+    {
+      "id": "sh1_bear_stats_r1_extract",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Read-only installed Firefly native tables and hunter sprite extraction; local private evidence only",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/sh1_bear_stats_r1_extract.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/sh1_bear_stats_r1_extract.py",
+          "sha256": "94c894a3082cd3a013c9ba372f303e28960386518bf0a3e327bce1b52556d5ce",
+          "bytes": 4471
+        }
+      ]
+    },
+    {
+      "id": "hunter_native_r1_preview_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Private native hunter extraction V2; fixed common pivot canvas after V1 crop guard rejection",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/hunter_native_r1_preview_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/hunter_native_r1_preview_v2.py",
+          "sha256": "517e03d9a730dccce7e124b922e8558a081bf3cea77e413c7f0cf9380a76372b",
+          "bytes": 6761
+        }
+      ]
+    },
+    {
+      "id": "hunter_native_r1_preview_v3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Private native hunter extraction V3; measured full-cycle 220px top/58px bottom stored-pivot extents at 2x, no clipping permitted",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/hunter_native_r1_preview_v3.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/hunter_native_r1_preview_v3.py",
+          "sha256": "c4447c82c743795184fe9f7a1b36a0f231194ef2c517ddb16fada7e0bb70ca16",
+          "bytes": 6761
+        }
+      ]
+    },
+    {
+      "id": "hunter_native_r1_preview_v4",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Private native hunter extraction V4; records actual cross-game decoded-pixel agreement instead of presupposing byte identity",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/hunter_native_r1_preview_v4.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/hunter_native_r1_preview_v4.py",
+          "sha256": "97963b6f421c5942e444df8cfe2002b3c49c2d4ff22469014e9f6a39831f2083",
+          "bytes": 6895
+        }
+      ]
     }
   ]
 }

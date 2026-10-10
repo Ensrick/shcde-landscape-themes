@@ -1,0 +1,452 @@
+{
+  "date": "2026-10-10",
+  "author_words": "Ok, I think everything is all set, we just need proper logic in-game.",
+  "scope": "Current offline 74-clip Animal Review App artwork accepted for native-integration work. Not export, installed-game, native cadence/facing/age/shadow approval, or public redistribution permission.",
+  "app_manifest_sha256": "94120c061ff96a54192f9b53fd21381cc36996ad0dda5a824d6c0c8be675afac",
+  "clips": [
+    {
+      "animal": "boarattack",
+      "clip": "Attack",
+      "video": "media/boarattack_attack.mp4",
+      "sha256": "1a4da863e573a1f207b75d4fcd0b9769a3e989d8f12932e5f58146adc9c8d786"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Idle",
+      "video": "media/fawn_idle.mp4",
+      "sha256": "6844e9015f12522254a769658927a2ac9fb79888a58ab857ce22675e4311f58e"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Idle_2",
+      "video": "media/fawn_idle_2.mp4",
+      "sha256": "57ea5d8f7aaf25a50410bdf841f5d0fff72a31e3d85d6b843e7989efe9bbe1d0"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Idle_Headlow",
+      "video": "media/fawn_idle_headlow.mp4",
+      "sha256": "2b55390a06e8317326906d2a96d825812189759976b791b28c9e8a0f28f56390"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Walk",
+      "video": "media/fawn_walk.mp4",
+      "sha256": "c682bcd6783779c9cdc3195bf773a5d31d05c122d7eae962241670b983c0e9a1"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Gallop",
+      "video": "media/fawn_gallop.mp4",
+      "sha256": "934b8854bb60c803b3ba54afb0ed3243287a25fe8826db8942800303454e4615"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Eating",
+      "video": "media/fawn_eating.mp4",
+      "sha256": "2a94cc2728551db7433c61401244ae9fdc0dba20c1120bb98f7dd387c656969c"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Death",
+      "video": "media/fawn_death.mp4",
+      "sha256": "23ad389a677884cb3c2e363ef556efd15d4da759311464af1ecb6486fa97f540"
+    },
+    {
+      "animal": "fawn",
+      "clip": "LieDown",
+      "video": "media/fawn_liedown.mp4",
+      "sha256": "9c60e5a5d6a7f7c877b13c501d60bc05fb05bd113c40ce90acaacfbc5fe9d37e"
+    },
+    {
+      "animal": "fawn",
+      "clip": "LyingIdle",
+      "video": "media/fawn_lyingidle.mp4",
+      "sha256": "bfa28f2a51d8317dea4515313a6e04ae9600f794d6e2f875e5aeb3c355b91057"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Rise",
+      "video": "media/fawn_rise.mp4",
+      "sha256": "e913b041b28a1a731924e94e67559c6d65f2fbc550677eb5e36fb1035fcf67f1"
+    },
+    {
+      "animal": "fawn",
+      "clip": "ArrowDeath",
+      "video": "media/fawn_arrowdeath.mp4",
+      "sha256": "2e2d04f3b17963192301109bac14d0818baa2cd54aeaac06f3c12e638109a01e"
+    },
+    {
+      "animal": "bear",
+      "clip": "StandIdle",
+      "video": "media/bear_standidle.mp4",
+      "sha256": "f773dfe09d24eba9d4b4e2f9715126ed1ae72436f6e395d19811eeb64ef8adb5"
+    },
+    {
+      "animal": "bear",
+      "clip": "LookAround",
+      "video": "media/bear_lookaround.mp4",
+      "sha256": "3d1f0065941c039261e09f0bf28f32fe902dcf1a1dc001165b0d1952cf6303d5"
+    },
+    {
+      "animal": "bear",
+      "clip": "LookAround2",
+      "video": "media/bear_lookaround2.mp4",
+      "sha256": "7b0bdcc50064b24ad85641282696b64656b208df330154cb7114dbac0579d903"
+    },
+    {
+      "animal": "bear",
+      "clip": "Walk",
+      "video": "media/bear_walk_inplace_r1.mp4",
+      "sha256": "08c8f04a206c52056201438580b26427681cb34b08e78f32eddeeb32e9457912"
+    },
+    {
+      "animal": "bear",
+      "clip": "Run",
+      "video": "media/bear_run_inplace_r1.mp4",
+      "sha256": "cb0150a46b19f140fa2b44794fe3f016235fb965578ad0b03f5f92a4182666a7"
+    },
+    {
+      "animal": "bear",
+      "clip": "Feeding",
+      "video": "media/bear_feeding.mp4",
+      "sha256": "7098f63c8d3e69f41ae5117992c86c2f6470bc67c1af91097f80ee9189541bc2"
+    },
+    {
+      "animal": "bear",
+      "clip": "AttackHigh",
+      "video": "media/bear_attackhigh.mp4",
+      "sha256": "65469f346d1e104e1bb56c2725f98e27457be7e75454fc1d5ee6d4742a2f0f58"
+    },
+    {
+      "animal": "bear",
+      "clip": "AttackLow",
+      "video": "media/bear_attacklow.mp4",
+      "sha256": "3d5ca12c01b3a0c2e5641023696200ffb35f8ced0ca38776d6f7d9d16edd0817"
+    },
+    {
+      "animal": "bear",
+      "clip": "SitDown",
+      "video": "media/bear_sitdown.mp4",
+      "sha256": "9d0475f967aed967ff82887cf6e5642f5140df857b5d3462085cf6e212bf9565"
+    },
+    {
+      "animal": "bear",
+      "clip": "SittingIdle",
+      "video": "media/bear_sittingidle.mp4",
+      "sha256": "1f7d2e6a3ee37a360841c27c089ad7d5ed447167f641576841dae490d8cd1610"
+    },
+    {
+      "animal": "bear",
+      "clip": "SitRise",
+      "video": "media/bear_sitrise.mp4",
+      "sha256": "ff9dfc100af63b46c1ceebcd6942c01717d54e291b2f3de89749bf5e20e5cdd4"
+    },
+    {
+      "animal": "bear",
+      "clip": "LieDown",
+      "video": "media/bear_liedown.mp4",
+      "sha256": "f6312780938ad5a40f77eeff7f16d127077ea95971d1b05bf428952de921e251"
+    },
+    {
+      "animal": "bear",
+      "clip": "LyingIdle",
+      "video": "media/bear_lyingidle.mp4",
+      "sha256": "722882d4d8e058baafc6b6ed677b8f9b3a9edeea64de949f8ae19f6ca3206c5e"
+    },
+    {
+      "animal": "bear",
+      "clip": "Rise",
+      "video": "media/bear_rise.mp4",
+      "sha256": "1b9e0eb28be740b6129e8832cf90f34484ec9d15abbdbde337f1ff28c0a140a6"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Eating",
+      "video": "media/wolffeeding_eating.mp4",
+      "sha256": "b59ca4d1ed22e242372707f01696ac0dacf9dd1a89c3ef8006846ab71c0192d8"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Idle",
+      "video": "media/wolf_idle.mp4",
+      "sha256": "ae17d4553a8f589084e10c355ccd83210c98af4c3dad248c2dc35cc4349d15ce"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Idle_2",
+      "video": "media/wolf_idle_2.mp4",
+      "sha256": "029295b13d80ccfd3ac2b74c2c954feef4bb38001e934dc8b9df5497eb8944c5"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Idle_2_Headlow",
+      "video": "media/wolf_idle_2_headlow.mp4",
+      "sha256": "7ba8dec0c49a9c866fa7caf94e7534ca80e20db68b8dd5ccc89f91a28abdf3fa"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Walk",
+      "video": "media/wolf_walk.mp4",
+      "sha256": "310fd6c3f907abaa5efed8269d1a277e425fa75fc9a29e83c4e3ec66c98cc24c"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Gallop",
+      "video": "media/wolf_gallop.mp4",
+      "sha256": "9284a8828d0bb01840a427fc5e979ad30d369044a6f35a8f528f1024bc06bfbe"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Attack",
+      "video": "media/wolf_attack.mp4",
+      "sha256": "83987e87c79b607fe4d6a3f2a796a968fd447b261438c509263823f08d5b4da1"
+    },
+    {
+      "animal": "deer",
+      "clip": "Idle",
+      "video": "media/deer_idle.mp4",
+      "sha256": "8125631d3574c4454c376e1d828872a18a57e9addf827b63af4087c0884009fa"
+    },
+    {
+      "animal": "deer",
+      "clip": "Idle_2",
+      "video": "media/deer_idle_2.mp4",
+      "sha256": "6c79e827c619a8d6c496cf99d9f1cc6f0f2adb498fd6b46433a12db9e7a4b360"
+    },
+    {
+      "animal": "deer",
+      "clip": "Idle_Headlow",
+      "video": "media/deer_idle_headlow.mp4",
+      "sha256": "adc0c6f654475da3439eb4b565e949ec25e3017219d6f1650f5bef57897faa61"
+    },
+    {
+      "animal": "deer",
+      "clip": "Walk",
+      "video": "media/deer_walk.mp4",
+      "sha256": "21f15c803e93faa1c147bb61a674b0890541e7ef9d6b5d189967544cd38dbf98"
+    },
+    {
+      "animal": "deer",
+      "clip": "Gallop",
+      "video": "media/deer_gallop.mp4",
+      "sha256": "d2b1f504f233de5e54959052e1995cc0604f7defdfb25bbd1bf77bf8de3a9914"
+    },
+    {
+      "animal": "deer",
+      "clip": "Eating",
+      "video": "media/deer_eating.mp4",
+      "sha256": "0794b04df11f090d39902bc0360aff05ffcbb3a1b180ff2072a4daa42aae5085"
+    },
+    {
+      "animal": "stag",
+      "clip": "Idle",
+      "video": "media/stag_idle.mp4",
+      "sha256": "f174beb9bf17ac147ce309f3455b4558738e7bec2a70df35506ad1d5cba66083"
+    },
+    {
+      "animal": "stag",
+      "clip": "Idle_2",
+      "video": "media/stag_idle_2.mp4",
+      "sha256": "ef158c018dd6014a0d893f83e01abe39a385c8fd372d60c014921435e355579a"
+    },
+    {
+      "animal": "stag",
+      "clip": "Idle_Headlow",
+      "video": "media/stag_idle_headlow.mp4",
+      "sha256": "391169bcf46a7f89f3c391afcda1adaf3720777d4b31421e82564173ce46e41a"
+    },
+    {
+      "animal": "stag",
+      "clip": "Walk",
+      "video": "media/stag_walk.mp4",
+      "sha256": "45551ac521191861b03ef6f7f28f046bea875cc271d8c298a16da042d40eeca5"
+    },
+    {
+      "animal": "stag",
+      "clip": "Gallop",
+      "video": "media/stag_gallop.mp4",
+      "sha256": "47726635c0c3f97e47e2621e96f9b67c92472c624955e6bdd72bbdb3dbd97cfe"
+    },
+    {
+      "animal": "stag",
+      "clip": "Eating",
+      "video": "media/stag_eating.mp4",
+      "sha256": "e980862afb3d440a38ea7c8cbb5685a90f5099c5ab0bcdd59be8b6dad626ddf8"
+    },
+    {
+      "animal": "boar",
+      "clip": "StandIdle",
+      "video": "media/boar_standidle.mp4",
+      "sha256": "f3f6b6e69821fd0f02abfdec42d01c61b83eb1e356b1d30a85260f0d23951e86"
+    },
+    {
+      "animal": "boar",
+      "clip": "Walk",
+      "video": "media/boar_walk.mp4",
+      "sha256": "b4c0ab57d5803e8379d25329dd841123932bc858f08eb86b1ec7083e8b9fdc1f"
+    },
+    {
+      "animal": "boar",
+      "clip": "Run",
+      "video": "media/boar_run.mp4",
+      "sha256": "02953960442bfa73df937d10c7703a3a6c4ab078207aa618d740c0fd9505faae"
+    },
+    {
+      "animal": "boar",
+      "clip": "AlertIdle",
+      "video": "media/boar_alertidle.mp4",
+      "sha256": "aff9c66538678df2c765154b0cde691990e2a08161b71197afc60d8897f992fc"
+    },
+    {
+      "animal": "boar",
+      "clip": "Feeding",
+      "video": "media/boar_feeding.mp4",
+      "sha256": "50c52a1db83142a644b02fdba832e17b808a1be7bb1e2e8effc894db0b149dc7"
+    },
+    {
+      "animal": "boar",
+      "clip": "Sniffing",
+      "video": "media/boar_sniffing.mp4",
+      "sha256": "bb72f4e9fa0e14dac9140dea10f0690625e7c9799fa85d2c3a02e6509549d2b6"
+    },
+    {
+      "animal": "wolf",
+      "clip": "LieDown",
+      "video": "media/wolf_liedown.mp4",
+      "sha256": "c172ad85f5bad7032703bc2998155582c7fc66a53735ed4092fab09548e8b2dc"
+    },
+    {
+      "animal": "wolf",
+      "clip": "LyingIdle",
+      "video": "media/wolf_lyingidle.mp4",
+      "sha256": "a2846a4a150b7c277693052a1d72f4736f996b72bf56daca1b559b1d2f27b513"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Rise",
+      "video": "media/wolf_rise.mp4",
+      "sha256": "1fdff88de6f2d5d8b6bf69b7e006eaf9187be53654d910cfa82c00a417a43a90"
+    },
+    {
+      "animal": "deer",
+      "clip": "LieDown",
+      "video": "media/deer_liedown.mp4",
+      "sha256": "581af944c66279cf28614820a4f629c58fb1c1f5174194fb8e8728674586cd9c"
+    },
+    {
+      "animal": "deer",
+      "clip": "LyingIdle",
+      "video": "media/deer_lyingidle.mp4",
+      "sha256": "2777408bc91d918bb86e9474934dd2f055afacc192ec80e7aca75db62b6db5e0"
+    },
+    {
+      "animal": "deer",
+      "clip": "Rise",
+      "video": "media/deer_rise.mp4",
+      "sha256": "c29df9f13a901328a292f697bff5f3da2f4419f143c47b5d35ab09125eeb39fc"
+    },
+    {
+      "animal": "stag",
+      "clip": "LieDown",
+      "video": "media/stag_liedown.mp4",
+      "sha256": "f68be774119b54470b74c4c38089321db5327946d483dd8cc6e87940d714d3bd"
+    },
+    {
+      "animal": "stag",
+      "clip": "LyingIdle",
+      "video": "media/stag_lyingidle.mp4",
+      "sha256": "29c1f881355316e4a7d6ada786a33955864e048a9b27aeb42f441a147d36c964"
+    },
+    {
+      "animal": "stag",
+      "clip": "Rise",
+      "video": "media/stag_rise.mp4",
+      "sha256": "9679a1e3af960cf7bb50d851c36c7262e33c950b3899069f7c220da415796f2d"
+    },
+    {
+      "animal": "boar",
+      "clip": "RestCycle",
+      "video": "media/boar_restcycle.mp4",
+      "sha256": "cf6e3c2622df68ea83cac65ebc7286559ff739ca0df0dfe7b75477cedfaeec5c"
+    },
+    {
+      "animal": "wolf",
+      "clip": "SitDown",
+      "video": "media/wolf_sitdown.mp4",
+      "sha256": "dad74907f50fe85cf943c8ed3527ecd9bf988fe5a345b31f75054e0b02a0d206"
+    },
+    {
+      "animal": "wolf",
+      "clip": "SittingIdle",
+      "video": "media/wolf_sittingidle.mp4",
+      "sha256": "76cf31ff53470868fdc256508ab1149e05495f8e07ad1ae6fa6ff97d29959c52"
+    },
+    {
+      "animal": "wolf",
+      "clip": "SitRise",
+      "video": "media/wolf_sitrise.mp4",
+      "sha256": "baadba69e1059222a8d561570bb0075707361d31addc110dbb8b82f981128fdd"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Death",
+      "video": "media/wolf_death.mp4",
+      "sha256": "a940d171d1c5f56010e226923748f7b5b3b62d54bac24dc868ec1f3392a61d37"
+    },
+    {
+      "animal": "wolf",
+      "clip": "ArrowDeath",
+      "video": "media/wolf_arrowdeath.mp4",
+      "sha256": "b2e3f16d2f49ebf1949b3d540ef03b7ed3faf6773580001b86fbc1e6c6ceaac2"
+    },
+    {
+      "animal": "deer",
+      "clip": "Death",
+      "video": "media/deer_death.mp4",
+      "sha256": "81d92c1d6e4b4fa74ee45943c3de4d3e2e9d62cad676c5bf24662b55e6cda564"
+    },
+    {
+      "animal": "deer",
+      "clip": "ArrowDeath",
+      "video": "media/deer_arrowdeath.mp4",
+      "sha256": "5c4fcb869b043923dd7c5c962e0843af276e7a72e615c0416c07707211c51e98"
+    },
+    {
+      "animal": "stag",
+      "clip": "Death",
+      "video": "media/stag_death.mp4",
+      "sha256": "620f01bc8806c4592e954d64422867d0225aa8a033b4e3e6e9a808b596c5d62a"
+    },
+    {
+      "animal": "stag",
+      "clip": "ArrowDeath",
+      "video": "media/stag_arrowdeath.mp4",
+      "sha256": "496b200bfb38e2a7a1dc688839d1ca7a960827c5c99372459a19fc3ccc27236c"
+    },
+    {
+      "animal": "bear",
+      "clip": "Death",
+      "video": "media/bear_death.mp4",
+      "sha256": "7ae1a188261dcc22be13d30da90d0e0bd99c3f6a3d75f1bd376473952ee89cb9"
+    },
+    {
+      "animal": "bear",
+      "clip": "ArrowDeath",
+      "video": "media/bear_arrowdeath.mp4",
+      "sha256": "ff83667a764255c7d5e052b7257ed3f18eeb66c49d355ea456a3d72cdee6a4da"
+    },
+    {
+      "animal": "boar",
+      "clip": "Death",
+      "video": "media/boar_death.mp4",
+      "sha256": "cbc41e18a787d28e483194007bdf4541c7230f7fb6ef8ba6382d1e6e5e2cfb7e"
+    },
+    {
+      "animal": "boar",
+      "clip": "ArrowDeath",
+      "video": "media/boar_arrowdeath.mp4",
+      "sha256": "fed59ced984fe3ff11e939bf9b4ccff9bb1df48a38d6ba06fa2887382ff4fd0f"
+    }
+  ]
+}

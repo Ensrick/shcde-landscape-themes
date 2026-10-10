@@ -1,0 +1,4398 @@
+{
+  "status": "OBSERVED native artwork; no installation",
+  "source_file": "SHCDE/resources.assets",
+  "source_sha256": "9567ebdce10ef16baf12cf49a9cbdfa064d6b159cdbf3b2d180ea6d04c79730a",
+  "source_bytes": 114825928,
+  "recipe_sha256": "97963b6f421c5942e444df8cfe2002b3c49c2d4ff22469014e9f6a39831f2083",
+  "provenance_gate": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/hunter_native_r1_preview_v4.py"
+    ],
+    "registry_sha256": "a1464088b041640f10a291f77caf86a238eca29e623cc687546389ccf74b42e1"
+  },
+  "cadence": "Illustrative 100 ms/frame; native simulation cadence not measured",
+  "routing": "Eight interleaved facings observed; compass names not inferred",
+  "rights": "Firefly Studios proprietary pixels, local private inspection only",
+  "frames": [
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 0,
+      "native_index_zero_based": 256,
+      "renderer_image_one_based": 257,
+      "path_id": 17742,
+      "pixel_sha256": "a8cb29fbe458c4abadbf95e33a79eeedd89491826551640ece81221c7f9a6a73",
+      "dimensions": [
+        70,
+        108
+      ],
+      "pivot": [
+        0.5285714268684387,
+        0.18518517911434174
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 0,
+      "native_index_zero_based": 1672,
+      "renderer_image_one_based": 1673,
+      "path_id": 97240,
+      "pixel_sha256": "53e4a330c88cfc604d2c9e7f1e17d94915e7f5c6e5568f1e8b6f14bf91a1ab97",
+      "dimensions": [
+        54,
+        89
+      ],
+      "pivot": [
+        0.5555555820465088,
+        0.12359550595283508
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 1,
+      "native_index_zero_based": 264,
+      "renderer_image_one_based": 265,
+      "path_id": 8936,
+      "pixel_sha256": "fcb5aae2b1e4c433d69b342a5684b31359196d36e4ef5d92a68574274520eff5",
+      "dimensions": [
+        77,
+        100
+      ],
+      "pivot": [
+        0.5714285969734192,
+        0.15000000596046448
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 1,
+      "native_index_zero_based": 1680,
+      "renderer_image_one_based": 1681,
+      "path_id": 51220,
+      "pixel_sha256": "1020e114e014a11f82b6035f85d1e1c5fb2b00cde270a66fe6e20510e66f83fb",
+      "dimensions": [
+        54,
+        101
+      ],
+      "pivot": [
+        0.5555555820465088,
+        0.23762376606464386
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 2,
+      "native_index_zero_based": 272,
+      "renderer_image_one_based": 273,
+      "path_id": 100352,
+      "pixel_sha256": "f98dcf09572794f3dc624589fc5e7a611970a441091bdf50ba617859b3429501",
+      "dimensions": [
+        71,
+        107
+      ],
+      "pivot": [
+        0.577464759349823,
+        0.21495327353477478
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 2,
+      "native_index_zero_based": 1688,
+      "renderer_image_one_based": 1689,
+      "path_id": 127425,
+      "pixel_sha256": "9492596c1431b97e48a51f65db51ceac3642f30a8a422ac7c81030a965fb0df6",
+      "dimensions": [
+        56,
+        91
+      ],
+      "pivot": [
+        0.5178571343421936,
+        0.1538461595773697
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 3,
+      "native_index_zero_based": 280,
+      "renderer_image_one_based": 281,
+      "path_id": 3882,
+      "pixel_sha256": "dbe610c16f0e67fb81b553785b2eade2763e989ede89543dbf9f505b0572d611",
+      "dimensions": [
+        65,
+        102
+      ],
+      "pivot": [
+        0.5538461804389954,
+        0.11764705926179886
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 3,
+      "native_index_zero_based": 1696,
+      "renderer_image_one_based": 1697,
+      "path_id": 57582,
+      "pixel_sha256": "d075e456f0c4bab7d1116b1afcf287be58cb3f50cd53cb9666299917f46695e1",
+      "dimensions": [
+        56,
+        102
+      ],
+      "pivot": [
+        0.4285714328289032,
+        0.19607843458652496
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 4,
+      "native_index_zero_based": 288,
+      "renderer_image_one_based": 289,
+      "path_id": 4893,
+      "pixel_sha256": "64d7c802bdd787d3c21a718ce2c5e08e22c551cab8e78653914fb5bb2edeba55",
+      "dimensions": [
+        69,
+        99
+      ],
+      "pivot": [
+        0.5942028760910034,
+        0.16161616146564484
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 4,
+      "native_index_zero_based": 1704,
+      "renderer_image_one_based": 1705,
+      "path_id": 127731,
+      "pixel_sha256": "ce22e58dd55059b7734b54d6a3c39b4db2a1b6954cc64c91940e39bc4bde602b",
+      "dimensions": [
+        52,
+        93
+      ],
+      "pivot": [
+        0.48076921701431274,
+        0.19354838132858276
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 5,
+      "native_index_zero_based": 296,
+      "renderer_image_one_based": 297,
+      "path_id": 16396,
+      "pixel_sha256": "6d24e9b2574423a5278003936c3387e100ce7679ae3a46113d92e49f4fa561bf",
+      "dimensions": [
+        71,
+        98
+      ],
+      "pivot": [
+        0.6056337952613831,
+        0.15306122601032257
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 5,
+      "native_index_zero_based": 1712,
+      "renderer_image_one_based": 1713,
+      "path_id": 70400,
+      "pixel_sha256": "98619f66c798d39c02ffe855b41320b2c7341c9d99b7456e87025c0a9f9100b4",
+      "dimensions": [
+        51,
+        87
+      ],
+      "pivot": [
+        0.5098039507865906,
+        0.12643678486347198
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 6,
+      "native_index_zero_based": 304,
+      "renderer_image_one_based": 305,
+      "path_id": 122272,
+      "pixel_sha256": "2612213278156dd95125904ca09954b0bdb71fbc9218280fa4b860d8ea1c65f3",
+      "dimensions": [
+        71,
+        100
+      ],
+      "pivot": [
+        0.591549277305603,
+        0.15000000596046448
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 6,
+      "native_index_zero_based": 1720,
+      "renderer_image_one_based": 1721,
+      "path_id": 115965,
+      "pixel_sha256": "62a400e508f68b76e341ffc68c87c324e2798c9a98abbbfedc95035be2f0fd1a",
+      "dimensions": [
+        51,
+        97
+      ],
+      "pivot": [
+        0.5098039507865906,
+        0.14432989060878754
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 7,
+      "native_index_zero_based": 312,
+      "renderer_image_one_based": 313,
+      "path_id": 66874,
+      "pixel_sha256": "3606ff3680f0b3cc3550c2e0a98c34d08a10bc70877cecb07ce49be6f62c442c",
+      "dimensions": [
+        67,
+        111
+      ],
+      "pivot": [
+        0.5671641826629639,
+        0.22522522509098053
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 7,
+      "native_index_zero_based": 1728,
+      "renderer_image_one_based": 1729,
+      "path_id": 95642,
+      "pixel_sha256": "24edd72e4e2e654b7a5aa61d46c9df71fe5f67710fd1eba27b689b891e3fadaa",
+      "dimensions": [
+        51,
+        105
+      ],
+      "pivot": [
+        0.529411792755127,
+        0.17142857611179352
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 8,
+      "native_index_zero_based": 320,
+      "renderer_image_one_based": 321,
+      "path_id": 118260,
+      "pixel_sha256": "67d740f2154d2cf22cea70d4cd9f13321a86e22bb712031c3477c8ac7df1ad5a",
+      "dimensions": [
+        80,
+        103
+      ],
+      "pivot": [
+        0.5375000238418579,
+        0.17475728690624237
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 8,
+      "native_index_zero_based": 1736,
+      "renderer_image_one_based": 1737,
+      "path_id": 135550,
+      "pixel_sha256": "ccdc80693c548e9ae728c747380d445521705f65d7d05fbdacf3cd424c75b7ce",
+      "dimensions": [
+        47,
+        104
+      ],
+      "pivot": [
+        0.5531914830207825,
+        0.21153846383094788
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 9,
+      "native_index_zero_based": 328,
+      "renderer_image_one_based": 329,
+      "path_id": 57676,
+      "pixel_sha256": "7a22e11379d703820082e350ec0f2125e9299f80efef65a4a40826785bcbdf02",
+      "dimensions": [
+        89,
+        101
+      ],
+      "pivot": [
+        0.6741573214530945,
+        0.14851485192775726
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 9,
+      "native_index_zero_based": 1744,
+      "renderer_image_one_based": 1745,
+      "path_id": 62213,
+      "pixel_sha256": "d83cc7d63a2b0553bfe384ca0a4a1533acab17dff4a2a6202fad5b9d70b6b268",
+      "dimensions": [
+        52,
+        101
+      ],
+      "pivot": [
+        0.5384615659713745,
+        0.1782178282737732
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 10,
+      "native_index_zero_based": 336,
+      "renderer_image_one_based": 337,
+      "path_id": 114632,
+      "pixel_sha256": "5ed1819b75430410a8fd232657f9a9dc6347356ab3dc03767470067bdf971aef",
+      "dimensions": [
+        70,
+        108
+      ],
+      "pivot": [
+        0.5428571701049805,
+        0.15740740299224854
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 10,
+      "native_index_zero_based": 1752,
+      "renderer_image_one_based": 1753,
+      "path_id": 113969,
+      "pixel_sha256": "3c372c604395272cee3a07052522fa0665f84001babf173a042eb4a2be69c18c",
+      "dimensions": [
+        51,
+        88
+      ],
+      "pivot": [
+        0.5490196347236633,
+        0.13636364042758942
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 11,
+      "native_index_zero_based": 344,
+      "renderer_image_one_based": 345,
+      "path_id": 107272,
+      "pixel_sha256": "90d828dec181c628562ac28864608c6d5b3e0a5520e8f49ba06709ea41bc8135",
+      "dimensions": [
+        69,
+        100
+      ],
+      "pivot": [
+        0.5797101259231567,
+        0.15000000596046448
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 11,
+      "native_index_zero_based": 1760,
+      "renderer_image_one_based": 1761,
+      "path_id": 111613,
+      "pixel_sha256": "064f0d0f4943c63ebf1f912d5395011ff3c80ecafe2bfe87650b14d22bcbfb3a",
+      "dimensions": [
+        54,
+        89
+      ],
+      "pivot": [
+        0.6111111044883728,
+        0.14606741070747375
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 12,
+      "native_index_zero_based": 352,
+      "renderer_image_one_based": 353,
+      "path_id": 4381,
+      "pixel_sha256": "936c9aed0b5e3cab2962f85fe95895ec59d98eaefaaddc9bdffb331dd6bbd1e3",
+      "dimensions": [
+        67,
+        108
+      ],
+      "pivot": [
+        0.5223880410194397,
+        0.1944444477558136
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 12,
+      "native_index_zero_based": 1768,
+      "renderer_image_one_based": 1769,
+      "path_id": 21108,
+      "pixel_sha256": "3bbd2615106d2955886711f8079a338303d46ab38e4604aeff1de00957a3e159",
+      "dimensions": [
+        51,
+        92
+      ],
+      "pivot": [
+        0.5490196347236633,
+        0.18478260934352875
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 13,
+      "native_index_zero_based": 360,
+      "renderer_image_one_based": 361,
+      "path_id": 7976,
+      "pixel_sha256": "11fde38e3de9439939af6ce23decd1d138fa7ca5dd3ca4894e32551cb63ab3ba",
+      "dimensions": [
+        73,
+        103
+      ],
+      "pivot": [
+        0.5479452013969421,
+        0.18446601927280426
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 13,
+      "native_index_zero_based": 1776,
+      "renderer_image_one_based": 1777,
+      "path_id": 4215,
+      "pixel_sha256": "accf6f473b52646a35fa9eddbedcd99682389873abcaaa57c01dfa71beb0c02a",
+      "dimensions": [
+        48,
+        96
+      ],
+      "pivot": [
+        0.5208333134651184,
+        0.1770833283662796
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 14,
+      "native_index_zero_based": 368,
+      "renderer_image_one_based": 369,
+      "path_id": 12570,
+      "pixel_sha256": "80c95c5561db816ffd7633b07785aa07205f91dce3077edad60d30a36bf3aa74",
+      "dimensions": [
+        68,
+        104
+      ],
+      "pivot": [
+        0.5,
+        0.14423076808452606
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 14,
+      "native_index_zero_based": 1784,
+      "renderer_image_one_based": 1785,
+      "path_id": 124079,
+      "pixel_sha256": "3512d0d7a70d2b3d8f94697de2190e85c5cf2fdf288f0db830a367a2e026c88a",
+      "dimensions": [
+        52,
+        91
+      ],
+      "pivot": [
+        0.557692289352417,
+        0.16483516991138458
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 0,
+      "frame": 15,
+      "native_index_zero_based": 376,
+      "renderer_image_one_based": 377,
+      "path_id": 12033,
+      "pixel_sha256": "67c4b1a6c17ec99a1a427adf6f2dee80c68770a789d72f34c6e3cb2f9ea9c8c9",
+      "dimensions": [
+        68,
+        107
+      ],
+      "pivot": [
+        0.5147058963775635,
+        0.14953270554542542
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 0,
+      "frame": 15,
+      "native_index_zero_based": 1792,
+      "renderer_image_one_based": 1793,
+      "path_id": 63269,
+      "pixel_sha256": "4b2bab019726f8efac7dbb9d72e4f8ba22ffdcdd46572b0b11acebf15e333e68",
+      "dimensions": [
+        60,
+        90
+      ],
+      "pivot": [
+        0.6499999761581421,
+        0.14444445073604584
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 0,
+      "native_index_zero_based": 257,
+      "renderer_image_one_based": 258,
+      "path_id": 115350,
+      "pixel_sha256": "530f3bc7ac5005251c05072ae292ffe08a28fb79e5e8f66b9aa98d73071954af",
+      "dimensions": [
+        60,
+        100
+      ],
+      "pivot": [
+        0.38333332538604736,
+        0.15000000596046448
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 0,
+      "native_index_zero_based": 1673,
+      "renderer_image_one_based": 1674,
+      "path_id": 56996,
+      "pixel_sha256": "b3a17b3ed7fd4d3a4a0b769585baa974d38783691374ba5be3e23a97729baee8",
+      "dimensions": [
+        36,
+        86
+      ],
+      "pivot": [
+        0.5277777910232544,
+        0.09302325546741486
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 1,
+      "native_index_zero_based": 265,
+      "renderer_image_one_based": 266,
+      "path_id": 46902,
+      "pixel_sha256": "23869757ee508be536e2d54c6fe1bc16b09b2b8ecfa8ae9ce7cb746eb0c2494d",
+      "dimensions": [
+        67,
+        102
+      ],
+      "pivot": [
+        0.34328359365463257,
+        0.10784313827753067
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 1,
+      "native_index_zero_based": 1681,
+      "renderer_image_one_based": 1682,
+      "path_id": 6782,
+      "pixel_sha256": "0ad37935f070d2e54f1674e96f45dfb2c6e0fcc7e0cadc0b27b980b3c96f5fcd",
+      "dimensions": [
+        40,
+        85
+      ],
+      "pivot": [
+        0.4749999940395355,
+        0.0941176488995552
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 2,
+      "native_index_zero_based": 273,
+      "renderer_image_one_based": 274,
+      "path_id": 76747,
+      "pixel_sha256": "ff3cb3efad4c0f7d6cee95e059e08efc09902d82b6ed9d49add640f93d4bf422",
+      "dimensions": [
+        59,
+        101
+      ],
+      "pivot": [
+        0.4067796468734741,
+        0.14851485192775726
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 2,
+      "native_index_zero_based": 1689,
+      "renderer_image_one_based": 1690,
+      "path_id": 42967,
+      "pixel_sha256": "2b88ddabeaa9b58dcfa9d0d24a0ab692c9f64e7903d3bd38138a5b556d87bebe",
+      "dimensions": [
+        50,
+        106
+      ],
+      "pivot": [
+        0.41999998688697815,
+        0.1037735864520073
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 3,
+      "native_index_zero_based": 281,
+      "renderer_image_one_based": 282,
+      "path_id": 73527,
+      "pixel_sha256": "46e3bf44b02f0428d594f1e8e23a7c6e12a10a98b36cbaf0ffd7f5c2461333ee",
+      "dimensions": [
+        70,
+        112
+      ],
+      "pivot": [
+        0.44285714626312256,
+        0.1964285671710968
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 3,
+      "native_index_zero_based": 1697,
+      "renderer_image_one_based": 1698,
+      "path_id": 108010,
+      "pixel_sha256": "0c6bc6a02e29085b5455b000a7fa7f8a703f4521e02179bf6c147dbd47b8025b",
+      "dimensions": [
+        51,
+        106
+      ],
+      "pivot": [
+        0.4117647111415863,
+        0.07547169923782349
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 4,
+      "native_index_zero_based": 289,
+      "renderer_image_one_based": 290,
+      "path_id": 5725,
+      "pixel_sha256": "cee6ad23fff99ec066d10a5e01b873507b20cfd2a68453f6eb608913d323f8fb",
+      "dimensions": [
+        64,
+        120
+      ],
+      "pivot": [
+        0.390625,
+        0.15833333134651184
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 4,
+      "native_index_zero_based": 1705,
+      "renderer_image_one_based": 1706,
+      "path_id": 101357,
+      "pixel_sha256": "e249ec9a57752cf00f73420fca954bfccadcb00f30670cd012ffed4d8e2d128d",
+      "dimensions": [
+        62,
+        89
+      ],
+      "pivot": [
+        0.4354838728904724,
+        0.12359550595283508
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 5,
+      "native_index_zero_based": 297,
+      "renderer_image_one_based": 298,
+      "path_id": 122795,
+      "pixel_sha256": "d206b8685f80597930f592a728abbbdc44b9617e3d578ffef1679d3ba610363e",
+      "dimensions": [
+        68,
+        114
+      ],
+      "pivot": [
+        0.4264705777168274,
+        0.14035087823867798
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 5,
+      "native_index_zero_based": 1713,
+      "renderer_image_one_based": 1714,
+      "path_id": 112192,
+      "pixel_sha256": "93517847866d6dc0c061f8af7156b58941d426a02c0741f5577fcf30588cd255",
+      "dimensions": [
+        52,
+        94
+      ],
+      "pivot": [
+        0.48076921701431274,
+        0.1702127605676651
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 6,
+      "native_index_zero_based": 305,
+      "renderer_image_one_based": 306,
+      "path_id": 71568,
+      "pixel_sha256": "7fd4e12eb88de3e1daf4d9b92696d71669e55762489f92c001ca28b77baf7cbe",
+      "dimensions": [
+        63,
+        128
+      ],
+      "pivot": [
+        0.380952388048172,
+        0.1953125
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 6,
+      "native_index_zero_based": 1721,
+      "renderer_image_one_based": 1722,
+      "path_id": 69335,
+      "pixel_sha256": "2e6b2c9c710733c6e2527c0192a017c6424571a217d161b5b05e596894456862",
+      "dimensions": [
+        44,
+        94
+      ],
+      "pivot": [
+        0.47727271914482117,
+        0.1702127605676651
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 7,
+      "native_index_zero_based": 313,
+      "renderer_image_one_based": 314,
+      "path_id": 2293,
+      "pixel_sha256": "a015e7542bc98cbfdcd60f62244cbbeea7bffc01ba6430b1fc1d09bc545a3a9e",
+      "dimensions": [
+        65,
+        103
+      ],
+      "pivot": [
+        0.4000000059604645,
+        0.1456310749053955
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 7,
+      "native_index_zero_based": 1729,
+      "renderer_image_one_based": 1730,
+      "path_id": 94539,
+      "pixel_sha256": "65756337a5992bd01fb486e9d2d372a449ab07ed11277d18175044e2a5de2627",
+      "dimensions": [
+        34,
+        84
+      ],
+      "pivot": [
+        0.529411792755127,
+        0.095238097012043
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 8,
+      "native_index_zero_based": 321,
+      "renderer_image_one_based": 322,
+      "path_id": 4413,
+      "pixel_sha256": "45668a3064e25e6e82584eba2f0b2570eba5a4d8c9fb66843765de8b7890554b",
+      "dimensions": [
+        65,
+        125
+      ],
+      "pivot": [
+        0.38461539149284363,
+        0.18400000035762787
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 8,
+      "native_index_zero_based": 1737,
+      "renderer_image_one_based": 1738,
+      "path_id": 49767,
+      "pixel_sha256": "9ea246b98cd6e0cd292069a4e8e5b265e29ca4abc7b9e53ca4b6a91a8122dcee",
+      "dimensions": [
+        35,
+        85
+      ],
+      "pivot": [
+        0.5142857432365417,
+        0.0941176488995552
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 9,
+      "native_index_zero_based": 329,
+      "renderer_image_one_based": 330,
+      "path_id": 134287,
+      "pixel_sha256": "dedc2952ed793c37dbfdc8ea03d3bb73ac9dfb6559f9c7a905b483879801288e",
+      "dimensions": [
+        61,
+        104
+      ],
+      "pivot": [
+        0.39344263076782227,
+        0.17307692766189575
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 9,
+      "native_index_zero_based": 1745,
+      "renderer_image_one_based": 1746,
+      "path_id": 74330,
+      "pixel_sha256": "e598bae004c9432f4b4ddad5f4db6a43548de0f5e3e1e52ad9f1d4f09cbed7b2",
+      "dimensions": [
+        46,
+        107
+      ],
+      "pivot": [
+        0.45652174949645996,
+        0.10280373692512512
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 10,
+      "native_index_zero_based": 337,
+      "renderer_image_one_based": 338,
+      "path_id": 119103,
+      "pixel_sha256": "e31e7ba10de589d2b5e3f285c7c29f704907475ec020af8101adca59315f0038",
+      "dimensions": [
+        62,
+        100
+      ],
+      "pivot": [
+        0.4032258093357086,
+        0.15000000596046448
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 10,
+      "native_index_zero_based": 1753,
+      "renderer_image_one_based": 1754,
+      "path_id": 122582,
+      "pixel_sha256": "940f0fa8cb4b3b3aa9af6ad7325440da996d40a50b40d915ff62464c341f3f4f",
+      "dimensions": [
+        50,
+        105
+      ],
+      "pivot": [
+        0.41999998688697815,
+        0.095238097012043
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 11,
+      "native_index_zero_based": 345,
+      "renderer_image_one_based": 346,
+      "path_id": 39461,
+      "pixel_sha256": "f002651c5764eb2026ac716aaa98db6f08cdb5061479176549a27fe851a50637",
+      "dimensions": [
+        62,
+        118
+      ],
+      "pivot": [
+        0.3709677457809448,
+        0.16101695597171783
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 11,
+      "native_index_zero_based": 1761,
+      "renderer_image_one_based": 1762,
+      "path_id": 39604,
+      "pixel_sha256": "7fb93645b317cd4552c716aa02c3c55b1891ffafa1d63358a669b57f08dab82f",
+      "dimensions": [
+        59,
+        88
+      ],
+      "pivot": [
+        0.38983049988746643,
+        0.11363636702299118
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 12,
+      "native_index_zero_based": 353,
+      "renderer_image_one_based": 354,
+      "path_id": 47208,
+      "pixel_sha256": "b123414ea2f3642abdf83f57f9199a215ff2339b19150a8eab179eef090c196d",
+      "dimensions": [
+        65,
+        103
+      ],
+      "pivot": [
+        0.4000000059604645,
+        0.19417475163936615
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 12,
+      "native_index_zero_based": 1769,
+      "renderer_image_one_based": 1770,
+      "path_id": 130203,
+      "pixel_sha256": "6f29225b7886ee0c41706e7900339d6bf2e4c76cac4879bb0a9d6121947e70da",
+      "dimensions": [
+        57,
+        104
+      ],
+      "pivot": [
+        0.4385964870452881,
+        0.09615384787321091
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 13,
+      "native_index_zero_based": 361,
+      "renderer_image_one_based": 362,
+      "path_id": 4579,
+      "pixel_sha256": "c66fd7378ee3e367ea72d0d8a24d2ad8d1b7fa1006e71266b7a77188747f4d49",
+      "dimensions": [
+        63,
+        112
+      ],
+      "pivot": [
+        0.3650793731212616,
+        0.1964285671710968
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 13,
+      "native_index_zero_based": 1777,
+      "renderer_image_one_based": 1778,
+      "path_id": 19760,
+      "pixel_sha256": "dab61dad3a0aaaa87f2be37c8a94df7b058eb8e80f6b1a8037e9a68629c2e359",
+      "dimensions": [
+        56,
+        88
+      ],
+      "pivot": [
+        0.4642857015132904,
+        0.11363636702299118
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 14,
+      "native_index_zero_based": 369,
+      "renderer_image_one_based": 370,
+      "path_id": 95143,
+      "pixel_sha256": "799f46e76020dd3c137498e88ee07f6d13e20b275817a572645736c754686524",
+      "dimensions": [
+        57,
+        115
+      ],
+      "pivot": [
+        0.4035087823867798,
+        0.1304347813129425
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 14,
+      "native_index_zero_based": 1785,
+      "renderer_image_one_based": 1786,
+      "path_id": 132623,
+      "pixel_sha256": "de6867adcc5532d864175cd9a70cb37188b3fa93b709b27eca94862bc31d760b",
+      "dimensions": [
+        42,
+        84
+      ],
+      "pivot": [
+        0.5,
+        0.095238097012043
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 1,
+      "frame": 15,
+      "native_index_zero_based": 377,
+      "renderer_image_one_based": 378,
+      "path_id": 43638,
+      "pixel_sha256": "acf22e7a24c62e402abaa8ef221a59092108c55cf523497fc4ce1dcea2c6f93d",
+      "dimensions": [
+        66,
+        116
+      ],
+      "pivot": [
+        0.4545454680919647,
+        0.12931033968925476
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 1,
+      "frame": 15,
+      "native_index_zero_based": 1793,
+      "renderer_image_one_based": 1794,
+      "path_id": 26208,
+      "pixel_sha256": "e239f8a6088e156217df3839279332fb6e7b5824e1091bd18fc62e9d7d72c9f4",
+      "dimensions": [
+        35,
+        85
+      ],
+      "pivot": [
+        0.5428571701049805,
+        0.0941176488995552
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 0,
+      "native_index_zero_based": 258,
+      "renderer_image_one_based": 259,
+      "path_id": 105463,
+      "pixel_sha256": "4b3abb5b21251f09941bf217c1817c9f9aade1cc4e73bec2df7f1dde91cf9e01",
+      "dimensions": [
+        66,
+        114
+      ],
+      "pivot": [
+        0.560606062412262,
+        0.15789473056793213
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 0,
+      "native_index_zero_based": 1674,
+      "renderer_image_one_based": 1675,
+      "path_id": 106337,
+      "pixel_sha256": "d54911c79549db0a20058cb35addf2a68a2a10f7956b354c5b2b9159b2bea46c",
+      "dimensions": [
+        39,
+        88
+      ],
+      "pivot": [
+        0.6153846383094788,
+        0.06818182021379471
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 1,
+      "native_index_zero_based": 266,
+      "renderer_image_one_based": 267,
+      "path_id": 118876,
+      "pixel_sha256": "5477ecdd066b45b6e73146c1b575782a2f3245e04e4a84cd4af74b28fa76cf59",
+      "dimensions": [
+        56,
+        98
+      ],
+      "pivot": [
+        0.4821428656578064,
+        0.11224489659070969
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 1,
+      "native_index_zero_based": 1682,
+      "renderer_image_one_based": 1683,
+      "path_id": 96458,
+      "pixel_sha256": "d17fa6081dae1ad61559171d65cfc5e957b4a802e8f5b40c3bdde7aef00a229b",
+      "dimensions": [
+        38,
+        88
+      ],
+      "pivot": [
+        0.6052631735801697,
+        0.07954545319080353
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 2,
+      "native_index_zero_based": 274,
+      "renderer_image_one_based": 275,
+      "path_id": 68762,
+      "pixel_sha256": "bf2ed6d99a9bc8aaac81cf540cf932e4404b0ce1132361a0005c5b243ec2d4c8",
+      "dimensions": [
+        58,
+        111
+      ],
+      "pivot": [
+        0.517241358757019,
+        0.14414414763450623
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 2,
+      "native_index_zero_based": 1690,
+      "renderer_image_one_based": 1691,
+      "path_id": 52406,
+      "pixel_sha256": "becadbce50ae4bbe078e08eec7f25274f87628f4c62f1452d2c9c790550ff839",
+      "dimensions": [
+        40,
+        91
+      ],
+      "pivot": [
+        0.6000000238418579,
+        0.10989011079072952
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 3,
+      "native_index_zero_based": 282,
+      "renderer_image_one_based": 283,
+      "path_id": 46067,
+      "pixel_sha256": "7d307033a8af4a7d0892b7dd9a3c0d225058e467bf126d58e4a6c9dc8242c00d",
+      "dimensions": [
+        61,
+        102
+      ],
+      "pivot": [
+        0.49180328845977783,
+        0.11764705926179886
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 3,
+      "native_index_zero_based": 1698,
+      "renderer_image_one_based": 1699,
+      "path_id": 62731,
+      "pixel_sha256": "77b490257716e0fd362e329447982fe365ae3f3a8237429c42e77974d50a31a2",
+      "dimensions": [
+        45,
+        99
+      ],
+      "pivot": [
+        0.5777778029441833,
+        0.14141413569450378
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 4,
+      "native_index_zero_based": 290,
+      "renderer_image_one_based": 291,
+      "path_id": 129435,
+      "pixel_sha256": "b141de1a664c3c5d53115841f30f5369d492317b998835809385c542fd05da2e",
+      "dimensions": [
+        60,
+        101
+      ],
+      "pivot": [
+        0.4833333194255829,
+        0.12871287763118744
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 4,
+      "native_index_zero_based": 1706,
+      "renderer_image_one_based": 1707,
+      "path_id": 1171,
+      "pixel_sha256": "6b4b843fbb2d5cdd179734a7fcb62f8c3ddf6340eb7a68253e9e4d97a0562fa6",
+      "dimensions": [
+        44,
+        100
+      ],
+      "pivot": [
+        0.5909090638160706,
+        0.12999999523162842
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 5,
+      "native_index_zero_based": 298,
+      "renderer_image_one_based": 299,
+      "path_id": 25347,
+      "pixel_sha256": "973fd0014945bb5d6e8e935e03c4a93f0faabb8ed28bafbf8769830b6b01bc82",
+      "dimensions": [
+        59,
+        104
+      ],
+      "pivot": [
+        0.47457626461982727,
+        0.125
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 5,
+      "native_index_zero_based": 1714,
+      "renderer_image_one_based": 1715,
+      "path_id": 39545,
+      "pixel_sha256": "3da323e61151a425f99747713ee82c5caf09b81bc7af2e024121a9a773a05d73",
+      "dimensions": [
+        44,
+        104
+      ],
+      "pivot": [
+        0.6363636255264282,
+        0.14423076808452606
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 6,
+      "native_index_zero_based": 306,
+      "renderer_image_one_based": 307,
+      "path_id": 67027,
+      "pixel_sha256": "d6e24d67b57d6d2e39e94f3f2d27519803c2021cfc857c3472b43c824b576730",
+      "dimensions": [
+        66,
+        109
+      ],
+      "pivot": [
+        0.43939393758773804,
+        0.11926605552434921
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 6,
+      "native_index_zero_based": 1722,
+      "renderer_image_one_based": 1723,
+      "path_id": 61079,
+      "pixel_sha256": "064b34b18aecc1ab36945f5f0e6146b1e70b5835b9582b31e74db50df9bc9b1a",
+      "dimensions": [
+        43,
+        96
+      ],
+      "pivot": [
+        0.5813953280448914,
+        0.1041666641831398
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 7,
+      "native_index_zero_based": 314,
+      "renderer_image_one_based": 315,
+      "path_id": 28602,
+      "pixel_sha256": "ae765ee378a156330da090d0337ac981bd67e283e3c1ac44e301f52087c5ce1d",
+      "dimensions": [
+        57,
+        97
+      ],
+      "pivot": [
+        0.4912280738353729,
+        0.10309278219938278
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 7,
+      "native_index_zero_based": 1730,
+      "renderer_image_one_based": 1731,
+      "path_id": 72412,
+      "pixel_sha256": "7462bf9ba40965c34f48a23bc927e848239e2aff280e0f39a9a32975729ad265",
+      "dimensions": [
+        39,
+        87
+      ],
+      "pivot": [
+        0.6153846383094788,
+        0.06896551698446274
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 8,
+      "native_index_zero_based": 322,
+      "renderer_image_one_based": 323,
+      "path_id": 53063,
+      "pixel_sha256": "2e291e7af95281e20d50f318eb9ee23766b8e297563d323b83b4835ddfb8ec9d",
+      "dimensions": [
+        67,
+        104
+      ],
+      "pivot": [
+        0.5223880410194397,
+        0.125
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 8,
+      "native_index_zero_based": 1738,
+      "renderer_image_one_based": 1739,
+      "path_id": 13914,
+      "pixel_sha256": "fc33c2eac8c2c0631554fae3c37b5af714afa06c498585dd78de6c5375317c10",
+      "dimensions": [
+        42,
+        87
+      ],
+      "pivot": [
+        0.5714285969734192,
+        0.06896551698446274
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 9,
+      "native_index_zero_based": 330,
+      "renderer_image_one_based": 331,
+      "path_id": 122201,
+      "pixel_sha256": "22b8f938fd7334096ce9e4008afebfd80757208e599472bf3d50300b4193aeb5",
+      "dimensions": [
+        69,
+        101
+      ],
+      "pivot": [
+        0.4492753744125366,
+        0.12871287763118744
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 9,
+      "native_index_zero_based": 1746,
+      "renderer_image_one_based": 1747,
+      "path_id": 10047,
+      "pixel_sha256": "4fdd5f4ac03690209dfaa86d433664747121b52086f8bbcb711b3aee23b41047",
+      "dimensions": [
+        42,
+        87
+      ],
+      "pivot": [
+        0.5476190447807312,
+        0.06896551698446274
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 10,
+      "native_index_zero_based": 338,
+      "renderer_image_one_based": 339,
+      "path_id": 61680,
+      "pixel_sha256": "446cb157fe4a2b9895002f9a97c3d2357a4174d9d2d8fce2eeaa4c63ab34f2ef",
+      "dimensions": [
+        60,
+        101
+      ],
+      "pivot": [
+        0.46666666865348816,
+        0.11881188303232193
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 10,
+      "native_index_zero_based": 1754,
+      "renderer_image_one_based": 1755,
+      "path_id": 115415,
+      "pixel_sha256": "87aa2202878b9e40a05d85766c4eeb502f958a22629ae26639705aeb0612837d",
+      "dimensions": [
+        50,
+        95
+      ],
+      "pivot": [
+        0.5,
+        0.08421052992343903
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 11,
+      "native_index_zero_based": 346,
+      "renderer_image_one_based": 347,
+      "path_id": 73327,
+      "pixel_sha256": "fb34b16f1a3706a035b85824ef792e3920268c2b6d89f1f4ad659b9f039446ec",
+      "dimensions": [
+        59,
+        110
+      ],
+      "pivot": [
+        0.508474588394165,
+        0.145454540848732
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 11,
+      "native_index_zero_based": 1762,
+      "renderer_image_one_based": 1763,
+      "path_id": 79841,
+      "pixel_sha256": "f87992041d145a15e817fe23dd5066d4d1bfc7d9822c998e0bd7ceaa06967128",
+      "dimensions": [
+        53,
+        102
+      ],
+      "pivot": [
+        0.49056604504585266,
+        0.11764705926179886
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 12,
+      "native_index_zero_based": 354,
+      "renderer_image_one_based": 355,
+      "path_id": 108945,
+      "pixel_sha256": "2880971ca33893965e30c978b10d65e983650df0897d1748fec9e7ddf927f877",
+      "dimensions": [
+        59,
+        102
+      ],
+      "pivot": [
+        0.508474588394165,
+        0.1568627506494522
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 12,
+      "native_index_zero_based": 1770,
+      "renderer_image_one_based": 1771,
+      "path_id": 7355,
+      "pixel_sha256": "16c51397da652a215dfc080061a19ad3d9c59f0ae387a5b3c43e10a38e647dec",
+      "dimensions": [
+        52,
+        104
+      ],
+      "pivot": [
+        0.48076921701431274,
+        0.11538461595773697
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 13,
+      "native_index_zero_based": 362,
+      "renderer_image_one_based": 363,
+      "path_id": 115180,
+      "pixel_sha256": "f049e7146c04f098065068f4c95a31578cad8cad5bcbcccbbd23716fdf63f6b6",
+      "dimensions": [
+        59,
+        110
+      ],
+      "pivot": [
+        0.508474588394165,
+        0.145454540848732
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 13,
+      "native_index_zero_based": 1778,
+      "renderer_image_one_based": 1779,
+      "path_id": 48094,
+      "pixel_sha256": "904500061d2f766b7b4426d3c63862b7d549a02770636ca4fcb2020ff32ec6b7",
+      "dimensions": [
+        48,
+        92
+      ],
+      "pivot": [
+        0.5,
+        0.07608695328235626
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 14,
+      "native_index_zero_based": 370,
+      "renderer_image_one_based": 371,
+      "path_id": 13765,
+      "pixel_sha256": "dc82d3887301f4e7aef97270e120f13aadc476f12584fa138d60ee4fe0dc4255",
+      "dimensions": [
+        61,
+        103
+      ],
+      "pivot": [
+        0.49180328845977783,
+        0.12621359527111053
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 14,
+      "native_index_zero_based": 1786,
+      "renderer_image_one_based": 1787,
+      "path_id": 108978,
+      "pixel_sha256": "44730e1452c15e6877e282ced06ecd3f68162589fdad5bbb6bd22bcde1029380",
+      "dimensions": [
+        42,
+        86
+      ],
+      "pivot": [
+        0.5476190447807312,
+        0.06976744532585144
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 2,
+      "frame": 15,
+      "native_index_zero_based": 378,
+      "renderer_image_one_based": 379,
+      "path_id": 19880,
+      "pixel_sha256": "bb2b9cdd6427552fd96525f597c98231c7fcfcbd3b6f0ed8e9a8a0e714b7112a",
+      "dimensions": [
+        59,
+        101
+      ],
+      "pivot": [
+        0.47457626461982727,
+        0.14851485192775726
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 2,
+      "frame": 15,
+      "native_index_zero_based": 1794,
+      "renderer_image_one_based": 1795,
+      "path_id": 81225,
+      "pixel_sha256": "adb328387d86373fcc98df8f910c0e17da45e0c71eb139d057c3fc9841b41b60",
+      "dimensions": [
+        39,
+        87
+      ],
+      "pivot": [
+        0.6153846383094788,
+        0.06896551698446274
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 0,
+      "native_index_zero_based": 259,
+      "renderer_image_one_based": 260,
+      "path_id": 94197,
+      "pixel_sha256": "086f67c81f0dc29951c6f85ff304757f632d1b6d41b832c9555521c710227d5e",
+      "dimensions": [
+        62,
+        106
+      ],
+      "pivot": [
+        0.4193548262119293,
+        0.12264151126146317
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 0,
+      "native_index_zero_based": 1675,
+      "renderer_image_one_based": 1676,
+      "path_id": 41302,
+      "pixel_sha256": "fd97ec850d81a43f1d1d344db2faabb010118f3f6a1ec993a7a6de9eaee7b090",
+      "dimensions": [
+        38,
+        88
+      ],
+      "pivot": [
+        0.5,
+        0.04545454680919647
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 1,
+      "native_index_zero_based": 267,
+      "renderer_image_one_based": 268,
+      "path_id": 44375,
+      "pixel_sha256": "9a6d393f6482bef938308705e2d8267f1f09a8d5eb79f4c661ca35b6fa90d593",
+      "dimensions": [
+        63,
+        127
+      ],
+      "pivot": [
+        0.4444444477558136,
+        0.22047244012355804
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 1,
+      "native_index_zero_based": 1683,
+      "renderer_image_one_based": 1684,
+      "path_id": 120833,
+      "pixel_sha256": "88ab91169df18510418ec261b1cbab6d338da40417e77e834b672e38ed75e2e4",
+      "dimensions": [
+        39,
+        90
+      ],
+      "pivot": [
+        0.4871794879436493,
+        0.07777778059244156
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 2,
+      "native_index_zero_based": 275,
+      "renderer_image_one_based": 276,
+      "path_id": 95222,
+      "pixel_sha256": "b91658c6bbbd428246c86cbc3f7e2a204603b46ea9b7ec360146031e6e9be47c",
+      "dimensions": [
+        62,
+        112
+      ],
+      "pivot": [
+        0.4516128897666931,
+        0.125
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 2,
+      "native_index_zero_based": 1691,
+      "renderer_image_one_based": 1692,
+      "path_id": 100039,
+      "pixel_sha256": "e7e1ebb3ed9da022b1766942ead7310a7868f6f4f7791d4f0026e18d1e93c74f",
+      "dimensions": [
+        37,
+        94
+      ],
+      "pivot": [
+        0.5135135054588318,
+        0.11702127754688263
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 3,
+      "native_index_zero_based": 283,
+      "renderer_image_one_based": 284,
+      "path_id": 85478,
+      "pixel_sha256": "f4e3c5e024b8cd4b4828100abb050870540a80d176b9b6126e08c7c20de667b2",
+      "dimensions": [
+        62,
+        125
+      ],
+      "pivot": [
+        0.4516128897666931,
+        0.19200000166893005
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 3,
+      "native_index_zero_based": 1699,
+      "renderer_image_one_based": 1700,
+      "path_id": 30559,
+      "pixel_sha256": "d08ca6317aa655576e81f20250b708cc3a6a896ce737614869a0027d8ee12fdb",
+      "dimensions": [
+        40,
+        94
+      ],
+      "pivot": [
+        0.5,
+        0.12765957415103912
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 4,
+      "native_index_zero_based": 291,
+      "renderer_image_one_based": 292,
+      "path_id": 91418,
+      "pixel_sha256": "f74aa5bd02041b13f12b42d705062da6edc3c8758a27d2da663754b6e0b3ac05",
+      "dimensions": [
+        64,
+        116
+      ],
+      "pivot": [
+        0.4375,
+        0.25
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 4,
+      "native_index_zero_based": 1707,
+      "renderer_image_one_based": 1708,
+      "path_id": 123214,
+      "pixel_sha256": "fa8d4345c05f41ecc6a54fa519a6deb652c36efc89937f77ce6a89fc40129cd1",
+      "dimensions": [
+        40,
+        92
+      ],
+      "pivot": [
+        0.5,
+        0.10869564861059189
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 5,
+      "native_index_zero_based": 299,
+      "renderer_image_one_based": 300,
+      "path_id": 116470,
+      "pixel_sha256": "8813149f03e34094864db5725014c9832dd2b225e0bdad1e9a9b6be489a86441",
+      "dimensions": [
+        67,
+        109
+      ],
+      "pivot": [
+        0.46268656849861145,
+        0.20183485746383667
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 5,
+      "native_index_zero_based": 1715,
+      "renderer_image_one_based": 1716,
+      "path_id": 44831,
+      "pixel_sha256": "52e9ba0e5f9dd1028795ced970a5017c8d77362522febc6ea702c15b50b63d4a",
+      "dimensions": [
+        40,
+        91
+      ],
+      "pivot": [
+        0.5,
+        0.09890110045671463
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 6,
+      "native_index_zero_based": 307,
+      "renderer_image_one_based": 308,
+      "path_id": 10335,
+      "pixel_sha256": "8aec853dbbc44a005137dbfedda1f06c1ad6e9d2a0393e04767a9576736bbe06",
+      "dimensions": [
+        68,
+        112
+      ],
+      "pivot": [
+        0.44117647409439087,
+        0.1964285671710968
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 6,
+      "native_index_zero_based": 1723,
+      "renderer_image_one_based": 1724,
+      "path_id": 5822,
+      "pixel_sha256": "501c88f12236ec9b2210949edde584f72b72c3c449a9e0c16ebefb8c462b1067",
+      "dimensions": [
+        41,
+        90
+      ],
+      "pivot": [
+        0.5121951103210449,
+        0.07777778059244156
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 7,
+      "native_index_zero_based": 315,
+      "renderer_image_one_based": 316,
+      "path_id": 85288,
+      "pixel_sha256": "91f813034ead97781158becd468c9acff8c4adb5ee47af1072bab99ce35f8b71",
+      "dimensions": [
+        67,
+        122
+      ],
+      "pivot": [
+        0.4776119291782379,
+        0.18852458894252777
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 7,
+      "native_index_zero_based": 1731,
+      "renderer_image_one_based": 1732,
+      "path_id": 6326,
+      "pixel_sha256": "c5bb834f9f06da41f72a687bb6276cd801a074f19c0adebd1008ea19a8532e66",
+      "dimensions": [
+        40,
+        89
+      ],
+      "pivot": [
+        0.5249999761581421,
+        0.056179776787757874
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 8,
+      "native_index_zero_based": 323,
+      "renderer_image_one_based": 324,
+      "path_id": 63185,
+      "pixel_sha256": "ffe841cba6d9bea81bb1e72b7dcd6c413ceaef00bcda48a52de68d13b5469e31",
+      "dimensions": [
+        70,
+        113
+      ],
+      "pivot": [
+        0.41428571939468384,
+        0.20353981852531433
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 8,
+      "native_index_zero_based": 1739,
+      "renderer_image_one_based": 1740,
+      "path_id": 63197,
+      "pixel_sha256": "1104c5c443183d576e32b5934756c6314cf348c740bb70a86b09806eeaab8db9",
+      "dimensions": [
+        41,
+        89
+      ],
+      "pivot": [
+        0.5121951103210449,
+        0.056179776787757874
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 9,
+      "native_index_zero_based": 331,
+      "renderer_image_one_based": 332,
+      "path_id": 113701,
+      "pixel_sha256": "33600e25b5bd8f5e34c5fd10a89682a103f42b2ad458ddf2f359e244f2a32e59",
+      "dimensions": [
+        63,
+        113
+      ],
+      "pivot": [
+        0.460317462682724,
+        0.20353981852531433
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 9,
+      "native_index_zero_based": 1747,
+      "renderer_image_one_based": 1748,
+      "path_id": 68221,
+      "pixel_sha256": "79c87ac33b5db59e9feb223dc41245ac55e96f141126f12d43527aa139bd2945",
+      "dimensions": [
+        45,
+        103
+      ],
+      "pivot": [
+        0.5111111402511597,
+        0.13592232763767242
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 10,
+      "native_index_zero_based": 339,
+      "renderer_image_one_based": 340,
+      "path_id": 55905,
+      "pixel_sha256": "d83ba6a82833be49cf5ae6ef9dbde33a4c9e72c69e62aa85b39033dc7cc93915",
+      "dimensions": [
+        63,
+        130
+      ],
+      "pivot": [
+        0.460317462682724,
+        0.17692308127880096
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 10,
+      "native_index_zero_based": 1755,
+      "renderer_image_one_based": 1756,
+      "path_id": 29003,
+      "pixel_sha256": "a2dbe649826b58535212717d3f3f8519c5e95e9fff2c87bf87097373f8125248",
+      "dimensions": [
+        40,
+        94
+      ],
+      "pivot": [
+        0.5,
+        0.11702127754688263
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 11,
+      "native_index_zero_based": 347,
+      "renderer_image_one_based": 348,
+      "path_id": 69754,
+      "pixel_sha256": "66ac27d9210eef91e12b5b221d57d314fd52212c0d6db282926a221d2624a8d6",
+      "dimensions": [
+        60,
+        111
+      ],
+      "pivot": [
+        0.4333333373069763,
+        0.20720720291137695
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 11,
+      "native_index_zero_based": 1763,
+      "renderer_image_one_based": 1764,
+      "path_id": 4799,
+      "pixel_sha256": "630607b65ec1edd5991ccf0d8e902d5762b6bf7a992c3265d305b87eca5a61cb",
+      "dimensions": [
+        40,
+        93
+      ],
+      "pivot": [
+        0.5,
+        0.11827956885099411
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 12,
+      "native_index_zero_based": 355,
+      "renderer_image_one_based": 356,
+      "path_id": 118111,
+      "pixel_sha256": "906a7058a8acdf7fd918aece13eeeadec2a1f4bfc2743d26fe59b2443b7a4cf1",
+      "dimensions": [
+        68,
+        128
+      ],
+      "pivot": [
+        0.47058823704719543,
+        0.171875
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 12,
+      "native_index_zero_based": 1771,
+      "renderer_image_one_based": 1772,
+      "path_id": 21809,
+      "pixel_sha256": "cb9f4c40a8a3b72bbab17ea8bdacda4115fa36459ebadf59dec3b97e07ddd708",
+      "dimensions": [
+        40,
+        93
+      ],
+      "pivot": [
+        0.5,
+        0.11827956885099411
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 13,
+      "native_index_zero_based": 363,
+      "renderer_image_one_based": 364,
+      "path_id": 107364,
+      "pixel_sha256": "328d5cab18470b3ca2ab798b8ef72bf10ab1ea0c684a6b6437cf3ac82bb6cf5f",
+      "dimensions": [
+        68,
+        112
+      ],
+      "pivot": [
+        0.45588234066963196,
+        0.2053571492433548
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 13,
+      "native_index_zero_based": 1779,
+      "renderer_image_one_based": 1780,
+      "path_id": 70862,
+      "pixel_sha256": "68216a622a41072c0424fa6bc8d29f1eae66cd71840fec07593ea1fe812d64eb",
+      "dimensions": [
+        39,
+        91
+      ],
+      "pivot": [
+        0.4871794879436493,
+        0.09890110045671463
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 14,
+      "native_index_zero_based": 371,
+      "renderer_image_one_based": 372,
+      "path_id": 17924,
+      "pixel_sha256": "7bcb84c3e999e634f5a704b95150dc3ca6ea30c98ee9021e454cddfba6a88e36",
+      "dimensions": [
+        66,
+        109
+      ],
+      "pivot": [
+        0.4545454680919647,
+        0.2110091745853424
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 14,
+      "native_index_zero_based": 1787,
+      "renderer_image_one_based": 1788,
+      "path_id": 7653,
+      "pixel_sha256": "f4ec435964287e9ca78d731deb29fa0d346e5e0a873f1cea16884706d4dd9886",
+      "dimensions": [
+        38,
+        90
+      ],
+      "pivot": [
+        0.5263158082962036,
+        0.07777778059244156
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 3,
+      "frame": 15,
+      "native_index_zero_based": 379,
+      "renderer_image_one_based": 380,
+      "path_id": 51403,
+      "pixel_sha256": "2b0bde8d7cca5aacba39b7a967d92d131a5ddc30b04599a57103547a1f0ed3fc",
+      "dimensions": [
+        63,
+        120
+      ],
+      "pivot": [
+        0.4285714328289032,
+        0.21666666865348816
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 3,
+      "frame": 15,
+      "native_index_zero_based": 1795,
+      "renderer_image_one_based": 1796,
+      "path_id": 65589,
+      "pixel_sha256": "c9ad2a332d4ed153f89dfdc8bd2350c472a72a990612755401a1ca553b131d3b",
+      "dimensions": [
+        39,
+        87
+      ],
+      "pivot": [
+        0.5128205418586731,
+        0.04597701132297516
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 0,
+      "native_index_zero_based": 260,
+      "renderer_image_one_based": 261,
+      "path_id": 106699,
+      "pixel_sha256": "62ef10641bb9712ecf8dee1e0edfb6caf8d830e147e61ab728df0379b5845964",
+      "dimensions": [
+        80,
+        113
+      ],
+      "pivot": [
+        0.4375,
+        0.16814158856868744
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 0,
+      "native_index_zero_based": 1676,
+      "renderer_image_one_based": 1677,
+      "path_id": 88108,
+      "pixel_sha256": "001dd20bc6c907b92edfedfdbd3501ef1ed84936c0300d5c052a0153ec5ddfa1",
+      "dimensions": [
+        46,
+        103
+      ],
+      "pivot": [
+        0.3695652186870575,
+        0.12621359527111053
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 1,
+      "native_index_zero_based": 268,
+      "renderer_image_one_based": 269,
+      "path_id": 26206,
+      "pixel_sha256": "624d600d23879b30147bca426098bb78fb198c4504ba3602f8437ad171d2e41d",
+      "dimensions": [
+        66,
+        105
+      ],
+      "pivot": [
+        0.43939393758773804,
+        0.10476190596818924
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 1,
+      "native_index_zero_based": 1684,
+      "renderer_image_one_based": 1685,
+      "path_id": 33039,
+      "pixel_sha256": "ae93f6435579f4527e4dfba78da00333452ac414cc3ddcb6a9b4d176da8885cb",
+      "dimensions": [
+        55,
+        90
+      ],
+      "pivot": [
+        0.34545454382896423,
+        0.04444444552063942
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 2,
+      "native_index_zero_based": 276,
+      "renderer_image_one_based": 277,
+      "path_id": 111405,
+      "pixel_sha256": "774c29a08142c7d1f0e9e6cf84991834a5b399bf00c5ed0f173d38bcc55694a4",
+      "dimensions": [
+        69,
+        112
+      ],
+      "pivot": [
+        0.43478259444236755,
+        0.1607142835855484
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 2,
+      "native_index_zero_based": 1692,
+      "renderer_image_one_based": 1693,
+      "path_id": 101909,
+      "pixel_sha256": "4bb504ab84a247369b6f352d23471b745ed9d92c219c03f2834beb95e5ca6921",
+      "dimensions": [
+        63,
+        91
+      ],
+      "pivot": [
+        0.3968254029750824,
+        0.05494505539536476
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 3,
+      "native_index_zero_based": 284,
+      "renderer_image_one_based": 285,
+      "path_id": 23893,
+      "pixel_sha256": "8395ff2191ca135a01bce72aef7b5bce63ef4a8fa67a74201f56ef3d512bde77",
+      "dimensions": [
+        72,
+        110
+      ],
+      "pivot": [
+        0.375,
+        0.12727272510528564
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 3,
+      "native_index_zero_based": 1700,
+      "renderer_image_one_based": 1701,
+      "path_id": 110957,
+      "pixel_sha256": "b1d588a05583fbe6058a57727b9cd91f789d5e49d20b5de0180790560ea7f89f",
+      "dimensions": [
+        64,
+        91
+      ],
+      "pivot": [
+        0.4375,
+        0.07692307978868484
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 4,
+      "native_index_zero_based": 292,
+      "renderer_image_one_based": 293,
+      "path_id": 92272,
+      "pixel_sha256": "08aad382cd6d09f723885de8fe9d651f1264c028c36fa9006e6bbb4b6be13d91",
+      "dimensions": [
+        70,
+        113
+      ],
+      "pivot": [
+        0.37142857909202576,
+        0.12389380484819412
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 4,
+      "native_index_zero_based": 1708,
+      "renderer_image_one_based": 1709,
+      "path_id": 114233,
+      "pixel_sha256": "2e3160c6f89e48dc50bb03a536b94df3050bff3544f6c432a57ffaae5029f93b",
+      "dimensions": [
+        54,
+        93
+      ],
+      "pivot": [
+        0.46296295523643494,
+        0.05376344174146652
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 5,
+      "native_index_zero_based": 300,
+      "renderer_image_one_based": 301,
+      "path_id": 123262,
+      "pixel_sha256": "0fe9048e125898becd3202b1137294e061bd44ed47eb9385ec22fed63babc709",
+      "dimensions": [
+        65,
+        121
+      ],
+      "pivot": [
+        0.3692307770252228,
+        0.12396693974733353
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 5,
+      "native_index_zero_based": 1716,
+      "renderer_image_one_based": 1717,
+      "path_id": 25634,
+      "pixel_sha256": "7a8636dcddf7a7ce41c928fb9aeaf532ebe132c867bd086879fe1e48ff8a0654",
+      "dimensions": [
+        50,
+        100
+      ],
+      "pivot": [
+        0.46000000834465027,
+        0.05000000074505806
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 6,
+      "native_index_zero_based": 308,
+      "renderer_image_one_based": 309,
+      "path_id": 104661,
+      "pixel_sha256": "73c87f8f2b14d148c432d2a5fcd46521765c2f3fd45c4c42b0ae03f454b6153f",
+      "dimensions": [
+        69,
+        112
+      ],
+      "pivot": [
+        0.3913043439388275,
+        0.125
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 6,
+      "native_index_zero_based": 1724,
+      "renderer_image_one_based": 1725,
+      "path_id": 53235,
+      "pixel_sha256": "0de47313e4a763ed9667ff5bab9b25fc27fc8aab3f83b6e2d6b96336af2b4dd2",
+      "dimensions": [
+        53,
+        100
+      ],
+      "pivot": [
+        0.37735849618911743,
+        0.10000000149011612
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 7,
+      "native_index_zero_based": 316,
+      "renderer_image_one_based": 317,
+      "path_id": 58839,
+      "pixel_sha256": "5057ab0b6bb832a377f0b3263711e6f04a6a441771e337d47bb748b1003fe768",
+      "dimensions": [
+        79,
+        115
+      ],
+      "pivot": [
+        0.3291139304637909,
+        0.13913042843341827
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 7,
+      "native_index_zero_based": 1732,
+      "renderer_image_one_based": 1733,
+      "path_id": 36575,
+      "pixel_sha256": "d1ff90ea953cd666aa9fdf1e7059644f3765372410a4243984cf45ea35390ba1",
+      "dimensions": [
+        54,
+        96
+      ],
+      "pivot": [
+        0.3333333432674408,
+        0.09375
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 8,
+      "native_index_zero_based": 324,
+      "renderer_image_one_based": 325,
+      "path_id": 50948,
+      "pixel_sha256": "6c24d274aa4f25603721079bedc9bc80115fbbea2a5d2088d7c7893023a053ea",
+      "dimensions": [
+        81,
+        120
+      ],
+      "pivot": [
+        0.4444444477558136,
+        0.17499999701976776
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 8,
+      "native_index_zero_based": 1740,
+      "renderer_image_one_based": 1741,
+      "path_id": 79525,
+      "pixel_sha256": "6610bd0a2b2dffb6a1b85306b6e2bcc2c78a1f0597ac6b889d2ac182ecfa1a90",
+      "dimensions": [
+        52,
+        107
+      ],
+      "pivot": [
+        0.36538460850715637,
+        0.08411215245723724
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 9,
+      "native_index_zero_based": 332,
+      "renderer_image_one_based": 333,
+      "path_id": 119611,
+      "pixel_sha256": "716026b6fbe635328c371b6f3da43edb27d99fac2a1e1803e815fffdfe755fb1",
+      "dimensions": [
+        81,
+        116
+      ],
+      "pivot": [
+        0.45679011940956116,
+        0.1551724076271057
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 9,
+      "native_index_zero_based": 1748,
+      "renderer_image_one_based": 1749,
+      "path_id": 96972,
+      "pixel_sha256": "ba6da71ef3a7c0544b15d90898edb6b825c1c920819bf6689334698d8dfbd213",
+      "dimensions": [
+        53,
+        94
+      ],
+      "pivot": [
+        0.37735849618911743,
+        0.07446808367967606
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 10,
+      "native_index_zero_based": 340,
+      "renderer_image_one_based": 341,
+      "path_id": 84484,
+      "pixel_sha256": "12bf5b57895779540bb93fb28038275cd614183d1bbf2f3ea5dbbcdf9ffffdd8",
+      "dimensions": [
+        77,
+        119
+      ],
+      "pivot": [
+        0.4935064911842346,
+        0.1764705926179886
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 10,
+      "native_index_zero_based": 1756,
+      "renderer_image_one_based": 1757,
+      "path_id": 42804,
+      "pixel_sha256": "15e267a113b93226f3d1e1f77949c92ce6075f047c7022325d2e7f626e1b7dc6",
+      "dimensions": [
+        50,
+        109
+      ],
+      "pivot": [
+        0.41999998688697815,
+        0.11009174585342407
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 11,
+      "native_index_zero_based": 348,
+      "renderer_image_one_based": 349,
+      "path_id": 82066,
+      "pixel_sha256": "60b913f98d0aaab078d1a80e609a04f3620dab84bf4ba776c04ba8bc776d5c08",
+      "dimensions": [
+        75,
+        117
+      ],
+      "pivot": [
+        0.47999998927116394,
+        0.14529915153980255
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 11,
+      "native_index_zero_based": 1764,
+      "renderer_image_one_based": 1765,
+      "path_id": 87342,
+      "pixel_sha256": "b1fe26e9b446bda913537190c8f4fc8988d09433165efc0b7c3c01205810514a",
+      "dimensions": [
+        54,
+        100
+      ],
+      "pivot": [
+        0.3333333432674408,
+        0.09000000357627869
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 12,
+      "native_index_zero_based": 356,
+      "renderer_image_one_based": 357,
+      "path_id": 65176,
+      "pixel_sha256": "910b72f6fe25d29da1e481206f68af3215985132ac09435f97242a4ab6e59d81",
+      "dimensions": [
+        76,
+        112
+      ],
+      "pivot": [
+        0.3684210479259491,
+        0.1428571492433548
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 12,
+      "native_index_zero_based": 1772,
+      "renderer_image_one_based": 1773,
+      "path_id": 65950,
+      "pixel_sha256": "f7a1b5800a766b64aee32592e13c6a5283c7eac2efa9128262ad63eaffa621b7",
+      "dimensions": [
+        55,
+        96
+      ],
+      "pivot": [
+        0.34545454382896423,
+        0.09375
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 13,
+      "native_index_zero_based": 364,
+      "renderer_image_one_based": 365,
+      "path_id": 56696,
+      "pixel_sha256": "0f15f934fd0d5491163a49816ff7961382a64e819b7410708be8d2575e68f979",
+      "dimensions": [
+        75,
+        112
+      ],
+      "pivot": [
+        0.4533333480358124,
+        0.1339285671710968
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 13,
+      "native_index_zero_based": 1780,
+      "renderer_image_one_based": 1781,
+      "path_id": 27922,
+      "pixel_sha256": "17a36e8882b38c2ead771515a07b6eba2fbce96b73d1009cf028f48c52defee2",
+      "dimensions": [
+        52,
+        95
+      ],
+      "pivot": [
+        0.36538460850715637,
+        0.10526315867900848
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 14,
+      "native_index_zero_based": 372,
+      "renderer_image_one_based": 373,
+      "path_id": 3004,
+      "pixel_sha256": "d5cb45fd0fdc21f7a7529f74ccc65ebbe1e60063d7b9a9f4b76a231397fd80f0",
+      "dimensions": [
+        88,
+        116
+      ],
+      "pivot": [
+        0.46590909361839294,
+        0.16379310190677643
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 14,
+      "native_index_zero_based": 1788,
+      "renderer_image_one_based": 1789,
+      "path_id": 53873,
+      "pixel_sha256": "5f6174fc1bcbe096efe1bc24a66fe15374c9a46f5b6e2bee5006bb0f6dd624fd",
+      "dimensions": [
+        44,
+        88
+      ],
+      "pivot": [
+        0.3863636255264282,
+        0.05681818351149559
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 4,
+      "frame": 15,
+      "native_index_zero_based": 380,
+      "renderer_image_one_based": 381,
+      "path_id": 37242,
+      "pixel_sha256": "82073d9e3f875f683a191a014076b63ffccba1759bad651f34f7d589cd19b63d",
+      "dimensions": [
+        82,
+        118
+      ],
+      "pivot": [
+        0.5,
+        0.16101695597171783
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 4,
+      "frame": 15,
+      "native_index_zero_based": 1796,
+      "renderer_image_one_based": 1797,
+      "path_id": 22796,
+      "pixel_sha256": "4373b589c10f5b9e988a50303421875e7cead1727567fc53210549725bd95f97",
+      "dimensions": [
+        65,
+        111
+      ],
+      "pivot": [
+        0.4000000059604645,
+        0.0810810774564743
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 0,
+      "native_index_zero_based": 261,
+      "renderer_image_one_based": 262,
+      "path_id": 72500,
+      "pixel_sha256": "cdbf396bf51f2b0620a0d061581171f71aec6769626d441bf4dac0452191d90f",
+      "dimensions": [
+        65,
+        114
+      ],
+      "pivot": [
+        0.5846154093742371,
+        0.14035087823867798
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 0,
+      "native_index_zero_based": 1677,
+      "renderer_image_one_based": 1678,
+      "path_id": 11683,
+      "pixel_sha256": "4cb683d59af4b9a680a320848aaf096afa688ca9356f94a3798a2f88cff76373",
+      "dimensions": [
+        36,
+        89
+      ],
+      "pivot": [
+        0.3611111044883728,
+        0.07865168899297714
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 1,
+      "native_index_zero_based": 269,
+      "renderer_image_one_based": 270,
+      "path_id": 22265,
+      "pixel_sha256": "4c4370999b250426fcf2a4949679e1ef1deea0e8963785efc4a6ec82fdd3c9c4",
+      "dimensions": [
+        58,
+        122
+      ],
+      "pivot": [
+        0.517241358757019,
+        0.1147540956735611
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 1,
+      "native_index_zero_based": 1685,
+      "renderer_image_one_based": 1686,
+      "path_id": 5063,
+      "pixel_sha256": "2877d3ece344825b79e3398eec7f80c6a6644c806e0a94274331077a87808543",
+      "dimensions": [
+        43,
+        109
+      ],
+      "pivot": [
+        0.41860464215278625,
+        0.07339449226856232
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 2,
+      "native_index_zero_based": 277,
+      "renderer_image_one_based": 278,
+      "path_id": 38102,
+      "pixel_sha256": "9a4744917cbc0f54c989e973994cb719fa80be55b29996d939c0d7f44c8a18f6",
+      "dimensions": [
+        67,
+        111
+      ],
+      "pivot": [
+        0.5373134613037109,
+        0.13513512909412384
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 2,
+      "native_index_zero_based": 1693,
+      "renderer_image_one_based": 1694,
+      "path_id": 65669,
+      "pixel_sha256": "e3a207c7df2a99a234684401de5182fdb7e9bd525eb5a49e0b96d6d07c1f42a7",
+      "dimensions": [
+        70,
+        102
+      ],
+      "pivot": [
+        0.5285714268684387,
+        0.21568627655506134
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 3,
+      "native_index_zero_based": 285,
+      "renderer_image_one_based": 286,
+      "path_id": 113776,
+      "pixel_sha256": "6279b6b6e2b8a599ef17d457f253cbecfc3c4a77f274ff40469c7ddc20f6e589",
+      "dimensions": [
+        59,
+        117
+      ],
+      "pivot": [
+        0.5423728823661804,
+        0.1111111119389534
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 3,
+      "native_index_zero_based": 1701,
+      "renderer_image_one_based": 1702,
+      "path_id": 9402,
+      "pixel_sha256": "9df7bafc13498748967401d4722dbf312c4d1781f978dde8c882f77ebb2fc2e1",
+      "dimensions": [
+        53,
+        106
+      ],
+      "pivot": [
+        0.5094339847564697,
+        0.09433962404727936
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 4,
+      "native_index_zero_based": 293,
+      "renderer_image_one_based": 294,
+      "path_id": 104076,
+      "pixel_sha256": "d1cfcaab3640710a77b6976e86c9af1d946bea03a1513b77f042971b1b6de962",
+      "dimensions": [
+        61,
+        120
+      ],
+      "pivot": [
+        0.49180328845977783,
+        0.1666666716337204
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 4,
+      "native_index_zero_based": 1709,
+      "renderer_image_one_based": 1710,
+      "path_id": 88707,
+      "pixel_sha256": "4a6cca0835fbb090a4cb831da398e0bde165aeff24384a6fde1c32f742f041a8",
+      "dimensions": [
+        53,
+        97
+      ],
+      "pivot": [
+        0.49056604504585266,
+        0.0824742242693901
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 5,
+      "native_index_zero_based": 301,
+      "renderer_image_one_based": 302,
+      "path_id": 91404,
+      "pixel_sha256": "b3c20c9e0a3cd1141bcfef4ae64fd8d9195d7a333dafa07ca19ed277ec623b46",
+      "dimensions": [
+        58,
+        113
+      ],
+      "pivot": [
+        0.517241358757019,
+        0.13274335861206055
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 5,
+      "native_index_zero_based": 1717,
+      "renderer_image_one_based": 1718,
+      "path_id": 38625,
+      "pixel_sha256": "d0a7ec62148ae7d764a97879c26556595f51938eb948bdef8849576d422062ea",
+      "dimensions": [
+        55,
+        90
+      ],
+      "pivot": [
+        0.5090909004211426,
+        0.08888889104127884
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 6,
+      "native_index_zero_based": 309,
+      "renderer_image_one_based": 310,
+      "path_id": 55886,
+      "pixel_sha256": "c7480569d05614893bdb630eff9753e6c9a6ce54502255bea666af4f2f531ff3",
+      "dimensions": [
+        61,
+        114
+      ],
+      "pivot": [
+        0.5245901346206665,
+        0.10526315867900848
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 6,
+      "native_index_zero_based": 1725,
+      "renderer_image_one_based": 1726,
+      "path_id": 83066,
+      "pixel_sha256": "b15bfd9448287174dbdb26ea0119bdedd36b2066d974f96ee7dd4122cc5978a6",
+      "dimensions": [
+        40,
+        87
+      ],
+      "pivot": [
+        0.42500001192092896,
+        0.06896551698446274
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 7,
+      "native_index_zero_based": 317,
+      "renderer_image_one_based": 318,
+      "path_id": 109175,
+      "pixel_sha256": "71693eb3036eb7819107296aa5b7ad783c65f9ec68ec99414f706eb79e17d138",
+      "dimensions": [
+        73,
+        103
+      ],
+      "pivot": [
+        0.6027397513389587,
+        0.11650485545396805
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 7,
+      "native_index_zero_based": 1733,
+      "renderer_image_one_based": 1734,
+      "path_id": 62733,
+      "pixel_sha256": "786f805e4a074596f4fc4706de9e6153602169bf3a30b1f3f6a5e16ed53f9223",
+      "dimensions": [
+        35,
+        88
+      ],
+      "pivot": [
+        0.34285715222358704,
+        0.06818182021379471
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 8,
+      "native_index_zero_based": 325,
+      "renderer_image_one_based": 326,
+      "path_id": 104348,
+      "pixel_sha256": "088bcc52b131c495d2a853c486eb0fc818d62366729d5b92b790b86a6328be14",
+      "dimensions": [
+        63,
+        115
+      ],
+      "pivot": [
+        0.523809552192688,
+        0.11304347962141037
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 8,
+      "native_index_zero_based": 1741,
+      "renderer_image_one_based": 1742,
+      "path_id": 120353,
+      "pixel_sha256": "4b39940713caf46149e38b6d6fcb0e9b99f7985c4bf12d15182eaf9e61ac43c0",
+      "dimensions": [
+        35,
+        88
+      ],
+      "pivot": [
+        0.37142857909202576,
+        0.06818182021379471
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 9,
+      "native_index_zero_based": 333,
+      "renderer_image_one_based": 334,
+      "path_id": 79495,
+      "pixel_sha256": "4ea141087d9d5db6560692020de585b2bf4bceebdda9c57ec171e3e025a02259",
+      "dimensions": [
+        58,
+        125
+      ],
+      "pivot": [
+        0.5517241358757019,
+        0.11999999731779099
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 9,
+      "native_index_zero_based": 1749,
+      "renderer_image_one_based": 1750,
+      "path_id": 86156,
+      "pixel_sha256": "0c3faf97bd836ccd065e03a387ed0e5a72dd9e8a5a60efabc0fd5ffb5a0e28fa",
+      "dimensions": [
+        44,
+        93
+      ],
+      "pivot": [
+        0.4318181872367859,
+        0.07526881992816925
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 10,
+      "native_index_zero_based": 341,
+      "renderer_image_one_based": 342,
+      "path_id": 16286,
+      "pixel_sha256": "16bb7519de26b131608f41d794f9c272206516d9390200018e8b11c9ccd919b9",
+      "dimensions": [
+        59,
+        115
+      ],
+      "pivot": [
+        0.5423728823661804,
+        0.1304347813129425
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 10,
+      "native_index_zero_based": 1757,
+      "renderer_image_one_based": 1758,
+      "path_id": 19221,
+      "pixel_sha256": "75030f7a6752bde79ca83f58ba7dadeef0518863db4d1faa8d12321d206f3dbe",
+      "dimensions": [
+        53,
+        96
+      ],
+      "pivot": [
+        0.5283018946647644,
+        0.1354166716337204
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 11,
+      "native_index_zero_based": 349,
+      "renderer_image_one_based": 350,
+      "path_id": 135823,
+      "pixel_sha256": "b3281d3409898945c33696f26084a14fe7ae8afa1401b5733973887479181559",
+      "dimensions": [
+        76,
+        115
+      ],
+      "pivot": [
+        0.6447368264198303,
+        0.09565217047929764
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 11,
+      "native_index_zero_based": 1765,
+      "renderer_image_one_based": 1766,
+      "path_id": 120424,
+      "pixel_sha256": "dfee06dbbafce22a2b55e49056e8afcf5e775bb97ac9edab1e549bc159f1397d",
+      "dimensions": [
+        54,
+        93
+      ],
+      "pivot": [
+        0.5370370149612427,
+        0.09677419066429138
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 12,
+      "native_index_zero_based": 357,
+      "renderer_image_one_based": 358,
+      "path_id": 106245,
+      "pixel_sha256": "9956fdfffe6e5d309f2f8c523e2ac3248248d65f3c6bc3a2af4335106f3c5934",
+      "dimensions": [
+        71,
+        117
+      ],
+      "pivot": [
+        0.4507042169570923,
+        0.14529915153980255
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 12,
+      "native_index_zero_based": 1773,
+      "renderer_image_one_based": 1774,
+      "path_id": 49124,
+      "pixel_sha256": "1eeb0194e7422cbe25cf2e4015a89d18c04d8a5bedb6e97e150609b9c30a4a04",
+      "dimensions": [
+        57,
+        87
+      ],
+      "pivot": [
+        0.45614033937454224,
+        0.09195402264595032
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 13,
+      "native_index_zero_based": 365,
+      "renderer_image_one_based": 366,
+      "path_id": 92667,
+      "pixel_sha256": "5429222314cedecb071b087f4aad30d09346e911b4272f36b16da2b797c8422f",
+      "dimensions": [
+        63,
+        123
+      ],
+      "pivot": [
+        0.523809552192688,
+        0.13008129596710205
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 13,
+      "native_index_zero_based": 1781,
+      "renderer_image_one_based": 1782,
+      "path_id": 116678,
+      "pixel_sha256": "48996392bb8da2755e2f15f87b652e5cfc0f9bf82921e77ac249c6a2ab9a3292",
+      "dimensions": [
+        54,
+        91
+      ],
+      "pivot": [
+        0.42592594027519226,
+        0.10989011079072952
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 14,
+      "native_index_zero_based": 373,
+      "renderer_image_one_based": 374,
+      "path_id": 47739,
+      "pixel_sha256": "98749632742cc0d7554a50a141c1220d960ac27f30463ab88e1ac172be5d9716",
+      "dimensions": [
+        59,
+        115
+      ],
+      "pivot": [
+        0.5254237055778503,
+        0.104347825050354
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 14,
+      "native_index_zero_based": 1789,
+      "renderer_image_one_based": 1790,
+      "path_id": 63473,
+      "pixel_sha256": "66b584dc938690f0b32ffab4bafa9b4f25961a8c2a21573893f004af07921e3c",
+      "dimensions": [
+        46,
+        117
+      ],
+      "pivot": [
+        0.3913043439388275,
+        0.09401709586381912
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 5,
+      "frame": 15,
+      "native_index_zero_based": 381,
+      "renderer_image_one_based": 382,
+      "path_id": 81119,
+      "pixel_sha256": "f80eef247599cf2eecf0658ab05a549771e1ba3061e7f90d5b126291c492916e",
+      "dimensions": [
+        64,
+        114
+      ],
+      "pivot": [
+        0.59375,
+        0.09649122506380081
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 5,
+      "frame": 15,
+      "native_index_zero_based": 1797,
+      "renderer_image_one_based": 1798,
+      "path_id": 132601,
+      "pixel_sha256": "67cd8d522f99ed8eea2466fc30241aa0a0d54cc2c907154aa675284d1bd6a450",
+      "dimensions": [
+        36,
+        86
+      ],
+      "pivot": [
+        0.3611111044883728,
+        0.058139536529779434
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 0,
+      "native_index_zero_based": 262,
+      "renderer_image_one_based": 263,
+      "path_id": 39144,
+      "pixel_sha256": "72f2fbd90ad7bda1a97cbdd4c2149e2ac0adfc150464e227c6ad5bd32e197e51",
+      "dimensions": [
+        60,
+        118
+      ],
+      "pivot": [
+        0.4833333194255829,
+        0.1525423675775528
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 0,
+      "native_index_zero_based": 1678,
+      "renderer_image_one_based": 1679,
+      "path_id": 75486,
+      "pixel_sha256": "15feb3f72cd781693a63b1d5a7a0ee3376ab93a74d99f87e6eb6635290e2a984",
+      "dimensions": [
+        40,
+        89
+      ],
+      "pivot": [
+        0.30000001192092896,
+        0.12359550595283508
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 1,
+      "native_index_zero_based": 270,
+      "renderer_image_one_based": 271,
+      "path_id": 102607,
+      "pixel_sha256": "0f63d6c012e9d0a88dde7775d799254a8d72c7f8d9c8f84630663d9b65dc65ff",
+      "dimensions": [
+        58,
+        106
+      ],
+      "pivot": [
+        0.4655172526836395,
+        0.16981132328510284
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 1,
+      "native_index_zero_based": 1686,
+      "renderer_image_one_based": 1687,
+      "path_id": 127002,
+      "pixel_sha256": "811ab64364c350ccc6ec75a4454965f73a0b1ee5b131ebbbc3d38aba60e7a655",
+      "dimensions": [
+        39,
+        89
+      ],
+      "pivot": [
+        0.28205129504203796,
+        0.12359550595283508
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 2,
+      "native_index_zero_based": 278,
+      "renderer_image_one_based": 279,
+      "path_id": 5942,
+      "pixel_sha256": "6b2848acbc7ad36e31265f9b00283d3aff05982e09da9700ed150207e01d5ecb",
+      "dimensions": [
+        58,
+        111
+      ],
+      "pivot": [
+        0.43103447556495667,
+        0.14414414763450623
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 2,
+      "native_index_zero_based": 1694,
+      "renderer_image_one_based": 1695,
+      "path_id": 21422,
+      "pixel_sha256": "ddf56523f6924924cb35f0b92218a1827422844d4a96c0a0fad49abba00e875a",
+      "dimensions": [
+        40,
+        87
+      ],
+      "pivot": [
+        0.32499998807907104,
+        0.1149425283074379
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 3,
+      "native_index_zero_based": 286,
+      "renderer_image_one_based": 287,
+      "path_id": 106408,
+      "pixel_sha256": "9ca12cb41df972328133c23016aea05125b2a9f621d7380785814d8dec61bb91",
+      "dimensions": [
+        57,
+        102
+      ],
+      "pivot": [
+        0.45614033937454224,
+        0.18627451360225677
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 3,
+      "native_index_zero_based": 1702,
+      "renderer_image_one_based": 1703,
+      "path_id": 43968,
+      "pixel_sha256": "b0e5b06e44d8c053f3ec3fc40370e410e585618930c8383746d1608355769697",
+      "dimensions": [
+        40,
+        86
+      ],
+      "pivot": [
+        0.30000001192092896,
+        0.11627907305955887
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 4,
+      "native_index_zero_based": 294,
+      "renderer_image_one_based": 295,
+      "path_id": 77634,
+      "pixel_sha256": "5e539370ed02ac163bbe5cc6c6160a2ff620be564741ea9b2bbe2774ea3bd376",
+      "dimensions": [
+        58,
+        104
+      ],
+      "pivot": [
+        0.4655172526836395,
+        0.1538461595773697
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 4,
+      "native_index_zero_based": 1710,
+      "renderer_image_one_based": 1711,
+      "path_id": 11199,
+      "pixel_sha256": "5432ca6b433b569f3c0f060d756529def00caf11b48c0e027472b74eca3bb7a6",
+      "dimensions": [
+        41,
+        86
+      ],
+      "pivot": [
+        0.31707316637039185,
+        0.11627907305955887
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 5,
+      "native_index_zero_based": 302,
+      "renderer_image_one_based": 303,
+      "path_id": 88636,
+      "pixel_sha256": "8c889882858b3c68dd4a5fe24d91f12385e6e0e9fa06a8c24e0936ffb9d4a214",
+      "dimensions": [
+        65,
+        110
+      ],
+      "pivot": [
+        0.5076923370361328,
+        0.15454545617103577
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 5,
+      "native_index_zero_based": 1718,
+      "renderer_image_one_based": 1719,
+      "path_id": 25655,
+      "pixel_sha256": "8f337bac3c5a4afb9644dd3c10c075f4d035b74aee38b573d9e3c70e2d20ee74",
+      "dimensions": [
+        39,
+        86
+      ],
+      "pivot": [
+        0.28205129504203796,
+        0.11627907305955887
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 6,
+      "native_index_zero_based": 310,
+      "renderer_image_one_based": 311,
+      "path_id": 70715,
+      "pixel_sha256": "942fef2e97c32ff37799222eaba878556cb53a4d449048c143e327f920e281b3",
+      "dimensions": [
+        65,
+        108
+      ],
+      "pivot": [
+        0.5076923370361328,
+        0.14814814925193787
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 6,
+      "native_index_zero_based": 1726,
+      "renderer_image_one_based": 1727,
+      "path_id": 9075,
+      "pixel_sha256": "100d4e743e56e72df5b19a2cbe773032553078c73eb867213e230180aeaa1ba0",
+      "dimensions": [
+        39,
+        87
+      ],
+      "pivot": [
+        0.28205129504203796,
+        0.1149425283074379
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 7,
+      "native_index_zero_based": 318,
+      "renderer_image_one_based": 319,
+      "path_id": 130301,
+      "pixel_sha256": "0ed27dde1d5214658729327eb31fe3a47f0209b07eecd2320372758b41b6351b",
+      "dimensions": [
+        62,
+        117
+      ],
+      "pivot": [
+        0.5,
+        0.17094017565250397
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 7,
+      "native_index_zero_based": 1734,
+      "renderer_image_one_based": 1735,
+      "path_id": 88253,
+      "pixel_sha256": "e0f62c9c95a2a02d189ae8ebf4faae4cec3d44f37a9ce9b6d31a09acd799e345",
+      "dimensions": [
+        40,
+        88
+      ],
+      "pivot": [
+        0.30000001192092896,
+        0.11363636702299118
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 8,
+      "native_index_zero_based": 326,
+      "renderer_image_one_based": 327,
+      "path_id": 2155,
+      "pixel_sha256": "3ee6265dceb0b0ed42219be82b84f64da9e172cc7e2c3d34fde83ae65b45078d",
+      "dimensions": [
+        61,
+        121
+      ],
+      "pivot": [
+        0.4754098355770111,
+        0.1487603336572647
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 8,
+      "native_index_zero_based": 1742,
+      "renderer_image_one_based": 1743,
+      "path_id": 103765,
+      "pixel_sha256": "be82c1285bf17fc1e84ac39ed70d730b7e44d9abb588a899cc4b05c8e5c0070e",
+      "dimensions": [
+        45,
+        106
+      ],
+      "pivot": [
+        0.35555556416511536,
+        0.15094339847564697
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 9,
+      "native_index_zero_based": 334,
+      "renderer_image_one_based": 335,
+      "path_id": 40698,
+      "pixel_sha256": "1e6cfcf46b0c8dc14d8d4f3f0ccb29c565888cdc26dd2a6f325a28fa16ad99ac",
+      "dimensions": [
+        60,
+        119
+      ],
+      "pivot": [
+        0.4833333194255829,
+        0.13445378839969635
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 9,
+      "native_index_zero_based": 1750,
+      "renderer_image_one_based": 1751,
+      "path_id": 133256,
+      "pixel_sha256": "40f127f75efeb2c5b6c5fd53391472d150f40b9e32caa72e9be9094595befb01",
+      "dimensions": [
+        42,
+        88
+      ],
+      "pivot": [
+        0.3333333432674408,
+        0.11363636702299118
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 10,
+      "native_index_zero_based": 342,
+      "renderer_image_one_based": 343,
+      "path_id": 88331,
+      "pixel_sha256": "d09fc363c3509776cd1cf01fcb8e1dded4484a543b4e232fac99f1afe66de563",
+      "dimensions": [
+        60,
+        114
+      ],
+      "pivot": [
+        0.46666666865348816,
+        0.14912280440330505
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 10,
+      "native_index_zero_based": 1758,
+      "renderer_image_one_based": 1759,
+      "path_id": 65068,
+      "pixel_sha256": "05fd0fcd2b1b0a01a5f272c4c2fec791e17cc3baa7b7b78270d3c1174cee2333",
+      "dimensions": [
+        54,
+        96
+      ],
+      "pivot": [
+        0.48148149251937866,
+        0.1770833283662796
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 11,
+      "native_index_zero_based": 350,
+      "renderer_image_one_based": 351,
+      "path_id": 123195,
+      "pixel_sha256": "fd4fdc4db29d90a3344c94260f07cdea03a0ff967572a745843b740556f07091",
+      "dimensions": [
+        62,
+        116
+      ],
+      "pivot": [
+        0.4838709533214569,
+        0.1465517282485962
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 11,
+      "native_index_zero_based": 1766,
+      "renderer_image_one_based": 1767,
+      "path_id": 48062,
+      "pixel_sha256": "14d51129d430f0a8e753c9126fab20f85554389d82cb70254e764b82dcd0abb2",
+      "dimensions": [
+        50,
+        90
+      ],
+      "pivot": [
+        0.4399999976158142,
+        0.1111111119389534
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 12,
+      "native_index_zero_based": 358,
+      "renderer_image_one_based": 359,
+      "path_id": 14138,
+      "pixel_sha256": "9cced428f111b9d97ea833192623432302e92f822b3c115e504202b912fc043e",
+      "dimensions": [
+        64,
+        112
+      ],
+      "pivot": [
+        0.484375,
+        0.1517857164144516
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 12,
+      "native_index_zero_based": 1774,
+      "renderer_image_one_based": 1775,
+      "path_id": 35288,
+      "pixel_sha256": "d976ad063de5f83e73b284db01dfe9581689ed0fcea7a40f0750e88ce92a87c0",
+      "dimensions": [
+        51,
+        91
+      ],
+      "pivot": [
+        0.47058823704719543,
+        0.1428571492433548
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 13,
+      "native_index_zero_based": 366,
+      "renderer_image_one_based": 367,
+      "path_id": 51666,
+      "pixel_sha256": "dd9043897622429f6599c29a3be9a2be6da837187a4493a6e9d9f72c0f355cc2",
+      "dimensions": [
+        61,
+        109
+      ],
+      "pivot": [
+        0.4754098355770111,
+        0.1376146823167801
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 13,
+      "native_index_zero_based": 1782,
+      "renderer_image_one_based": 1783,
+      "path_id": 3614,
+      "pixel_sha256": "06112a708972472000d7b65beff0a75ffe3cfb4edf2c499806b95cdf756ce683",
+      "dimensions": [
+        45,
+        90
+      ],
+      "pivot": [
+        0.4000000059604645,
+        0.13333334028720856
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 14,
+      "native_index_zero_based": 374,
+      "renderer_image_one_based": 375,
+      "path_id": 86005,
+      "pixel_sha256": "761c525d78201c8daf0b746cfa727bc6a38d12d2970ef86f900417b8e6bc0cb9",
+      "dimensions": [
+        65,
+        118
+      ],
+      "pivot": [
+        0.5076923370361328,
+        0.16949152946472168
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 14,
+      "native_index_zero_based": 1790,
+      "renderer_image_one_based": 1791,
+      "path_id": 126132,
+      "pixel_sha256": "0a9fc14bfd144b7b6fa603bdb27d439a94bdd21c4cad4942ccd174cfd39ce6ab",
+      "dimensions": [
+        41,
+        88
+      ],
+      "pivot": [
+        0.3414634168148041,
+        0.125
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 6,
+      "frame": 15,
+      "native_index_zero_based": 382,
+      "renderer_image_one_based": 383,
+      "path_id": 29784,
+      "pixel_sha256": "119839e1f40718e622a6d8cb7c3e9103c37339ab808c079c679236cbc3326435",
+      "dimensions": [
+        65,
+        108
+      ],
+      "pivot": [
+        0.5076923370361328,
+        0.1666666716337204
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 6,
+      "frame": 15,
+      "native_index_zero_based": 1798,
+      "renderer_image_one_based": 1799,
+      "path_id": 114460,
+      "pixel_sha256": "45815c2ad5e8453f6e5f947452117e32131a6f495455e81b5f8249a88781afaa",
+      "dimensions": [
+        39,
+        89
+      ],
+      "pivot": [
+        0.28205129504203796,
+        0.12359550595283508
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 0,
+      "native_index_zero_based": 263,
+      "renderer_image_one_based": 264,
+      "path_id": 112927,
+      "pixel_sha256": "25ebd1109aa5ea4d5bb129b438cc51efcff71bc925fbf8be3ed9f2cdce73269d",
+      "dimensions": [
+        69,
+        88
+      ],
+      "pivot": [
+        0.47826087474823,
+        0.125
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 0,
+      "native_index_zero_based": 1679,
+      "renderer_image_one_based": 1680,
+      "path_id": 86747,
+      "pixel_sha256": "61c491c5020d2886b769cfd7600a63f830c070d43e92693996c80f3426534743",
+      "dimensions": [
+        41,
+        92
+      ],
+      "pivot": [
+        0.4146341383457184,
+        0.10869564861059189
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 1,
+      "native_index_zero_based": 271,
+      "renderer_image_one_based": 272,
+      "path_id": 26061,
+      "pixel_sha256": "8e0a9af7409e3168f0f0dd54f6cdc3062cdc71d1c9622341ea25724295f93db4",
+      "dimensions": [
+        60,
+        90
+      ],
+      "pivot": [
+        0.5,
+        0.12222222238779068
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 1,
+      "native_index_zero_based": 1687,
+      "renderer_image_one_based": 1688,
+      "path_id": 8339,
+      "pixel_sha256": "723e51cf0a2e27e478ecf5ca3eca036eb81862cfdbb13b6e4f887f1b206c30c5",
+      "dimensions": [
+        39,
+        84
+      ],
+      "pivot": [
+        0.38461539149284363,
+        0.095238097012043
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 2,
+      "native_index_zero_based": 279,
+      "renderer_image_one_based": 280,
+      "path_id": 49018,
+      "pixel_sha256": "0589f8e4c3e29406a83955fe748473aa24be5dd782e09fd3777d8e82765dadef",
+      "dimensions": [
+        66,
+        91
+      ],
+      "pivot": [
+        0.5151515007019043,
+        0.1428571492433548
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 2,
+      "native_index_zero_based": 1695,
+      "renderer_image_one_based": 1696,
+      "path_id": 16045,
+      "pixel_sha256": "814a4c5d1c799699fab990e18d94ae3a5290ce1e3186bbc81b455f7d766a0aa4",
+      "dimensions": [
+        39,
+        84
+      ],
+      "pivot": [
+        0.41025641560554504,
+        0.095238097012043
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 3,
+      "native_index_zero_based": 287,
+      "renderer_image_one_based": 288,
+      "path_id": 18386,
+      "pixel_sha256": "61e00f2f8d04aa83a73af74202e7686902eb349bfdcce241ef70a70afb18a966",
+      "dimensions": [
+        61,
+        91
+      ],
+      "pivot": [
+        0.5081967115402222,
+        0.1538461595773697
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 3,
+      "native_index_zero_based": 1703,
+      "renderer_image_one_based": 1704,
+      "path_id": 109971,
+      "pixel_sha256": "4f3cc8b6c374f8f76d0e6ae3a5d443ec337a6dcff90e06e713a30a492c74cce7",
+      "dimensions": [
+        39,
+        83
+      ],
+      "pivot": [
+        0.41025641560554504,
+        0.09638553857803345
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 4,
+      "native_index_zero_based": 295,
+      "renderer_image_one_based": 296,
+      "path_id": 17988,
+      "pixel_sha256": "f887cad06b3f3d3df3ebe6ce109fb3191d406415331cc8dfb5042fde55ee6c9c",
+      "dimensions": [
+        58,
+        85
+      ],
+      "pivot": [
+        0.4655172526836395,
+        0.11764705926179886
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 4,
+      "native_index_zero_based": 1711,
+      "renderer_image_one_based": 1712,
+      "path_id": 96447,
+      "pixel_sha256": "5f8e6871ba3f61a7d45ebe6fd5cb773bac78dbca33a42be4d2a71605fd1c7865",
+      "dimensions": [
+        40,
+        84
+      ],
+      "pivot": [
+        0.4000000059604645,
+        0.1071428582072258
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 5,
+      "native_index_zero_based": 303,
+      "renderer_image_one_based": 304,
+      "path_id": 44561,
+      "pixel_sha256": "2d63a3a71fd6094a334119bdcf2c3d546e722e9d67d2e41936ebfa816ca24bed",
+      "dimensions": [
+        58,
+        85
+      ],
+      "pivot": [
+        0.4655172526836395,
+        0.11764705926179886
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 5,
+      "native_index_zero_based": 1719,
+      "renderer_image_one_based": 1720,
+      "path_id": 117717,
+      "pixel_sha256": "ccf58f8a870f10fe8cce467dc4d8879f86946706023b8665ed0f64118e30c520",
+      "dimensions": [
+        44,
+        89
+      ],
+      "pivot": [
+        0.40909090638160706,
+        0.12359550595283508
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 6,
+      "native_index_zero_based": 311,
+      "renderer_image_one_based": 312,
+      "path_id": 121161,
+      "pixel_sha256": "f9c101c4d7d5e3f6b7f0af356667ab21514e8b13b7ea571ddb71589f41f08a5b",
+      "dimensions": [
+        68,
+        101
+      ],
+      "pivot": [
+        0.4852941036224365,
+        0.12871287763118744
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 6,
+      "native_index_zero_based": 1727,
+      "renderer_image_one_based": 1728,
+      "path_id": 42505,
+      "pixel_sha256": "55f061f63ee83cd70710d4881bd7d33a146e4cf3ee262af8f62c37dbba72459d",
+      "dimensions": [
+        39,
+        84
+      ],
+      "pivot": [
+        0.38461539149284363,
+        0.095238097012043
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 7,
+      "native_index_zero_based": 319,
+      "renderer_image_one_based": 320,
+      "path_id": 134154,
+      "pixel_sha256": "9dc9866771e001ebd734d5ac1982b7b9fc751df49a50affdb96849de5bfcc771",
+      "dimensions": [
+        59,
+        86
+      ],
+      "pivot": [
+        0.4576271176338196,
+        0.10465116053819656
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 7,
+      "native_index_zero_based": 1735,
+      "renderer_image_one_based": 1736,
+      "path_id": 91540,
+      "pixel_sha256": "7f070082d307e8b5d1f4a9b51371096b2228d4895fd1c455c63cda52326ed656",
+      "dimensions": [
+        40,
+        95
+      ],
+      "pivot": [
+        0.375,
+        0.16842105984687805
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 8,
+      "native_index_zero_based": 327,
+      "renderer_image_one_based": 328,
+      "path_id": 98183,
+      "pixel_sha256": "1ed626f0e7c2f8bb272a83f5c33b0b49d662aec50d5923deb9b1498534e6e3c5",
+      "dimensions": [
+        59,
+        87
+      ],
+      "pivot": [
+        0.4576271176338196,
+        0.1034482792019844
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 8,
+      "native_index_zero_based": 1743,
+      "renderer_image_one_based": 1744,
+      "path_id": 124965,
+      "pixel_sha256": "f0e00537fe5e212d1d757b14cfeaa32bfc75f984c928f43419d262579d4a5f2a",
+      "dimensions": [
+        41,
+        85
+      ],
+      "pivot": [
+        0.39024388790130615,
+        0.0941176488995552
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 9,
+      "native_index_zero_based": 335,
+      "renderer_image_one_based": 336,
+      "path_id": 35385,
+      "pixel_sha256": "2ab1687a32f9a7a7917abbdcdde4a4b24b26cafa2777ab590eafbc3a97372147",
+      "dimensions": [
+        63,
+        89
+      ],
+      "pivot": [
+        0.4444444477558136,
+        0.12359550595283508
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 9,
+      "native_index_zero_based": 1751,
+      "renderer_image_one_based": 1752,
+      "path_id": 56455,
+      "pixel_sha256": "9f9b78730be301b17b7dec0d8aee12224921aac8e07270f92fe0794546f9a12d",
+      "dimensions": [
+        41,
+        96
+      ],
+      "pivot": [
+        0.39024388790130615,
+        0.1666666716337204
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 10,
+      "native_index_zero_based": 343,
+      "renderer_image_one_based": 344,
+      "path_id": 66384,
+      "pixel_sha256": "46e06d74dfcaaf9baf68d1ec811a75a1ad080389a299275420a4fa6b7705be20",
+      "dimensions": [
+        67,
+        87
+      ],
+      "pivot": [
+        0.49253731966018677,
+        0.12643678486347198
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 10,
+      "native_index_zero_based": 1759,
+      "renderer_image_one_based": 1760,
+      "path_id": 60526,
+      "pixel_sha256": "f6669bc830653a81d1486b05991c2999be4d32be87c4476a10aab15e99b7ffd4",
+      "dimensions": [
+        39,
+        84
+      ],
+      "pivot": [
+        0.38461539149284363,
+        0.095238097012043
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 11,
+      "native_index_zero_based": 351,
+      "renderer_image_one_based": 352,
+      "path_id": 119537,
+      "pixel_sha256": "d1b1add067957afa3173e0eb500cdb19472b11c2e9ee4394099790f04530f24c",
+      "dimensions": [
+        58,
+        84
+      ],
+      "pivot": [
+        0.4655172526836395,
+        0.1071428582072258
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 11,
+      "native_index_zero_based": 1767,
+      "renderer_image_one_based": 1768,
+      "path_id": 14348,
+      "pixel_sha256": "3295f6ce9d0a5419fcdf4006da1249dd7830954c8aa10af4fbbbf5cf57d2fae6",
+      "dimensions": [
+        39,
+        83
+      ],
+      "pivot": [
+        0.41025641560554504,
+        0.09638553857803345
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 12,
+      "native_index_zero_based": 359,
+      "renderer_image_one_based": 360,
+      "path_id": 37191,
+      "pixel_sha256": "2ef50ed7e66fb795225c70cee2cacffe5292cce82dc5a9db41b05a43a1199011",
+      "dimensions": [
+        63,
+        86
+      ],
+      "pivot": [
+        0.460317462682724,
+        0.11627907305955887
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 12,
+      "native_index_zero_based": 1775,
+      "renderer_image_one_based": 1776,
+      "path_id": 29551,
+      "pixel_sha256": "ff4918ff7af1d30102f1e8a51d16bfe5dfb8a1729f1ea67784c2026013e217a6",
+      "dimensions": [
+        38,
+        85
+      ],
+      "pivot": [
+        0.3947368562221527,
+        0.11764705926179886
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 13,
+      "native_index_zero_based": 367,
+      "renderer_image_one_based": 368,
+      "path_id": 85805,
+      "pixel_sha256": "a15a9c4d39d9bc9907586de7000599a307f0835c8ba7e1ac58d435aab7399ac6",
+      "dimensions": [
+        57,
+        84
+      ],
+      "pivot": [
+        0.4736842215061188,
+        0.1071428582072258
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 13,
+      "native_index_zero_based": 1783,
+      "renderer_image_one_based": 1784,
+      "path_id": 114468,
+      "pixel_sha256": "77cb4fd8408ab63a49734e5fe936947931a89247e07ebd8bdb8aaf0089ce2e8f",
+      "dimensions": [
+        38,
+        84
+      ],
+      "pivot": [
+        0.3947368562221527,
+        0.1071428582072258
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 14,
+      "native_index_zero_based": 375,
+      "renderer_image_one_based": 376,
+      "path_id": 82228,
+      "pixel_sha256": "517a9725d617e38317890f28737ef036149a0cbf305ab40f0d6aeed40d00fdb5",
+      "dimensions": [
+        57,
+        85
+      ],
+      "pivot": [
+        0.4736842215061188,
+        0.10588235408067703
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 14,
+      "native_index_zero_based": 1791,
+      "renderer_image_one_based": 1792,
+      "path_id": 106608,
+      "pixel_sha256": "e03c185323e91eff8330375ebf079c4db149912f8686c4f4bce6291b94652e17",
+      "dimensions": [
+        38,
+        83
+      ],
+      "pivot": [
+        0.3684210479259491,
+        0.09638553857803345
+      ]
+    },
+    {
+      "kind": "DEER",
+      "facing_index": 7,
+      "frame": 15,
+      "native_index_zero_based": 383,
+      "renderer_image_one_based": 384,
+      "path_id": 61942,
+      "pixel_sha256": "f3348ec7482c6567d14eb6cacb45522bb2a04c5fbbcf792360b2f0f9515c3c08",
+      "dimensions": [
+        61,
+        89
+      ],
+      "pivot": [
+        0.5081967115402222,
+        0.12359550595283508
+      ]
+    },
+    {
+      "kind": "GAZELLE",
+      "facing_index": 7,
+      "frame": 15,
+      "native_index_zero_based": 1799,
+      "renderer_image_one_based": 1800,
+      "path_id": 108723,
+      "pixel_sha256": "b7b3db599756fa0be1ab541e38f219076dad71226f73f64b50c44ae1dcce0465",
+      "dimensions": [
+        38,
+        84
+      ],
+      "pivot": [
+        0.3947368562221527,
+        0.095238097012043
+      ]
+    }
+  ],
+  "output_hashes": {
+    "all_facings.png": "d8d49e4bbd8f6ca843ede10ce2cbd4a1be4b2e5495600065327ec93d8093e17c",
+    "carry_facing_1.gif": "4f651b7c1612009d6d55e91b4c2d93012656a83bcd84f7f27aac80a3048abaef",
+    "carry_facing_1.png": "1bd803f0c76d13ccceb326a15ca272b92831d114dccbffb25c4fe0d51f7a133f",
+    "carry_facing_2.gif": "50db6882a0a9fcd65e97e2201d04025801338fd528f1f1fc1c25673c5ca771dc",
+    "carry_facing_2.png": "634da4113c184fcd5dc0c2bbfbf56f90af4b17e4d606af6b77f0654d54bc3561",
+    "carry_facing_3.gif": "7335152d40cb1ae4f7e67412f7f9da2513cd6059772c85093d2d19aa94b6e9c8",
+    "carry_facing_3.png": "f9ed785edffb1ac8443dbced070ceee3a03d4b6cf192de26661942142fbdec02",
+    "carry_facing_4.gif": "d96e0f27ac3888362d21113c05607ed09f5d9ab6e4e8d54a104b38d300e3db1b",
+    "carry_facing_4.png": "37b13f74762e3f1cd231beb364b9a6f83c22b7718d00103a30eeb7d57129396a",
+    "carry_facing_5.gif": "8861192d20200685358a9c7c300c0c32d658898ae60a497ec9e33bd50efdfc2e",
+    "carry_facing_5.png": "11f519e1c8ca7634b7390475bf73614e37bca0fb0f57baf2161d823f696bc57a",
+    "carry_facing_6.gif": "b37df29d94fb45fb92dda1aec4061fda88a56d15109aecec0b48fcc9525daafb",
+    "carry_facing_6.png": "2eafbe020bc5fea158d761f8e62386fd7a3253654223c137ce1fc28dbbdab6bf",
+    "carry_facing_7.gif": "262e2dabd8736f87b0f527ded7de85f8e89f445f8dd828e12b4cb97cf880b909",
+    "carry_facing_7.png": "5600890be40594d0460b060a1c3f746a9c501e7d46dc01c4d80e2960bac7d5da",
+    "carry_facing_8.gif": "a8bbb99247ad32fd1a1d8fdbb76a36a673aa59e3b1a4446e560f6d83919c4129",
+    "carry_facing_8.png": "338022302608d78238d89ed758167d54b2bd1ddd065aa4b4dec535c4c3b69528",
+    "index.html": "1a71252702bbb64a9d9d715ff6d36ec32777cffa70e2ce75fd6eb4055fad5739"
+  },
+  "sh1_deer_carry_comparison": {
+    "file": "SH1DE/resources.assets",
+    "sha256": "026173d6ecd27fc0b70be35cf2b422c07d84b18d12d1890a4692b35ddcdd3164",
+    "compared_frames": 128,
+    "identical_pixel_frames": 0,
+    "all_128_deer_frames_pixel_identical": false
+  }
+}
