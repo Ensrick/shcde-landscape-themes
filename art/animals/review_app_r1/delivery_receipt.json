@@ -1,0 +1,23 @@
+{
+  "schema": "byzantine-animal-review-package/v1",
+  "clipCount": 74,
+  "videoBytes": 7979269,
+  "sourceManifestSha256": "dc69774fb00c598276ffc45fd51db9c0ec8e0b27428e868615fe7b29cf42c557",
+  "appHashes": {
+    "index.html": "5f02712fca9014de148608f70e5191146d1eafd4b61f76811d30890ced966663",
+    "style.css": "6c409c0edc4da61dceda4a0e71bb78bc5fdcde59c52201a26a5761ad2c4475c6",
+    "review-core.js": "425013a34f6579bd962bd3e6de46125fb8f0ee08523cedbf82542d850ec7e07e",
+    "app.js": "53c0ce77027ceef34303ed7b72acf311897102faa4a507aa1e20e238bc0d38d7",
+    "README.md": "8e37544a1d83b3b43c0a941399ec8c0bbc40a4480e16488523b0c62204172c22",
+    "serve.py": "920bb08b9089d743664ffab14bce4475378567dfb29dbc8935b2418dded3feb3",
+    "data.js": "5071601b62aa6f8e231070abbb98ca81758056ecaef30525004e2011e3d896c7"
+  },
+  "packagerSha256": "a6013ded50a0a39bbb179cc73a341cb63cbca7183776d4e9b380344fe341389c",
+  "mediaModified": false,
+  "networkRequired": false,
+  "officialApprovalsModified": false,
+  "distribution": "Local personal preview only; retain source asset licence restrictions.",
+  "verifiedMediaFiles": 175,
+  "screenshotSha256": "35a0dfa8d8117bcd574af9d6541d317b629de12df6ed90af921959aab4edbbd7",
+  "verification": "VERIFICATION.md"
+}
