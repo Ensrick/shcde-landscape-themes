@@ -1,0 +1,27 @@
+{
+  "offline_browser": "Background localhost copy of exact delivered app; user file tab untouched",
+  "Run": {
+    "ready_state": 4,
+    "error": null,
+    "duration_seconds": 0.566667,
+    "decoded_frames": 17,
+    "half_rate_playback": true,
+    "paused_frame_step_seconds": 0.033333
+  },
+  "Walk": {
+    "ready_state": 4,
+    "error": null,
+    "duration_seconds": 1.7,
+    "decoded_frames": 51,
+    "half_rate_playback": true
+  },
+  "console_warnings_errors": [],
+  "app_validation": "74 clips,191 media hashes PASS",
+  "core_tests": "SHA binding/revision/old-note archives/storage/filter/export/import PASS",
+  "range_server_tests": "206/416/exact bytes/stale cache PASS",
+  "phase_boards": "Both complete ten-phase opposite-angle boards inspected; stationary ground marker, visible native gait retained",
+  "rendered_source_views": 140,
+  "saved_quarter_samples": 274,
+  "native_game": "NOT TESTED; no sprite export/install/game/desktop",
+  "author_corrected_bear_verdict": "PENDING"
+}

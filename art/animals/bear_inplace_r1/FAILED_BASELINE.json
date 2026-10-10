@@ -1,0 +1,41 @@
+{
+  "source_sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+  "failed_candidate_scene": "work/bear_inplace_r1/bear_inplace_r1.blend",
+  "failed_candidate_sha256": "47a7eeea96ee949628b9dec285793eb20e4e3455ecbade7bfc893b594d717941",
+  "baseline": [
+    {
+      "clip": "Walk",
+      "range": [
+        1,
+        52
+      ],
+      "world_object_delta": [
+        1.6692850124400138e-07,
+        -1.7503199577331543,
+        -5.580484867095947e-06
+      ]
+    },
+    {
+      "clip": "Run",
+      "range": [
+        1,
+        18
+      ],
+      "world_object_delta": [
+        4.173213769718075e-07,
+        -4.375800521850579,
+        3.3036376313677824e-07
+      ]
+    }
+  ],
+  "first_candidate_failure": {
+    "Walk": {
+      "mesh_error_m": 1.7504459761785454,
+      "bone_matrix_error": 1.7503199577331543,
+      "remaining_horizontal_travel_m": 1.7503199577331543
+    }
+  },
+  "cause": "Incorrect CONTACT_ROOT parent-space assumption; actual rig parent is imported Bear_Animated",
+  "next_candidate": "candidate_v2 uses actual parent and unchanged validation tolerances",
+  "invocation_failure": "Initial missing -- separator stopped before source load; preserved immutable recipe invoked correctly afterwards."
+}

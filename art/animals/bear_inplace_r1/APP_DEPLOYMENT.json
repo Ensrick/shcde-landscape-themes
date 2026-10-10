@@ -1,0 +1,35 @@
+{
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/bear_inplace_r1_deploy.py"
+    ],
+    "registry_sha256": "378b461061cd8ec4bbc4107c6ca5cf61bcbdab88d9c3cf3790eccf4a9694ca9d"
+  },
+  "target": "Downloads/Byzantine Animal Review App",
+  "stage": "Downloads/Byzantine Animal Review App Bear Inplace R1",
+  "backup": "Downloads/Byzantine Animal Review App Before Bear Inplace R1",
+  "old_receipt_sha256": "14250627900022b9bbbee1ed94bba0ed8ad0b2b87dc5b097648eaec4fe4b439c",
+  "new_receipt_sha256": "d2f7c1ed8d2606424738287ae92e4649a1868a905bd4ba911212af7e385b5dcd",
+  "all_current_and_backup_hashes": "PASS",
+  "retained_clips": 72,
+  "changed_clips": 2,
+  "changed_files": [
+    "review_manifest.json",
+    "data.js",
+    "index.html",
+    "app.js",
+    "app_receipt.json",
+    "bear_inplace_update_receipt.json",
+    "media/bear_walk_inplace_r1.mp4",
+    "sheets/bear_walk_inplace_r1_poster.jpg",
+    "sheets/bear_walk_inplace_r1_phases.jpg",
+    "media/bear_run_inplace_r1.mp4",
+    "sheets/bear_run_inplace_r1_poster.jpg",
+    "sheets/bear_run_inplace_r1_phases.jpg"
+  ],
+  "game_files_changed": false,
+  "desktop_used": false,
+  "author_corrected_bear_verdict": "PENDING",
+  "instructions": "Refresh the already-open app; header Bear in-place R1; Bear > Run and Walk."
+}

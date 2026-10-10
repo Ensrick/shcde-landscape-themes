@@ -3506,6 +3506,215 @@
           "bytes": 5850
         }
       ]
+    },
+    {
+      "id": "bear_inplace_r1_inspect",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_inspect.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_inspect.py",
+          "sha256": "787c74d6153fbad6fc91a618e58b5f53008693866a55b792f75522ab5c73e0b0",
+          "bytes": 2676
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_build",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_build.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_build.py",
+          "sha256": "5a1061f89e03f5474999ddcf2067f2bc3d57a04119e1ed8ec2347a74bd44c46a",
+          "bytes": 6728
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_render.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_render.py",
+          "sha256": "1b763c5fb227de428814d2f9169df88d8e3fc20fa74af5fc9da1524114f3acfb",
+          "bytes": 4595
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_package",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_package.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_package.py",
+          "sha256": "4c3bde0b088f2ae63bfdce4b3577a40c1106099f4baeceacc83d037c1cc5cd59",
+          "bytes": 6558
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_build_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_build_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_build_v2.py",
+          "sha256": "1bd40cedc53e319c5d7353b0a941cc3d094467e2f7bd62771601cd652e8d43d4",
+          "bytes": 6812
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_render_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_render_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_render_v2.py",
+          "sha256": "ceee36122c3b4a96408b0de2d21de3b77bda0c76001bcc1a5e45f4eae0d0cb95",
+          "bytes": 4608
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_package_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_package_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_package_v2.py",
+          "sha256": "a2b8909e4ba286683c83559c614e0bc8b24a5f5b9ec7d2df309f702c8cfc1788",
+          "bytes": 6584
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_package_v3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_package_v3.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_package_v3.py",
+          "sha256": "88efe27b4c0591332a302e8f5dab9bd0b7756c263b3cb24e6589b53c3e5909b5",
+          "bytes": 6680
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_deploy",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_deploy.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_deploy.py",
+          "sha256": "5112a77671857cca18a00457974db884a6b4fe408f6711b92d6a7cea55de5b14",
+          "bytes": 2788
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_render_v3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_render_v3.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_render_v3.py",
+          "sha256": "565ddc01381ac088d71c3d4af6896244d6a40c9aa4409562eb1c649f7d2b8476",
+          "bytes": 4645
+        }
+      ]
+    },
+    {
+      "id": "bear_inplace_r1_package_v4",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped bear locomotion diagnostics/in-place recipe; preserve original WildMesh model, motion and maps",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/bear_inplace_r1_package_v4.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/bear_inplace_r1_package_v4.py",
+          "sha256": "c87ecb9534ad0726e6575380c424f5773693449cfcaffedebe362989ddaf320c",
+          "bytes": 6689
+        }
+      ]
     }
   ]
 }

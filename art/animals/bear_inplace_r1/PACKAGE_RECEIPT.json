@@ -1,0 +1,96 @@
+{
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/bear_inplace_r1_package_v4.py"
+    ],
+    "registry_sha256": "378b461061cd8ec4bbc4107c6ca5cf61bcbdab88d9c3cf3790eccf4a9694ca9d"
+  },
+  "changes": [
+    {
+      "before": {
+        "animal": "bear",
+        "clip": "Walk",
+        "video": "media/bear_walk.mp4",
+        "sha256": "d16ecdc69e1ba4a759baeef2ef8f7bb4fb31cd71163f7984a03db48a3d098330",
+        "bytes": 26846,
+        "decoded_frames": 52,
+        "native_samples": 52,
+        "preview_only_corpse_hold_frames": 0,
+        "duration_ms": 1733,
+        "source": "work/animal_death_effects_r1/bear_death_effects_r1.blend",
+        "source_scene_sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+        "source_manifest": "work/animal_completion_r1/bear/render_full/manifest.json",
+        "status": "PROPOSED",
+        "poster": "sheets/bear_walk_poster.jpg",
+        "sheet": "sheets/bear_walk_phases.jpg"
+      },
+      "after": {
+        "animal": "bear",
+        "clip": "Walk",
+        "video": "media/bear_walk_inplace_r1.mp4",
+        "sha256": "08c8f04a206c52056201438580b26427681cb34b08e78f32eddeeb32e9457912",
+        "bytes": 282565,
+        "decoded_frames": 51,
+        "native_samples": 51,
+        "preview_only_corpse_hold_frames": 0,
+        "duration_ms": 1700,
+        "source": "work/bear_inplace_r1/candidate_v2/bear_inplace_r1.blend",
+        "source_scene_sha256": "36eb3754194a4e820d3ff80c9c496369315f2248f1aa747e3e2b595089c127de",
+        "source_manifest": "work/bear_inplace_r1/candidate_v2/render_full_v3/manifest.json",
+        "status": "PROPOSED_INPLACE_R1",
+        "poster": "sheets/bear_walk_inplace_r1_poster.jpg",
+        "sheet": "sheets/bear_walk_inplace_r1_phases.jpg",
+        "audited_source_samples_including_closing_endpoint": 52,
+        "loop_closing_endpoint_rendered_but_not_duplicated_in_video": true
+      }
+    },
+    {
+      "before": {
+        "animal": "bear",
+        "clip": "Run",
+        "video": "media/bear_run.mp4",
+        "sha256": "5eb1aeaf4bc9f2bbe700dda87bec9af5ea8f227f3d794b8dfa2bc785ff44bb41",
+        "bytes": 17011,
+        "decoded_frames": 18,
+        "native_samples": 18,
+        "preview_only_corpse_hold_frames": 0,
+        "duration_ms": 600,
+        "source": "work/animal_death_effects_r1/bear_death_effects_r1.blend",
+        "source_scene_sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+        "source_manifest": "work/animal_completion_r1/bear/render_full/manifest.json",
+        "status": "PROPOSED",
+        "poster": "sheets/bear_run_poster.jpg",
+        "sheet": "sheets/bear_run_phases.jpg"
+      },
+      "after": {
+        "animal": "bear",
+        "clip": "Run",
+        "video": "media/bear_run_inplace_r1.mp4",
+        "sha256": "cb0150a46b19f140fa2b44794fe3f016235fb965578ad0b03f5f92a4182666a7",
+        "bytes": 192372,
+        "decoded_frames": 17,
+        "native_samples": 17,
+        "preview_only_corpse_hold_frames": 0,
+        "duration_ms": 567,
+        "source": "work/bear_inplace_r1/candidate_v2/bear_inplace_r1.blend",
+        "source_scene_sha256": "36eb3754194a4e820d3ff80c9c496369315f2248f1aa747e3e2b595089c127de",
+        "source_manifest": "work/bear_inplace_r1/candidate_v2/render_full_v3/manifest.json",
+        "status": "PROPOSED_INPLACE_R1",
+        "poster": "sheets/bear_run_inplace_r1_poster.jpg",
+        "sheet": "sheets/bear_run_inplace_r1_phases.jpg",
+        "audited_source_samples_including_closing_endpoint": 18,
+        "loop_closing_endpoint_rendered_but_not_duplicated_in_video": true
+      }
+    }
+  ],
+  "retained_clips": 72,
+  "changed_clips": 2,
+  "previous_app_receipt_sha256": "14250627900022b9bbbee1ed94bba0ed8ad0b2b87dc5b097648eaec4fe4b439c",
+  "app_receipt_sha256": "d2f7c1ed8d2606424738287ae92e4649a1868a905bd4ba911212af7e385b5dcd",
+  "encoder_sha256": "2ce797a0f88d7f067180338fb227f7b1928ea727bd9a4d7a1d022f7c52af71a3",
+  "render_manifest_sha256": "b996d3b382eac8b383915709e30689266386bb7c2e0ba37a37d27bfa765c7b81",
+  "saved_audit_sha256": "aa4c328fbea811c67a754ecaa7b1bf459d71856f143a9c531e3e805c467ca00e",
+  "staged_app": "Downloads/Byzantine Animal Review App Bear Inplace R1",
+  "original_app_modified": false
+}

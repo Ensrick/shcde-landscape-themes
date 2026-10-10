@@ -207,3 +207,6 @@ See [incident and current candidate](deer_leg_timing_r1/README.md).
 ## Adult cervid foreleg scope R2 — 2026-10-10
 
 Author accepts the previously shown R3 deer Idle/Walk; full remaining adult deer/stag correction authorized. R2 app has all11 clips per adult species:16 new candidates and6 exact approved rest clips. Saved source/skin/contact/length/rotation checks,2754 complete frame/views, decoded counts and22 UI selections pass. Old app/media/notes preserved; see deer_leg_timing_r2/README.md and VERIFICATION.json. Motion verdict for the new clips remains PENDING; L-28-LEG stays OPEN, as do fawn/native mapping/export/installed testing and original localized skin risks. No game or desktop changes.
+## Author adult foreleg acceptance and bear locomotion R1 — 2026-10-10
+
+Author “Fixed” accepts the16 new adult deer/stag R2 foreleg clips; exact media/source hashes in deer_leg_timing_r2/AUTHOR_APPROVAL_2026-10-10.json. Prior six rest clips retained. Bear Run and Walk accumulated world travel corrected in a separately saved/audited scene;274 quarter samples,140 full frame/views and two decoded/browser-played loops. Updated74-clip app preserves72 other clips and old SHA notes. See bear_inplace_r1/README.md and exact records. Corrected bear author review, native/export/pivots/cadence/shadows/fawn/install/live remain OPEN; no game/desktop or issue closure.

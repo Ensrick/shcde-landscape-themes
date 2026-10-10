@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-10",
+  "author_words": "Fixed, why doesn't the bear run in-place? I worry in-game that will result in broken movement where his position doesn't match the animation (ducting or bounding)",
+  "interpreted_scope": "Offline adult deer/stag R2 foreleg correction accepted; six already approved resting clips retained. Not native/export/game approval or removal of original localized skin risks.",
+  "current_app_manifest_sha256": "bc66a81f7fe83a79c4c07a48738b18e475b8e7a7bc9a8ef44a6a483b112bcec0",
+  "accepted_new_clips": [
+    {
+      "animal": "deer",
+      "clip": "Idle",
+      "video": "media/deer_idle.mp4",
+      "sha256": "8125631d3574c4454c376e1d828872a18a57e9addf827b63af4087c0884009fa",
+      "source_scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c"
+    },
+    {
+      "animal": "deer",
+      "clip": "Idle_2",
+      "video": "media/deer_idle_2.mp4",
+      "sha256": "6c79e827c619a8d6c496cf99d9f1cc6f0f2adb498fd6b46433a12db9e7a4b360",
+      "source_scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c"
+    },
+    {
+      "animal": "deer",
+      "clip": "Idle_Headlow",
+      "video": "media/deer_idle_headlow.mp4",
+      "sha256": "adc0c6f654475da3439eb4b565e949ec25e3017219d6f1650f5bef57897faa61",
+      "source_scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c"
+    },
+    {
+      "animal": "deer",
+      "clip": "Walk",
+      "video": "media/deer_walk.mp4",
+      "sha256": "21f15c803e93faa1c147bb61a674b0890541e7ef9d6b5d189967544cd38dbf98",
+      "source_scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c"
+    },
+    {
+      "animal": "deer",
+      "clip": "Gallop",
+      "video": "media/deer_gallop.mp4",
+      "sha256": "d2b1f504f233de5e54959052e1995cc0604f7defdfb25bbd1bf77bf8de3a9914",
+      "source_scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c"
+    },
+    {
+      "animal": "deer",
+      "clip": "Eating",
+      "video": "media/deer_eating.mp4",
+      "sha256": "0794b04df11f090d39902bc0360aff05ffcbb3a1b180ff2072a4daa42aae5085",
+      "source_scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c"
+    },
+    {
+      "animal": "deer",
+      "clip": "Death",
+      "video": "media/deer_death.mp4",
+      "sha256": "81d92c1d6e4b4fa74ee45943c3de4d3e2e9d62cad676c5bf24662b55e6cda564",
+      "source_scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c"
+    },
+    {
+      "animal": "deer",
+      "clip": "ArrowDeath",
+      "video": "media/deer_arrowdeath.mp4",
+      "sha256": "5c4fcb869b043923dd7c5c962e0843af276e7a72e615c0416c07707211c51e98",
+      "source_scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c"
+    },
+    {
+      "animal": "stag",
+      "clip": "Idle",
+      "video": "media/stag_idle.mp4",
+      "sha256": "f174beb9bf17ac147ce309f3455b4558738e7bec2a70df35506ad1d5cba66083",
+      "source_scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd"
+    },
+    {
+      "animal": "stag",
+      "clip": "Idle_2",
+      "video": "media/stag_idle_2.mp4",
+      "sha256": "ef158c018dd6014a0d893f83e01abe39a385c8fd372d60c014921435e355579a",
+      "source_scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd"
+    },
+    {
+      "animal": "stag",
+      "clip": "Idle_Headlow",
+      "video": "media/stag_idle_headlow.mp4",
+      "sha256": "391169bcf46a7f89f3c391afcda1adaf3720777d4b31421e82564173ce46e41a",
+      "source_scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd"
+    },
+    {
+      "animal": "stag",
+      "clip": "Walk",
+      "video": "media/stag_walk.mp4",
+      "sha256": "45551ac521191861b03ef6f7f28f046bea875cc271d8c298a16da042d40eeca5",
+      "source_scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd"
+    },
+    {
+      "animal": "stag",
+      "clip": "Gallop",
+      "video": "media/stag_gallop.mp4",
+      "sha256": "47726635c0c3f97e47e2621e96f9b67c92472c624955e6bdd72bbdb3dbd97cfe",
+      "source_scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd"
+    },
+    {
+      "animal": "stag",
+      "clip": "Eating",
+      "video": "media/stag_eating.mp4",
+      "sha256": "e980862afb3d440a38ea7c8cbb5685a90f5099c5ab0bcdd59be8b6dad626ddf8",
+      "source_scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd"
+    },
+    {
+      "animal": "stag",
+      "clip": "Death",
+      "video": "media/stag_death.mp4",
+      "sha256": "620f01bc8806c4592e954d64422867d0225aa8a033b4e3e6e9a808b596c5d62a",
+      "source_scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd"
+    },
+    {
+      "animal": "stag",
+      "clip": "ArrowDeath",
+      "video": "media/stag_arrowdeath.mp4",
+      "sha256": "496b200bfb38e2a7a1dc688839d1ca7a960827c5c99372459a19fc3ccc27236c",
+      "source_scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd"
+    }
+  ],
+  "native_export_install_live": "OPEN",
+  "fawn": "OPEN",
+  "bear_run": "NEW author rejection; separate correction required"
+}

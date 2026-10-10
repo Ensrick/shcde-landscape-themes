@@ -1,0 +1,47 @@
+{
+  "scene_sha256": "36eb3754194a4e820d3ff80c9c496369315f2248f1aa747e3e2b595089c127de",
+  "original_actions_preserved": 112,
+  "geometry_skin_rest_unchanged": true,
+  "checks": [
+    {
+      "clip": "Walk",
+      "quarter_samples": 205,
+      "baseline_horizontal_travel_m": 1.7503199577331543,
+      "candidate_horizontal_travel_m": 1.478677443889683e-14,
+      "baseline_fixed_anchor_gate": "FAIL",
+      "candidate_fixed_anchor_gate": "PASS",
+      "maximum_world_mesh_error_vs_translated_source_m": 6.121843602041577e-07,
+      "maximum_bone_matrix_error_vs_translated_source": 2.980232238769531e-07,
+      "minimum_floor_z_m": 0.0019998226365207927,
+      "source_vertical_origin_span_m": 0.07364252954721451,
+      "candidate_vertical_origin_span_m": 0.07364252954721451,
+      "loop_mesh_join_max_m": 0.00046634007857321313,
+      "body_motion_timing_and_contact": "Preserved, not flattened or independently re-centred per pose"
+    },
+    {
+      "clip": "Run",
+      "quarter_samples": 69,
+      "baseline_horizontal_travel_m": 4.375800609588623,
+      "candidate_horizontal_travel_m": 0.0,
+      "baseline_fixed_anchor_gate": "FAIL",
+      "candidate_fixed_anchor_gate": "PASS",
+      "maximum_world_mesh_error_vs_translated_source_m": 8.504340973347168e-07,
+      "maximum_bone_matrix_error_vs_translated_source": 7.152557373046875e-07,
+      "minimum_floor_z_m": 0.0019997017991217475,
+      "source_vertical_origin_span_m": 0.10037107020616531,
+      "candidate_vertical_origin_span_m": 0.10037107020616531,
+      "loop_mesh_join_max_m": 0.00045838958616886395,
+      "body_motion_timing_and_contact": "Preserved, not flattened or independently re-centred per pose"
+    }
+  ],
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/bear_inplace_r1_build_v2.py",
+      "tools/bear_boar_prepare_r1.py"
+    ],
+    "registry_sha256": "b8723192b5d49c2185b740e995c21ee6630b453a940f8b79f777241a6fcf2e18"
+  },
+  "author_verdict": "PENDING",
+  "native_export_install_and_game_speed_match": "NOT TESTED"
+}
