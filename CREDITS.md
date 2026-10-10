@@ -229,3 +229,11 @@ Farm Animal Pack - Pig by Quaternius, CC0-1.0, https://quaternius.com/packs/farm
 ## Original wildlife death effects R1 — 2026-10-09
 
 Procedural wooden arrow/feather fins and grounded blood splatter: Astra (ChatGPT Codex), directed by the project author; exact original recipes tools/animal_death_effects_r1_prepare.py and frozen review helpers, hashes/provenance in art/animals/death_effects_r1/REVIEW_RECEIPT.json. No imported arrow/blood texture. Bear tint preserves credited WildMesh3D maps; Quaternius Pig Death donor and all five original animal licences/restrictions remain unchanged. Original project art public licensing UNDECIDED; AnimalMesh3D boar remains local personal preview only, public release BLOCKED.
+## Wolf upright sit R1 recipe — 2026-10-09
+
+Original adaptation recipe tools/wolf_sit_r1_prepare.py by Astra (ChatGPT Codex), directed by project author; public licence undecided. Uses already-credited WildMesh bear whole-body sit clips (CC BY 4.0) and protected WildMesh wolf model (CC BY-NC 4.0), with Quaternius CC0 standing pose. No new third-party sources. Donor bear anatomy is not canine acceptance; full candidate review required.
+Successor recipes wolf_sit_r2_prepare/render/finalize.py and wolf_sit_r3_prepare.py plus R1 inspect/render/package/finalize.py have the same original authorship and undecided public licence. Registered before execution. R1/R2 failed fits remain preserved; numerical diagnostics are not proof of anatomy.
+R4/R5/R6 preparation and R6 finalization are original successor recipes under the same authorship/licence. The complete Quaternius native canine idle is an additional12% maximum full-body motion layer with smooth zero endpoints; no generated raster frames or new imported sources.
+
+R7 frozen successor recipes correct the R6 seated-loop endpoint and retime the complete get-up. Original authoring remains UNDECIDED; no new third-party assets or changed source licences. R6 failed continuity evidence remains preserved.
+R6/R7 real-frame board assembly and continuity diagnostics are original recipes under the same authorship and undecided public licensing.

@@ -96,7 +96,7 @@ receipts can be superseded by later correction rounds; follow the links below.
 | Attack | P | — | — | P R2;2 native clips; carrier V | M; behavior/carrier V |
 | Non-arrow death + corpse | P | P | P | P R2 native fall | P R2 separate Pig Death donor probe |
 | Arrow death + corpse | P R1 effects | P R1 effects | P R1 effects | P R1 effects | P R1 effects |
-| Upright sit / native sit coverage | M/V | — | — | P R2; down/idle/rise; carrier V | V |
+| Upright sit / native sit coverage | P R7; native request V | — | — | P R2; down/idle/rise; carrier V | V |
 | Juvenile/sex-native artwork coverage | — no native pup evidence | M fawns | V adult/juvenile role | — not established | — not established |
 
 Source availability is not completeness: bear has81 native clips at30fps; boar
@@ -189,3 +189,6 @@ in native_actions_r2 before directional production export or integration.
 ## Death effects R1 and darker bear — proposed2026-10-09
 
 Author requests the same ordinary body motion for arrow deaths, with an arrow stuck in the body, and blood splatter on all deaths; darker brown bear. [R1 guide](death_effects_r1/README.md) and exact receipt cover five separate species candidates, ten ordinary/arrow reviews and unchanged original source scenes/rests. Both routes share exact body/contact-root actions and blood; arrow-only visibility differs. Bear fur tint changes head/body albedo via shader, retaining source texture detail and original lighting. All candidates remain PENDING author review; no sprites/native routing/install or issue closure. Alive-state effect suppression and eventual native export must be verified. Boar public-release restriction remains BLOCKED.
+## Wolf complete sitting R7 — proposed2026-10-09
+
+[Case guide](wolf_sit_r1/README.md) and frozen receipt: full134-frame sit-down,152-frame calm seated idle and205-frame get-up at30fps; protected R16 side-rest/body and177 original action curves unchanged. Saved skin/support and1955-sample continuity gates pass under unchanged limits. Complete material review, two full-motion views plus four-angle pilots. R6 continuity failure preserved and corrected in separate R7; no issue closure, sprites/export/native integration or install. Author visual approval and actual native sitting-slot requests/cadence/alternate/shadow/live acceptance remain open.

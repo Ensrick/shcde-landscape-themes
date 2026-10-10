@@ -369,3 +369,6 @@ Author: start each animal and work through the checklist using as many pre-made 
 ## Wildlife death effects author direction2026-10-09
 
 Arrow death reuses the same ordinary full-body death action with an embedded arrow; all five animal death routes get blood splatter. Preserve corpse hold and approved rests. Bear fur should be darker brown, via original material maps and unchanged lighting. Separate offline R1 review candidates and exact evidence: art/animals/death_effects_r1/README.md. No native export/install/live acceptance or issue closure implied.
+## Wolf sitting review contract — 2026-10-09
+
+L-28/L-28-ANIM: use whole artist-authored animal motion first; canine retargets require named hock/ankle/paw/toe hierarchy, unchanged original-length skin and all original source actions, separate support/deformation and full-motion continuity gates, complete multi-angle review before export. R7 full sit cycle is PROPOSED; approved R16 side-rest untouched. Frozen art/animals/wolf_sit_r1 evidence retains R1–R6 failures. No runtime or install in this art round.

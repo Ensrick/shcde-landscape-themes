@@ -2214,6 +2214,386 @@
           "bytes": 4147
         }
       ]
+    },
+    {
+      "id": "wolf_sit_r1_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Complete WildMesh bear sit/down/rise adaptation onto protected realistic wolf; canine forepaw support and native-length IK; offline candidate only",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r1_prepare.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r1_prepare.py",
+          "sha256": "527beb0429e818fa909daaa18e25c503c508446f7c98a4ad5a6b53d78fa28621",
+          "bytes": 8635
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r1_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Reopened original skin and action preservation; quarter-frame floor/stretch audit and calibrated multi-angle review",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r1_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r1_render.py",
+          "sha256": "a89d3b6db83b66bb2f50028a4b5b74fc1181c353ecc2b5a25d947bc2a5219f20",
+          "bytes": 7311
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r1_package",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Actual Blender frame composition and decoded complete-source30fps GIF timing validation; no raster repaint",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r1_package.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r1_package.py",
+          "sha256": "b0308679910405b87ac6b917449938f726bea990f3901ad72a84e90919ed4c9b",
+          "bytes": 4394
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r1_inspect",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Read-only evaluated paw/tail/body skin and joint landmarks for full-body retarget diagnostics",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r1_inspect.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r1_inspect.py",
+          "sha256": "412eb425da95ea67ebc60483e6de1aca11fce9914104a742c60b68041e241f5a",
+          "bytes": 2135
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r2_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Successor to preserved failed R1: long canine tail supported behind haunches, flatter native paw orientation, reachable shoulder motion, unit-scale native-length IK bake",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r2_prepare.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r2_prepare.py",
+          "sha256": "aacd27a1bbdab09605b425d223a4a64cf9a4d038b304758b7829a604ca0a814b",
+          "bytes": 9318
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r2_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R1 strict saved skin gate plus actual paw-skin selections and seated front-paw support; review-only ground plane makes contacts visible",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r2_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r2_render.py",
+          "sha256": "2b4657f179ef71d05b2f2ae1bcf5bf631410841e53d3b7ada7207b7f4c1c4971",
+          "bytes": 8331
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r1_finalize",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Exact original source and candidate preservation evidence, complete frame/view coverage and decoded review output hash/timing freeze",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r1_finalize.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r1_finalize.py",
+          "sha256": "1a0670cec888f90975037e40d26497abdff8c00fd444ef45ea9bfd29645ffe39",
+          "bytes": 4303
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r3_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Preserved R2 failure successor: full-donor motion with canine thigh/shin target solve, raised hocks and native metatarsal orientation; front paw follows shoulder forward shift on the ground",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r3_prepare.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r3_prepare.py",
+          "sha256": "ea7c656a89a039c9e4cff97f51fd3bd1a7734d4933294167152de6e8f8bacfc4",
+          "bytes": 11318
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r2_finalize",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Complete reviewed successor freeze including both failed R1/R2 evidence and all R1-R3 original recipes; actual decoded GIF coverage",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r2_finalize.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r2_finalize.py",
+          "sha256": "7966905a6a2976f80e95ea94035f5464f7757f4ef28216c60eb02f215eb1aa8a",
+          "bytes": 4459
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r4_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R3 successor restores entire native paw/toe subtrees after upstream solve; keeps canine haunch and shoulder height with species-specific whole-donor motion weighting and hock targets",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r4_prepare.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r4_prepare.py",
+          "sha256": "4bbae7cda263c04af42959387f5cfaa9cf8a66f44dff6de053a06b341d83e5c1",
+          "bytes": 12145
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r5_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R4 support-pass posture refinement: lower haunches with more upright torso, seated hock angle and ground-resting long tail; separate diagnostic key-pose option precedes full source bake",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r5_prepare.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r5_prepare.py",
+          "sha256": "2a440dc8057f8509d3d9f58f6221ae01c7ca73b9c263d3bee1948ed7d86b0658",
+          "bytes": 12607
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r6_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Full R5 posture with low-amplitude complete Quaternius native canine idle layer, smooth zero-boundary envelope; exact R16/R4 baseline signature cache validated by input bytes, all original candidate curves independently checked",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r6_prepare.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r6_prepare.py",
+          "sha256": "1806c909c3881ee879e5b8cd0fbc843cef141121409aa104450bd98da5c43419",
+          "bytes": 14085
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r6_finalize",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Final full-source R6 frame/view/output and source preservation freeze, all failed R1-R3 and support-pass crouched R4/diagnostic R5 receipts retained",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r6_finalize.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r6_finalize.py",
+          "sha256": "6583bf16103f697a5b12dc1f297f620e4f7e66960b1846fb63f137918a4d48ed",
+          "bytes": 4986
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r6_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Unchanged R2 strict geometry/support audit with explicit single-frame diagnostic boundary handling and fail-closed incomplete-probe full-render guard; audit pinned to actual scene bytes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r6_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r6_render.py",
+          "sha256": "b756095174db1bff61efdca75c6b34c63214bfe1ec34f7fca0108892b02291e9",
+          "bytes": 8554
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r6_boards",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Actual material-render frames arranged into four-angle pose board and dense two-view25-phase motion inspection; no raster repaint",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r6_boards.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r6_boards.py",
+          "sha256": "c25b0882ad607ee9f2cab8a7038a6fc3833d3aa5dbf229a8bde2929082cf229b",
+          "bytes": 2309
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r6_continuity",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Independent reopened whole-skin and world-bone quarter-frame movement continuity plus seated/standing loop closure; action-specific discontinuity ceilings, not clinical ROM",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r6_continuity.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r6_continuity.py",
+          "sha256": "0e53e2e1410909cfe59104d6b314c40e3d66c4330d30e9456ddd7d25ee669271",
+          "bytes": 3243
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r7_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Complete R6 sitting cycle correction: smooth full-pose seated closure and complete177-frame get-up retimed205; unchanged177 original actions and model verified",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r7_prepare.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r7_prepare.py",
+          "sha256": "5adbc60d2a9c057fb8d675f75fdef732289a0b9ea9e7f42c6f01ccb96e7f6d66",
+          "bytes": 4982
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r7_continuity",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Same unchanged R6 continuity limits rerun on separate R7 candidate",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r7_continuity.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r7_continuity.py",
+          "sha256": "adcfd9c9f0ba4ff726fa3b58a25c979010bdcef0b5368ec918674f3fe4839f45",
+          "bytes": 3243
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r7_finalize",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Freeze corrected R7 full review and mandatory unchanged continuity gate, preserving failed R6 evidence",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r7_finalize.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r7_finalize.py",
+          "sha256": "7628e4cc152a7b15fead1c79f8b1224e483fd91756f7f97a187fa6281092cf21",
+          "bytes": 5235
+        }
+      ]
+    },
+    {
+      "id": "wolf_sit_r7_boards",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R6 unmodified real-frame review board assembly bound to corrected R7 scene; four-angle pose and dense full-motion sheets",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/wolf_sit_r7_boards.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/wolf_sit_r7_boards.py",
+          "sha256": "2695bbaa567cbca73215d941d0af2c8c3c7bc08c84c56ba629a205a3ff256136",
+          "bytes": 2309
+        }
+      ]
     }
   ]
 }

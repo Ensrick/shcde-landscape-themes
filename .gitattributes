@@ -159,3 +159,14 @@ tools/animal_death_effects_r1_*.py text eol=lf
 tools/check_animal_death_effects_commit_r1.py text eol=lf
 art/animals/death_effects_r1/*.md text eol=lf
 art/animals/death_effects_r1/*.json text eol=lf
+# Frozen wolf upright sit recipes2026-10-09
+tools/wolf_sit_r1_*.py text eol=lf
+art/animals/wolf_sit_r1/*.md text eol=lf
+art/animals/wolf_sit_r1/*.json text eol=lf
+tools/wolf_sit_r2_*.py text eol=lf
+tools/wolf_sit_r3_*.py text eol=lf
+tools/wolf_sit_r4_*.py text eol=lf
+tools/wolf_sit_r5_*.py text eol=lf
+tools/wolf_sit_r6_*.py text eol=lf
+tools/wolf_sit_r7_*.py text eol=lf
+art/animals/wolf_sit_r1/R4_BASELINE_METADATA.json -text

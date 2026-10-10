@@ -1,0 +1,228 @@
+{
+  "continuity": {
+    "status": "PASS_SAMPLED_SLOW_MOTION_CONTINUITY",
+    "scene_sha256": "7da103b5c978ac12e5183106957386bbc6650dbe1e937de44d2f487f813555ed",
+    "provenance": {
+      "pass": true,
+      "checked_art_inputs": [
+        "tools/wolf_sit_r7_continuity.py"
+      ],
+      "registry_sha256": "fb4caef072f915d8f4c6f4b1cda58fdf3e126521f0ae28f254396f1b03d46445"
+    },
+    "clips": [
+      {
+        "clip": "SitDown",
+        "quarter_frame_samples": 533,
+        "vertex_step_m": 0.014743415638804436,
+        "bone_angle_step_degrees": 4.074224290439853,
+        "vertex_step_frame": 48.25,
+        "bone": "LegBL3",
+        "bone_step_frame": 51.0
+      },
+      {
+        "clip": "SittingIdle",
+        "quarter_frame_samples": 605,
+        "vertex_step_m": 0.0011432983446866274,
+        "bone_angle_step_degrees": 0.18974557016236898,
+        "vertex_step_frame": 4.25,
+        "bone": "EyeR",
+        "bone_step_frame": 5.0
+      },
+      {
+        "clip": "SitRise",
+        "quarter_frame_samples": 817,
+        "vertex_step_m": 0.01541276928037405,
+        "bone_angle_step_degrees": 4.195396767449906,
+        "vertex_step_frame": 125.0,
+        "bone": "LegBL1",
+        "bone_step_frame": 56.5
+      }
+    ],
+    "loop_vertex_max_m": {
+      "('SittingIdle', 'start')/('SittingIdle', 'end')": 0.0,
+      "('SitRise', 'end')/('SitDown', 'start')": 1.2013700256829907e-07
+    },
+    "limits": {
+      "maximum_skin_step_per_quarter_frame_m": 0.03,
+      "maximum_bone_step_per_quarter_frame_degrees": 5,
+      "loop_vertex_difference_m": 1e-05
+    },
+    "limitations": "Slow rest-action discontinuity ceilings, not clinical joint limits, collision proof or anatomical approval."
+  },
+  "state": "PROPOSED offline full-action art review; not exported/installed/accepted",
+  "source_scene": "work/wolf_rest_r16/wolf_rest_r16.blend",
+  "source_sha256": "623b1a9aa7636a1f083b2a66576e0cc062ae36036fcd881d85b854c2174095bc",
+  "candidate": "work/wolf_sit_r7/wolf_sit_r7.blend",
+  "candidate_sha256": "7da103b5c978ac12e5183106957386bbc6650dbe1e937de44d2f487f813555ed",
+  "preserved_original_actions": 177,
+  "protected_geometry": "b156879e33f9a266a1b1e99c170317c4fb1b6d847eba7d7d17977fa7e7d0260f",
+  "canine_idle_overlay": {
+    "action": "QT_TRANSFER_Idle",
+    "max_weight": 0.12,
+    "envelope": "sin(pi*phase)^2; zero and zero derivative at boundaries"
+  },
+  "cached_baseline_metadata_sha256": "39d2623d94ad8c93c598b9f97f52b9f61e24ae094d47ac0eac4d10c0bb78320d",
+  "coverage": [
+    {
+      "clip": "SitDown",
+      "full_source_frames": 134,
+      "full_views": 2,
+      "pilot_views": 4,
+      "quarter_frame_samples": 533,
+      "min_floor_m": 0.00038994988426566124,
+      "maximum_edge95": 1.148332581439514,
+      "maximum_bone_scale_error": 0.0,
+      "seated_front_paw_min_z_max_m": null
+    },
+    {
+      "clip": "SittingIdle",
+      "full_source_frames": 152,
+      "full_views": 2,
+      "pilot_views": 4,
+      "quarter_frame_samples": 605,
+      "min_floor_m": 0.00099966861307621,
+      "maximum_edge95": 1.142989519115921,
+      "maximum_bone_scale_error": 0.0,
+      "seated_front_paw_min_z_max_m": 0.007905819453299046
+    },
+    {
+      "clip": "SitRise",
+      "full_source_frames": 205,
+      "full_views": 2,
+      "pilot_views": 4,
+      "quarter_frame_samples": 817,
+      "min_floor_m": 0.0006075487472116947,
+      "maximum_edge95": 1.1463075720698377,
+      "maximum_bone_scale_error": 0.0,
+      "seated_front_paw_min_z_max_m": null
+    }
+  ],
+  "joins_vertex_max_m": {
+    "SitDown->SittingIdle": 2.1076716905099602e-07,
+    "SittingIdle->SitRise": 2.701862911180797e-07
+  },
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/wolf_sit_r1_finalize.py",
+      "tools/wolf_sit_r1_inspect.py",
+      "tools/wolf_sit_r1_package.py",
+      "tools/wolf_sit_r1_prepare.py",
+      "tools/wolf_sit_r1_render.py",
+      "tools/wolf_sit_r2_finalize.py",
+      "tools/wolf_sit_r2_prepare.py",
+      "tools/wolf_sit_r2_render.py",
+      "tools/wolf_sit_r3_prepare.py",
+      "tools/wolf_sit_r4_prepare.py",
+      "tools/wolf_sit_r5_prepare.py",
+      "tools/wolf_sit_r6_boards.py",
+      "tools/wolf_sit_r6_continuity.py",
+      "tools/wolf_sit_r6_finalize.py",
+      "tools/wolf_sit_r6_prepare.py",
+      "tools/wolf_sit_r6_render.py",
+      "tools/wolf_sit_r7_boards.py",
+      "tools/wolf_sit_r7_continuity.py",
+      "tools/wolf_sit_r7_finalize.py",
+      "tools/wolf_sit_r7_prepare.py"
+    ],
+    "registry_sha256": "fb4caef072f915d8f4c6f4b1cda58fdf3e126521f0ae28f254396f1b03d46445"
+  },
+  "recipes_sha256": {
+    "tools/wolf_sit_r1_finalize.py": "1a0670cec888f90975037e40d26497abdff8c00fd444ef45ea9bfd29645ffe39",
+    "tools/wolf_sit_r1_inspect.py": "412eb425da95ea67ebc60483e6de1aca11fce9914104a742c60b68041e241f5a",
+    "tools/wolf_sit_r1_package.py": "b0308679910405b87ac6b917449938f726bea990f3901ad72a84e90919ed4c9b",
+    "tools/wolf_sit_r1_prepare.py": "527beb0429e818fa909daaa18e25c503c508446f7c98a4ad5a6b53d78fa28621",
+    "tools/wolf_sit_r1_render.py": "a89d3b6db83b66bb2f50028a4b5b74fc1181c353ecc2b5a25d947bc2a5219f20",
+    "tools/wolf_sit_r2_finalize.py": "7966905a6a2976f80e95ea94035f5464f7757f4ef28216c60eb02f215eb1aa8a",
+    "tools/wolf_sit_r2_prepare.py": "aacd27a1bbdab09605b425d223a4a64cf9a4d038b304758b7829a604ca0a814b",
+    "tools/wolf_sit_r2_render.py": "2b4657f179ef71d05b2f2ae1bcf5bf631410841e53d3b7ada7207b7f4c1c4971",
+    "tools/wolf_sit_r3_prepare.py": "ea7c656a89a039c9e4cff97f51fd3bd1a7734d4933294167152de6e8f8bacfc4",
+    "tools/wolf_sit_r4_prepare.py": "4bbae7cda263c04af42959387f5cfaa9cf8a66f44dff6de053a06b341d83e5c1",
+    "tools/wolf_sit_r5_prepare.py": "2a440dc8057f8509d3d9f58f6221ae01c7ca73b9c263d3bee1948ed7d86b0658",
+    "tools/wolf_sit_r6_boards.py": "c25b0882ad607ee9f2cab8a7038a6fc3833d3aa5dbf229a8bde2929082cf229b",
+    "tools/wolf_sit_r6_continuity.py": "0e53e2e1410909cfe59104d6b314c40e3d66c4330d30e9456ddd7d25ee669271",
+    "tools/wolf_sit_r6_finalize.py": "6583bf16103f697a5b12dc1f297f620e4f7e66960b1846fb63f137918a4d48ed",
+    "tools/wolf_sit_r6_prepare.py": "1806c909c3881ee879e5b8cd0fbc843cef141121409aa104450bd98da5c43419",
+    "tools/wolf_sit_r6_render.py": "b756095174db1bff61efdca75c6b34c63214bfe1ec34f7fca0108892b02291e9",
+    "tools/wolf_sit_r7_boards.py": "2695bbaa567cbca73215d941d0af2c8c3c7bc08c84c56ba629a205a3ff256136",
+    "tools/wolf_sit_r7_continuity.py": "adcfd9c9f0ba4ff726fa3b58a25c979010bdcef0b5368ec918674f3fe4839f45",
+    "tools/wolf_sit_r7_finalize.py": "7628e4cc152a7b15fead1c79f8b1224e483fd91756f7f97a187fa6281092cf21",
+    "tools/wolf_sit_r7_prepare.py": "5adbc60d2a9c057fb8d675f75fdef732289a0b9ea9e7f42c6f01ccb96e7f6d66"
+  },
+  "evidence_sha256": {
+    "work/wolf_sit_r7/prepare.json": "0a0c02e4db0966923bb32347ba32c93d9faea3af816b37e4ef9b0fb5bf1cebd1",
+    "work/wolf_sit_r7/audit.json": "8ebc8ae4a229e378e2c341fe30cc98ceb13265282b173065df9cd57ab839ffb6",
+    "work/wolf_sit_r7/landmarks.json": "7e49a832f6b9105f2b60077d340b4792cdadf569bea7b2b437f955a548728265",
+    "work/wolf_sit_r7/pilot/manifest.json": "ff8f6593caed20a82a112bb765d536374be603131059da7198d5682fcee88422",
+    "work/wolf_sit_r7/full/manifest.json": "6ca1ba75d255834372fe5212cf01e15be1f895a2e571ca6a646451a6d8371e9a",
+    "work/wolf_sit_r7/full_package.json": "b060ff6eb0fc00cd976c4c2745c1081c98b65bf63876a2df418332c7f4861755",
+    "work/wolf_sit_r1/prepare.json": "cbe062240e4555fd5691016997d62ac67df2748ebf1b1bdc06e7d66719e7724e",
+    "work/wolf_sit_r1/audit.json": "18051a758c7e6525d757766763a9dcf5912f2bb7f80bfdfaf616f93ec1768eca",
+    "work/wolf_sit_r1/landmarks.json": "be7eb3de9d2fda1cc9839c68fe440a20628c6e4f5869efadc92fca8e4c3d9702",
+    "work/wolf_sit_r1/pilot/manifest.json": "2215db412f8674a20f7f414b56927e9703d712677ead00b9b1d97a3510063b69",
+    "work/wolf_sit_r2/prepare.json": "717f31613c4d7624f9baccb6fa85bcc6bf966af0d77fa5f09022d3bef187bb9b",
+    "work/wolf_sit_r2/audit.json": "83fec2578532d1b2b3f444778e513e95f0f5aa0ee133a16d0e4be24a2fb5d89b",
+    "work/wolf_sit_r2/landmarks.json": "fa0daec4c94d2c241842022b3c888ca82d30e08a2fba89b48596967fb08a5d4c",
+    "work/wolf_sit_r2/pilot/manifest.json": "86f29fc028b47ab99e004348ce115026388d3f2672011b773b43e777a315a396",
+    "work/wolf_sit_r3/prepare.json": "2291fc0f6c54b5834a81913e686606d0da92051de579b337fce8e38f0f7d2233",
+    "work/wolf_sit_r3/audit.json": "0b43f3de33c86022508a7191a23a18037eab4500ef9b7d5daf2212ebfac3713c",
+    "work/wolf_sit_r3/landmarks.json": "05670b358d635c7b46014a24f12ff7624ffeb689aa509f8b3aa1a00aacfb71f3",
+    "work/wolf_sit_r3/pilot/manifest.json": "57e428d4a7a99ec5b0aa2e483ab8fea5493e4727466206636ea13920feb7258a",
+    "work/wolf_sit_r4/prepare.json": "39d2623d94ad8c93c598b9f97f52b9f61e24ae094d47ac0eac4d10c0bb78320d",
+    "work/wolf_sit_r4/audit.json": "ab4d0cc4adc004052473fdb0e7b4b004b97dd4baed40474184bb1fe7cd9812a4",
+    "work/wolf_sit_r4/landmarks.json": "beb18710e649d5869bc872227dae58da63a2ffa5b0901bc09e2887ad1e8673db",
+    "work/wolf_sit_r4/pilot/manifest.json": "46ace1bcb3cf00299568c242b5db65feb092167fab63afc6c82ec040fd44a77f",
+    "work/wolf_sit_r5_probe/prepare.json": "bad99abb5b016f4e663931df93e66145ff54f39f1ce3adf226b253ea0ea01250",
+    "work/wolf_sit_r5_probe/pilot/manifest.json": "505f6393d5aae09ab38a3b21417d98f03866ac616e2c0a6c0a50f9d3c07c587d",
+    "work/wolf_sit_r7/continuity.json": "3deee19c47f5a32399474c9cc035df44e0320d581ccc364a29b3aa8b2c45e107",
+    "work/wolf_sit_r6/continuity.json": "3954bb0e2cab452772362f999996a1423d27e6385b6bf43899f3b4cd65f2130b"
+  },
+  "review_outputs": [
+    {
+      "file": "sitdown_phases.jpg",
+      "sha256": "28018b6b57b1a47951113d76d7591b8b232ce476dcfcc528973769cd6be37d3a"
+    },
+    {
+      "file": "sitdown_two_views.gif",
+      "sha256": "97ad2e28a48fc5262425fe895d037d7f67f24427b6ac37781778407cef7c3c84",
+      "frames": 134,
+      "duration_ms": 4470
+    },
+    {
+      "file": "sittingidle_phases.jpg",
+      "sha256": "798182debabe0c936032e32e5f0d0b4e904a8f3d1c8f78c7362ba6c6005db562"
+    },
+    {
+      "file": "sittingidle_two_views.gif",
+      "sha256": "23cc51a898dae4c0cb42d4c2936244037e644a0fe9dcc48a78206c20acde4c2a",
+      "frames": 152,
+      "duration_ms": 5070
+    },
+    {
+      "file": "sitrise_phases.jpg",
+      "sha256": "b848028441efbdf5a5c95ad6c67c28af8be435edb2602ad6505985878ce00d14"
+    },
+    {
+      "file": "sitrise_two_views.gif",
+      "sha256": "6c9342d3180df1f7f4bf513307fab18793f35dfaa31d238da6bf24d9e35fa487",
+      "frames": 205,
+      "duration_ms": 6830
+    },
+    {
+      "file": "complete_sitting_sequence.gif",
+      "sha256": "30d654c5599daf69d8368d09f6f12224c90b802557f9bb66fa849a76397b9bd6",
+      "frames": 491,
+      "duration_ms": 16370
+    },
+    {
+      "file": "index.html",
+      "sha256": "f4b40ca0dd90aa07351f4ecb563ca18b94e44cc5ef1613a9ca0f6f05b43d4460"
+    }
+  ],
+  "limitations": [
+    "Cross-species donor adapted with canine support targets; author anatomy and complete motion approval pending",
+    "No complete self-collision or clinical ROM certification",
+    "Exact native sitting requests/cadence/alternate/shadow mapping and live acceptance pending",
+    "WildMesh wolf CC BY-NC4.0 distribution restriction retained"
+  ]
+}

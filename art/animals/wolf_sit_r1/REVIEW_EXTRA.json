@@ -1,0 +1,94 @@
+{
+  "state": "PROPOSED; single-agent self-review, author review pending",
+  "candidate": "work/wolf_sit_r7/wolf_sit_r7.blend",
+  "candidate_sha256": "7da103b5c978ac12e5183106957386bbc6650dbe1e937de44d2f487f813555ed",
+  "predecessor": {
+    "scene": "work/wolf_sit_r6/wolf_sit_r6.blend",
+    "sha256": "a6418a8a4ac99d6da7952820d2424010a872a782c3ea75314f222f13f430e57b",
+    "continuity_sha256": "3954bb0e2cab452772362f999996a1423d27e6385b6bf43899f3b4cd65f2130b"
+  },
+  "continuity": {
+    "status": "PASS_SAMPLED_SLOW_MOTION_CONTINUITY",
+    "scene_sha256": "7da103b5c978ac12e5183106957386bbc6650dbe1e937de44d2f487f813555ed",
+    "provenance": {
+      "pass": true,
+      "checked_art_inputs": [
+        "tools/wolf_sit_r7_continuity.py"
+      ],
+      "registry_sha256": "fb4caef072f915d8f4c6f4b1cda58fdf3e126521f0ae28f254396f1b03d46445"
+    },
+    "clips": [
+      {
+        "clip": "SitDown",
+        "quarter_frame_samples": 533,
+        "vertex_step_m": 0.014743415638804436,
+        "bone_angle_step_degrees": 4.074224290439853,
+        "vertex_step_frame": 48.25,
+        "bone": "LegBL3",
+        "bone_step_frame": 51.0
+      },
+      {
+        "clip": "SittingIdle",
+        "quarter_frame_samples": 605,
+        "vertex_step_m": 0.0011432983446866274,
+        "bone_angle_step_degrees": 0.18974557016236898,
+        "vertex_step_frame": 4.25,
+        "bone": "EyeR",
+        "bone_step_frame": 5.0
+      },
+      {
+        "clip": "SitRise",
+        "quarter_frame_samples": 817,
+        "vertex_step_m": 0.01541276928037405,
+        "bone_angle_step_degrees": 4.195396767449906,
+        "vertex_step_frame": 125.0,
+        "bone": "LegBL1",
+        "bone_step_frame": 56.5
+      }
+    ],
+    "loop_vertex_max_m": {
+      "('SittingIdle', 'start')/('SittingIdle', 'end')": 0.0,
+      "('SitRise', 'end')/('SitDown', 'start')": 1.2013700256829907e-07
+    },
+    "limits": {
+      "maximum_skin_step_per_quarter_frame_m": 0.03,
+      "maximum_bone_step_per_quarter_frame_degrees": 5,
+      "loop_vertex_difference_m": 1e-05
+    },
+    "limitations": "Slow rest-action discontinuity ceilings, not clinical joint limits, collision proof or anatomical approval."
+  },
+  "correction": {
+    "idle": "last24 frames smooth whole-pose closure to first pose",
+    "rise": "complete177-frame source retimed to205 frames; first16 frames smooth into exact seated endpoint"
+  },
+  "additional_evidence_sha256": {
+    "work/wolf_sit_r7/continuity.json": "3deee19c47f5a32399474c9cc035df44e0320d581ccc364a29b3aa8b2c45e107",
+    "work/wolf_sit_r7/full_storyboards.json": "a735147852df5ea0ba9823fb9257a47573da2ab21946f07a3e35f27cec496828",
+    "work/wolf_sit_r7/pose_board.json": "b6c5f562bba73b46d43cc8707fd2f82c668b1313e6e0f76be85dbf77b83ad573",
+    "work/wolf_sit_r6/prepare.json": "852f95fec0179e3edea3338d5192f1eb37d8da951322edf495a3522988a586db",
+    "work/wolf_sit_r6/full/manifest.json": "a85830f813fd095af6ce9b94ceba41186d8651df5d5a75774864cdcf0cbb649b",
+    "work/wolf_sit_r6/full_package.json": "e0aaff7a564791faf3f28ac051180126b6ca14385ca3b0876f0ef1e4e3f4f598",
+    "work/wolf_sit_r6/continuity.json": "3954bb0e2cab452772362f999996a1423d27e6385b6bf43899f3b4cd65f2130b",
+    "work/wolf_sit_r5_probe_pilot.log": "a4aeb71ec5f24926af1b0b3b3dd0eff13527446d1a71f581e45fdf4f1ee0f6c8",
+    "work/wolf_sit_r5_probe_pilot_fixed.log": "54d2a5d94be01f120aa66dc7c1fef5a6c8a64acdc99be65ca2aa34d280d3ff89",
+    "work/wolf_sit_r7/full_storyboards/sitdown_a45.jpg": "9f1550da32ae7fae33dc2ae6064988729e7bbec17c8a2786361d463444693de1",
+    "work/wolf_sit_r7/full_storyboards/sitdown_a225.jpg": "cc1fcf60316a403211b985dd526c1993c76352a982baafc23e054e19410789dc",
+    "work/wolf_sit_r7/full_storyboards/sittingidle_a45.jpg": "68992a67659f859031c4c456601a6b11146dff245fa46a57ceccf371d877748a",
+    "work/wolf_sit_r7/full_storyboards/sittingidle_a225.jpg": "14e65830dd3f31d0e9ce584d84230a1f79fb9a650e5fbb318f4437bb03c4853e",
+    "work/wolf_sit_r7/full_storyboards/sitrise_a45.jpg": "47f1ab2dcd7d1b4b70936a7cd768d33635ee1c65febf0ec58705a162bb71ce75",
+    "work/wolf_sit_r7/full_storyboards/sitrise_a225.jpg": "cf593b6cc867a3f43be96739b311e48fcbd3f4ac0dbf86bc8f4703053c9b35bf",
+    "work/wolf_sit_r7/seated_four_angles.png": "669aa5ae1cde02b70a2a3f63cced9ed04896a0816393b6ed9153132b8050c404"
+  },
+  "actual_visual_review": {
+    "pilot": "all60 material-frame pilot placements viewed on three four-angle sheets",
+    "full": "150 selected actual material frames viewed on six dense25-phase sheets, views45/225; full982 frames mechanically coverage/hash checked by finalizer",
+    "not_claimed": "Every raw frame visually inspected, independent review, clinical joint certification, complete self-collision or live game behavior"
+  },
+  "source_preservation": "all177 original action curves and original model/skin/rest skeleton preserved; approved R16 side-rest untouched",
+  "installation": "none",
+  "open_issues": [
+    "L-28",
+    "L-28-ANIM",
+    "C-LAND-03"
+  ]
+}
