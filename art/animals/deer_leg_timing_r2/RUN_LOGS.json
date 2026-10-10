@@ -1,0 +1,297 @@
+[
+  {
+    "path": "work/deer_leg_timing_r2_audit_deer.log",
+    "sha256": "a92ec73e736cb2f77357222a0ee783f117daab41bffba91a176aec2bd702bf31",
+    "bytes": 3879,
+    "summary": [
+      "SAVED_CERVID_AUDIT deer baseline Idle rotation 7.753 down {'L': -6.157400608062744, 'R': -1.4249396324157715} floor 0.0009999555615289556 foreStretch 5.0374478754361105",
+      "SAVED_CERVID_AUDIT deer baseline Idle_2 rotation 0.336 down {'L': -0.057435035705566406, 'R': -0.057402849197387695} floor 0.0009999842008138402 foreStretch 1.3694017474791764",
+      "SAVED_CERVID_AUDIT deer baseline Idle_Headlow rotation 6.962 down {'L': -4.919929504394531, 'R': -2.1509206295013428} floor 0.000999951210924048 foreStretch 4.899513193894234",
+      "SAVED_CERVID_AUDIT deer baseline Walk rotation 8.155 down {'L': -5.180014371871948, 'R': -7.6600635051727295} floor 0.000999915941577445 foreStretch 6.6635600664837975",
+      "SAVED_CERVID_AUDIT deer baseline Gallop rotation 15.243 down {'L': -6.665303707122803, 'R': -13.933939933776855} floor 0.0009999247876023298 foreStretch 7.659525969556417",
+      "SAVED_CERVID_AUDIT deer baseline Eating rotation 7.964 down {'L': -5.583533048629761, 'R': -3.0000972747802734} floor 0.0009999234288215614 foreStretch 6.8065870638486485",
+      "SAVED_CERVID_AUDIT deer baseline Death rotation 6.963 down {'L': -2.6010775566101074, 'R': -2.7503764629364014} floor 0.0009999726556401828 foreStretch 6.944564954433475",
+      "SAVED_CERVID_AUDIT deer baseline LieDown rotation 0.324 down {'L': -0.17619609832763672, 'R': -0.17619609832763672} floor 0.001999942361925633 foreStretch 2.681046522832455",
+      "SAVED_CERVID_AUDIT deer baseline LyingIdle rotation 0.119 down {'L': -0.00012874603271484375, 'R': -0.00012874603271484375} floor 0.008512801898202471 foreStretch 2.689312464171909",
+      "SAVED_CERVID_AUDIT deer baseline Rise rotation 0.324 down {'L': -0.18987178802490234, 'R': -0.18985748291015625} floor 0.001999942361925633 foreStretch 2.681046522832455",
+      "SAVED_CERVID_AUDIT deer candidate Idle rotation 1.466 down {'L': -0.712820291519165, 'R': -0.0008368492126464844} floor 0.0009999994880480218 foreStretch 1.4254415775172955",
+      "SAVED_CERVID_AUDIT deer candidate Idle_2 rotation 0.119 down {'L': -0.14712810516357422, 'R': -0.1471245288848877} floor 0.0009999979729930063 foreStretch 1.0976690061819143",
+      "SAVED_CERVID_AUDIT deer candidate Idle_Headlow rotation 2.258 down {'L': -1.5201294422149658, 'R': -0.21532773971557617} floor 0.0009999894128838588 foreStretch 1.4448241057162476",
+      "SAVED_CERVID_AUDIT deer candidate Walk rotation 1.62 down {'L': -1.461324691772461, 'R': -1.156933307647705} floor 0.0009999846508452412 foreStretch 1.8985929379308273",
+      "SAVED_CERVID_AUDIT deer candidate Gallop rotation 5.146 down {'L': -3.9269471168518066, 'R': -4.679718017578125} floor 0.0009999926409973575 foreStretch 2.9644275506908793",
+      "SAVED_CERVID_AUDIT deer candidate Eating rotation 1.406 down {'L': -1.5327608585357666, 'R': -1.5327894687652588} floor 0.0009999884639941697 foreStretch 2.4221365390429423",
+      "SAVED_CERVID_AUDIT deer candidate Death rotation 3.057 down {'L': -1.2795263528823853, 'R': -1.6333115100860596} floor 0.0009999746032784973 foreStretch 6.9259190667942745",
+      "SAVED_CERVID_AUDIT deer candidate LieDown rotation 0.324 down {'L': -0.17619609832763672, 'R': -0.17619609832763672} floor 0.001999942361925633 foreStretch 2.681046522832455",
+      "SAVED_CERVID_AUDIT deer candidate LyingIdle rotation 0.119 down {'L': -0.00012874603271484375, 'R': -0.00012874603271484375} floor 0.008512801898202471 foreStretch 2.689312464171909",
+      "SAVED_CERVID_AUDIT deer candidate Rise rotation 0.324 down {'L': -0.18987178802490234, 'R': -0.18985748291015625} floor 0.001999942361925633 foreStretch 2.681046522832455"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_audit_stag.log",
+    "sha256": "c7f573546a70b2f83944c0e57e3869c09a0937c4a02aa10a7762338c2d5002e6",
+    "bytes": 3865,
+    "summary": [
+      "SAVED_CERVID_AUDIT stag baseline Idle rotation 7.611 down {'L': -5.729838609695435, 'R': -2.0052552223205566} floor 0.0009999567899357832 foreStretch 5.138120426688167",
+      "SAVED_CERVID_AUDIT stag baseline Idle_2 rotation 0.468 down {'L': -0.09674906730651855, 'R': -0.09674191474914551} floor 0.0009999846333222442 foreStretch 1.437136406953912",
+      "SAVED_CERVID_AUDIT stag baseline Idle_Headlow rotation 6.476 down {'L': -4.426757097244263, 'R': -1.7505061626434326} floor 0.0009999495303002724 foreStretch 4.9039191789756345",
+      "SAVED_CERVID_AUDIT stag baseline Walk rotation 7.866 down {'L': -3.941502571105957, 'R': -3.80035400390625} floor 0.000999920772071991 foreStretch 6.569620956279444",
+      "SAVED_CERVID_AUDIT stag baseline Gallop rotation 10.599 down {'L': -12.558088302612305, 'R': -10.180463790893555} floor 0.0009999494759362765 foreStretch 7.731790716630062",
+      "SAVED_CERVID_AUDIT stag baseline Eating rotation 3.313 down {'L': -1.0963404178619385, 'R': -1.0963404178619385} floor 0.0009999293680148097 foreStretch 3.4565273153530387",
+      "SAVED_CERVID_AUDIT stag baseline Death rotation 6.767 down {'L': -1.299283504486084, 'R': -1.1732268333435059} floor 0.0009999451779108964 foreStretch 6.91196463842604",
+      "SAVED_CERVID_AUDIT stag baseline LieDown rotation 0.326 down {'L': -0.17619609832763672, 'R': -0.1762247085571289} floor 0.001999940750520901 foreStretch 2.6725961154531825",
+      "SAVED_CERVID_AUDIT stag baseline LyingIdle rotation 0.158 down {'L': -0.00015735626220703125, 'R': -0.00021457672119140625} floor 0.00826400388263826 foreStretch 2.680369337501293",
+      "SAVED_CERVID_AUDIT stag baseline Rise rotation 0.326 down {'L': -0.18984317779541016, 'R': -0.18982887268066406} floor 0.001999940750520901 foreStretch 2.6725961154531825",
+      "SAVED_CERVID_AUDIT stag candidate Idle rotation 1.398 down {'L': -0.6507861614227295, 'R': -0.0008404254913330078} floor 0.0009999994880947397 foreStretch 1.361163463568047",
+      "SAVED_CERVID_AUDIT stag candidate Idle_2 rotation 0.227 down {'L': -0.21410107612609863, 'R': -0.2141404151916504} floor 0.00099999850144087 foreStretch 1.0893192504656561",
+      "SAVED_CERVID_AUDIT stag candidate Idle_Headlow rotation 1.992 down {'L': -1.619492769241333, 'R': -0.30185937881469727} floor 0.000999991226335331 foreStretch 1.4679154914243822",
+      "SAVED_CERVID_AUDIT stag candidate Walk rotation 1.502 down {'L': -1.3722717761993408, 'R': -1.0476422309875488} floor 0.0009999913219728845 foreStretch 1.771958500037373",
+      "SAVED_CERVID_AUDIT stag candidate Gallop rotation 4.654 down {'L': -3.5826194286346436, 'R': -3.940415382385254} floor 0.0009999840303373114 foreStretch 2.6735867551841133",
+      "SAVED_CERVID_AUDIT stag candidate Eating rotation 0.125 down {'L': -1.652534008026123, 'R': -1.6525804996490479} floor 0.0009999918588069062 foreStretch 2.261406655823086",
+      "SAVED_CERVID_AUDIT stag candidate Death rotation 2.516 down {'L': -1.6957247257232666, 'R': -1.448357105255127} floor 0.00099996608603925 foreStretch 6.91196463842604",
+      "SAVED_CERVID_AUDIT stag candidate LieDown rotation 0.326 down {'L': -0.17619609832763672, 'R': -0.1762247085571289} floor 0.001999940750520901 foreStretch 2.6725961154531825",
+      "SAVED_CERVID_AUDIT stag candidate LyingIdle rotation 0.158 down {'L': -0.00015735626220703125, 'R': -0.00021457672119140625} floor 0.00826400388263826 foreStretch 2.680369337501293",
+      "SAVED_CERVID_AUDIT stag candidate Rise rotation 0.326 down {'L': -0.18984317779541016, 'R': -0.18982887268066406} floor 0.001999940750520901 foreStretch 2.6725961154531825"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_build_deer.log",
+    "sha256": "33d339cdf39f2b5a7995095cf0580a94dd8aee891f0c0f434802ebc7958aeb97",
+    "bytes": 899,
+    "summary": [
+      "STABLE_FORELEG Idle max_rotation_step 2.9004682190196527 floor_min 0.000994999660179019 max_down -0.712820291519165",
+      "STABLE_FORELEG Idle_2 max_rotation_step 0.1312212074681015 floor_min 0.0009830119088292122 max_down -0.14712810516357422",
+      "AssertionError: ('Idle_Headlow', 21.5, 'L', 'unreachable total length', 1.0037159273967708)",
+      "Error: script failed, file: 'tools/deer_leg_timing_r2_build.py', exiting."
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_build_deer_v2.log",
+    "sha256": "84e3d5058a24201262fa6fbda33fd98238356a12cacf15cb24c279c789b8118c",
+    "bytes": 1767,
+    "summary": [
+      "STABLE_FORELEG Idle max_rotation_step 2.9004682190196527 floor_min 0.000994999660179019 max_down -0.712820291519165",
+      "STABLE_FORELEG Idle_2 max_rotation_step 0.1312212074681015 floor_min 0.0009830119088292122 max_down -0.14712810516357422",
+      "STABLE_FORELEG Idle_Headlow max_rotation_step 2.986104277059626 floor_min 0.000986092840321362 max_down -1.5201294422149658",
+      "STABLE_FORELEG Walk max_rotation_step 3.1051034613175847 floor_min 0.0008825830300338566 max_down -1.461324691772461",
+      "STABLE_FORELEG Gallop max_rotation_step 8.407588061654993 floor_min -0.0005759428022429347 max_down -4.679718017578125",
+      "AssertionError: ('Eating', 9.0, 'excessive floor lift', 0.12178829854726791)",
+      "Error: script failed, file: 'tools/deer_leg_timing_r2_build_v2.py', exiting."
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_build_deer_v3.log",
+    "sha256": "93693dfc3095a1e546c8b814b5aaf461e8014fd2e660e561500d89d95cc3fd29",
+    "bytes": 1003,
+    "summary": [
+      "STABLE_FORELEG Idle max_rotation_step 2.9004682190196527 floor_min 0.000994999660179019 max_down -0.712820291519165",
+      "STABLE_FORELEG Idle_2 max_rotation_step 0.1312212074681015 floor_min 0.0009830119088292122 max_down -0.14712810516357422",
+      "STABLE_FORELEG Idle_Headlow max_rotation_step 2.986104277059626 floor_min 0.000986092840321362 max_down -1.5201294422149658",
+      "STABLE_FORELEG Walk max_rotation_step 3.1051034613175847 floor_min 0.0008825830300338566 max_down -1.461324691772461",
+      "STABLE_FORELEG Gallop max_rotation_step 8.407588061654993 floor_min -0.0005759428022429347 max_down -4.679718017578125",
+      "STABLE_FORELEG Eating max_rotation_step 2.633413798887678 floor_min 0.0006570184486918151 max_down -1.5327894687652588"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_build_stag.log",
+    "sha256": "3459613e178d4ea0d562c31644f88c4da28914bb319bccf3e88c387b5e5cdc90",
+    "bytes": 899,
+    "summary": [
+      "STABLE_FORELEG Idle max_rotation_step 2.744326252611753 floor_min 0.000981273828074336 max_down -0.6507861614227295",
+      "STABLE_FORELEG Idle_2 max_rotation_step 0.4187134612472453 floor_min 0.0009855753742158413 max_down -0.2141404151916504",
+      "AssertionError: ('Idle_Headlow', 22.25, 'L', 'unreachable total length', 1.0014364189807445)",
+      "Error: script failed, file: 'tools/deer_leg_timing_r2_build.py', exiting."
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_build_stag_v2.log",
+    "sha256": "eae636e5c5b852b80a111d9ead20111853ffd4c8eeeb1ca25d57edca80dab96a",
+    "bytes": 755,
+    "summary": [
+      "STABLE_FORELEG Idle max_rotation_step 2.744326252611753 floor_min 0.000981273828074336 max_down -0.6507861614227295",
+      "STABLE_FORELEG Idle_2 max_rotation_step 0.4187134612472453 floor_min 0.0009855753742158413 max_down -0.2141404151916504",
+      "STABLE_FORELEG Idle_Headlow max_rotation_step 2.595993113415882 floor_min 0.0009873553644865751 max_down -1.619492769241333",
+      "STABLE_FORELEG Walk max_rotation_step 2.2057427846677986 floor_min 0.0008736439631320536 max_down -1.3722717761993408",
+      "STABLE_FORELEG Gallop max_rotation_step 8.196699994615324 floor_min -0.0008541813585907221 max_down -3.940415382385254"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_build_stag_v3.log",
+    "sha256": "445532cc63aaff7468cc605e901899c6e6a7f9f4eeb7fa8868e63438f41145f2",
+    "bytes": 1004,
+    "summary": [
+      "STABLE_FORELEG Idle max_rotation_step 2.744326252611753 floor_min 0.000981273828074336 max_down -0.6507861614227295",
+      "STABLE_FORELEG Idle_2 max_rotation_step 0.4187134612472453 floor_min 0.0009855753742158413 max_down -0.2141404151916504",
+      "STABLE_FORELEG Idle_Headlow max_rotation_step 2.595993113415882 floor_min 0.0009873553644865751 max_down -1.619492769241333",
+      "STABLE_FORELEG Walk max_rotation_step 2.2057427846677986 floor_min 0.0008736439631320536 max_down -1.3722717761993408",
+      "STABLE_FORELEG Gallop max_rotation_step 8.196699994615324 floor_min -0.0008541813585907221 max_down -3.940415382385254",
+      "STABLE_FORELEG Eating max_rotation_step 0.14265250287968312 floor_min 0.000793633284047246 max_down -1.6525804996490479"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_death_deer.log",
+    "sha256": "81c37dc6e713549cdc78e092bfd20ed78412cd8a01bf2491ab145360322b432a",
+    "bytes": 316,
+    "summary": [
+      "CERVID_ALL_CLIPS deer 11"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_death_stag.log",
+    "sha256": "cf254aaa16b4526026c2fb5a970f278ad7da451fca0175b7d94d69f8e2c24182",
+    "bytes": 316,
+    "summary": [
+      "CERVID_ALL_CLIPS stag 11"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_inspect.log",
+    "sha256": "8408577c5bc28ec090f998e702dd96fad51e9a703a02ba9722d16f437aa01cb2",
+    "bytes": 5980,
+    "summary": [
+      "CERVID_INVENTORY deer Idle degrees 15.415 at {'LegFL3': 84.75, 'LegFR2': 11.25, 'LegFR3': 9.0, 'LegFRAnkle': 15.25, 'LegFL2': 81.75, 'LegFL1': 84.5, 'LegFLAnkle': 84.75, 'LegFR1': 13.0} down {'L': -5.526151657104492, 'R': -1.4249074459075928}",
+      "CERVID_INVENTORY deer Idle_2 degrees 0.671 at {'LegFR2': 39.25, 'LegFL2': 39.75, 'LegFLAnkle': 87.25, 'LegFR3': 88.0, 'LegFL1': 87.25, 'LegFL3': 87.25, 'LegFRAnkle': 87.5, 'LegFR1': 87.25} down {'L': -0.056653618812561035, 'R': -0.056610703468322754}",
+      "CERVID_INVENTORY deer Idle_Headlow degrees 13.871 at {'LegFL3': 89.75, 'LegFLAnkle': 9.5, 'LegFR3': 87.25, 'LegFRAnkle': 88.75, 'LegFL1': 9.5, 'LegFL2': 88.5, 'LegFR1': 87.75, 'LegFR2': 88.0} down {'L': -4.264681935310364, 'R': -2.1506541967391968}",
+      "CERVID_INVENTORY deer Walk degrees 16.241 at {'LegFL1': 13.5, 'LegFL2': 13.75, 'LegFL3': 14.5, 'LegFLAnkle': 14.75, 'LegFR1': 32.5, 'LegFR2': 31.75, 'LegFR3': 32.5, 'LegFRAnkle': 32.5} down {'L': -4.709458351135254, 'R': -6.825724840164185}",
+      "CERVID_INVENTORY deer Gallop degrees 30.14 at {'LegFL1': 11.5, 'LegFL2': 11.75, 'LegFL3': 12.5, 'LegFLAnkle': 12.5, 'LegFR1': 8.5, 'LegFR2': 13.5, 'LegFR3': 8.5, 'LegFRAnkle': 8.5} down {'L': -5.891776084899902, 'R': -12.49778151512146}",
+      "CERVID_INVENTORY deer Eating degrees 15.852 at {'LegFR1': 3.5, 'LegFR2': 3.5, 'LegFL1': 60.5, 'LegFL2': 3.75, 'LegFL3': 56.5, 'LegFLAnkle': 60.5, 'LegFR3': 3.5, 'LegFRAnkle': 3.75} down {'L': -4.732353687286377, 'R': -3.0000633001327515}",
+      "CERVID_INVENTORY deer Death degrees 13.879 at {'LegFL1': 3.5, 'LegFL2': 14.25, 'LegFL3': 2.75, 'LegFLAnkle': 11.25, 'LegFR1': 3.75, 'LegFR2': 2.75, 'LegFR3': 3.5, 'LegFRAnkle': 3.5} down {'L': -2.403457760810852, 'R': -1.9195711612701416}",
+      "CERVID_INVENTORY deer LieDown degrees 0.648 at {'LegFL2': 32.5, 'LegFL3': 33.25, 'LegFR1': 20.25, 'LegFR2': 32.5, 'LegFRAnkle': 33.25, 'LegFL1': 20.25, 'LegFLAnkle': 33.25, 'LegFR3': 33.25} down {'L': -0.17618894577026367, 'R': -0.17618179321289062}",
+      "CERVID_INVENTORY deer LyingIdle degrees 0.237 at {'LegFL3': 87.25, 'LegFR3': 87.5, 'LegFR1': 88.0, 'LegFRAnkle': 87.25, 'LegFL2': 87.25, 'LegFL1': 87.75, 'LegFR2': 87.75, 'LegFLAnkle': 87.25} down {'L': -0.00010728836059570312, 'R': -7.152557373046875e-05}",
+      "CERVID_INVENTORY deer Rise degrees 0.648 at {'LegFL2': 69.75, 'LegFLAnkle': 67.25, 'LegFR1': 82.0, 'LegFL3': 69.0, 'LegFR2': 69.75, 'LegFRAnkle': 67.25, 'LegFL1': 81.25, 'LegFR3': 67.5} down {'L': -0.18984317779541016, 'R': -0.1898503303527832}",
+      "CERVID_INVENTORY stag Idle degrees 15.157 at {'LegFL1': 84.5, 'LegFLAnkle': 84.75, 'LegFL3': 84.75, 'LegFRAnkle': 1.75, 'LegFR3': 3.75, 'LegFL2': 81.5, 'LegFR1': 12.75, 'LegFR2': 9.5} down {'L': -4.9442267417907715, 'R': -2.00525164604187}",
+      "CERVID_INVENTORY stag Idle_2 degrees 0.935 at {'LegFL2': 87.25, 'LegFLAnkle': 87.25, 'LegFR3': 87.25, 'LegFL1': 87.75, 'LegFR2': 87.25, 'LegFRAnkle': 48.5, 'LegFR1': 87.5, 'LegFL3': 87.25} down {'L': -0.09671509265899658, 'R': -0.09672939777374268}",
+      "CERVID_INVENTORY stag Idle_Headlow degrees 12.912 at {'LegFL3': 89.75, 'LegFLAnkle': 9.75, 'LegFR1': 88.0, 'LegFR3': 87.75, 'LegFRAnkle': 87.5, 'LegFL1': 9.5, 'LegFL2': 88.5, 'LegFR2': 87.5} down {'L': -3.8093018531799316, 'R': -1.748192310333252}",
+      "CERVID_INVENTORY stag Walk degrees 15.659 at {'LegFL1': 14.5, 'LegFL2': 29.5, 'LegFL3': 14.75, 'LegFLAnkle': 14.75, 'LegFR1': 32.5, 'LegFR2': 32.75, 'LegFR3': 33.5, 'LegFRAnkle': 20.75} down {'L': -3.057805895805359, 'R': -3.6702096462249756}",
+      "CERVID_INVENTORY stag Gallop degrees 21.079 at {'LegFL1': 13.5, 'LegFL2': 16.5, 'LegFL3': 13.5, 'LegFLAnkle': 13.5, 'LegFR1': 9.5, 'LegFR2': 13.75, 'LegFR3': 9.5, 'LegFRAnkle': 9.5} down {'L': -11.291162967681885, 'R': -9.132907390594482}",
+      "CERVID_INVENTORY stag Eating degrees 6.62 at {'LegFR2': 6.5, 'LegFRAnkle': 6.5, 'LegFL2': 6.75, 'LegFR3': 6.5, 'LegFL1': 6.5, 'LegFL3': 6.5, 'LegFLAnkle': 6.5, 'LegFR1': 6.5} down {'L': -1.096310019493103, 'R': -1.0962939262390137}",
+      "CERVID_INVENTORY stag Death degrees 13.49 at {'LegFL1': 3.5, 'LegFL2': 18.25, 'LegFL3': 3.75, 'LegFLAnkle': 3.5, 'LegFR1': 3.75, 'LegFR2': 18.25, 'LegFR3': 3.75, 'LegFRAnkle': 3.5} down {'L': -1.0800719261169434, 'R': -1.1049681901931763}",
+      "CERVID_INVENTORY stag LieDown degrees 0.648 at {'LegFL1': 20.75, 'LegFR1': 20.25, 'LegFRAnkle': 34.25, 'LegFR3': 33.25, 'LegFL2': 32.25, 'LegFR2': 32.5, 'LegFL3': 33.5, 'LegFLAnkle': 33.25} down {'L': -0.17618894577026367, 'R': -0.17619609832763672}",
+      "CERVID_INVENTORY stag LyingIdle degrees 0.319 at {'LegFR2': 87.25, 'LegFLAnkle': 87.25, 'LegFR1': 87.5, 'LegFRAnkle': 87.25, 'LegFL1': 88.0, 'LegFR3': 87.75, 'LegFL3': 87.25, 'LegFL2': 87.5} down {'L': -0.0001430511474609375, 'R': -0.00020742416381835938}",
+      "CERVID_INVENTORY stag Rise degrees 0.648 at {'LegFR1': 82.0, 'LegFRAnkle': 68.0, 'LegFL3': 68.75, 'LegFL1': 81.5, 'LegFR3': 69.0, 'LegFL2': 69.25, 'LegFLAnkle': 67.75, 'LegFR2': 69.75} down {'L': -0.18980026245117188, 'R': -0.18980026245117188}"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_package.log",
+    "sha256": "00e1f945dd2433fe5dd61d078e446c35469a16455af263bc26e21ee861401a60",
+    "bytes": 466,
+    "summary": [
+      "AssertionError"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_package_v3.log",
+    "sha256": "63bc2a94112dd5b01dc93a56ee828ff7e56f465d1e83b09e3a2cb4436f0ec77c",
+    "bytes": 629,
+    "summary": [
+      "CERVID_APP_VIDEO deer Idle 101",
+      "CERVID_APP_VIDEO deer Idle_2 101",
+      "CERVID_APP_VIDEO deer Idle_Headlow 101",
+      "CERVID_APP_VIDEO deer Walk 36",
+      "CERVID_APP_VIDEO deer Gallop 17",
+      "CERVID_APP_VIDEO deer Eating 181",
+      "CERVID_APP_VIDEO deer Death 56",
+      "CERVID_APP_VIDEO deer ArrowDeath 56",
+      "CERVID_APP_VIDEO stag Idle 101",
+      "CERVID_APP_VIDEO stag Idle_2 101",
+      "CERVID_APP_VIDEO stag Idle_Headlow 101",
+      "CERVID_APP_VIDEO stag Walk 36",
+      "CERVID_APP_VIDEO stag Gallop 17",
+      "CERVID_APP_VIDEO stag Eating 364",
+      "CERVID_APP_VIDEO stag Death 64",
+      "CERVID_APP_VIDEO stag ArrowDeath 64",
+      "CERVID_APP_READY ~\\Downloads\\Byzantine Animal Review App Forelegs R2"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_render_deer_full.log",
+    "sha256": "b38ba59e42bee92f49f63d0af6a693a49d495b523504123fd0c71f50be2c801b",
+    "bytes": 198249,
+    "summary": [
+      "CERVID_RENDER deer Idle 45 101",
+      "CERVID_RENDER deer Idle 225 101",
+      "CERVID_RENDER deer Idle_2 45 101",
+      "CERVID_RENDER deer Idle_2 225 101",
+      "CERVID_RENDER deer Idle_Headlow 45 101",
+      "CERVID_RENDER deer Idle_Headlow 225 101",
+      "CERVID_RENDER deer Walk 45 36",
+      "CERVID_RENDER deer Walk 225 36",
+      "CERVID_RENDER deer Gallop 45 17",
+      "CERVID_RENDER deer Gallop 225 17",
+      "CERVID_RENDER deer Eating 45 181",
+      "CERVID_RENDER deer Eating 225 181",
+      "CERVID_RENDER deer Death 45 26",
+      "CERVID_RENDER deer Death 225 26",
+      "CERVID_RENDER deer ArrowDeath 45 26",
+      "CERVID_RENDER deer ArrowDeath 225 26"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_render_deer_pilot.log",
+    "sha256": "a8bb12efc5bca1a8686a0b34aead12facc487b3defbb67cdd0b556d45845b59f",
+    "bytes": 14718,
+    "summary": [
+      "CERVID_RENDER deer Idle 45 5",
+      "CERVID_RENDER deer Idle 225 5",
+      "CERVID_RENDER deer Idle_2 45 5",
+      "CERVID_RENDER deer Idle_2 225 5",
+      "CERVID_RENDER deer Idle_Headlow 45 5",
+      "CERVID_RENDER deer Idle_Headlow 225 5",
+      "CERVID_RENDER deer Walk 45 5",
+      "CERVID_RENDER deer Walk 225 5",
+      "CERVID_RENDER deer Gallop 45 5",
+      "CERVID_RENDER deer Gallop 225 5",
+      "CERVID_RENDER deer Eating 45 5",
+      "CERVID_RENDER deer Eating 225 5",
+      "CERVID_RENDER deer Death 45 5",
+      "CERVID_RENDER deer Death 225 5",
+      "CERVID_RENDER deer ArrowDeath 45 5",
+      "CERVID_RENDER deer ArrowDeath 225 5"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_render_stag_full.log",
+    "sha256": "af0299722b62aa93f98e2ee7f5c5e3cc949534cc2eda5b4682c2f461d72594e1",
+    "bytes": 264564,
+    "summary": [
+      "CERVID_RENDER stag Idle 45 101",
+      "CERVID_RENDER stag Idle 225 101",
+      "CERVID_RENDER stag Idle_2 45 101",
+      "CERVID_RENDER stag Idle_2 225 101",
+      "CERVID_RENDER stag Idle_Headlow 45 101",
+      "CERVID_RENDER stag Idle_Headlow 225 101",
+      "CERVID_RENDER stag Walk 45 36",
+      "CERVID_RENDER stag Walk 225 36",
+      "CERVID_RENDER stag Gallop 45 17",
+      "CERVID_RENDER stag Gallop 225 17",
+      "CERVID_RENDER stag Eating 45 364",
+      "CERVID_RENDER stag Eating 225 364",
+      "CERVID_RENDER stag Death 45 34",
+      "CERVID_RENDER stag Death 225 34",
+      "CERVID_RENDER stag ArrowDeath 45 34",
+      "CERVID_RENDER stag ArrowDeath 225 34"
+    ]
+  },
+  {
+    "path": "work/deer_leg_timing_r2_render_stag_pilot.log",
+    "sha256": "34ee9379dfe0863660fb51d72d36ee91da53a6811f729bc85c5f7553cec0470f",
+    "bytes": 14718,
+    "summary": [
+      "CERVID_RENDER stag Idle 45 5",
+      "CERVID_RENDER stag Idle 225 5",
+      "CERVID_RENDER stag Idle_2 45 5",
+      "CERVID_RENDER stag Idle_2 225 5",
+      "CERVID_RENDER stag Idle_Headlow 45 5",
+      "CERVID_RENDER stag Idle_Headlow 225 5",
+      "CERVID_RENDER stag Walk 45 5",
+      "CERVID_RENDER stag Walk 225 5",
+      "CERVID_RENDER stag Gallop 45 5",
+      "CERVID_RENDER stag Gallop 225 5",
+      "CERVID_RENDER stag Eating 45 5",
+      "CERVID_RENDER stag Eating 225 5",
+      "CERVID_RENDER stag Death 45 5",
+      "CERVID_RENDER stag Death 225 5",
+      "CERVID_RENDER stag ArrowDeath 45 5",
+      "CERVID_RENDER stag ArrowDeath 225 5"
+    ]
+  }
+]

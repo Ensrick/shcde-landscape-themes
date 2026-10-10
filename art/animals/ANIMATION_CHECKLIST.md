@@ -204,3 +204,6 @@ gate passes; author motion verdict pending. Other idles/grazing/gallop/falls,
 stag/fawn and native integration remain OPEN. Existing R4 resting approvals
 remain scoped and their source hashes unchanged. No installed-game claim.
 See [incident and current candidate](deer_leg_timing_r1/README.md).
+## Adult cervid foreleg scope R2 — 2026-10-10
+
+Author accepts the previously shown R3 deer Idle/Walk; full remaining adult deer/stag correction authorized. R2 app has all11 clips per adult species:16 new candidates and6 exact approved rest clips. Saved source/skin/contact/length/rotation checks,2754 complete frame/views, decoded counts and22 UI selections pass. Old app/media/notes preserved; see deer_leg_timing_r2/README.md and VERIFICATION.json. Motion verdict for the new clips remains PENDING; L-28-LEG stays OPEN, as do fawn/native mapping/export/installed testing and original localized skin risks. No game or desktop changes.

@@ -1,0 +1,12 @@
+{
+  "target": "Downloads/Byzantine Animal Review App",
+  "backup": "Downloads/Byzantine Animal Review App Before Foreleg R2",
+  "staged": "Downloads/Byzantine Animal Review App Forelegs R2",
+  "old_receipt_sha256": "c0b44e10de00df473a27444d1f7b380cc45dc098b2415b332f03976c7a6756b3",
+  "new_receipt_sha256": "14250627900022b9bbbee1ed94bba0ed8ad0b2b87dc5b097648eaec4fe4b439c",
+  "all_new_package_hashes_verified": true,
+  "backup_receipt_verified": true,
+  "game_files_changed": false,
+  "desktop_used": false,
+  "instruction": "Refresh the already-open app; header shows R2 foreleg correction."
+}

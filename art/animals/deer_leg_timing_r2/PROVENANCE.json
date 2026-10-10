@@ -1,0 +1,370 @@
+{
+  "assets": [
+    {
+      "id": "deer_demo_wildmesh_r1",
+      "kind": "third_party",
+      "status": "VERIFIED",
+      "author": "WildMesh 3D",
+      "source": "https://sketchfab.com/3d-models/3997d669818c4e0d8c8bcafb0a1ae2ee",
+      "license": "CC-BY-NC-4.0",
+      "evidence": [
+        "https://api.sketchfab.com/v3/models/3997d669818c4e0d8c8bcafb0a1ae2ee",
+        "art/animals/downloads_r2/source_receipts.json"
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Offline noncommercial fitting and source animation review; attribution required",
+      "files": [
+        {
+          "path": "assets_src/deer_demo_r1/DEER_DEMO.fbx",
+          "sha256": "9471e10d68cd308aafc68c83c821124ef1b47c9b22586f1c1f51090dd8a71037",
+          "bytes": 9887596
+        },
+        {
+          "path": "assets_src/deer_demo_r1/T_Antler.png",
+          "sha256": "0f7b776dc5513cff9055514299b169440defe38e00c91ff31544495a22d0954e",
+          "bytes": 3220819
+        },
+        {
+          "path": "assets_src/deer_demo_r1/T_Deer.png",
+          "sha256": "d50ffaa09d177417cbbacf2883742da5ebbc782a3f2621ada5aa7bac204e86b2",
+          "bytes": 4573057
+        }
+      ]
+    },
+    {
+      "id": "quaternius_animals_r1",
+      "kind": "model",
+      "status": "VERIFIED",
+      "author": "Quaternius",
+      "source": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+      "license": "CC0-1.0",
+      "evidence": [
+        "Primary author page explicitly lists CC0 and twelve animated animals; local pack member names match the pack.",
+        "Exact archive and FBX hashes in animals_quaternius_intake_r1.json."
+      ],
+      "verified_on": "2026-10-08",
+      "use": "Greek next-placement deer/stag and grey-wolf replacements; original clips before any retarget",
+      "files": [
+        {
+          "path": "assets_src/animals_quaternius/Deer.fbx",
+          "sha256": "caade87e4a074059f3add41429edc2a0ae7c2359c427d6957a917380953a86f6",
+          "bytes": 6630028
+        },
+        {
+          "path": "assets_src/animals_quaternius/Stag.fbx",
+          "sha256": "3c4b6f5491ef07e89e7c66ac0d1fd10e169f400bd622c5558f4def866c7a5fbd",
+          "bytes": 5692956
+        },
+        {
+          "path": "assets_src/animals_quaternius/Wolf.fbx",
+          "sha256": "b4738ee6aa3eddc9fc2bf8003694d370ef587a72db9670de24f3c9bfbdcbae81",
+          "bytes": 6813244
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_inspect",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_inspect.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_inspect.py",
+          "sha256": "87a21076d1c10a4fd7cf24064bb216948ac7252e32e4e8edfa22b684b509c12e",
+          "bytes": 2700
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_build",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_build.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_build.py",
+          "sha256": "5a309565e3e55b9c608cd7449250b3e3f787535e3f3f5f64989dca23d21790e8",
+          "bytes": 11067
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_death",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_death.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_death.py",
+          "sha256": "767c15fa9d5f7b0dec52647b31ae45a2ad89f42d89f88a1d1ee29aff6cbebc9d",
+          "bytes": 5448
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_build_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_build_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_build_v2.py",
+          "sha256": "ee437405111f574adf4c9625bdb1cf1f153e68a04b77fa0991288c7498a43691",
+          "bytes": 11395
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_death_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_death_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_death_v2.py",
+          "sha256": "12fccaf3640e422a329ed517443a95c2391241a1d6daadd12a6b46083f917992",
+          "bytes": 5463
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_audit",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_audit.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_audit.py",
+          "sha256": "3113097978f1939eb944d0e4228c1ba20b8a3df62cc9fe78b21c2e61b8593ccf",
+          "bytes": 6744
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_render.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_render.py",
+          "sha256": "db89af79be35e94471ede9d1834760538dc1002615da5dd7b837b7bff7e7ed04",
+          "bytes": 5687
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_build_v3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_build_v3.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_build_v3.py",
+          "sha256": "4cebb7f1113b4d18ee6855387c345a7aa17adb8664641c687aca39ee312997d3",
+          "bytes": 11704
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_death_v3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_death_v3.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_death_v3.py",
+          "sha256": "b240e888a83293b41307dfbafe6f6a472243e12809da282b1255511514d73b51",
+          "bytes": 5463
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_audit_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_audit_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_audit_v2.py",
+          "sha256": "b4a81f1f28e3ee8c8a2234741697a0c53be24827dad66c16e8233c153b8c0dcf",
+          "bytes": 6744
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_render_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_render_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_render_v2.py",
+          "sha256": "d92aa912ebcc808497f8c5ef9af29f26733fc197401c9f27ce8757156c2af8b1",
+          "bytes": 5687
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_package",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_package.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_package.py",
+          "sha256": "2135d64d2d9cec5e11d0b1e50049ec20bdf653976b55481b97caaaf3b7452551",
+          "bytes": 6899
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_package_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_package_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_package_v2.py",
+          "sha256": "cc0749766a201eef8fbc9ad333cb3ecd8027578e9c47217a9a417f2080879209",
+          "bytes": 6880
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_verify",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_verify.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_verify.py",
+          "sha256": "8deeb0fdc2b54bc52edaaccb156ed704b52cf1018db4b723abce98a3a811d9cc",
+          "bytes": 5841
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_package_v3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_package_v3.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_package_v3.py",
+          "sha256": "79a92889bf3ff40ac8058919ba1e0dee5ce930827f8e3350abd0d7028d029476",
+          "bytes": 6889
+        }
+      ]
+    },
+    {
+      "id": "deer_leg_timing_r2_verify_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Scoped deer front-leg source diagnostics/candidate recipe; retain original donor and protected saved scenes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/deer_leg_timing_r2_verify_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/deer_leg_timing_r2_verify_v2.py",
+          "sha256": "b445f038a9b266d4cf10110e9a397a73de85435ce1185d67df7f82cbb59a7ee7",
+          "bytes": 5850
+        }
+      ]
+    }
+  ]
+}

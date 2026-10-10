@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Byzantine Wildlife · Animation Review</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="review-core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="brandmark" aria-hidden="true">B</span><div><div class="eyebrow">BYZANTINE LANDSCAPES</div><h1>Wildlife review · R2 foreleg correction</h1></div></div>
+    <div class="header-actions"><span id="progressLabel" class="progress-label"></span><button id="exportButton">Export notes</button><button id="importButton" class="quiet">Import</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
+  </header>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <nav id="animalTabs" class="animal-tabs" aria-label="Animals"></nav>
+  <main class="workspace">
+    <aside class="library" aria-label="Animation library">
+      <div class="library-heading"><h2>Animations</h2><span id="listCount" class="count"></span></div>
+      <label class="search"><span class="sr-only">Find animation</span><input id="search" type="search" placeholder="Find animation…" autocomplete="off"></label>
+      <label class="filter"><span>Show</span><select id="statusFilter"><option value="all">All animations</option><option value="unreviewed">Not reviewed</option><option value="approved">Approved</option><option value="changes">Needs changes</option></select></label>
+      <div id="clipList" class="clip-list"></div>
+      <p class="library-help">Space: play / pause<br>← →: step · Shift + ← →: change clip</p>
+    </aside>
+    <section id="viewer" class="viewer" aria-label="Selected animation">
+      <div class="viewer-heading"><div><div id="animalLabel" class="eyebrow"></div><h2 id="clipTitle"></h2></div><span id="verdictBadge" class="badge"></span></div>
+      <div class="stage" id="stage"><video id="player" controls loop playsinline preload="auto"></video><div id="videoError" class="video-error" hidden>Could not load this video. Keep the media folder beside index.html.</div></div>
+      <div class="transport">
+        <div class="transport-buttons"><button id="previousFrame" title="Step back about 1/30 second" aria-label="Previous frame">−1 frame</button><button id="playButton">Play</button><button id="nextFrame" title="Step ahead about 1/30 second" aria-label="Next frame">+1 frame</button></div>
+        <label class="speed-label">Speed <select id="speed"><option value="0.25">¼×</option><option value="0.5">½×</option><option value="0.75">¾×</option><option value="1" selected>1×</option><option value="1.5">1½×</option></select></label>
+        <label class="loop-label"><input id="loop" type="checkbox" checked> Loop</label>
+        <span id="timeLabel" class="time-label">0:00 / 0:00</span>
+      </div>
+      <div class="clip-meta"><span id="clipFacts"></span><a id="phasesLink" target="_blank" rel="noopener" hidden>Open frame sheet ↗</a><button id="replayButton" class="text-button">Restart</button></div>
+      <section class="review-panel" aria-labelledby="reviewHeading">
+        <div class="review-heading"><h3 id="reviewHeading">Your review</h3><span id="saveLabel" class="save-label" role="status" aria-live="polite"></span></div>
+        <div class="verdicts" role="group" aria-label="Review verdict"><button data-verdict="approved" class="approve">✓ Approve</button><button data-verdict="changes" class="changes">Needs changes</button><button data-verdict="unreviewed" class="quiet">Clear verdict</button></div>
+        <label for="notes" class="notes-label">Corrections or observations</label>
+        <textarea id="notes" rows="4" placeholder="For example: slow the recovery; raise the neck; reduce the bounce…"></textarea>
+        <div class="review-footer"><p>Saved on this browser. Export notes to share with an AI or collaborator.</p><button id="nextUnreviewed">Next unreviewed →</button></div>
+      </section>
+      <details class="source-details"><summary>Source &amp; review scope</summary><div id="sourceDetails"></div><p>These are offline review videos. Your verdict here does not install sprites or change the project’s official approval records. Earlier source approvals are shown separately. Frame stepping is a 1/30-second review increment; older GIF-based clips may have variable timing.</p><p>Local personal review only. Some source asset licences restrict redistribution; do not publish this media package.</p></details>
+      <div class="clip-navigation"><button id="prevClip">← Previous clip</button><span id="positionLabel"></span><button id="nextClip">Next clip →</button></div>
+    </section>
+    <section id="empty" class="empty" hidden><h2>No matching animations</h2><p>Try another search or review filter.</p><button id="resetFilters">Clear filters</button></section>
+  </main>
+  <footer class="page-footer">LOCAL REVIEW WORKSPACE <span>Original art and animation previews preserved · R2 media</span></footer>
+</body>
+</html>

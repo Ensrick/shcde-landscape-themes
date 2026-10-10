@@ -1,0 +1,1888 @@
+{
+  "date": "2026-10-10T21:53:10.454304+00:00",
+  "issue": "L-28-LEG",
+  "state": "OPEN; full adult deer/stag review delivered; author verification pending",
+  "provenance": {
+    "pass": true,
+    "checked_art_inputs": [
+      "tools/deer_leg_timing_r2_audit.py",
+      "tools/deer_leg_timing_r2_audit_v2.py",
+      "tools/deer_leg_timing_r2_build.py",
+      "tools/deer_leg_timing_r2_build_v2.py",
+      "tools/deer_leg_timing_r2_build_v3.py",
+      "tools/deer_leg_timing_r2_death.py",
+      "tools/deer_leg_timing_r2_death_v2.py",
+      "tools/deer_leg_timing_r2_death_v3.py",
+      "tools/deer_leg_timing_r2_inspect.py",
+      "tools/deer_leg_timing_r2_package.py",
+      "tools/deer_leg_timing_r2_package_v2.py",
+      "tools/deer_leg_timing_r2_package_v3.py",
+      "tools/deer_leg_timing_r2_render.py",
+      "tools/deer_leg_timing_r2_render_v2.py",
+      "tools/deer_leg_timing_r2_verify.py",
+      "tools/deer_leg_timing_r2_verify_v2.py",
+      "assets_src/deer_demo_r1/DEER_DEMO.fbx",
+      "assets_src/deer_demo_r1/T_Deer.png",
+      "assets_src/deer_demo_r1/T_Antler.png",
+      "assets_src/animals_quaternius/Deer.fbx",
+      "assets_src/animals_quaternius/Stag.fbx"
+    ],
+    "registry_sha256": "fcb162c8c0cc28d37e9973f4bc34b57fb9b2945b943a07689bc5dd9baa7bf4a2"
+  },
+  "animals": [
+    {
+      "animal": "deer",
+      "candidate_scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "candidate_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "preserved_original_actions": 65,
+      "maximum_ankle_reach_projection_m": 0.012046000275216783,
+      "saved_checks": [
+        {
+          "clip": "Idle",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Idle_2",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Idle_Headlow",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Walk",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Gallop",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Eating",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Death",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "LieDown",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true,
+            "approved_motion_exact": true
+          }
+        },
+        {
+          "clip": "LyingIdle",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true,
+            "approved_motion_exact": true
+          }
+        },
+        {
+          "clip": "Rise",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true,
+            "approved_motion_exact": true
+          }
+        }
+      ],
+      "saved_measurements": [
+        {
+          "version": "baseline",
+          "clip": "Idle",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 5.808145600903475,
+            "LegFL2": 1.8817367117309223,
+            "LegFL3": 7.752521687452189,
+            "LegFLAnkle": 7.126526828025762,
+            "LegFR1": 0.03956468205889273,
+            "LegFR2": 0.03956468205889273,
+            "LegFR3": 0.05595291023658669,
+            "LegFRAnkle": 0.05595291023658669
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -6.157400608062744,
+            "R": -1.4249396324157715
+          },
+          "skin_floor_m": 0.0009999555615289556,
+          "edge_stretch_p95": 1.0140648610700729,
+          "foreleg_stretch_max": 5.0374478754361105,
+          "scale_error": 1.2516975402832031e-06,
+          "native_length_error_m": 4.707641156038558e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Idle_2",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.33571757814650166,
+            "LegFL2": 0.11190582380822714,
+            "LegFL3": 0.16785874404997686,
+            "LegFLAnkle": 0.16785874404997686,
+            "LegFR1": 0.33571757814650166,
+            "LegFR2": 0.11869405089315645,
+            "LegFR3": 0.16785874404997686,
+            "LegFRAnkle": 0.16785874404997686
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.057435035705566406,
+            "R": -0.057402849197387695
+          },
+          "skin_floor_m": 0.0009999842008138402,
+          "edge_stretch_p95": 1.0229759182936669,
+          "foreleg_stretch_max": 1.3694017474791764,
+          "scale_error": 1.2516975402832031e-06,
+          "native_length_error_m": 4.387273775614074e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Idle_Headlow",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 6.3784734095698585,
+            "LegFL2": 1.8260054714547773,
+            "LegFL3": 6.961981461765704,
+            "LegFLAnkle": 6.656392697717875,
+            "LegFR1": 0.37534369654698724,
+            "LegFR2": 0.22381167429689502,
+            "LegFR3": 0.306466799236199,
+            "LegFRAnkle": 0.2502290688861673
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -4.919929504394531,
+            "R": -2.1509206295013428
+          },
+          "skin_floor_m": 0.000999951210924048,
+          "edge_stretch_p95": 1.063316745899091,
+          "foreleg_stretch_max": 4.899513193894234,
+          "scale_error": 1.5497207641601562e-06,
+          "native_length_error_m": 5.963985973494166e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Walk",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            36.0
+          ],
+          "eighth_samples": 281,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 4.863603210948161,
+            "LegFL2": 2.7423289023336794,
+            "LegFL3": 6.652038237509538,
+            "LegFLAnkle": 6.3407945601800675,
+            "LegFR1": 6.998110097121931,
+            "LegFR2": 1.5210660859383833,
+            "LegFR3": 7.73370629882943,
+            "LegFRAnkle": 8.155405895315065
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -5.180014371871948,
+            "R": -7.6600635051727295
+          },
+          "skin_floor_m": 0.000999915941577445,
+          "edge_stretch_p95": 1.1175771766840774,
+          "foreleg_stretch_max": 6.6635600664837975,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.908770824308484e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Gallop",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            17.0
+          ],
+          "eighth_samples": 129,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 6.807966439473535,
+            "LegFL2": 4.363693838197994,
+            "LegFL3": 8.861958788687279,
+            "LegFLAnkle": 10.58966790334504,
+            "LegFR1": 10.729524087355138,
+            "LegFR2": 2.988200551664221,
+            "LegFR3": 13.174270983234972,
+            "LegFRAnkle": 15.243485106013448
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -6.665303707122803,
+            "R": -13.933939933776855
+          },
+          "skin_floor_m": 0.0009999247876023298,
+          "edge_stretch_p95": 1.2369875001578532,
+          "foreleg_stretch_max": 7.659525969556417,
+          "scale_error": 9.5367431640625e-07,
+          "native_length_error_m": 4.6531026161198974e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Eating",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            181.0
+          ],
+          "eighth_samples": 1441,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 7.9640379482495485,
+            "LegFL2": 1.5958973889310017,
+            "LegFL3": 7.957051599073947,
+            "LegFLAnkle": 7.203044755860466,
+            "LegFR1": 3.360557339409903,
+            "LegFR2": 1.5958973889310017,
+            "LegFR3": 1.0009192585342328,
+            "LegFRAnkle": 0.9993540885268377
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -5.583533048629761,
+            "R": -3.0000972747802734
+          },
+          "skin_floor_m": 0.0009999234288215614,
+          "edge_stretch_p95": 1.190555643705359,
+          "foreleg_stretch_max": 6.8065870638486485,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 7.384130943203309e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Death",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            26.0
+          ],
+          "eighth_samples": 201,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 4.092246196491651,
+            "LegFL2": 2.054345276105203,
+            "LegFL3": 3.5304977690436923,
+            "LegFLAnkle": 2.7280198264680595,
+            "LegFR1": 6.8368934409626485,
+            "LegFR2": 1.6948437676935464,
+            "LegFR3": 6.962768857786818,
+            "LegFRAnkle": 6.59766200799673
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -2.6010775566101074,
+            "R": -2.7503764629364014
+          },
+          "skin_floor_m": 0.0009999726556401828,
+          "edge_stretch_p95": 1.1592627316017792,
+          "foreleg_stretch_max": 6.944564954433475,
+          "scale_error": 1.0132789611816406e-06,
+          "native_length_error_m": 5.828823624871583e-07,
+          "arrow_floor_m": 0.5101913213729858
+        },
+        {
+          "version": "baseline",
+          "clip": "LieDown",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.20935664693525957,
+            "LegFL2": 0.3039021769133917,
+            "LegFL3": 0.32142510028853843,
+            "LegFLAnkle": 0.32142510028853843,
+            "LegFR1": 0.20558414508377434,
+            "LegFR2": 0.306466799236199,
+            "LegFR3": 0.32385098612569774,
+            "LegFRAnkle": 0.32385098612569774
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.17619609832763672,
+            "R": -0.17619609832763672
+          },
+          "skin_floor_m": 0.001999942361925633,
+          "edge_stretch_p95": 1.2787528786870577,
+          "foreleg_stretch_max": 2.681046522832455,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.220701582819312e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "LyingIdle",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.03956468205889273,
+            "LegFL2": 0.05595291023658669,
+            "LegFL3": 0.11869405089315645,
+            "LegFLAnkle": 0.11869405089315645,
+            "LegFR1": 0.03956468205889273,
+            "LegFR2": 0.05595291023658669,
+            "LegFR3": 0.11190582380822714,
+            "LegFRAnkle": 0.11190582380822714
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.00012874603271484375,
+            "R": -0.00012874603271484375
+          },
+          "skin_floor_m": 0.008512801898202471,
+          "edge_stretch_p95": 1.281744316898729,
+          "foreleg_stretch_max": 2.689312464171909,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.085633551498187e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Rise",
+          "scene_sha256": "7d8b93a41504c380275d321235f7b4cfc1398cfb910d14730859f6dcb0c2d60b",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.20935664693525957,
+            "LegFL2": 0.3039021769133917,
+            "LegFL3": 0.32142510028853843,
+            "LegFLAnkle": 0.32142510028853843,
+            "LegFR1": 0.20558414508377434,
+            "LegFR2": 0.306466799236199,
+            "LegFR3": 0.32385098612569774,
+            "LegFRAnkle": 0.32385098612569774
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.18987178802490234,
+            "R": -0.18985748291015625
+          },
+          "skin_floor_m": 0.001999942361925633,
+          "edge_stretch_p95": 1.2787528786870577,
+          "foreleg_stretch_max": 2.681046522832455,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.220701582819312e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Idle",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.6065157959475658,
+            "LegFL2": 1.4655063119739462,
+            "LegFL3": 1.4456101559483434,
+            "LegFLAnkle": 0,
+            "LegFR1": 0.03956468205889273,
+            "LegFR2": 0.05595291023658669,
+            "LegFR3": 0.05595291023658669,
+            "LegFRAnkle": 0
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.712820291519165,
+            "R": -0.0008368492126464844
+          },
+          "skin_floor_m": 0.0009999994880480218,
+          "edge_stretch_p95": 1.014135647201124,
+          "foreleg_stretch_max": 1.4254415775172955,
+          "scale_error": 1.2516975402832031e-06,
+          "native_length_error_m": 5.170096061737996e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Idle_2",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.06852804019207596,
+            "LegFL2": 0.07912936529690494,
+            "LegFL3": 0.11869405089315645,
+            "LegFLAnkle": 0,
+            "LegFR1": 0.05595291023658669,
+            "LegFR2": 0.07912936529690494,
+            "LegFR3": 0.09691328528660301,
+            "LegFRAnkle": 0
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.14712810516357422,
+            "R": -0.1471245288848877
+          },
+          "skin_floor_m": 0.0009999979729930063,
+          "edge_stretch_p95": 1.0186736703503376,
+          "foreleg_stretch_max": 1.0976690061819143,
+          "scale_error": 1.2516975402832031e-06,
+          "native_length_error_m": 4.6023399865917754e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Idle_Headlow",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.7359468888816293,
+            "LegFL2": 0.9185508920050767,
+            "LegFL3": 2.2576514826910405,
+            "LegFLAnkle": 0.4441127303848266,
+            "LegFR1": 0.05595291023658669,
+            "LegFR2": 0.1370560865110373,
+            "LegFR3": 0.19382658790265828,
+            "LegFRAnkle": 0
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.5201294422149658,
+            "R": -0.21532773971557617
+          },
+          "skin_floor_m": 0.0009999894128838588,
+          "edge_stretch_p95": 1.0492716686509729,
+          "foreleg_stretch_max": 1.4448241057162476,
+          "scale_error": 1.5497207641601562e-06,
+          "native_length_error_m": 5.69107033415226e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Walk",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            36.0
+          ],
+          "eighth_samples": 281,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.7143600865367621,
+            "LegFL2": 1.3475322720222984,
+            "LegFL3": 1.3614010563370194,
+            "LegFLAnkle": 1.4144117702787153,
+            "LegFR1": 0.9691357122477454,
+            "LegFR2": 1.6202343187277717,
+            "LegFR3": 1.493544559237985,
+            "LegFRAnkle": 1.502427135416442
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.461324691772461,
+            "R": -1.156933307647705
+          },
+          "skin_floor_m": 0.0009999846508452412,
+          "edge_stretch_p95": 1.0846746713217048,
+          "foreleg_stretch_max": 1.8985929379308273,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.071061246408807e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Gallop",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            17.0
+          ],
+          "eighth_samples": 129,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 4.7698170912816416,
+            "LegFL2": 3.993687929801431,
+            "LegFL3": 5.145666692529081,
+            "LegFLAnkle": 1.2917800700682813,
+            "LegFR1": 3.763184274780686,
+            "LegFR2": 4.644746508312814,
+            "LegFR3": 3.787237907449677,
+            "LegFRAnkle": 1.2911740208956333
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -3.9269471168518066,
+            "R": -4.679718017578125
+          },
+          "skin_floor_m": 0.0009999926409973575,
+          "edge_stretch_p95": 1.1640408790504078,
+          "foreleg_stretch_max": 2.9644275506908793,
+          "scale_error": 9.5367431640625e-07,
+          "native_length_error_m": 3.915253083801534e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Eating",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            181.0
+          ],
+          "eighth_samples": 1441,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.4149581108462635,
+            "LegFL2": 1.237944389003845,
+            "LegFL3": 1.4060866269241195,
+            "LegFLAnkle": 0,
+            "LegFR1": 0.23406785518273043,
+            "LegFR2": 0.05595291023658669,
+            "LegFR3": 0.05595291023658669,
+            "LegFRAnkle": 0
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.5327608585357666,
+            "R": -1.5327894687652588
+          },
+          "skin_floor_m": 0.0009999884639941697,
+          "edge_stretch_p95": 1.1841000687325605,
+          "foreleg_stretch_max": 2.4221365390429423,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 5.850210281556573e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Death",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            26.0
+          ],
+          "eighth_samples": 201,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 2.337372446707405,
+            "LegFL2": 1.9471525249011719,
+            "LegFL3": 3.0565743194766957,
+            "LegFLAnkle": 2.512952775733295,
+            "LegFR1": 2.237452408622552,
+            "LegFR2": 1.7091001921096307,
+            "LegFR3": 2.433836527803837,
+            "LegFRAnkle": 2.218481078610848
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.2795263528823853,
+            "R": -1.6333115100860596
+          },
+          "skin_floor_m": 0.0009999746032784973,
+          "edge_stretch_p95": 1.1532377842366157,
+          "foreleg_stretch_max": 6.9259190667942745,
+          "scale_error": 1.0132789611816406e-06,
+          "native_length_error_m": 5.086122284595617e-07,
+          "arrow_floor_m": 0.5226718187332153
+        },
+        {
+          "version": "candidate",
+          "clip": "LieDown",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.20935664693525957,
+            "LegFL2": 0.3039021769133917,
+            "LegFL3": 0.32142510028853843,
+            "LegFLAnkle": 0.32142510028853843,
+            "LegFR1": 0.20558414508377434,
+            "LegFR2": 0.306466799236199,
+            "LegFR3": 0.32385098612569774,
+            "LegFRAnkle": 0.32385098612569774
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.17619609832763672,
+            "R": -0.17619609832763672
+          },
+          "skin_floor_m": 0.001999942361925633,
+          "edge_stretch_p95": 1.2787528786870577,
+          "foreleg_stretch_max": 2.681046522832455,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.220701582819312e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "LyingIdle",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.03956468205889273,
+            "LegFL2": 0.05595291023658669,
+            "LegFL3": 0.11869405089315645,
+            "LegFLAnkle": 0.11869405089315645,
+            "LegFR1": 0.03956468205889273,
+            "LegFR2": 0.05595291023658669,
+            "LegFR3": 0.11190582380822714,
+            "LegFRAnkle": 0.11190582380822714
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.00012874603271484375,
+            "R": -0.00012874603271484375
+          },
+          "skin_floor_m": 0.008512801898202471,
+          "edge_stretch_p95": 1.281744316898729,
+          "foreleg_stretch_max": 2.689312464171909,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.085633551498187e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Rise",
+          "scene_sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.20935664693525957,
+            "LegFL2": 0.3039021769133917,
+            "LegFL3": 0.32142510028853843,
+            "LegFLAnkle": 0.32142510028853843,
+            "LegFR1": 0.20558414508377434,
+            "LegFR2": 0.306466799236199,
+            "LegFR3": 0.32385098612569774,
+            "LegFRAnkle": 0.32385098612569774
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.18987178802490234,
+            "R": -0.18985748291015625
+          },
+          "skin_floor_m": 0.001999942361925633,
+          "edge_stretch_p95": 1.2787528786870577,
+          "foreleg_stretch_max": 2.681046522832455,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.220701582819312e-07,
+          "arrow_floor_m": null
+        }
+      ],
+      "receipt_sha256": {
+        "work/deer_leg_timing_r2/deer/candidate_v3/candidate_report.json": "0a9e7490aee181f59f8e7fd8f3bf1949fe925da7dee0326bb3426e59bccf6066",
+        "work/deer_leg_timing_r2/deer/candidate_v3/all_clips.json": "e297839e1d19e6e0faad4c531ad41e1102681ca63a149971d13dade86b6d3646",
+        "work/deer_leg_timing_r2/deer/candidate_v3/saved_audit.json": "9138b7fca0dec555d64b248a8fef9fa2f71d0f7ea46f27dedbe5f17f03e0ae3a",
+        "work/deer_leg_timing_r2/deer/candidate_v3/render_full/manifest.json": "2064fb8cf8685bf833ef29e6b7186c07e3d988067185d81272a5806df5f9aadc"
+      }
+    },
+    {
+      "animal": "stag",
+      "candidate_scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "candidate_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "preserved_original_actions": 67,
+      "maximum_ankle_reach_projection_m": 0.006175172302242519,
+      "saved_checks": [
+        {
+          "clip": "Idle",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Idle_2",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Idle_Headlow",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Walk",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Gallop",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Eating",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "Death",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true
+          }
+        },
+        {
+          "clip": "LieDown",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true,
+            "approved_motion_exact": true
+          }
+        },
+        {
+          "clip": "LyingIdle",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true,
+            "approved_motion_exact": true
+          }
+        },
+        {
+          "clip": "Rise",
+          "checks": {
+            "range_preserved": true,
+            "floor": true,
+            "native_lengths": true,
+            "unit_scales": true,
+            "rotation_improved_or_preserved": true,
+            "skin_stretch_not_regressed": true,
+            "arrow_floor": true,
+            "approved_motion_exact": true
+          }
+        }
+      ],
+      "saved_measurements": [
+        {
+          "version": "baseline",
+          "clip": "Idle",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 7.145184993130338,
+            "LegFL2": 1.2130358397182421,
+            "LegFL3": 7.610994607325399,
+            "LegFLAnkle": 6.995535660503625,
+            "LegFR1": 0.05595291023658669,
+            "LegFR2": 0.05595291023658669,
+            "LegFR3": 0.05595291023658669,
+            "LegFRAnkle": 0.05595291023658669
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -5.729838609695435,
+            "R": -2.0052552223205566
+          },
+          "skin_floor_m": 0.0009999567899357832,
+          "edge_stretch_p95": 1.0140140574677425,
+          "foreleg_stretch_max": 5.138120426688167,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.168941904652199e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Idle_2",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.46646104180607556,
+            "LegFL2": 0.14803749444005213,
+            "LegFL3": 0.23069979563490706,
+            "LegFLAnkle": 0.23069979563490706,
+            "LegFR1": 0.46813595451779033,
+            "LegFR2": 0.14803749444005213,
+            "LegFR3": 0.23069979563490706,
+            "LegFRAnkle": 0.290739925177646
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.09674906730651855,
+            "R": -0.09674191474914551
+          },
+          "skin_floor_m": 0.0009999846333222442,
+          "edge_stretch_p95": 1.0207159745104966,
+          "foreleg_stretch_max": 1.437136406953912,
+          "scale_error": 1.1920928955078125e-06,
+          "native_length_error_m": 4.0196551478103936e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Idle_Headlow",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 6.476308341814421,
+            "LegFL2": 1.5034686944189897,
+            "LegFL3": 6.290827801891271,
+            "LegFLAnkle": 5.90680093269826,
+            "LegFR1": 0.5482248361962221,
+            "LegFR2": 0.2502290688861673,
+            "LegFR3": 0.4073435455705108,
+            "LegFRAnkle": 0.29870688211562374
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -4.426757097244263,
+            "R": -1.7505061626434326
+          },
+          "skin_floor_m": 0.0009999495303002724,
+          "edge_stretch_p95": 1.0612815289511641,
+          "foreleg_stretch_max": 4.9039191789756345,
+          "scale_error": 1.1920928955078125e-06,
+          "native_length_error_m": 4.6633215361056665e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Walk",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            36.0
+          ],
+          "eighth_samples": 281,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 7.865665303318617,
+            "LegFL2": 0.9962163715427019,
+            "LegFL3": 7.509465269268711,
+            "LegFLAnkle": 7.398716829399816,
+            "LegFR1": 5.378089274312441,
+            "LegFR2": 2.433836527803837,
+            "LegFR3": 5.267769817430563,
+            "LegFRAnkle": 5.809224009992067
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -3.941502571105957,
+            "R": -3.80035400390625
+          },
+          "skin_floor_m": 0.000999920772071991,
+          "edge_stretch_p95": 1.1074611541002173,
+          "foreleg_stretch_max": 6.569620956279444,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.860193956983943e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Gallop",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            17.0
+          ],
+          "eighth_samples": 129,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 10.222572193946359,
+            "LegFL2": 3.2366823597936087,
+            "LegFL3": 9.850108514752243,
+            "LegFLAnkle": 10.463761700883365,
+            "LegFR1": 10.38285376442016,
+            "LegFR2": 3.1264579749752683,
+            "LegFR3": 8.493892952273917,
+            "LegFRAnkle": 10.599063686613322
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -12.558088302612305,
+            "R": -10.180463790893555
+          },
+          "skin_floor_m": 0.0009999494759362765,
+          "edge_stretch_p95": 1.2184559359800464,
+          "foreleg_stretch_max": 7.731790716630062,
+          "scale_error": 1.1920928955078125e-06,
+          "native_length_error_m": 8.105762133511207e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Eating",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            364.0
+          ],
+          "eighth_samples": 2905,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 3.3117523920804617,
+            "LegFL2": 1.6012832476092802,
+            "LegFL3": 0.9946438012944726,
+            "LegFLAnkle": 0.9946438012944726,
+            "LegFR1": 3.3126977276266505,
+            "LegFR2": 1.6003053487206023,
+            "LegFR3": 0.9946438012944726,
+            "LegFRAnkle": 0.9962163715427019
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.0963404178619385,
+            "R": -1.0963404178619385
+          },
+          "skin_floor_m": 0.0009999293680148097,
+          "edge_stretch_p95": 1.1882259405430795,
+          "foreleg_stretch_max": 3.4565273153530387,
+          "scale_error": 1.6689300537109375e-06,
+          "native_length_error_m": 6.556936090059319e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Death",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            34.0
+          ],
+          "eighth_samples": 265,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 6.767122283488824,
+            "LegFL2": 2.109610317451075,
+            "LegFL3": 5.7329727879524,
+            "LegFLAnkle": 4.6903695919795565,
+            "LegFR1": 4.12862296577042,
+            "LegFR2": 1.6418291654416222,
+            "LegFR3": 6.049053978517833,
+            "LegFRAnkle": 5.482766095791363
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.299283504486084,
+            "R": -1.1732268333435059
+          },
+          "skin_floor_m": 0.0009999451779108964,
+          "edge_stretch_p95": 1.1542017554991086,
+          "foreleg_stretch_max": 6.91196463842604,
+          "scale_error": 1.0728836059570312e-06,
+          "native_length_error_m": 5.545878690927622e-07,
+          "arrow_floor_m": 0.49680233001708984
+        },
+        {
+          "version": "baseline",
+          "clip": "LieDown",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.20935664693525957,
+            "LegFL2": 0.306466799236199,
+            "LegFL3": 0.3262588349221792,
+            "LegFLAnkle": 0.32385098612569774,
+            "LegFR1": 0.20558414508377434,
+            "LegFR2": 0.306466799236199,
+            "LegFR3": 0.3262588349221792,
+            "LegFRAnkle": 0.3262588349221792
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.17619609832763672,
+            "R": -0.1762247085571289
+          },
+          "skin_floor_m": 0.001999940750520901,
+          "edge_stretch_p95": 1.2792953952288475,
+          "foreleg_stretch_max": 2.6725961154531825,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 5.029235880673317e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "LyingIdle",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.05595291023658669,
+            "LegFL2": 0.05595291023658669,
+            "LegFL3": 0.15825874002676765,
+            "LegFLAnkle": 0.15825874002676765,
+            "LegFR1": 0.03956468205889273,
+            "LegFR2": 0.06852804019207596,
+            "LegFR3": 0.15323336536774143,
+            "LegFRAnkle": 0.15323336536774143
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.00015735626220703125,
+            "R": -0.00021457672119140625
+          },
+          "skin_floor_m": 0.00826400388263826,
+          "edge_stretch_p95": 1.2821403975779329,
+          "foreleg_stretch_max": 2.680369337501293,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.597075368364614e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "baseline",
+          "clip": "Rise",
+          "scene_sha256": "6162894c50e6d71f0eb2634bb5531f9a36888d7f773d26bef372022910c48d12",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.20935664693525957,
+            "LegFL2": 0.306466799236199,
+            "LegFL3": 0.3262588349221792,
+            "LegFLAnkle": 0.32385098612569774,
+            "LegFR1": 0.20558414508377434,
+            "LegFR2": 0.306466799236199,
+            "LegFR3": 0.3262588349221792,
+            "LegFRAnkle": 0.3262588349221792
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.18984317779541016,
+            "R": -0.18982887268066406
+          },
+          "skin_floor_m": 0.001999940750520901,
+          "edge_stretch_p95": 1.2792953952288475,
+          "foreleg_stretch_max": 2.6725961154531825,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 5.029235880673317e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Idle",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.49098516538744236,
+            "LegFL2": 1.356216881466927,
+            "LegFL3": 1.3977119001871847,
+            "LegFLAnkle": 0,
+            "LegFR1": 0.05595291023658669,
+            "LegFR2": 0.05595291023658669,
+            "LegFR3": 0.05595291023658669,
+            "LegFRAnkle": 0
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.6507861614227295,
+            "R": -0.0008404254913330078
+          },
+          "skin_floor_m": 0.0009999994880947397,
+          "edge_stretch_p95": 1.011142214158899,
+          "foreleg_stretch_max": 1.361163463568047,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.674518071528543e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Idle_2",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.06852804019207596,
+            "LegFL2": 0.08846932034957805,
+            "LegFL3": 0.11190582380822714,
+            "LegFLAnkle": 0,
+            "LegFR1": 0.05595291023658669,
+            "LegFR2": 0.20935664693525957,
+            "LegFR3": 0.22728183080315315,
+            "LegFRAnkle": 0
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.21410107612609863,
+            "R": -0.2141404151916504
+          },
+          "skin_floor_m": 0.00099999850144087,
+          "edge_stretch_p95": 1.015675655658584,
+          "foreleg_stretch_max": 1.0893192504656561,
+          "scale_error": 1.1920928955078125e-06,
+          "native_length_error_m": 4.3311576645413126e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Idle_Headlow",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.6620446762930934,
+            "LegFL2": 0.8336814164718924,
+            "LegFL3": 1.9924515670083665,
+            "LegFLAnkle": 0.4441127303848266,
+            "LegFR1": 0.03956468205889273,
+            "LegFR2": 0.15825874002676765,
+            "LegFR3": 0.1251145157995564,
+            "LegFRAnkle": 0
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.619492769241333,
+            "R": -0.30185937881469727
+          },
+          "skin_floor_m": 0.000999991226335331,
+          "edge_stretch_p95": 1.0475339592158723,
+          "foreleg_stretch_max": 1.4679154914243822,
+          "scale_error": 1.1920928955078125e-06,
+          "native_length_error_m": 4.447788233798287e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Walk",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            36.0
+          ],
+          "eighth_samples": 281,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.5352215822268224,
+            "LegFL2": 1.239839704923348,
+            "LegFL3": 1.0799096484957666,
+            "LegFLAnkle": 1.4144117702787153,
+            "LegFR1": 0.5664806121485338,
+            "LegFR2": 1.2611209014346683,
+            "LegFR3": 0.9117086682062551,
+            "LegFRAnkle": 1.502427135416442
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.3722717761993408,
+            "R": -1.0476422309875488
+          },
+          "skin_floor_m": 0.0009999913219728845,
+          "edge_stretch_p95": 1.0733560915528155,
+          "foreleg_stretch_max": 1.771958500037373,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.498172640856442e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Gallop",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            17.0
+          ],
+          "eighth_samples": 129,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 3.542892716771059,
+            "LegFL2": 4.654176035565324,
+            "LegFL3": 3.3572946543582742,
+            "LegFLAnkle": 1.2917800700682813,
+            "LegFR1": 2.5045285878279078,
+            "LegFR2": 3.742115157780834,
+            "LegFR3": 3.7452517261489784,
+            "LegFRAnkle": 1.2911740208956333
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -3.5826194286346436,
+            "R": -3.940415382385254
+          },
+          "skin_floor_m": 0.0009999840303373114,
+          "edge_stretch_p95": 1.133563951170533,
+          "foreleg_stretch_max": 2.6735867551841133,
+          "scale_error": 1.1920928955078125e-06,
+          "native_length_error_m": 7.368993854688988e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Eating",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            364.0
+          ],
+          "eighth_samples": 2905,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.1251145157995564,
+            "LegFL2": 0.05595291023658669,
+            "LegFL3": 0.05595291023658669,
+            "LegFLAnkle": 0,
+            "LegFR1": 0.1251145157995564,
+            "LegFR2": 0.05595291023658669,
+            "LegFR3": 0.05595291023658669,
+            "LegFRAnkle": 0
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.652534008026123,
+            "R": -1.6525804996490479
+          },
+          "skin_floor_m": 0.0009999918588069062,
+          "edge_stretch_p95": 1.1804374569657774,
+          "foreleg_stretch_max": 2.261406655823086,
+          "scale_error": 1.6689300537109375e-06,
+          "native_length_error_m": 5.474137404751814e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Death",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            34.0
+          ],
+          "eighth_samples": 265,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 2.516065688702169,
+            "LegFL2": 1.9475544651245,
+            "LegFL3": 2.0883546037104606,
+            "LegFLAnkle": 2.1872123295877444,
+            "LegFR1": 2.07406312501457,
+            "LegFR2": 1.7565286668193942,
+            "LegFR3": 2.283848872347045,
+            "LegFRAnkle": 1.9731083550468322
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -1.6957247257232666,
+            "R": -1.448357105255127
+          },
+          "skin_floor_m": 0.00099996608603925,
+          "edge_stretch_p95": 1.153167872908697,
+          "foreleg_stretch_max": 6.91196463842604,
+          "scale_error": 1.0728836059570312e-06,
+          "native_length_error_m": 5.631339492772975e-07,
+          "arrow_floor_m": 0.49606895446777344
+        },
+        {
+          "version": "candidate",
+          "clip": "LieDown",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.20935664693525957,
+            "LegFL2": 0.306466799236199,
+            "LegFL3": 0.3262588349221792,
+            "LegFLAnkle": 0.32385098612569774,
+            "LegFR1": 0.20558414508377434,
+            "LegFR2": 0.306466799236199,
+            "LegFR3": 0.3262588349221792,
+            "LegFRAnkle": 0.3262588349221792
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.17619609832763672,
+            "R": -0.1762247085571289
+          },
+          "skin_floor_m": 0.001999940750520901,
+          "edge_stretch_p95": 1.2792953952288475,
+          "foreleg_stretch_max": 2.6725961154531825,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 5.029235880673317e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "LyingIdle",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.05595291023658669,
+            "LegFL2": 0.05595291023658669,
+            "LegFL3": 0.15825874002676765,
+            "LegFLAnkle": 0.15825874002676765,
+            "LegFR1": 0.03956468205889273,
+            "LegFR2": 0.06852804019207596,
+            "LegFR3": 0.15323336536774143,
+            "LegFRAnkle": 0.15323336536774143
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.00015735626220703125,
+            "R": -0.00021457672119140625
+          },
+          "skin_floor_m": 0.00826400388263826,
+          "edge_stretch_p95": 1.2821403975779329,
+          "foreleg_stretch_max": 2.680369337501293,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 4.597075368364614e-07,
+          "arrow_floor_m": null
+        },
+        {
+          "version": "candidate",
+          "clip": "Rise",
+          "scene_sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+          "frame_range": [
+            1.0,
+            101.0
+          ],
+          "eighth_samples": 801,
+          "max_eighth_rotation_deg": {
+            "LegFL1": 0.20935664693525957,
+            "LegFL2": 0.306466799236199,
+            "LegFL3": 0.3262588349221792,
+            "LegFLAnkle": 0.32385098612569774,
+            "LegFR1": 0.20558414508377434,
+            "LegFR2": 0.306466799236199,
+            "LegFR3": 0.3262588349221792,
+            "LegFRAnkle": 0.3262588349221792
+          },
+          "max_downward_ankle_speed_m_s": {
+            "L": -0.18984317779541016,
+            "R": -0.18982887268066406
+          },
+          "skin_floor_m": 0.001999940750520901,
+          "edge_stretch_p95": 1.2792953952288475,
+          "foreleg_stretch_max": 2.6725961154531825,
+          "scale_error": 1.3113021850585938e-06,
+          "native_length_error_m": 5.029235880673317e-07,
+          "arrow_floor_m": null
+        }
+      ],
+      "receipt_sha256": {
+        "work/deer_leg_timing_r2/stag/candidate_v3/candidate_report.json": "d63e57ef7895703e3e10f7c0603ac47424d7cc9d5c9a37468e395643be11d674",
+        "work/deer_leg_timing_r2/stag/candidate_v3/all_clips.json": "b6d67567f23ef4934630b38ea4d5ded85e284267bf385277c086c7ec0c624e02",
+        "work/deer_leg_timing_r2/stag/candidate_v3/saved_audit.json": "0ed7c44d03b2d8c508faa312522bac276c7b66eee4e286aa786b19be88f04583",
+        "work/deer_leg_timing_r2/stag/candidate_v3/render_full/manifest.json": "68f8db591247b63fe0ddac9ee8ab385d100269d0263a59d074e20835768e989a"
+      }
+    }
+  ],
+  "changed_clips": 16,
+  "retained_clips": [
+    {
+      "animal": "boarattack",
+      "clip": "Attack",
+      "video_sha256": "1a4da863e573a1f207b75d4fcd0b9769a3e989d8f12932e5f58146adc9c8d786"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Idle",
+      "video_sha256": "6844e9015f12522254a769658927a2ac9fb79888a58ab857ce22675e4311f58e"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Idle_2",
+      "video_sha256": "57ea5d8f7aaf25a50410bdf841f5d0fff72a31e3d85d6b843e7989efe9bbe1d0"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Idle_Headlow",
+      "video_sha256": "2b55390a06e8317326906d2a96d825812189759976b791b28c9e8a0f28f56390"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Walk",
+      "video_sha256": "c682bcd6783779c9cdc3195bf773a5d31d05c122d7eae962241670b983c0e9a1"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Gallop",
+      "video_sha256": "934b8854bb60c803b3ba54afb0ed3243287a25fe8826db8942800303454e4615"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Eating",
+      "video_sha256": "2a94cc2728551db7433c61401244ae9fdc0dba20c1120bb98f7dd387c656969c"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Death",
+      "video_sha256": "23ad389a677884cb3c2e363ef556efd15d4da759311464af1ecb6486fa97f540"
+    },
+    {
+      "animal": "fawn",
+      "clip": "LieDown",
+      "video_sha256": "9c60e5a5d6a7f7c877b13c501d60bc05fb05bd113c40ce90acaacfbc5fe9d37e"
+    },
+    {
+      "animal": "fawn",
+      "clip": "LyingIdle",
+      "video_sha256": "bfa28f2a51d8317dea4515313a6e04ae9600f794d6e2f875e5aeb3c355b91057"
+    },
+    {
+      "animal": "fawn",
+      "clip": "Rise",
+      "video_sha256": "e913b041b28a1a731924e94e67559c6d65f2fbc550677eb5e36fb1035fcf67f1"
+    },
+    {
+      "animal": "fawn",
+      "clip": "ArrowDeath",
+      "video_sha256": "2e2d04f3b17963192301109bac14d0818baa2cd54aeaac06f3c12e638109a01e"
+    },
+    {
+      "animal": "bear",
+      "clip": "StandIdle",
+      "video_sha256": "f773dfe09d24eba9d4b4e2f9715126ed1ae72436f6e395d19811eeb64ef8adb5"
+    },
+    {
+      "animal": "bear",
+      "clip": "LookAround",
+      "video_sha256": "3d1f0065941c039261e09f0bf28f32fe902dcf1a1dc001165b0d1952cf6303d5"
+    },
+    {
+      "animal": "bear",
+      "clip": "LookAround2",
+      "video_sha256": "7b0bdcc50064b24ad85641282696b64656b208df330154cb7114dbac0579d903"
+    },
+    {
+      "animal": "bear",
+      "clip": "Walk",
+      "video_sha256": "d16ecdc69e1ba4a759baeef2ef8f7bb4fb31cd71163f7984a03db48a3d098330"
+    },
+    {
+      "animal": "bear",
+      "clip": "Run",
+      "video_sha256": "5eb1aeaf4bc9f2bbe700dda87bec9af5ea8f227f3d794b8dfa2bc785ff44bb41"
+    },
+    {
+      "animal": "bear",
+      "clip": "Feeding",
+      "video_sha256": "7098f63c8d3e69f41ae5117992c86c2f6470bc67c1af91097f80ee9189541bc2"
+    },
+    {
+      "animal": "bear",
+      "clip": "AttackHigh",
+      "video_sha256": "65469f346d1e104e1bb56c2725f98e27457be7e75454fc1d5ee6d4742a2f0f58"
+    },
+    {
+      "animal": "bear",
+      "clip": "AttackLow",
+      "video_sha256": "3d5ca12c01b3a0c2e5641023696200ffb35f8ced0ca38776d6f7d9d16edd0817"
+    },
+    {
+      "animal": "bear",
+      "clip": "SitDown",
+      "video_sha256": "9d0475f967aed967ff82887cf6e5642f5140df857b5d3462085cf6e212bf9565"
+    },
+    {
+      "animal": "bear",
+      "clip": "SittingIdle",
+      "video_sha256": "1f7d2e6a3ee37a360841c27c089ad7d5ed447167f641576841dae490d8cd1610"
+    },
+    {
+      "animal": "bear",
+      "clip": "SitRise",
+      "video_sha256": "ff9dfc100af63b46c1ceebcd6942c01717d54e291b2f3de89749bf5e20e5cdd4"
+    },
+    {
+      "animal": "bear",
+      "clip": "LieDown",
+      "video_sha256": "f6312780938ad5a40f77eeff7f16d127077ea95971d1b05bf428952de921e251"
+    },
+    {
+      "animal": "bear",
+      "clip": "LyingIdle",
+      "video_sha256": "722882d4d8e058baafc6b6ed677b8f9b3a9edeea64de949f8ae19f6ca3206c5e"
+    },
+    {
+      "animal": "bear",
+      "clip": "Rise",
+      "video_sha256": "1b9e0eb28be740b6129e8832cf90f34484ec9d15abbdbde337f1ff28c0a140a6"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Eating",
+      "video_sha256": "b59ca4d1ed22e242372707f01696ac0dacf9dd1a89c3ef8006846ab71c0192d8"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Idle",
+      "video_sha256": "ae17d4553a8f589084e10c355ccd83210c98af4c3dad248c2dc35cc4349d15ce"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Idle_2",
+      "video_sha256": "029295b13d80ccfd3ac2b74c2c954feef4bb38001e934dc8b9df5497eb8944c5"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Idle_2_Headlow",
+      "video_sha256": "7ba8dec0c49a9c866fa7caf94e7534ca80e20db68b8dd5ccc89f91a28abdf3fa"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Walk",
+      "video_sha256": "310fd6c3f907abaa5efed8269d1a277e425fa75fc9a29e83c4e3ec66c98cc24c"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Gallop",
+      "video_sha256": "9284a8828d0bb01840a427fc5e979ad30d369044a6f35a8f528f1024bc06bfbe"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Attack",
+      "video_sha256": "83987e87c79b607fe4d6a3f2a796a968fd447b261438c509263823f08d5b4da1"
+    },
+    {
+      "animal": "boar",
+      "clip": "StandIdle",
+      "video_sha256": "f3f6b6e69821fd0f02abfdec42d01c61b83eb1e356b1d30a85260f0d23951e86"
+    },
+    {
+      "animal": "boar",
+      "clip": "Walk",
+      "video_sha256": "b4c0ab57d5803e8379d25329dd841123932bc858f08eb86b1ec7083e8b9fdc1f"
+    },
+    {
+      "animal": "boar",
+      "clip": "Run",
+      "video_sha256": "02953960442bfa73df937d10c7703a3a6c4ab078207aa618d740c0fd9505faae"
+    },
+    {
+      "animal": "boar",
+      "clip": "AlertIdle",
+      "video_sha256": "aff9c66538678df2c765154b0cde691990e2a08161b71197afc60d8897f992fc"
+    },
+    {
+      "animal": "boar",
+      "clip": "Feeding",
+      "video_sha256": "50c52a1db83142a644b02fdba832e17b808a1be7bb1e2e8effc894db0b149dc7"
+    },
+    {
+      "animal": "boar",
+      "clip": "Sniffing",
+      "video_sha256": "bb72f4e9fa0e14dac9140dea10f0690625e7c9799fa85d2c3a02e6509549d2b6"
+    },
+    {
+      "animal": "wolf",
+      "clip": "LieDown",
+      "video_sha256": "c172ad85f5bad7032703bc2998155582c7fc66a53735ed4092fab09548e8b2dc"
+    },
+    {
+      "animal": "wolf",
+      "clip": "LyingIdle",
+      "video_sha256": "a2846a4a150b7c277693052a1d72f4736f996b72bf56daca1b559b1d2f27b513"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Rise",
+      "video_sha256": "1fdff88de6f2d5d8b6bf69b7e006eaf9187be53654d910cfa82c00a417a43a90"
+    },
+    {
+      "animal": "deer",
+      "clip": "LieDown",
+      "video_sha256": "581af944c66279cf28614820a4f629c58fb1c1f5174194fb8e8728674586cd9c"
+    },
+    {
+      "animal": "deer",
+      "clip": "LyingIdle",
+      "video_sha256": "2777408bc91d918bb86e9474934dd2f055afacc192ec80e7aca75db62b6db5e0"
+    },
+    {
+      "animal": "deer",
+      "clip": "Rise",
+      "video_sha256": "c29df9f13a901328a292f697bff5f3da2f4419f143c47b5d35ab09125eeb39fc"
+    },
+    {
+      "animal": "stag",
+      "clip": "LieDown",
+      "video_sha256": "f68be774119b54470b74c4c38089321db5327946d483dd8cc6e87940d714d3bd"
+    },
+    {
+      "animal": "stag",
+      "clip": "LyingIdle",
+      "video_sha256": "29c1f881355316e4a7d6ada786a33955864e048a9b27aeb42f441a147d36c964"
+    },
+    {
+      "animal": "stag",
+      "clip": "Rise",
+      "video_sha256": "9679a1e3af960cf7bb50d851c36c7262e33c950b3899069f7c220da415796f2d"
+    },
+    {
+      "animal": "boar",
+      "clip": "RestCycle",
+      "video_sha256": "cf6e3c2622df68ea83cac65ebc7286559ff739ca0df0dfe7b75477cedfaeec5c"
+    },
+    {
+      "animal": "wolf",
+      "clip": "SitDown",
+      "video_sha256": "dad74907f50fe85cf943c8ed3527ecd9bf988fe5a345b31f75054e0b02a0d206"
+    },
+    {
+      "animal": "wolf",
+      "clip": "SittingIdle",
+      "video_sha256": "76cf31ff53470868fdc256508ab1149e05495f8e07ad1ae6fa6ff97d29959c52"
+    },
+    {
+      "animal": "wolf",
+      "clip": "SitRise",
+      "video_sha256": "baadba69e1059222a8d561570bb0075707361d31addc110dbb8b82f981128fdd"
+    },
+    {
+      "animal": "wolf",
+      "clip": "Death",
+      "video_sha256": "a940d171d1c5f56010e226923748f7b5b3b62d54bac24dc868ec1f3392a61d37"
+    },
+    {
+      "animal": "wolf",
+      "clip": "ArrowDeath",
+      "video_sha256": "b2e3f16d2f49ebf1949b3d540ef03b7ed3faf6773580001b86fbc1e6c6ceaac2"
+    },
+    {
+      "animal": "bear",
+      "clip": "Death",
+      "video_sha256": "7ae1a188261dcc22be13d30da90d0e0bd99c3f6a3d75f1bd376473952ee89cb9"
+    },
+    {
+      "animal": "bear",
+      "clip": "ArrowDeath",
+      "video_sha256": "ff83667a764255c7d5e052b7257ed3f18eeb66c49d355ea456a3d72cdee6a4da"
+    },
+    {
+      "animal": "boar",
+      "clip": "Death",
+      "video_sha256": "cbc41e18a787d28e483194007bdf4541c7230f7fb6ef8ba6382d1e6e5e2cfb7e"
+    },
+    {
+      "animal": "boar",
+      "clip": "ArrowDeath",
+      "video_sha256": "fed59ced984fe3ff11e939bf9b4ccff9bb1df48a38d6ba06fa2887382ff4fd0f"
+    }
+  ],
+  "approved_rest_inputs_preserved": [
+    {
+      "path": "work/deer_rest_r4/deer_rest_r4.blend",
+      "sha256": "87778d4c7bf17b226514ed2e8fab1b3587cf178c59dfde2ccaac366d3845090a",
+      "bytes": 28301056
+    },
+    {
+      "path": "work/stag_rest_r4/stag_rest_r4.blend",
+      "sha256": "2737b91732fa300cd9cd69afcfe27d1fdc5eff00c74764b28dc75ac38a40d34c",
+      "bytes": 32540720
+    },
+    {
+      "path": "Downloads/Byzantine Animal Review R2/deer_rest_r4/rest_cycle_two_views.gif",
+      "sha256": "e7c190454ac9c63675b7744e0e734c68f2719d6054ec1e5eaf234443ce41694e",
+      "bytes": 31824468
+    },
+    {
+      "path": "Downloads/Byzantine Animal Review R2/stag_rest_r4/rest_cycle_two_views.gif",
+      "sha256": "2ca97633457aa9d637d21e17574d73aa6837c1ea048b0d92f82a8cfc2ab4c5c4",
+      "bytes": 36330247
+    }
+  ],
+  "previous_r3_author_approval": {
+    "author_words": "Good, keep going and fix the same issue in the rest of the deer and stag animations, then update the review app so I can see them all.",
+    "scope": "Previously shown R3 adult deer Idle/Walk accepted; extension authorized. New R2 clips and game integration require review.",
+    "shown_review_receipt_sha256": "82a6a9ef5fc6fc5f20c41fa552c2f28ba6d5dd75a2eae7a0ec6c410c5aa23b44",
+    "shown_videos": [
+      {
+        "clip": "Idle",
+        "video": "idle.mp4",
+        "sha256": "03fdade5b0988f15d90ff1d81393dff9084efd9faf4713b55ddd4a75ce044da4",
+        "bytes": 541413,
+        "frames": 101,
+        "fps": 30,
+        "seconds": 3.3666666666666667,
+        "poster": "idle_poster.jpg",
+        "phases": "idle_phases.jpg"
+      },
+      {
+        "clip": "Walk",
+        "video": "walk.mp4",
+        "sha256": "e549d569fcd0e2b0ee9979c9181f7f6bcd6a2572a3b2bcef06126d54386d1b67",
+        "bytes": 630644,
+        "frames": 36,
+        "fps": 30,
+        "seconds": 1.2,
+        "poster": "walk_poster.jpg",
+        "phases": "walk_phases.jpg"
+      }
+    ]
+  },
+  "candidate_frame_views": 2754,
+  "all_app_clips": 74,
+  "old_app_preserved_verified": true,
+  "new_app_receipt_sha256": "14250627900022b9bbbee1ed94bba0ed8ad0b2b87dc5b097648eaec4fe4b439c",
+  "package_receipt_sha256": "3244c0aedfff4ca506f6d10b2a17fe5256c493b31970cad80421401137a0614e",
+  "input_sha256": {
+    "tools/deer_leg_timing_r2_audit.py": "3113097978f1939eb944d0e4228c1ba20b8a3df62cc9fe78b21c2e61b8593ccf",
+    "tools/deer_leg_timing_r2_audit_v2.py": "b4a81f1f28e3ee8c8a2234741697a0c53be24827dad66c16e8233c153b8c0dcf",
+    "tools/deer_leg_timing_r2_build.py": "5a309565e3e55b9c608cd7449250b3e3f787535e3f3f5f64989dca23d21790e8",
+    "tools/deer_leg_timing_r2_build_v2.py": "ee437405111f574adf4c9625bdb1cf1f153e68a04b77fa0991288c7498a43691",
+    "tools/deer_leg_timing_r2_build_v3.py": "4cebb7f1113b4d18ee6855387c345a7aa17adb8664641c687aca39ee312997d3",
+    "tools/deer_leg_timing_r2_death.py": "767c15fa9d5f7b0dec52647b31ae45a2ad89f42d89f88a1d1ee29aff6cbebc9d",
+    "tools/deer_leg_timing_r2_death_v2.py": "12fccaf3640e422a329ed517443a95c2391241a1d6daadd12a6b46083f917992",
+    "tools/deer_leg_timing_r2_death_v3.py": "b240e888a83293b41307dfbafe6f6a472243e12809da282b1255511514d73b51",
+    "tools/deer_leg_timing_r2_inspect.py": "87a21076d1c10a4fd7cf24064bb216948ac7252e32e4e8edfa22b684b509c12e",
+    "tools/deer_leg_timing_r2_package.py": "2135d64d2d9cec5e11d0b1e50049ec20bdf653976b55481b97caaaf3b7452551",
+    "tools/deer_leg_timing_r2_package_v2.py": "cc0749766a201eef8fbc9ad333cb3ecd8027578e9c47217a9a417f2080879209",
+    "tools/deer_leg_timing_r2_package_v3.py": "79a92889bf3ff40ac8058919ba1e0dee5ce930827f8e3350abd0d7028d029476",
+    "tools/deer_leg_timing_r2_render.py": "db89af79be35e94471ede9d1834760538dc1002615da5dd7b837b7bff7e7ed04",
+    "tools/deer_leg_timing_r2_render_v2.py": "d92aa912ebcc808497f8c5ef9af29f26733fc197401c9f27ce8757156c2af8b1",
+    "tools/deer_leg_timing_r2_verify.py": "8deeb0fdc2b54bc52edaaccb156ed704b52cf1018db4b723abce98a3a811d9cc",
+    "tools/deer_leg_timing_r2_verify_v2.py": "b445f038a9b266d4cf10110e9a397a73de85435ce1185d67df7f82cbb59a7ee7",
+    "assets_src/deer_demo_r1/DEER_DEMO.fbx": "9471e10d68cd308aafc68c83c821124ef1b47c9b22586f1c1f51090dd8a71037",
+    "assets_src/deer_demo_r1/T_Deer.png": "d50ffaa09d177417cbbacf2883742da5ebbc782a3f2621ada5aa7bac204e86b2",
+    "assets_src/deer_demo_r1/T_Antler.png": "0f7b776dc5513cff9055514299b169440defe38e00c91ff31544495a22d0954e",
+    "assets_src/animals_quaternius/Deer.fbx": "caade87e4a074059f3add41429edc2a0ae7c2359c427d6957a917380953a86f6",
+    "assets_src/animals_quaternius/Stag.fbx": "3c4b6f5491ef07e89e7c66ac0d1fd10e169f400bd622c5558f4def866c7a5fbd"
+  },
+  "limits": "Same-action angular and skin-stretch regression; absolute native-length, unit-scale and floor checks. Original localized folded/hindquarter skin risks remain. Numerical checks are not anatomical or author certification.",
+  "game_changes": false
+}

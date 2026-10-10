@@ -1,0 +1,32 @@
+{
+  "candidate_scene": "work/deer_leg_timing_r1/candidate_v3/deer_foreleg_stable_r3.blend",
+  "candidate_sha256": "3fb61d90aaed30fcb05be63a03e02d6b9e31b2f35d0d7cb9973c0c04408c51da",
+  "package_receipt_sha256": "82a6a9ef5fc6fc5f20c41fa552c2f28ba6d5dd75a2eae7a0ec6c410c5aa23b44",
+  "videos": [
+    {
+      "clip": "Idle",
+      "video": "idle.mp4",
+      "sha256": "03fdade5b0988f15d90ff1d81393dff9084efd9faf4713b55ddd4a75ce044da4",
+      "bytes": 541413,
+      "frames": 101,
+      "fps": 30,
+      "seconds": 3.3666666666666667,
+      "poster": "idle_poster.jpg",
+      "phases": "idle_phases.jpg"
+    },
+    {
+      "clip": "Walk",
+      "video": "walk.mp4",
+      "sha256": "e549d569fcd0e2b0ee9979c9181f7f6bcd6a2572a3b2bcef06126d54386d1b67",
+      "bytes": 630644,
+      "frames": 36,
+      "fps": 30,
+      "seconds": 1.2,
+      "poster": "walk_poster.jpg",
+      "phases": "walk_phases.jpg"
+    }
+  ],
+  "date": "2026-10-10",
+  "author_words": "Good, keep going and fix the same issue in the rest of the deer and stag animations, then update the review app so I can see them all.",
+  "scope": "Shown R3 adult deer Idle/Walk accepted; remaining adult deer/stag correction authorized; new R2 previews still require review, no game integration approval."
+}

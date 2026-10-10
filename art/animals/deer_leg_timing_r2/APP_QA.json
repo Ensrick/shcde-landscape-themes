@@ -1,0 +1,18 @@
+{
+  "scope": "All22 adult deer/stag UI selections tested in background loopback browser; no desktop/game interaction.",
+  "app_receipt_sha256": "14250627900022b9bbbee1ed94bba0ed8ad0b2b87dc5b097648eaec4fe4b439c",
+  "tested": {
+    "clip_selections": 22,
+    "readyState": 4,
+    "media_errors": 0,
+    "console_errors_or_warnings": 0,
+    "frame_step_seconds": [
+      0,
+      0.033333
+    ],
+    "half_speed_rate": 0.5,
+    "playback_started": true
+  },
+  "not_claimed": "Author acceptance or clinical anatomy certification.",
+  "source_notes": "SHA binding, old-hash archive/revision tests and HTTP206/416 range tests passed."
+}
