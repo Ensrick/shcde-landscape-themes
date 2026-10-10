@@ -81,3 +81,13 @@ source actions change. Recompute floor support from actual skin after baking;
 rerun the SAME quarter-frame thresholds without relaxing limits. Saved source,
 pose appearance, support, joins and continuity remain distinct gates. The author
 must still review the complete candidate; no issue is closed or game installed.
+
+## Reproduction cache commit-byte gate
+
+The first scoped art commit dd5e972 normalized the CRLF historical metadata to
+LF because its -text attribute was committed after whole-file blobs were made.
+Git blob SHA2653489e5767fb745dc0910c4d8ff47adb6b3856e77de253c32fd27571133bf1
+therefore failed the pinned source SHA39d2623d94ad8c93c598b9f97f52b9f61e24ae094d47ac0eac4d10c0bb78320d.
+The untouched working source is retained; re-commit that exact cache after the
+attribute is active. Verify actual Git blob bytes, not just working files or
+text diffs. This affects reproduction metadata only, not model/motion output.
