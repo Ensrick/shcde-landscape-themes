@@ -237,3 +237,6 @@ R4/R5/R6 preparation and R6 finalization are original successor recipes under th
 
 R7 frozen successor recipes correct the R6 seated-loop endpoint and retime the complete get-up. Original authoring remains UNDECIDED; no new third-party assets or changed source licences. R6 failed continuity evidence remains preserved.
 R6/R7 real-frame board assembly and continuity diagnostics are original recipes under the same authorship and undecided public licensing.
+## Animal completion R1 — 2026-10-10
+
+Original fawn juvenile-scale/head overlay/torso shader and whole-native-pose boar composite recipes by Astra (ChatGPT Codex), directed by project author. Existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 motion source retained. AnimalMesh boar remains local personal preview only; public release BLOCKED. No new third-party sources. Original public art licence UNDECIDED. Exact frozen recipes registered before use.

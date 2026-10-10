@@ -170,3 +170,7 @@ tools/wolf_sit_r5_*.py text eol=lf
 tools/wolf_sit_r6_*.py text eol=lf
 tools/wolf_sit_r7_*.py text eol=lf
 art/animals/wolf_sit_r1/R4_BASELINE_METADATA.json -text
+# Frozen animal completion review recipes2026-10-10
+tools/animal_completion_r1_*.py text eol=lf
+art/animals/completion_r1/* text eol=lf
+tools/animal_completion_r2_*.py text eol=lf

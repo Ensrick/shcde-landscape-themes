@@ -1,6 +1,6 @@
 # Wildlife animation checklist for Crusader DE
 
-2026-10-09. Scope: grey wolf, deer, stag, brown bear and wild boar.
+2026-10-10. Scope: grey wolf, deer, stag, brown bear and wild boar.
 Parent issue L-28 remains OPEN. Art approval does not mean exported, installed or
 accepted in-game. This is the working checklist for the actual game, not a list
 of every motion supplied by a model download.
@@ -93,11 +93,11 @@ receipts can be superseded by later correction rounds; follow the links below.
 | Lying rest | A R16 | A R4 | A R4 | A R1 | A R1 |
 | Get up | A R16 | A R4 | A R4 | A R1 | A R1 |
 | Grazing / feeding | P; carrier V | P | P | P R2; carrier V | P R2; carrier V |
-| Attack | P | — | — | P R2;2 native clips; carrier V | M; behavior/carrier V |
+| Attack | P | — | — | P R2;2 native clips; carrier V | P completion R1 prototype; behavior/carrier V |
 | Non-arrow death + corpse | P | P | P | P R2 native fall | P R2 separate Pig Death donor probe |
 | Arrow death + corpse | P R1 effects | P R1 effects | P R1 effects | P R1 effects | P R1 effects |
 | Upright sit / native sit coverage | A R7; native request V | — | — | P R2; down/idle/rise; carrier V | V |
-| Juvenile/sex-native artwork coverage | — no native pup evidence | M fawns | V adult/juvenile role | — not established | — not established |
+| Juvenile/sex-native artwork coverage | — no native pup evidence | P fawn R2 full10 actions +arrow; native age V | V adult/juvenile role | — not established | — not established |
 
 Source availability is not completeness: bear has81 native clips at30fps; boar
 has11 at60fps. Boar supplies walk, run, trot, alerted, observing, sniffing,
@@ -152,7 +152,7 @@ and its scope visible, rather than using rest approval to waive technical gates.
 1. Exact carrier/state/facing/alternate/shadow audit, including lion and the boar
    carrier decision. This fixes the real export checklist and frame counts.
 2. Bear/boar native-action R2 author review:12 bear and7 boar complete supplied clips, plus a separate full-body Pig Death boar donor candidate. All5260 displayed frames/views replay-checked; approved rest scenes unchanged.
-3. Author verdict on shown bear attacks/death and boar donor death; genuine boar attack candidate still missing.
+3. Author verdict on shown bear attacks/death and boar donor death; whole-native-motion boar attack prototype now PROPOSED in completion R1/R2; author/native verdict pending.
 4. Author review of all five R1 ordinary/arrow death effects; wolf sitting-slot coverage and fawn art.
 5. Directional exports/native integration, then author in-game QA.
 
@@ -192,3 +192,6 @@ Author requests the same ordinary body motion for arrow deaths, with an arrow st
 ## Wolf complete sitting R7 — proposed2026-10-09
 
 [Case guide](wolf_sit_r1/README.md) and frozen receipt: full134-frame sit-down,152-frame calm seated idle and205-frame get-up at30fps; protected R16 side-rest/body and177 original action curves unchanged. Saved skin/support and1955-sample continuity gates pass under unchanged limits. Complete material review, two full-motion views plus four-angle pilots. R6 continuity failure preserved and corrected in separate R7; no issue closure, sprites/export/native integration or install. Author visual approval and actual native sitting-slot requests/cadence/alternate/shadow/live acceptance remain open.
+## Complete offline review2026-10-10
+
+Downloads/Byzantine Animals Complete Review R2/index.html groups74 complete videos for five adults plus fawn. New fawn R2 actual ground-controller/contact repair, boar native composite attack prototype, wolf whole Eating and consistent darker bear are proposed.5600 newly rendered phase/views,3867 saved quarter samples and six approved source hashes verified; no native integration/export/install or issue closure. All production checkboxes remain unchecked. See [completion review](completion_r1/README.md), exact receipt and retained failure review.

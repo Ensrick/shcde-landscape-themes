@@ -2594,6 +2594,272 @@
           "bytes": 2309
         }
       ]
+    },
+    {
+      "id": "animal_completion_r1_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Isolated juvenile proportions, torso shader spots and whole native boar pose-composite attack recipe; protected original scenes unchanged",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r1_prepare.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r1_prepare.py",
+          "sha256": "13856bea4cdeb3c3f9d8a722a1b8a01f4d1cda9292404591d4369693f51bb93a",
+          "bytes": 9189
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r1_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Complete native-frame render and four-view full-envelope/floor checks for isolated completion candidates; no art pixels edited",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r1_render.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r1_render.py",
+          "sha256": "017e759e7084cd2d382064168e5b83443a4d8b23c5385d426ef13ddba01a82fa",
+          "bytes": 7214
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r1_package",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Portable complete wildlife review assembled only from exact current full-motion GIFs and source PNGs; complete decoded frame counts verified",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r1_package.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r1_package.py",
+          "sha256": "4c1c4afb3a2945da1f94471ecaa583d91a282e143aeee1768b182dc29f97fba1",
+          "bytes": 11223
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r1_package_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Frozen successor: preserve current complete boar rest-cycle media instead of assuming separate clip filenames; lossless source-frame composition/complete video decoding checks",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r1_package_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r1_package_v2.py",
+          "sha256": "abbb32cdd1e2aa4403a315db37a3c75ecc4de834ef27e583e607e4015d53a186",
+          "bytes": 11327
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r1_audit",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Saved wildlife skin quarter-frame, chest-arrow surface and exact original geometry/action preservation audit; retains failed source root bounds",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r1_audit.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r1_audit.py",
+          "sha256": "c0d1512db2e39de3046209f1f01d3836939f88dd194f9ee6633aec40123a56b9",
+          "bytes": 4232
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r1_package_v3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Frozen successor adds every displayed new-source-frame contact sheet to complete decoded wildlife videos; no asset pixels edited",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r1_package_v3.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r1_package_v3.py",
+          "sha256": "14c5f44ab60774a0c877838583e1a514a0f885ace56f4ab3d0f11fb7930188bf",
+          "bytes": 11696
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r1_angles_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Quaternion sign-invariant orientation diagnostic with actual q/-q and180-degree regressions; no motion or acceptance-gate changes",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r1_angles_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r1_angles_v2.py",
+          "sha256": "588a06d19693cbd2bfac4794dbafaa5a97ee90fef2208a3519c35cc47d17e70c",
+          "bytes": 2894
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r2_fawn_ground",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R2 fawn scaled original approved ground-controller preservation; rest/corpse actual-contact gate hardening after retained R1 floating-rest failure",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r2_fawn_ground.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r2_fawn_ground.py",
+          "sha256": "f5d9718c209cbcbe158c5ff6288401db1160ec157096571409371ee206dca6bc",
+          "bytes": 4427
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r2_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Successor complete renderer uses corrected R2 fawn controller and actual rest/corpse contact gate; bear/boar references retained",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r2_render.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r2_render.py",
+          "sha256": "1e0caac07161f4f7586acdceddffd87564d42905f4e7c63e149f6fb1fc7af93c",
+          "bytes": 7540
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r2_package",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Complete wildlife package with corrected R2 grounded fawn instead of retained failed R1; source images untouched",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r2_package.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r2_package.py",
+          "sha256": "b28618c5a9a6a1bc3a08d033e6f2fcc7a52e3b74c73472d39a81c161d4ae241c",
+          "bytes": 11749
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r2_audit",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Reopened R2 saved skin audit adds strict rest/corpse contact and quaternion-sign invariant diagnostics; no source gate relaxation",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r2_audit.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r2_audit.py",
+          "sha256": "81294a64cdbb9c136de1c525bb6dbfb716b24ff7bc564ede45f15f5acbcc53d9",
+          "bytes": 4480
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r2_wolf_feeding_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Current realistic wolf whole-source Feeding render; corrected full-source inventory missing-media coverage without substituting older CC0 geometry",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r2_wolf_feeding_render.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r2_wolf_feeding_render.py",
+          "sha256": "14b0a435a28c0276c9e883cdb605744275931ad341f9a2d28155367157271265",
+          "bytes": 8023
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r2_package_v2",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Full-plan media/manifest existence preflight before mutations; current realistic wolf feeding added; preserve failed partial package and create separate complete R2 preview",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r2_package_v2.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r2_package_v2.py",
+          "sha256": "e015627c57473c4fb92da28336c306fbb834f180c20afd52ffc618e557a65636",
+          "bytes": 12545
+        }
+      ]
+    },
+    {
+      "id": "animal_completion_r2_package_v3",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Anchored full-plan preflight avoids matching its own marker literal; exact generated-file test passes before packaging, missing source refused before mutations",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_completion_r2_package_v3.py"
+      ],
+      "verified_on": "2026-10-10",
+      "files": [
+        {
+          "path": "tools/animal_completion_r2_package_v3.py",
+          "sha256": "a51b0f08fbe7b2d9e14571454f3242e65973df276834a2a15fdaa792f8947231",
+          "bytes": 12584
+        }
+      ]
     }
   ]
 }
