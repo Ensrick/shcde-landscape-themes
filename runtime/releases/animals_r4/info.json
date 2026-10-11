@@ -1,0 +1,7 @@
+{
+  "Name": "Landscape animal palettes",
+  "Author": "Byzantine project",
+  "Version": "0.2.2",
+  "Description": "Correct native animal facing order and64PPU import; troop-process animal rendering. Private author QA; boar disabled.",
+  "GUID": "LandscapeAnimals"
+}

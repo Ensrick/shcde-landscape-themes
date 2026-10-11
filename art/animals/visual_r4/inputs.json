@@ -1,0 +1,156 @@
+{
+  "schema": "animal_native_visual/1",
+  "state": "PROPOSED pilot; no installation",
+  "plan": "work/animal_export_r2/plan.json",
+  "plan_sha256": "5269496f33f33c5b833140dd87039e4a9f65ea29b5899aeb26ea7487bb8acf6f",
+  "project_inputs": {
+    "shcde-byzantine-mod/art/hoplite/game_ready_r50/sprite_config.json": "214a055d59b419c9167f4806f40a2faea2147c2eaf67d8af03ffc315b20fc470",
+    "shcde-byzantine-mod/art/hoplite/sprites/render_sprites.py": "51d45f16ba195982ccfbd5607c2f599cbe12cf5da06223c4889a4169ab1c96a8",
+    "shcde-byzantine-mod/art/hoplite/sprites/finish_sprites.py": "6b78483f57a5dd2406aa04cde0e8829b398d9b9db508df9262296daf9fbe084d"
+  },
+  "troop_renderer": "shcde-byzantine-mod/art/hoplite/sprites/render_sprites.py",
+  "troop_finisher": "shcde-byzantine-mod/art/hoplite/sprites/finish_sprites.py",
+  "config": {
+    "render": {
+      "engine": "CYCLES",
+      "device": "GPU",
+      "samples": 64,
+      "adaptive_sampling": false,
+      "denoise": false,
+      "filter_width": 0.75,
+      "view_transform": "Standard",
+      "look": "None",
+      "mask_view_transform": "Raw",
+      "threads": 2,
+      "seed": 0,
+      "persistent_data": true
+    },
+    "camera": {
+      "elevation_deg": 30.0,
+      "looks_from": "-Y",
+      "distance_m": 30
+    },
+    "shadow": {
+      "source": "WGP:106, VSF:15-24: posed-mesh silhouette projected to (x + 0.035 z, y - 0.09 z), union rasterised at 3x, Lanczos down, black at alpha 149/255.",
+      "shear": [
+        0.035,
+        -0.09
+      ],
+      "alpha": 149,
+      "supersample": 3,
+      "exclude_objects": [
+        "Byzantine_Right_Hand_Spear",
+        "B2_Blood"
+      ],
+      "exclude_note": "the spear per the brief; the deaths' blood pool lies flat on the ground and casts nothing"
+    },
+    "canvas": {
+      "width": 256,
+      "height": 256,
+      "pivot_px": [
+        128,
+        64
+      ]
+    },
+    "ground_z": 0,
+    "lighting": {
+      "preset": "hoplite-b",
+      "target_m": [
+        0,
+        0,
+        1.0
+      ],
+      "presets": {
+        "hoplite-b": {
+          "source": "calibration candidate: as hoplite-a, flatter (less key, more front fill and ambient)",
+          "key": {
+            "offset_m": [
+              -4.6,
+              -2.6,
+              4.8
+            ],
+            "energy_w": 380.0,
+            "size_m": 1.6,
+            "aim": true
+          },
+          "fill": {
+            "offset_m": [
+              -0.4,
+              -5.0,
+              1.4
+            ],
+            "energy_w": 220.0,
+            "size_m": 4.0,
+            "aim": true
+          },
+          "world": {
+            "color": [
+              0.3,
+              0.3,
+              0.3
+            ],
+            "strength": 0.4
+          }
+        }
+      }
+    }
+  },
+  "calibrations": {
+    "deer": {
+      "target": [
+        0.0,
+        0.0,
+        0.6681782618319583
+      ],
+      "ortho": 2.796424714783122,
+      "reference_action": "Walk",
+      "native_height": 67
+    },
+    "stag": {
+      "target": [
+        0.0,
+        0.0,
+        1.0150950617908758
+      ],
+      "ortho": 2.9480553599810917,
+      "reference_action": "Walk",
+      "native_height": 82
+    },
+    "fawn": {
+      "target": [
+        0.0,
+        0.0,
+        0.4014531075008218
+      ],
+      "ortho": 2.2321817540116404,
+      "reference_action": "Walk",
+      "native_height": 50
+    },
+    "wolf": {
+      "target": [
+        0.0,
+        0.0,
+        0.607420589451643
+      ],
+      "ortho": 3.2008064439183683,
+      "reference_action": "Walk",
+      "native_height": 57
+    },
+    "bear": {
+      "target": [
+        0.0,
+        0.0,
+        1.0306999864725785
+      ],
+      "ortho": 3.5325553653118518,
+      "reference_action": "Walk",
+      "native_height": 76
+    }
+  },
+  "native_ppu": 64,
+  "facing": "fixed camera -Y, turntable (3-native_facing)*45 degrees",
+  "source_axes": "accepted animal walk silhouettes face -Y; native0 back-right to3 front to7 back",
+  "scale": "retain R2 per-species native pixels/metre, correct import100->64 separately",
+  "finish": "reuse alpha-preserving finish_body interior sharpening amount.8 and saturation1.1; no outline",
+  "shadow": "reuse projected evaluated mesh triangle union3x, alpha149; no 2D body squash"
+}

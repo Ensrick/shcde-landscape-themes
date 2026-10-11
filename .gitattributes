@@ -225,3 +225,10 @@ tools/hunter_native_r1_preview_v2.py text eol=lf
 tools/hunter_native_r1_preview_v3.py text eol=lf
 tools/hunter_native_r1_preview_v4.py text eol=lf
 tools/audit_wildlife_contract_r2.py text eol=lf
+# R4 recipes and exact byte-pinned troop helper snapshots2026-10-11
+tools/animal_visual_r4*.py text eol=lf
+art/animals/visual_r4/inputs.json -text whitespace=cr-at-eol
+art/animals/visual_r4/troop_helpers/* -text whitespace=cr-at-eol
+runtime/releases/animals_r4/** text eol=lf
+runtime/releases/animals_r4/animals/* -text
+
