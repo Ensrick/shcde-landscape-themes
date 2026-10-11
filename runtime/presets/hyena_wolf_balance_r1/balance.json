@@ -1,0 +1,26 @@
+{
+  "schema": "ByzantineWildlifeBalance/1",
+  "state": "PROPOSED; runtime integration pending, not installed",
+  "author_decision_date": "2026-10-11",
+  "scope": "Byzantine mod balance; applies to hyenas as well as Greek wolves",
+  "profiles": {
+    "hyena": {
+      "native_type_name": "CHIMP_TYPE_HYENA",
+      "maximum_health": 5000,
+      "normal_melee_damage": 50
+    },
+    "wolf": {
+      "maximum_health": 5000,
+      "normal_melee_damage": 50,
+      "other_stats_and_behavior": "SH1DE wolf counterpart"
+    }
+  },
+  "protected": [
+    "Native lions retain their existing health and damage.",
+    "No edits to vanilla game binaries or Unit Stat Editor source/default generator.",
+    "Explicit author custom configs take precedence over this mod baseline.",
+    "These two requested values alone do not override projectile resistance, movement delay or unrelated melee exceptions.",
+    "Do not classify every hyena as a Greek wolf; persistent species/palette identity remains distinct."
+  ],
+  "evidence": "../../../docs/research/animal_native_logic_r2/NATIVE_CONTRACT.json"
+}

@@ -385,3 +385,15 @@ in the Byzantine palette, but are new animals, not camels; native carrier is
 not chosen merely from the replaced GUI entry. Preserve native counterparts on
 mixed maps. Exact decisions/data and pending integration: docs/research/animal_native_logic_r2/README.md.
 
+## Hyenas weakened by this mod — author2026-10-11
+
+Author: "Hyenas should be5000 and50, and we'll make wolves identical in that
+regard as well"; "Part of our mod will be nerfing those hyenas to be weaker
+than lions." Both hyenas and wolves get5000 maximum health and50 normal melee
+as the Byzantine mod baseline; lions keep their existing strength. This
+supersedes any proposal to keep native hyenas at12000/100 while nerfing only
+Greek wolves. Preserve the independent Unit Stat Editor and explicit custom
+configs. The remaining SH1 wolf/bear behavior requirements are unchanged.
+Recorded preset runtime/presets/hyena_wolf_balance_r1; L-28-HYENA stays open
+until runtime installation and verification.
+
