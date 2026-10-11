@@ -86,3 +86,34 @@ actual PLACE/DRAW output. Missing output is unknown/failure, not acceptance.
 Installation pending committed-export RED/GREEN,34 kernel/43 actual bindings,
 unchanged installed art, official dependency check and shared guarded upgrade.
 No issue will be closed on test/build/installation success alone.
+
+
+## Installed candidate, author verification still pending
+
+LandscapeAnimals0.2.1 installed2026-10-11 at13:54:14CDT from
+3e6bda2dec9bc8f366782cdd81500413f7de3641. DLL SHA256
+3dd767d12a339ab81b85ab10e2b1719e880b47447f4c5f2516588666a1b58d87.
+Committed-export baseline RED,21 lifecycle/34 kernel/43 actual bindings GREEN,
+zero-warning build, unchanged7792-key art hashes, official SE currency and
+candidate/whole-install native ABI PASS. Whole27 assemblies,5 existing warnings.
+Shared receipt main runtime/abi/receipts/20261011-135350.json preserves4588
+nonowned files including atlases/configs; four replaced leaves backed up and
+verified against receipt input hashes, all five output hashes read back.
+Local detailed gate evidence work/animal_install_r3/20261011-185329Z.
+Config hash eadbc743e77eeebad1427c2a44c9c0ee9596e39c68862186519688d830b1cad4 unchanged.
+Rollback: main tools/abi/rollback_abi_migration.py --receipt
+runtime/abi/receipts/20261011-135350.json (closed game, shared lock required).
+
+Author next check: select Byzantine and place fresh Gazelles/Hyenas/Lions;
+placed bodies should be deer/stag/wolf/bear. Placement ghost is still native.
+Observe retained appearance after switching dropdown, then saved/reloaded mixed
+map. Fresh-placement activation itself, later AI/hunting/offspring and rendering
+still need live author evidence; tests do not close the incident. No game launch
+or desktop input was performed. Boar remains disabled rather than falsely
+claiming contact-only behavior.
+
+One row-only documentation commit initially refused an already-edited working
+issue row (anchor mismatch), before moving HEAD or touching installed files.
+Restored only that owned row and reran the private-index commit successfully;
+foreign working/index changes preserved. This was a tooling refusal, not a
+passed verification gate. All installation gates then ran from committed source.
