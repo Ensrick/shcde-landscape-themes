@@ -1,0 +1,94 @@
+{
+  "state": "RENDERED for private author QA; boar native adapter withheld",
+  "native_keys": 7792,
+  "atlases": 11,
+  "files_sha256": {
+    "animals_00.png": "402dd6b3aa47639d228a3ef7416c988c87bf23f5a1d8353a53aee46f88ee3ed8",
+    "animals_01.png": "acdd5106c6650b57a29f2debacb32e59b73a574f0838ce3694cfd8e68aa60ed6",
+    "animals_02.png": "01a30673047ee3b3bd212c42c614775ae96406fb10c793c2d9d69edc1da589dd",
+    "animals_03.png": "26df0725ea7d871a92ad614bd631c9fe8e7a7d7fc526f78416054aaa71a39c7e",
+    "animals_04.png": "359bd08f900a83f7e0333276e840c1d1ebff6ec2815e2cab2e090c5a30329841",
+    "animals_05.png": "fa2bacb6c8c9b2463e96e9979cba94a967ebbfc268e7533ea31ccb1e20427523",
+    "animals_06.png": "312c2935186b2fd85430320e4319fe0302a24b2e91e304569dfe92865d63cce7",
+    "animals_07.png": "74d4a92d3924198c872f636918f49bec650fc94426c02f6129b31d4f42ef674f",
+    "animals_08.png": "3c029855a1a3569a6d08b76bbb7448d2504ba26c4073bf16be5c8f16f50e1f43",
+    "animals_09.png": "e000b95b36883c88910395c661204e1a3a157a0513f5c71587836e0b6e81329b",
+    "animals_10.png": "02747bf3a739da1df6d216ad39847279c0db6f7a4bf122b7c83a197ee16a1551",
+    "frames.tsv": "93e9d572d34b4135ec9d9ba4d7ca7152c4957943f2a0ea7cd749de92b27814ec"
+  },
+  "source_plan_sha256": "5269496f33f33c5b833140dd87039e4a9f65ea29b5899aeb26ea7487bb8acf6f",
+  "sources": {
+    "work/bear_inplace_r1/candidate_v2/bear_inplace_r1.blend": "36eb3754194a4e820d3ff80c9c496369315f2248f1aa747e3e2b595089c127de",
+    "work/animal_death_effects_r1/bear_death_effects_r1.blend": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+    "work/animal_death_effects_r1/boar_death_effects_r1.blend": "0b2228b7c460e5dc40569fc4868c1d560b439a3b098de5eeb20e4586c1262c3b",
+    "work/animal_completion_r1/boarattack/boarattack_r1.blend": "4fc35c62b628c0c003a4f195c15692624ec126fd6ab7cf45405fd99dd899196b",
+    "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+    "work/animal_completion_r2/fawn/fawn_ground_r2.blend": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+    "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+    "work/wolf_native_r8/wolf_native_r8.blend": "491f8e137b0405fce748932e5f459b675927ee035a9916643a0603e6bec453ad",
+    "work/animal_death_effects_r1/wolf_death_effects_r1.blend": "8a039c70fe6223b70e55361019cfd706256fed083555fcdcfa5215400ca88293",
+    "work/wolf_sit_r7/wolf_sit_r7.blend": "7da103b5c978ac12e5183106957386bbc6650dbe1e937de44d2f487f813555ed"
+  },
+  "calibrations": {
+    "deer": {
+      "target": [
+        0.0,
+        0.0,
+        0.6681782618319583
+      ],
+      "ortho": 2.796424714783122,
+      "reference_action": "Walk",
+      "native_height": 67
+    },
+    "stag": {
+      "target": [
+        0.0,
+        0.0,
+        1.0150950617908758
+      ],
+      "ortho": 2.9480553599810917,
+      "reference_action": "Walk",
+      "native_height": 82
+    },
+    "fawn": {
+      "target": [
+        0.0,
+        0.0,
+        0.4014531075008218
+      ],
+      "ortho": 2.2321817540116404,
+      "reference_action": "Walk",
+      "native_height": 50
+    },
+    "wolf": {
+      "target": [
+        0.0,
+        0.0,
+        0.607420589451643
+      ],
+      "ortho": 3.2008064439183683,
+      "reference_action": "Walk",
+      "native_height": 57
+    },
+    "bear": {
+      "target": [
+        0.0,
+        0.0,
+        1.0306999864725785
+      ],
+      "ortho": 3.5325553653118518,
+      "reference_action": "Walk",
+      "native_height": 76
+    }
+  },
+  "canvas": 256,
+  "packed_unique_images": 4979,
+  "native_pixel_scale": 128,
+  "resolution": 256,
+  "supersampling": 2,
+  "facings": 8,
+  "native_cadence": "chart-derived exact bands; live cadence validation pending",
+  "body_and_shadow": "Cycles body plus clean silhouette squash=.22 shear=.22 opacity=.27; ground anchored, native single-body draw",
+  "alt": "native lower-body cut preserved at ground anchor",
+  "boar": "art staged separately; no camel conversion or aggressive boar installed"
+}
