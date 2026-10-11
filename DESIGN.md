@@ -372,3 +372,16 @@ Arrow death reuses the same ordinary full-body death action with an embedded arr
 ## Wolf sitting review contract — 2026-10-09
 
 L-28/L-28-ANIM: use whole artist-authored animal motion first; canine retargets require named hock/ankle/paw/toe hierarchy, unchanged original-length skin and all original source actions, separate support/deformation and full-motion continuity gates, complete multi-angle review before export. R7 full sit cycle is PROPOSED; approved R16 side-rest untouched. Frozen art/animals/wolf_sit_r1 evidence retains R1–R6 failures. No runtime or install in this art round.
+## Wildlife species and carry contract — author2026-10-10
+
+Deer/stag are cosmetic native gazelle variants and keep the native type44
+hunting/meat/carry path; both return as the retained deer-on-shoulders artwork.
+The author does not request another carry-art verification. Wolves and bears
+use SH1DE stats AND behavior; hyenas may supply identical defaults only where
+a direct comparison establishes equality. Current audited wolves differ in
+health and melee, so a cosmetic-only hyena reskin is insufficient. Bears take
+the lion slot with bear stats/behavior. Boars replace the camel GUI entry only
+in the Byzantine palette, but are new animals, not camels; native carrier is
+not chosen merely from the replaced GUI entry. Preserve native counterparts on
+mixed maps. Exact decisions/data and pending integration: docs/research/animal_native_logic_r2/README.md.
+

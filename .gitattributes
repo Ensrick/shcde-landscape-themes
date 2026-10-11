@@ -224,3 +224,4 @@ tools/sh1_bear_stats_r1_extract.py text eol=lf
 tools/hunter_native_r1_preview_v2.py text eol=lf
 tools/hunter_native_r1_preview_v3.py text eol=lf
 tools/hunter_native_r1_preview_v4.py text eol=lf
+tools/audit_wildlife_contract_r2.py text eol=lf

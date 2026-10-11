@@ -1,5 +1,11 @@
 # Wildlife native integration R1 — 2026-10-10
 
+**HUNTER SECTION SUPERSEDED by author/native audit R2:** see
+[../animal_native_logic_r2/README.md](../animal_native_logic_r2/README.md). R1
+mislabeled the smaller other-prey/goat carcass as gazelle and proposed an
+unnecessary carry adapter. Native type44 already selects the deer sequence for
+both Greek deer/stag variants. Bear data and pure boar kernel remain valid.
+
 **OBSERVED research / PROPOSED behavior kernel. Not installed.** The author
 accepts the current offline animal art: “Ok, I think everything is all set, we
 just need proper logic in-game.” Exact current 74 media hashes are recorded in
