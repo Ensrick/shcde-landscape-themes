@@ -7,7 +7,9 @@ sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
  p=argparse.ArgumentParser();p.add_argument('--work',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args();a.work=a.work.resolve();a.out=a.out.resolve();a.out.mkdir(parents=True,exist_ok=True)
  plan_path=ROOT/'work/animal_export_r2/plan.json';native_path=ROOT/'work/animal_export_r2/native/native.json'
- plan=json.loads(plan_path.read_bytes());native=json.loads(native_path.read_bytes())['records'];render={}
+ metadata_receipt=json.loads((ROOT/'art/animals/visual_r4/native_metadata_receipt.json').read_bytes());assert sha(native_path)==metadata_receipt['sha256'],'native metadata changed'
+ native_document=json.loads(native_path.read_bytes());assert native_document['source_sha256']==metadata_receipt['resources_sha256'];assert len(native_document['records'])==metadata_receipt['records']
+ plan=json.loads(plan_path.read_bytes());native=native_document['records'];render={}
  receipt_path=a.work/'review.json';review=json.loads(receipt_path.read_bytes());assert review['full'],'full export required'
  assert review['finished_frames']==4504 and len(review['rows'])==4504
  inputs=json.loads((ROOT/'art/animals/visual_r4/inputs.json').read_bytes());assert sha(plan_path)==inputs['plan_sha256'];assert review['inputs_sha256']==sha(ROOT/'art/animals/visual_r4/inputs.json')

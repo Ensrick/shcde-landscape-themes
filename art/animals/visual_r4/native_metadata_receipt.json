@@ -1,0 +1,8 @@
+{
+  "schema": "animal_native_metadata/1",
+  "path": "work/animal_export_r2/native/native.json",
+  "sha256": "a64414c68b99d83d050fa72818cc3072f151396b5223ede65e61023c2c3a78af",
+  "resources_sha256": "9567ebdce10ef16baf12cf49a9cbdfa064d6b159cdbf3b2d180ea6d04c79730a",
+  "records": 6040,
+  "purpose": "Freeze native frame dimensions/pivots/alternate cutoffs before packing; native export source unchanged since R2."
+}

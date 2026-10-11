@@ -1,0 +1,1621 @@
+{
+  "version": 2,
+  "state": "private author QA; native cadence acceptance pending",
+  "jobs": [
+    {
+      "species": "bear",
+      "clip": "Walk",
+      "scene": "work/bear_inplace_r1/candidate_v2/bear_inplace_r1.blend",
+      "sha256": "36eb3754194a4e820d3ff80c9c496369315f2248f1aa747e3e2b595089c127de",
+      "rig": "RigRoot",
+      "action": "INPLACE_Walk",
+      "ground": "REVIEW_GROUND_Walk",
+      "first": 1,
+      "last": 52,
+      "parts": [
+        "sm_3_0_0"
+      ],
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "bear",
+      "clip": "ArrowDeath",
+      "scene": "work/animal_death_effects_r1/bear_death_effects_r1.blend",
+      "sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+      "rig": "RigRoot",
+      "action": "REVIEW_DeathSource",
+      "ground": "REVIEW_GROUND_DeathSource",
+      "first": 1,
+      "last": 42,
+      "parts": [
+        "sm_3_0_0"
+      ],
+      "phases": 24,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "AttackHigh",
+      "scene": "work/animal_death_effects_r1/bear_death_effects_r1.blend",
+      "sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+      "rig": "RigRoot",
+      "action": "REVIEW_AttackHigh",
+      "ground": "REVIEW_GROUND_AttackHigh",
+      "first": 1,
+      "last": 92,
+      "parts": [
+        "sm_3_0_0"
+      ],
+      "phases": 13,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "AttackHigh",
+      "scene": "work/animal_death_effects_r1/bear_death_effects_r1.blend",
+      "sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+      "rig": "RigRoot",
+      "action": "REVIEW_AttackHigh",
+      "ground": "REVIEW_GROUND_AttackHigh",
+      "first": 1,
+      "last": 92,
+      "parts": [
+        "sm_3_0_0"
+      ],
+      "phases": 15,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "Death",
+      "scene": "work/animal_death_effects_r1/bear_death_effects_r1.blend",
+      "sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+      "rig": "RigRoot",
+      "action": "REVIEW_DeathSource",
+      "ground": "REVIEW_GROUND_DeathSource",
+      "first": 1,
+      "last": 42,
+      "parts": [
+        "sm_3_0_0"
+      ],
+      "phases": 16,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "LookAround",
+      "scene": "work/animal_death_effects_r1/bear_death_effects_r1.blend",
+      "sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+      "rig": "RigRoot",
+      "action": "REVIEW_LookAround",
+      "ground": "REVIEW_GROUND_LookAround",
+      "first": 1,
+      "last": 202,
+      "parts": [
+        "sm_3_0_0"
+      ],
+      "phases": 8,
+      "loop": true
+    },
+    {
+      "species": "bear",
+      "clip": "SitDown",
+      "scene": "work/animal_death_effects_r1/bear_death_effects_r1.blend",
+      "sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+      "rig": "RigRoot",
+      "action": "REVIEW_SitDown",
+      "ground": "REVIEW_GROUND_SitDown",
+      "first": 1,
+      "last": 121,
+      "parts": [
+        "sm_3_0_0"
+      ],
+      "phases": 4,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "SittingIdle",
+      "scene": "work/animal_death_effects_r1/bear_death_effects_r1.blend",
+      "sha256": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+      "rig": "RigRoot",
+      "action": "REVIEW_SittingIdle",
+      "ground": "REVIEW_GROUND_SittingIdle",
+      "first": 1,
+      "last": 152,
+      "parts": [
+        "sm_3_0_0"
+      ],
+      "phases": 6,
+      "loop": true
+    },
+    {
+      "species": "bear",
+      "clip": "Run",
+      "scene": "work/bear_inplace_r1/candidate_v2/bear_inplace_r1.blend",
+      "sha256": "36eb3754194a4e820d3ff80c9c496369315f2248f1aa747e3e2b595089c127de",
+      "rig": "RigRoot",
+      "action": "INPLACE_Run",
+      "ground": "REVIEW_GROUND_Run",
+      "first": 1,
+      "last": 18,
+      "parts": [
+        "sm_3_0_0"
+      ],
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "boar",
+      "clip": "Walk",
+      "scene": "work/animal_death_effects_r1/boar_death_effects_r1.blend",
+      "sha256": "0b2228b7c460e5dc40569fc4868c1d560b439a3b098de5eeb20e4586c1262c3b",
+      "rig": "Armature",
+      "action": "REVIEW_Walk",
+      "ground": "REVIEW_GROUND_Walk",
+      "first": 1,
+      "last": 51,
+      "parts": [
+        "_000_SK_Boar_LOD0",
+        "_001_SK_Boar_LOD0"
+      ],
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "boar",
+      "clip": "Attack",
+      "scene": "work/animal_completion_r1/boarattack/boarattack_r1.blend",
+      "sha256": "4fc35c62b628c0c003a4f195c15692624ec126fd6ab7cf45405fd99dd899196b",
+      "rig": "Armature",
+      "action": "COMPLETE_Attack",
+      "ground": "COMPLETE_GROUND_Attack",
+      "first": 1,
+      "last": 109,
+      "parts": [
+        "_000_SK_Boar_LOD0",
+        "_001_SK_Boar_LOD0"
+      ],
+      "phases": 12,
+      "loop": false
+    },
+    {
+      "species": "boar",
+      "clip": "Attack",
+      "scene": "work/animal_completion_r1/boarattack/boarattack_r1.blend",
+      "sha256": "4fc35c62b628c0c003a4f195c15692624ec126fd6ab7cf45405fd99dd899196b",
+      "rig": "Armature",
+      "action": "COMPLETE_Attack",
+      "ground": "COMPLETE_GROUND_Attack",
+      "first": 1,
+      "last": 109,
+      "parts": [
+        "_000_SK_Boar_LOD0",
+        "_001_SK_Boar_LOD0"
+      ],
+      "phases": 16,
+      "loop": false
+    },
+    {
+      "species": "boar",
+      "clip": "AlertIdle",
+      "scene": "work/animal_death_effects_r1/boar_death_effects_r1.blend",
+      "sha256": "0b2228b7c460e5dc40569fc4868c1d560b439a3b098de5eeb20e4586c1262c3b",
+      "rig": "Armature",
+      "action": "REVIEW_AlertIdle",
+      "ground": "REVIEW_GROUND_AlertIdle",
+      "first": 1,
+      "last": 601,
+      "parts": [
+        "_000_SK_Boar_LOD0",
+        "_001_SK_Boar_LOD0"
+      ],
+      "phases": 4,
+      "loop": true
+    },
+    {
+      "species": "boar",
+      "clip": "ArrowDeath",
+      "scene": "work/animal_death_effects_r1/boar_death_effects_r1.blend",
+      "sha256": "0b2228b7c460e5dc40569fc4868c1d560b439a3b098de5eeb20e4586c1262c3b",
+      "rig": "Armature",
+      "action": "PROBE_PIG_DEATH_COMPLETE",
+      "ground": "PROBE_PIG_DEATH_CONTACT",
+      "first": 1,
+      "last": 66,
+      "parts": [
+        "_000_SK_Boar_LOD0",
+        "_001_SK_Boar_LOD0"
+      ],
+      "phases": 26,
+      "loop": false
+    },
+    {
+      "species": "boar",
+      "clip": "Death",
+      "scene": "work/animal_death_effects_r1/boar_death_effects_r1.blend",
+      "sha256": "0b2228b7c460e5dc40569fc4868c1d560b439a3b098de5eeb20e4586c1262c3b",
+      "rig": "Armature",
+      "action": "PROBE_PIG_DEATH_COMPLETE",
+      "ground": "PROBE_PIG_DEATH_CONTACT",
+      "first": 1,
+      "last": 66,
+      "parts": [
+        "_000_SK_Boar_LOD0",
+        "_001_SK_Boar_LOD0"
+      ],
+      "phases": 23,
+      "loop": false
+    },
+    {
+      "species": "boar",
+      "clip": "Run",
+      "scene": "work/animal_death_effects_r1/boar_death_effects_r1.blend",
+      "sha256": "0b2228b7c460e5dc40569fc4868c1d560b439a3b098de5eeb20e4586c1262c3b",
+      "rig": "Armature",
+      "action": "REVIEW_Run",
+      "ground": "REVIEW_GROUND_Run",
+      "first": 1,
+      "last": 33,
+      "parts": [
+        "_000_SK_Boar_LOD0",
+        "_001_SK_Boar_LOD0"
+      ],
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "boar",
+      "clip": "StandIdle",
+      "scene": "work/animal_death_effects_r1/boar_death_effects_r1.blend",
+      "sha256": "0b2228b7c460e5dc40569fc4868c1d560b439a3b098de5eeb20e4586c1262c3b",
+      "rig": "Armature",
+      "action": "REVIEW_StandIdle",
+      "ground": "REVIEW_GROUND_StandIdle",
+      "first": 1,
+      "last": 421,
+      "parts": [
+        "_000_SK_Boar_LOD0",
+        "_001_SK_Boar_LOD0"
+      ],
+      "phases": 5,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "Walk",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Walk",
+      "ground": "FORELEG_GROUND_Walk",
+      "first": 1.0,
+      "last": 36.0,
+      "parts": null,
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "ArrowDeath",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 26.0,
+      "parts": null,
+      "phases": 24,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "ArrowDeath",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 26.0,
+      "parts": null,
+      "phases": 23,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "Death",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 26.0,
+      "parts": null,
+      "phases": 12,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "Death",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 26.0,
+      "parts": null,
+      "phases": 11,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "Death",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 26.0,
+      "parts": null,
+      "phases": 1,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "Eating",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Eating",
+      "ground": "FORELEG_GROUND_Eating",
+      "first": 1.0,
+      "last": 181.0,
+      "parts": null,
+      "phases": 11,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "Gallop",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Gallop",
+      "ground": "FORELEG_GROUND_Gallop",
+      "first": 1.0,
+      "last": 17.0,
+      "parts": null,
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "LieDown",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "NATIVE_LieDown",
+      "ground": "GROUND_LieDown",
+      "first": 1.0,
+      "last": 101.0,
+      "parts": null,
+      "phases": 9,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "LyingIdle",
+      "scene": "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend",
+      "sha256": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+      "rig": "RealisticDeer_TARGET",
+      "action": "NATIVE_LyingIdle",
+      "ground": "GROUND_LyingIdle",
+      "first": 1.0,
+      "last": 101.0,
+      "parts": null,
+      "phases": 4,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "Walk",
+      "scene": "work/animal_completion_r2/fawn/fawn_ground_r2.blend",
+      "sha256": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+      "rig": "RealisticDeer_TARGET",
+      "action": "COMPLETE_Walk",
+      "ground": "COMPLETE_R2_GROUND_Walk",
+      "first": 1,
+      "last": 36,
+      "parts": [
+        "RealisticDeer_BODY"
+      ],
+      "phases": 8,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "ArrowDeath",
+      "scene": "work/animal_completion_r2/fawn/fawn_ground_r2.blend",
+      "sha256": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+      "rig": "RealisticDeer_TARGET",
+      "action": "COMPLETE_Death",
+      "ground": "COMPLETE_R2_GROUND_Death",
+      "first": 1,
+      "last": 26,
+      "parts": [
+        "RealisticDeer_BODY"
+      ],
+      "phases": 23,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "ArrowDeath",
+      "scene": "work/animal_completion_r2/fawn/fawn_ground_r2.blend",
+      "sha256": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+      "rig": "RealisticDeer_TARGET",
+      "action": "COMPLETE_Death",
+      "ground": "COMPLETE_R2_GROUND_Death",
+      "first": 1,
+      "last": 26,
+      "parts": [
+        "RealisticDeer_BODY"
+      ],
+      "phases": 1,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "Death",
+      "scene": "work/animal_completion_r2/fawn/fawn_ground_r2.blend",
+      "sha256": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+      "rig": "RealisticDeer_TARGET",
+      "action": "COMPLETE_Death",
+      "ground": "COMPLETE_R2_GROUND_Death",
+      "first": 1,
+      "last": 26,
+      "parts": [
+        "RealisticDeer_BODY"
+      ],
+      "phases": 9,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "Eating",
+      "scene": "work/animal_completion_r2/fawn/fawn_ground_r2.blend",
+      "sha256": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+      "rig": "RealisticDeer_TARGET",
+      "action": "COMPLETE_Eating",
+      "ground": "COMPLETE_R2_GROUND_Eating",
+      "first": 1,
+      "last": 181,
+      "parts": [
+        "RealisticDeer_BODY"
+      ],
+      "phases": 11,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "Gallop",
+      "scene": "work/animal_completion_r2/fawn/fawn_ground_r2.blend",
+      "sha256": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+      "rig": "RealisticDeer_TARGET",
+      "action": "COMPLETE_Gallop",
+      "ground": "COMPLETE_R2_GROUND_Gallop",
+      "first": 1,
+      "last": 17,
+      "parts": [
+        "RealisticDeer_BODY"
+      ],
+      "phases": 8,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "LieDown",
+      "scene": "work/animal_completion_r2/fawn/fawn_ground_r2.blend",
+      "sha256": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+      "rig": "RealisticDeer_TARGET",
+      "action": "COMPLETE_LieDown",
+      "ground": "COMPLETE_R2_GROUND_LieDown",
+      "first": 1,
+      "last": 101,
+      "parts": [
+        "RealisticDeer_BODY"
+      ],
+      "phases": 8,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "LyingIdle",
+      "scene": "work/animal_completion_r2/fawn/fawn_ground_r2.blend",
+      "sha256": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+      "rig": "RealisticDeer_TARGET",
+      "action": "COMPLETE_LyingIdle",
+      "ground": "COMPLETE_R2_GROUND_LyingIdle",
+      "first": 1,
+      "last": 101,
+      "parts": [
+        "RealisticDeer_BODY"
+      ],
+      "phases": 4,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "LyingIdle",
+      "scene": "work/animal_completion_r2/fawn/fawn_ground_r2.blend",
+      "sha256": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+      "rig": "RealisticDeer_TARGET",
+      "action": "COMPLETE_LyingIdle",
+      "ground": "COMPLETE_R2_GROUND_LyingIdle",
+      "first": 1,
+      "last": 101,
+      "parts": [
+        "RealisticDeer_BODY"
+      ],
+      "phases": 1,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Walk",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Walk",
+      "ground": "FORELEG_GROUND_Walk",
+      "first": 1.0,
+      "last": 36.0,
+      "parts": null,
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "ArrowDeath",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 34.0,
+      "parts": null,
+      "phases": 24,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "ArrowDeath",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 34.0,
+      "parts": null,
+      "phases": 23,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Death",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 34.0,
+      "parts": null,
+      "phases": 12,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Death",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 34.0,
+      "parts": null,
+      "phases": 11,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Death",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Death",
+      "ground": "FORELEG_GROUND_Death",
+      "first": 1.0,
+      "last": 34.0,
+      "parts": null,
+      "phases": 1,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Eating",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Eating",
+      "ground": "FORELEG_GROUND_Eating",
+      "first": 1.0,
+      "last": 364.0,
+      "parts": null,
+      "phases": 11,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "Gallop",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "FORELEG_STABLE_Gallop",
+      "ground": "FORELEG_GROUND_Gallop",
+      "first": 1.0,
+      "last": 17.0,
+      "parts": null,
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "LieDown",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "NATIVE_LieDown",
+      "ground": "GROUND_LieDown",
+      "first": 1.0,
+      "last": 101.0,
+      "parts": null,
+      "phases": 9,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "LyingIdle",
+      "scene": "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend",
+      "sha256": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+      "rig": "RealisticDeer_TARGET",
+      "action": "NATIVE_LyingIdle",
+      "ground": "GROUND_LyingIdle",
+      "first": 1.0,
+      "last": 101.0,
+      "parts": null,
+      "phases": 4,
+      "loop": true
+    },
+    {
+      "species": "wolf",
+      "clip": "Walk",
+      "scene": "work/wolf_native_r8/wolf_native_r8.blend",
+      "sha256": "491f8e137b0405fce748932e5f459b675927ee035a9916643a0603e6bec453ad",
+      "rig": "RealisticWolf_TARGET",
+      "action": "QT_TRANSFER_Walk",
+      "ground": "GROUND_Walk",
+      "first": 1.0,
+      "last": 33.0,
+      "parts": [
+        "RealisticWolf_MESH"
+      ],
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "wolf",
+      "clip": "ArrowDeath",
+      "scene": "work/animal_death_effects_r1/wolf_death_effects_r1.blend",
+      "sha256": "8a039c70fe6223b70e55361019cfd706256fed083555fcdcfa5215400ca88293",
+      "rig": "RealisticWolf_TARGET",
+      "action": "NATIVE_DeathComplete",
+      "ground": "GROUND_DeathComplete",
+      "first": 1,
+      "last": 63,
+      "parts": [
+        "RealisticWolf_MESH"
+      ],
+      "phases": 26,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "Death",
+      "scene": "work/animal_death_effects_r1/wolf_death_effects_r1.blend",
+      "sha256": "8a039c70fe6223b70e55361019cfd706256fed083555fcdcfa5215400ca88293",
+      "rig": "RealisticWolf_TARGET",
+      "action": "NATIVE_DeathComplete",
+      "ground": "GROUND_DeathComplete",
+      "first": 1,
+      "last": 63,
+      "parts": [
+        "RealisticWolf_MESH"
+      ],
+      "phases": 23,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "Attack",
+      "scene": "work/wolf_native_r8/wolf_native_r8.blend",
+      "sha256": "491f8e137b0405fce748932e5f459b675927ee035a9916643a0603e6bec453ad",
+      "rig": "RealisticWolf_TARGET",
+      "action": "QT_TRANSFER_Attack",
+      "ground": "GROUND_Attack",
+      "first": 1.0,
+      "last": 41.0,
+      "parts": [
+        "RealisticWolf_MESH"
+      ],
+      "phases": 12,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "Attack",
+      "scene": "work/wolf_native_r8/wolf_native_r8.blend",
+      "sha256": "491f8e137b0405fce748932e5f459b675927ee035a9916643a0603e6bec453ad",
+      "rig": "RealisticWolf_TARGET",
+      "action": "QT_TRANSFER_Attack",
+      "ground": "GROUND_Attack",
+      "first": 1.0,
+      "last": 41.0,
+      "parts": [
+        "RealisticWolf_MESH"
+      ],
+      "phases": 16,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "Gallop",
+      "scene": "work/wolf_native_r8/wolf_native_r8.blend",
+      "sha256": "491f8e137b0405fce748932e5f459b675927ee035a9916643a0603e6bec453ad",
+      "rig": "RealisticWolf_TARGET",
+      "action": "QT_TRANSFER_Gallop",
+      "ground": "GROUND_Gallop",
+      "first": 1.0,
+      "last": 18.0,
+      "parts": [
+        "RealisticWolf_MESH"
+      ],
+      "phases": 16,
+      "loop": true
+    },
+    {
+      "species": "wolf",
+      "clip": "SitDown",
+      "scene": "work/wolf_sit_r7/wolf_sit_r7.blend",
+      "sha256": "7da103b5c978ac12e5183106957386bbc6650dbe1e937de44d2f487f813555ed",
+      "rig": "RealisticWolf_TARGET",
+      "action": "NATIVE_SitDown",
+      "ground": "GROUND_SitDown",
+      "first": 1,
+      "last": 134,
+      "parts": [
+        "RealisticWolf_MESH"
+      ],
+      "phases": 5,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "SittingIdle",
+      "scene": "work/wolf_sit_r7/wolf_sit_r7.blend",
+      "sha256": "7da103b5c978ac12e5183106957386bbc6650dbe1e937de44d2f487f813555ed",
+      "rig": "RealisticWolf_TARGET",
+      "action": "NATIVE_SittingIdle",
+      "ground": "GROUND_SittingIdle",
+      "first": 1,
+      "last": 152,
+      "parts": [
+        "RealisticWolf_MESH"
+      ],
+      "phases": 4,
+      "loop": true
+    }
+  ],
+  "bands": [
+    {
+      "species": "deer",
+      "clip": "Walk",
+      "start": 0,
+      "phases": 16,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "Gallop",
+      "start": 128,
+      "phases": 16,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "Eating",
+      "start": 256,
+      "phases": 11,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "LieDown",
+      "start": 344,
+      "phases": 9,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "LyingIdle",
+      "start": 416,
+      "phases": 4,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "Walk",
+      "start": 472,
+      "phases": 16,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "Gallop",
+      "start": 600,
+      "phases": 16,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "Eating",
+      "start": 728,
+      "phases": 11,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "LieDown",
+      "start": 816,
+      "phases": 9,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "LyingIdle",
+      "start": 888,
+      "phases": 4,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "Walk",
+      "start": 944,
+      "phases": 8,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "Gallop",
+      "start": 1008,
+      "phases": 8,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "Eating",
+      "start": 1072,
+      "phases": 11,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "LieDown",
+      "start": 1160,
+      "phases": 8,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "LyingIdle",
+      "start": 1224,
+      "phases": 4,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "deer",
+      "clip": "ArrowDeath",
+      "start": 1264,
+      "phases": 24,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "Death",
+      "start": 1456,
+      "phases": 12,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "ArrowDeath",
+      "start": 1560,
+      "phases": 23,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "Death",
+      "start": 1744,
+      "phases": 11,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "ArrowDeath",
+      "start": 1840,
+      "phases": 23,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "Death",
+      "start": 2032,
+      "phases": 9,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "LyingIdle",
+      "start": 1256,
+      "phases": 1,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "Death",
+      "start": 1552,
+      "phases": 1,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "deer",
+      "clip": "Death",
+      "start": 1832,
+      "phases": 1,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "ArrowDeath",
+      "start": 2024,
+      "phases": 1,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Walk",
+      "start": 0,
+      "phases": 16,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "Gallop",
+      "start": 128,
+      "phases": 16,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "Eating",
+      "start": 256,
+      "phases": 11,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "LieDown",
+      "start": 344,
+      "phases": 9,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "LyingIdle",
+      "start": 416,
+      "phases": 4,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "Walk",
+      "start": 472,
+      "phases": 16,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "Gallop",
+      "start": 600,
+      "phases": 16,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "Eating",
+      "start": 728,
+      "phases": 11,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "LieDown",
+      "start": 816,
+      "phases": 9,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "LyingIdle",
+      "start": 888,
+      "phases": 4,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "Walk",
+      "start": 944,
+      "phases": 8,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "Gallop",
+      "start": 1008,
+      "phases": 8,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "Eating",
+      "start": 1072,
+      "phases": 11,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "fawn",
+      "clip": "LieDown",
+      "start": 1160,
+      "phases": 8,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "LyingIdle",
+      "start": 1224,
+      "phases": 4,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": true
+    },
+    {
+      "species": "stag",
+      "clip": "ArrowDeath",
+      "start": 1264,
+      "phases": 24,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Death",
+      "start": 1456,
+      "phases": 12,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "ArrowDeath",
+      "start": 1560,
+      "phases": 23,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Death",
+      "start": 1744,
+      "phases": 11,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "ArrowDeath",
+      "start": 1840,
+      "phases": 23,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "Death",
+      "start": 2032,
+      "phases": 9,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "LyingIdle",
+      "start": 1256,
+      "phases": 1,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Death",
+      "start": 1552,
+      "phases": 1,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "stag",
+      "clip": "Death",
+      "start": 1832,
+      "phases": 1,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "fawn",
+      "clip": "ArrowDeath",
+      "start": 2024,
+      "phases": 1,
+      "bank": "body_deer",
+      "carrier": 44,
+      "variant": 1,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "Walk",
+      "start": 0,
+      "phases": 16,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "wolf",
+      "clip": "Gallop",
+      "start": 128,
+      "phases": 16,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "wolf",
+      "clip": "Attack",
+      "start": 256,
+      "phases": 12,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "Attack",
+      "start": 352,
+      "phases": 16,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "SitDown",
+      "start": 480,
+      "phases": 5,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "SittingIdle",
+      "start": 520,
+      "phases": 4,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "wolf",
+      "clip": "ArrowDeath",
+      "start": 552,
+      "phases": 26,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "wolf",
+      "clip": "Death",
+      "start": 760,
+      "phases": 23,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "boar",
+      "clip": "Walk",
+      "start": 0,
+      "phases": 16,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 2,
+      "loop": true
+    },
+    {
+      "species": "boar",
+      "clip": "Run",
+      "start": 128,
+      "phases": 16,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 2,
+      "loop": true
+    },
+    {
+      "species": "boar",
+      "clip": "Attack",
+      "start": 256,
+      "phases": 12,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 2,
+      "loop": false
+    },
+    {
+      "species": "boar",
+      "clip": "Attack",
+      "start": 352,
+      "phases": 16,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 2,
+      "loop": false
+    },
+    {
+      "species": "boar",
+      "clip": "StandIdle",
+      "start": 480,
+      "phases": 5,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 2,
+      "loop": false
+    },
+    {
+      "species": "boar",
+      "clip": "AlertIdle",
+      "start": 520,
+      "phases": 4,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 2,
+      "loop": true
+    },
+    {
+      "species": "boar",
+      "clip": "ArrowDeath",
+      "start": 552,
+      "phases": 26,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 2,
+      "loop": false
+    },
+    {
+      "species": "boar",
+      "clip": "Death",
+      "start": 760,
+      "phases": 23,
+      "bank": "body_hyena",
+      "carrier": 87,
+      "variant": 2,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "Walk",
+      "start": 0,
+      "phases": 16,
+      "bank": "body_lion",
+      "carrier": 45,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "bear",
+      "clip": "Run",
+      "start": 128,
+      "phases": 16,
+      "bank": "body_lion",
+      "carrier": 45,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "bear",
+      "clip": "AttackHigh",
+      "start": 256,
+      "phases": 13,
+      "bank": "body_lion",
+      "carrier": 45,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "AttackHigh",
+      "start": 360,
+      "phases": 15,
+      "bank": "body_lion",
+      "carrier": 45,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "SitDown",
+      "start": 480,
+      "phases": 4,
+      "bank": "body_lion",
+      "carrier": 45,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "SittingIdle",
+      "start": 512,
+      "phases": 6,
+      "bank": "body_lion",
+      "carrier": 45,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "bear",
+      "clip": "LookAround",
+      "start": 560,
+      "phases": 8,
+      "bank": "body_lion",
+      "carrier": 45,
+      "variant": 0,
+      "loop": true
+    },
+    {
+      "species": "bear",
+      "clip": "Death",
+      "start": 624,
+      "phases": 16,
+      "bank": "body_lion",
+      "carrier": 45,
+      "variant": 0,
+      "loop": false
+    },
+    {
+      "species": "bear",
+      "clip": "ArrowDeath",
+      "start": 752,
+      "phases": 24,
+      "bank": "body_lion",
+      "carrier": 45,
+      "variant": 0,
+      "loop": false
+    }
+  ],
+  "native_heights": {
+    "deer": 67,
+    "stag": 82,
+    "fawn": 50,
+    "wolf": 57,
+    "bear": 76,
+    "boar": 48
+  },
+  "provenance_inputs": [
+    "assets_src/pig_quaternius_r1/Pig.fbx",
+    "assets_src/pig_quaternius_r1/Pig.blend",
+    "assets_src/pig_quaternius_r1/LICENSE.txt",
+    "assets_src/boar_personal_review_r1/Boar.fbx",
+    "assets_src/boar_personal_review_r1/Boar_Hair.png",
+    "assets_src/boar_personal_review_r1/Boar.png",
+    "assets_src/bear_wildmesh_r1/Bear Animated.fbx",
+    "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+    "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_ab_upscayl_3x_realesrgan-x4plus.png",
+    "assets_src/bear_wildmesh_r1/a_c_bear_01_head_000_c0_000_nm.png",
+    "assets_src/bear_wildmesh_r1/a_c_bear_01_teef_001_c0_000_ab.png",
+    "assets_src/bear_wildmesh_r1/a_c_bear_01_uppr_000_c0_000_nm.png",
+    "assets_src/deer_demo_r1/DEER_DEMO.fbx",
+    "assets_src/deer_demo_r1/T_Antler.png",
+    "assets_src/deer_demo_r1/T_Deer.png",
+    "assets_src/wolf_demo_r1/WOLF_DEMO.fbx",
+    "assets_src/wolf_demo_r1/T_Wolf.png",
+    "assets_src/animals_quaternius/Deer.fbx",
+    "assets_src/animals_quaternius/Stag.fbx",
+    "assets_src/animals_quaternius/Wolf.fbx"
+  ],
+  "native_resource_sha256": "9567ebdce10ef16baf12cf49a9cbdfa064d6b159cdbf3b2d180ea6d04c79730a"
+}

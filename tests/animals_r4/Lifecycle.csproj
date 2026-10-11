@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems><TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Baseline Condition="'$(Baseline)' == ''">false</Baseline>
+    <DefineConstants Condition="'$(Baseline)' == 'true'">$(DefineConstants);BASELINE</DefineConstants>
+    <OutputPath Condition="'$(Baseline)' == 'true'">bin/baseline/</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../animals_r3/Lifecycle.cs" /><Compile Include="../animals_r3/Boundaries.cs" />
+    <Compile Condition="'$(Baseline)' == 'true'" Include="../../runtime/releases/animals_r2/src/AnimalPlugin.cs" />
+    <Compile Condition="'$(Baseline)' != 'true'" Include="../../runtime/releases/animals_r4/src/AnimalPlugin.cs" />
+  </ItemGroup>
+</Project>

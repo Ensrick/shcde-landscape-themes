@@ -18,6 +18,11 @@ CREDITS.md and the release PROVENANCE.json. Run check_asset_provenance before
 opening Blender files. Derived approved scenes must match their recorded hashes.
 Private/restricted inputs remain private; native extracted references stay local.
 No borrowed lookalike licence, public upload or automatic licence reassignment.
+R4 preserves exact plan/native metadata bytes in art/animals/visual_r4. Restore
+source_plan.json to work/animal_export_r2/plan.json and native_metadata.json to
+work/animal_export_r2/native/native.json in a separate render checkout. Restore
+scene files from existing R2 approved-source ledger; each must match its recorded
+SHA-256. Missing sources fail closed; do not silently substitute another scene.
 
 ## 2. Measure native contracts before rendering
 
@@ -43,8 +48,13 @@ must cover attacks/rest/deaths/corpses, variants, fawns and alternate sprites.
 R4 `art/animals/visual_r4/inputs.json` pins exact source/helper hashes. Current
 implementation reuses the actual production setup/render/camera and finishing
 functions from main art/hoplite/sprites. This avoids a separately drifting copy.
-Clone the companion and main repos side by side; recover exact recorded helper
-versions if another chat changed them. Never silently accept a changed hash.
+Clone the companion and main repos side by side. Exact executed helper bytes
+are archived in art/animals/visual_r4/troop_helpers (including CRLF when present).
+The renderer still executes only hash-checked sibling paths: if their hashes
+differ, stop, then use a separate render checkout with these frozen files copied
+to the input paths. Do not overwrite another agent's live sibling checkout.
+Never silently accept a changed hash or normalize byte-pinned inputs.
+The same source bytes are recoverable from the frozen companion commit.
 
 - Fixed30° camera, native-size canvas, same integer ground pivot in every pose.
 - One per-species world pixel density across every state. Enlarge canvas if
@@ -79,7 +89,8 @@ blender --background --factory-startup --python-exit-code 17 -t 2
 python tools/animal_visual_r4_check.py --baseline
 python tools/animal_visual_r4_check.py --baseline --ppu-only
 python tools/animal_visual_r4_check.py --out <candidate-regression.json>
-python tools/animal_visual_r4_review.py --raw <pilot output> --out <review folder>
+python tools/animal_visual_r4_review.py --raw <render output> --out <review folder>
+python tools/animal_visual_r4_pack.py --work <full review folder> --out <fresh bank>
 ```
 
 Baseline tests must fail with the specific named old defects; candidate14 checks
@@ -88,6 +99,11 @@ the real native draw path. Check all alpha bounds, ground pivots, source hashes,
 shadow exclusion and decoded full loops before claiming a proposal is ready.
 Review native1x and labelled enlargements; normalize PPU for side-by-side size.
 Do not compare a native close-up against a smaller custom sprite as equal scale.
+
+Native metadata must match native_metadata_receipt.json before packing.
+Full review keys include species, action, phase-count, facing and phase: never
+index multiple actions by species/facing alone. Only Walk frames are cached in
+RAM for comparison; other actions are read from their distinct finished PNGs.
 
 Full bank requires every chart-derived key, all8 facings, every active variant/
 age/alt. Pack final pixels/pivots exactly; verify image bounds, no clipping and

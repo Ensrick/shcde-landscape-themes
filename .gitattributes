@@ -232,3 +232,7 @@ art/animals/visual_r4/troop_helpers/* -text whitespace=cr-at-eol
 runtime/releases/animals_r4/** text eol=lf
 runtime/releases/animals_r4/animals/* -text
 
+# R4 full bank preserves original native-map/source-plan byte receipts
+art/animals/visual_r4/source_plan.json -text whitespace=cr-at-eol
+art/animals/visual_r4/native_metadata.json -text whitespace=cr-at-eol
+tests/animals_r4/** text eol=lf
