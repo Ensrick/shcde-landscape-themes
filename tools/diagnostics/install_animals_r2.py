@@ -42,7 +42,7 @@ def main():
     stamp=datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%SZ')
     stage=ROOT/'work/animal_install_r2'/stamp; stage.mkdir(parents=True,exist_ok=False)
     gate=stage/'dependency.json'
-    run(['powershell','-NoProfile','-NonInteractive','-File',SHARED/'tools/dependencies/check_script_extender.ps1',
+    run(['pwsh','-NoProfile','-NonInteractive','-File',SHARED/'tools/dependencies/check_script_extender.ps1',
          '-GamePath',game,'-OutputPath',gate], ROOT, stage/'dependency.log')
     if not json.loads(gate.read_bytes()).get('passed'): raise RuntimeError('Official dependency currency failed')
     archive=stage/'source.zip'
