@@ -34,16 +34,30 @@ def old_sprite(art,t,gm,image,variant):
     return im,[float(v[10])*w,(1-float(v[11]))*h]
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--raw',type=Path,required=True);p.add_argument('--out',type=Path,required=True);p.add_argument('--inputs',type=Path,default=ROOT/'art/animals/visual_r4/inputs.json');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--resume',action='store_true');p.add_argument('--raw',type=Path,required=True);p.add_argument('--out',type=Path,required=True);p.add_argument('--inputs',type=Path,default=ROOT/'art/animals/visual_r4/inputs.json');a=p.parse_args()
     a.raw=a.raw.resolve();a.out=a.out.resolve();a.out.mkdir(parents=True,exist_ok=True);inp=json.loads(a.inputs.read_bytes());manifest=json.loads((a.raw/'render.json').read_bytes());assert manifest['inputs_sha256']==sha(a.inputs)
     load_helpers(ROOT.parent/inp['troop_finisher'],inp['project_inputs'][inp['troop_finisher']])
     rows=[];images={}
     assets=a.out/'assets';assets.mkdir(exist_ok=True)
+    identity={'raw_manifest_sha256':sha(a.raw/'render.json'),'finisher_sha256':sha(Path(__file__)),'inputs_sha256':sha(a.inputs)}
+    checkpoint=a.out/'finish_progress.json';done={}
+    if a.resume:
+        old=json.loads(checkpoint.read_bytes());assert old['identity']==identity,'checkpoint source/config changed'
+        done={v['image']:v for v in old['rows']};assert len(done)==len(old['rows'])
+    def save_progress():
+        temp=a.out/'finish_progress.tmp';temp.write_text(json.dumps({'identity':identity,'rows':rows},indent=1)+'\n',encoding='utf-8');temp.replace(checkpoint)
     for row in manifest['rows']:
-        im,bounds=finish(a.raw,row,inp);path=assets/row['image'];im.save(path)
-        rows.append({**row,'finished_sha256':sha(path),'bounds':list(bounds),'body_alpha_exact':True})
-        if row['clip']=='Walk':images[row['species'],row['clip'],row['phases'],row['facing'],row['phase']]=im
-        if len(rows)%100==0:print('ANIMAL_R4_FINISH',len(rows),flush=True)
+        path=assets/row['image'];cached=row['clip']=='Walk' and (row['phase']==0 or row['facing']==1)
+        if row['image'] in done:
+            rec=done[row['image']];assert all(rec[k]==v for k,v in row.items());assert sha(path)==rec['finished_sha256'];assert rec['body_alpha_exact']
+            rows.append(rec)
+            if cached:im=Image.open(path).convert('RGBA')
+        else:
+            im,bounds=finish(a.raw,row,inp);im.save(path)
+            rows.append({**row,'finished_sha256':sha(path),'bounds':list(bounds),'body_alpha_exact':True})
+        if cached:images[row['species'],row['clip'],row['phases'],row['facing'],row['phase']]=im
+        if len(rows)%100==0:save_progress();print('ANIMAL_R4_FINISH',len(rows),flush=True)
+    save_progress();assert len(images)==107,'bounded walk cache contract'
     species=['deer','stag','fawn','wolf','bear']; labels=['Back-right','Right','Front-right','Front','Front-left','Left','Back-left','Back']
     sheet=Image.new('RGB',(8*156,5*185),(107,112,95));dr=ImageDraw.Draw(sheet)
     for si,s in enumerate(species):

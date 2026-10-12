@@ -102,8 +102,11 @@ Do not compare a native close-up against a smaller custom sprite as equal scale.
 
 Native metadata must match native_metadata_receipt.json before packing.
 Full review keys include species, action, phase-count, facing and phase: never
-index multiple actions by species/facing alone. Only Walk frames are cached in
-RAM for comparison; other actions are read from their distinct finished PNGs.
+index multiple actions by species/facing alone. Only107 comparison/side-Walk frames are cached in RAM; full Walk coverage is
+not cached. Other actions are read from distinct finished PNGs. The finisher
+saves an atomic finish_progress.json every100 frames; --resume rejects changed
+raw manifest/input/finisher identity and rehashes every completed PNG before
+reuse. A partial directory without its exact checkpoint is reprocessed from raw.
 
 Full bank requires every chart-derived key, all8 facings, every active variant/
 age/alt. Pack final pixels/pivots exactly; verify image bounds, no clipping and

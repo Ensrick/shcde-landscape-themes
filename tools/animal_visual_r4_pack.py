@@ -5,7 +5,7 @@ from PIL import Image,ImageEnhance,ImageFilter,ImageDraw
 ROOT=Path(__file__).resolve().parents[1]
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
- p=argparse.ArgumentParser();p.add_argument('--work',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args();a.work=a.work.resolve();a.out=a.out.resolve();a.out.mkdir(parents=True,exist_ok=True)
+ p=argparse.ArgumentParser();p.add_argument('--work',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args();a.work=a.work.resolve();a.out=a.out.resolve();assert not a.out.exists() or not any(a.out.iterdir()),'output bank must be empty; no stale atlas reuse';a.out.mkdir(parents=True,exist_ok=True)
  plan_path=ROOT/'work/animal_export_r2/plan.json';native_path=ROOT/'work/animal_export_r2/native/native.json'
  metadata_receipt=json.loads((ROOT/'art/animals/visual_r4/native_metadata_receipt.json').read_bytes());assert sha(native_path)==metadata_receipt['sha256'],'native metadata changed'
  native_document=json.loads(native_path.read_bytes());assert native_document['source_sha256']==metadata_receipt['resources_sha256'];assert len(native_document['records'])==metadata_receipt['records']
@@ -15,6 +15,7 @@ def main():
  inputs=json.loads((ROOT/'art/animals/visual_r4/inputs.json').read_bytes());assert sha(plan_path)==inputs['plan_sha256'];assert review['inputs_sha256']==sha(ROOT/'art/animals/visual_r4/inputs.json')
  for r in review['rows']:
   key=(r['species'],r['clip'],r['phases'],r['facing'],r['phase']);assert key not in render,key
+  assert abs(r['turntable_deg']-(3-r['facing'])*45)<1e-4,'native-facing transform changed' # Blender Euler storage is float32
   render[key]=(a.work/'assets'/r['image'],r)
  for job in plan['jobs']:
   if job['species']=='boar':continue

@@ -67,6 +67,25 @@ integrity and equal game-relative scale must be checked before a new install.
 | Existing runtime | Retain0.2.1 process ownership; placement/save/balance/AI unchanged |
 | Deployment | Committed-source, closed-game lock/backup/whole ABI/asset verification |
 
-Reproducer/candidate/preview pending. Source expression tests cannot prove real
-Unity orientation, native state cadence or author appearance acceptance. Review
-the pilot before committing to a full bank bake; preserve failed R2/R3 outputs.
+Actual-source old facing and PPU probes fail separately with the named defects;
+R4 candidate14 source checks pass. Independent pilot/all-direction source review
+passes107 images. Full raw export4504frames/46jobs completed in all8 directions;
+original8 scene hashes are unchanged. Native metadata is hash-pinned before
+packing; the full packer independently decodes every finished atlas crop/pivot.
+R4 lifecycle21/kernel34/installed bindings43 pass offline. Native playback,
+cadence and author appearance acceptance remain unverified.
+
+Full finish A failed after3200 frames because NumPy could not allocate1.5MiB.
+The process exited1; no complete manifest, packing or installation was declared.
+Preserved work/animal_visual_r4/failed_finish_a.log. Windows memory snapshot after
+exit showed4.5GB physical/18GB virtual free; other background jobs were not closed.
+Reduced the Walk preview cache576->107 frames and added atomic source/hash-bound
+checkpoints every100. Exact107 pilot PNGs remain byte-identical; actual production
+resume succeeds and mismatched finisher checkpoint fails before image reuse.
+B reprocesses from raw, without trusting unreceipted partial A images. An interrupted
+B can use --resume only when raw manifest, inputs, finisher and finished PNG hashes
+match. B finishing/packing and committed staging are still pending at this checkpoint.
+
+The author requested preview review before another installation. Preparing the
+full offline bank does not authorize another install without that review. Preserve
+failed R2/R3 outputs and issue OPEN status; retain installed0.2.1 until review.
