@@ -1,0 +1,13 @@
+{
+  "state": "offline browser UI verified; not native game acceptance",
+  "action_banks": 46,
+  "direction_loops": 368,
+  "first_last_frames_loaded": 704,
+  "play_pause_step": "PASS",
+  "notes": "PASS isolated profile",
+  "scale_zoom": "PASS",
+  "old_3d_mode": "PASS",
+  "page_errors": [],
+  "headless": true,
+  "pixel_boundary": "file:// canvases are origin-tainted; byte/alpha/atlas integrity verified offline, browser verifies loaded dimensions and completed draw tokens"
+}

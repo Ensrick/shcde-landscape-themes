@@ -89,3 +89,28 @@ match. B finishing/packing and committed staging are still pending at this check
 The author requested preview review before another installation. Preparing the
 full offline bank does not authorize another install without that review. Preserve
 failed R2/R3 outputs and issue OPEN status; retain installed0.2.1 until review.
+
+## 2026-10-12 completed offline correction, not installed
+
+B was interrupted at1100 while the task continued across turns; exact checkpoint
+resume C completed4504/4504. Original8 approved source scene hashes unchanged.
+Finished all46 action banks/368 direction loops with alpha/bounds checks; exact
+7792 native keys in11 atlas pages pass decoded RGBA/dimension/pivot roundtrip.
+Full finished manifest30695e4b1afff718585107268c7c1f550c2d1aaab7bf03f9de68f3f26c84cb3c.
+Existing Animal Review App now opens Corrected game sprites; all208 old files
+and notes namespace preserved,3D sources still accessible. Native64PPU means
+1.5625 times the installed100PPU linear size; no per-pose/model resizing.
+
+Headless isolated UI: all368 facing/action selections and704 first/last images
+load and draw; playback,step,scale/zoom,notes and old3D mode pass,zero page
+errors. Canvas file-origin readback is intentionally unavailable; all pixel/alpha
+integrity is checked offline. Initial browser probe had no installed browser,
+then a file-origin canvas-readback probe was refused; neither was called a pass.
+A private local headless-shell test dependency was used; no user browser/desktop
+or game controlled. Warnings-as-errors R4 build passes0warnings/0errors.
+
+Art/animals/visual_r4/{verification,browser_checks,app_update_receipt,resume_checks}.json
+records the achieved boundaries. LandscapeAnimals0.2.1 remains installed and
+rejected for appearance; R4/0.2.2 is RENDERED/PROPOSED only. No guarded install,
+native playback verification, author preview approval or final acceptance yet.
+L-28 and main C-LAND-03 remain OPEN; boar native behavior remains withheld.

@@ -128,3 +128,21 @@ After the author tests, collect bounded driver/place/draw/state logs yourself.
 Verify native-facing movement, attacks, rest, deaths, mixed palettes, saved map,
 offspring/hunting and untouched desert behavior. A passed bake/ABI/log READY is
 not visual or behavior acceptance. Never close L-28 before live author verdict.
+
+## 6. Publish and test the review app
+
+After full finishing, run animal_visual_r4_app.py --review <complete folder>
+--host <existing Animal Review App>. It rehashes all4504 frames, verifies46
+actions with8 complete facings, backs up both indexes, and adds a corrected
+sprite view while preserving208 old files. Source3D and corrected2D notes
+use distinct storage; neither closes an official issue or installs assets.
+
+Run animal_visual_r4_app_check.cjs through bundled Node/Playwright with an
+isolated headless browser. A local headless-shell dependency can be placed in
+work/animal_visual_r4/browser-runtime using PLAYWRIGHT_BROWSERS_PATH and
+playwright install chromium --only-shell; never control a user browser. The
+check selects368 loops, loads704 distinct first/last frames, steps/plays/pauses,
+compares size/zoom, writes notes in its isolated profile and switches3D/2D.
+File-origin canvas pixels are tainted; do not claim browser RGBA readback. Use
+the offline alpha/crop/atlas gates for pixel integrity and inspect the saved
+headless screenshot. This remains preview verification, not native gameplay.

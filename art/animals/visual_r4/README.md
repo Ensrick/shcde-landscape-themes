@@ -38,3 +38,15 @@ Full bank rendering/packing, actual R4 runtime build/atlas verification and
 author native-size appearance/game review are required before installation.
 L-28 remains open.0.2.1 startup correction is retained and its actual live log
 now records shell destruction, driver, placement and draw. Boar remains withheld.
+
+2026-10-12 complete offline review replaces the pilot-only checkpoint above.
+4504 frames/46 action banks/368 direction loops; native64PPU makes the sprites
+1.5625 times installed size.7792 native keys/11 atlas pages roundtrip exactly.
+Use Downloads/Byzantine Animal Review App/index.html (Corrected game sprites);
+3D source previews remain available and all208 old files are protected.
+Review controls: animal/action/facing,play/pause/step/speed,1x/2x/3x zoom,old
+100PPU size comparison,notes/verdict/export with distinct source-bound storage.
+No installation or visible/gameplay acceptance. Boar source remains in3D
+review, with its native adapter still disabled. See verification.json and
+tools/animal_visual_r4_app.py; complete native image and alpha receipts are
+in Downloads/Byzantine Animal Facing Review R4 Complete/review.json.

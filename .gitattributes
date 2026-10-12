@@ -236,3 +236,5 @@ runtime/releases/animals_r4/animals/* -text
 art/animals/visual_r4/source_plan.json -text whitespace=cr-at-eol
 art/animals/visual_r4/native_metadata.json -text whitespace=cr-at-eol
 tests/animals_r4/** text eol=lf
+# Corrected sprite review browser checker is deterministic across clones
+tools/animal_visual_r4_app_check.cjs text eol=lf
