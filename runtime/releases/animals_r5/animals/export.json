@@ -1,0 +1,103 @@
+{
+  "state": "RENDERED; author size/color correction; live QA pending",
+  "native_keys": 7792,
+  "atlases": 11,
+  "files_sha256": {
+    "animals_00.png": "18b866da6b8bafc452461934b26c50af4ce0fa8564298e06ca2d856509366751",
+    "animals_01.png": "2973c2434c5b85dc73fde2c29b656803367c2c4715f94ecadc7441b9913c8989",
+    "animals_02.png": "6546aea40242111e3a23f97d110e739968845ebbe86b7ec3dba052d215806b5b",
+    "animals_03.png": "bb64e6b2b08cdd1d4c5d01df07e616ce54cada5a5d2828e067fa1467017643cf",
+    "animals_04.png": "f9ea5bb64ccd8de294e0f90cf82774ce892e060f98ee1ecd7730910521c850eb",
+    "animals_05.png": "7a5efd2bff4bfd589d373ac862b4064e4af5d311771c6cedf153c7cbf35fdf3c",
+    "animals_06.png": "6b0119c2ea2f2dae089624680fd49392ff73f7928ad2e4736c1c6fc34aab8af0",
+    "animals_07.png": "4a7cd0c62b2ed7d8623040af928271404da9f7510d8dcf3e9487d9c6f7b04bbd",
+    "animals_08.png": "959cff6461edbcecd2083c8d7a052fa49d3335c373f349b160df78def7660d74",
+    "animals_09.png": "0b9b8e637070fedbd884e378e99b9894a94a77af9c3025a27fde46624fe65a18",
+    "animals_10.png": "fe0e7c2932aa40ce3a5cafe09143a61e7a321e81995c4e1759c5e065163d5722",
+    "frames.tsv": "5787c26477b25b09b8b25d30303b42ef2157cbd28f4766fd927b8bb789dc8dbb"
+  },
+  "source_plan_sha256": "5269496f33f33c5b833140dd87039e4a9f65ea29b5899aeb26ea7487bb8acf6f",
+  "native_metadata_sha256": "a64414c68b99d83d050fa72818cc3072f151396b5223ede65e61023c2c3a78af",
+  "review_manifest_sha256": "30695e4b1afff718585107268c7c1f550c2d1aaab7bf03f9de68f3f26c84cb3c",
+  "inputs_sha256": "6e7aa433c8cbae07355c7bb96b1b51f54fe478ce7fae7620fc7f4760e1c18828",
+  "sources": {
+    "work/bear_inplace_r1/candidate_v2/bear_inplace_r1.blend": "36eb3754194a4e820d3ff80c9c496369315f2248f1aa747e3e2b595089c127de",
+    "work/animal_death_effects_r1/bear_death_effects_r1.blend": "792d9dda75994cb97e8d246c65faa76dd88191f77ec905af523987f2b8433568",
+    "work/deer_leg_timing_r2/deer/candidate_v3/deer_all_clips_r2.blend": "ca2f8deb5c0803485731f8e40f9d95af81daaa4cc4e70e355ebd1674f034218c",
+    "work/animal_completion_r2/fawn/fawn_ground_r2.blend": "fe52566a56681709f8622643dfc06364d5f8c72a2459bf8b04cbd16051ca8b2b",
+    "work/deer_leg_timing_r2/stag/candidate_v3/stag_all_clips_r2.blend": "d6c7997830fe577a546de931c605415089a0af54b476be93d43b686a3b9838bd",
+    "work/wolf_native_r8/wolf_native_r8.blend": "491f8e137b0405fce748932e5f459b675927ee035a9916643a0603e6bec453ad",
+    "work/animal_death_effects_r1/wolf_death_effects_r1.blend": "8a039c70fe6223b70e55361019cfd706256fed083555fcdcfa5215400ca88293",
+    "work/wolf_sit_r7/wolf_sit_r7.blend": "7da103b5c978ac12e5183106957386bbc6650dbe1e937de44d2f487f813555ed"
+  },
+  "calibrations": {
+    "deer": {
+      "target": [
+        0.0,
+        0.0,
+        0.6681782618319583
+      ],
+      "ortho": 2.796424714783122,
+      "reference_action": "Walk",
+      "native_height": 67
+    },
+    "stag": {
+      "target": [
+        0.0,
+        0.0,
+        1.0150950617908758
+      ],
+      "ortho": 2.9480553599810917,
+      "reference_action": "Walk",
+      "native_height": 82
+    },
+    "fawn": {
+      "target": [
+        0.0,
+        0.0,
+        0.4014531075008218
+      ],
+      "ortho": 2.2321817540116404,
+      "reference_action": "Walk",
+      "native_height": 50
+    },
+    "wolf": {
+      "target": [
+        0.0,
+        0.0,
+        0.607420589451643
+      ],
+      "ortho": 3.2008064439183683,
+      "reference_action": "Walk",
+      "native_height": 57
+    },
+    "bear": {
+      "target": [
+        0.0,
+        0.0,
+        1.0306999864725785
+      ],
+      "ortho": 3.5325553653118518,
+      "reference_action": "Walk",
+      "native_height": 76
+    }
+  },
+  "canvas": 256,
+  "packed_unique_images": 4988,
+  "facings": 8,
+  "rendered_frames": 4504,
+  "native_ppu": 80,
+  "native_cadence": "original chart-derived phases retained; actual playback still requires author QA",
+  "body_and_shadow": "pinned production troop finish_body + evaluated triangle ground-shadow alpha149; no pack-stage resizing/sharpening",
+  "alt": "native lower-body cutoff retained at fixed128,192 ground anchor",
+  "roundtrip_verified_keys": 7792,
+  "boar": "independently blocked; disabled",
+  "r4_native_ppu": 64,
+  "relative_linear_scale": 0.8,
+  "saturation": 1.1,
+  "contrast": 1.06,
+  "contrast_pivot": 128,
+  "tone_source_export_sha256": "19d1af3c134aeef4bf429da8b9275961354f04e46b8892241c12e27125ba2a54",
+  "tone_recipe_sha256": "7553e1ed514161094f1bb860d1dd5ad04640007843aecf40afbbccc381c05dad",
+  "unchanged": "all rectangles, pivots, directions, frames, alpha and black shadows"
+}
