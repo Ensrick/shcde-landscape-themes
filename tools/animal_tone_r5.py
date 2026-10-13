@@ -44,7 +44,8 @@ def run(source, output):
                    native_ppu=80, r4_native_ppu=64, relative_linear_scale=0.8,
                    saturation=SATURATION, contrast=CONTRAST, contrast_pivot=128,
                    tone_source_export_sha256=sha(source / 'export.json'),
-                   tone_recipe_sha256=sha(Path(__file__)),
+                   # Git stores this text recipe with LF; pin committed export bytes.
+                   tone_recipe_sha256=hashlib.sha256(Path(__file__).read_bytes().replace(b'\r\n', b'\n')).hexdigest(),
                    unchanged='all rectangles, pivots, directions, frames, alpha and black shadows')
     receipt['files_sha256'] = {name: sha(output / name) for name in receipt['files_sha256']}
     (output / 'export.json').write_text(json.dumps(receipt, indent=2) + '\n', encoding='utf-8')

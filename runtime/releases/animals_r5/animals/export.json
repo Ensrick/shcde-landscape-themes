@@ -98,6 +98,6 @@
   "contrast": 1.06,
   "contrast_pivot": 128,
   "tone_source_export_sha256": "19d1af3c134aeef4bf429da8b9275961354f04e46b8892241c12e27125ba2a54",
-  "tone_recipe_sha256": "7553e1ed514161094f1bb860d1dd5ad04640007843aecf40afbbccc381c05dad",
+  "tone_recipe_sha256": "7bea9f7f84a6fc47de22d5b951c84ddec18888d1790d2d33b926fba4bdc73732",
   "unchanged": "all rectangles, pivots, directions, frames, alpha and black shadows"
 }
