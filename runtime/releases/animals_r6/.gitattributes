@@ -1,0 +1,4 @@
+* text eol=lf
+*.png -text
+animals/*.tsv -text
+animals/*.json -text

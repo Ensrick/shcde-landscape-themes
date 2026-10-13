@@ -1,0 +1,47 @@
+{
+  "state": "PROPOSED; not installed; no public redistribution",
+  "baseline": "animals_r5: 0.2.3, exact 11 atlas bytes inherited",
+  "new_art": "2 boar pages + combined8992-key table; no existing image changes",
+  "licence_evidence": "art/animals/bear_boar_r1/BOAR_PERSONAL_INTAKE.json",
+  "licence_evidence_sha256": "4d39152edca7e4d2bca59937b2f95d9d0b4efbf53ebcf31af11627a4206ccbde",
+  "licence_scope": "AnimalMesh3D personal-use statement; conflicting CC BY metadata does not clear distribution",
+  "original_source_plan": "art/animals/visual_r4/source_plan.json",
+  "original_source_plan_sha256": "5269496f33f33c5b833140dd87039e4a9f65ea29b5899aeb26ea7487bb8acf6f",
+  "recipes_sha256": {
+    "tools/animal_boar_r6_render.py": "e491ce6089e140d9e59155053da9d74d875854ee834929b47919d6aedb4d32e0",
+    "tools/animal_boar_r6_pack.py": "6614838875974d4a9a7432e05dc05a3632c79aef1e989a1f1c93a37437d453c5"
+  },
+  "native_binary_sha256": "fbcb93195fc7efca9bdac5204852efdd76f9818f59a6711750d77c9cef2831e2",
+  "raw_frames": 944,
+  "boar_native_keys": 1200,
+  "all_native_keys": 8992,
+  "ppu": 80,
+  "inherited_r5_atlases_sha256": {
+    "animals_00.png": "18b866da6b8bafc452461934b26c50af4ce0fa8564298e06ca2d856509366751",
+    "animals_01.png": "2973c2434c5b85dc73fde2c29b656803367c2c4715f94ecadc7441b9913c8989",
+    "animals_02.png": "6546aea40242111e3a23f97d110e739968845ebbe86b7ec3dba052d215806b5b",
+    "animals_03.png": "bb64e6b2b08cdd1d4c5d01df07e616ce54cada5a5d2828e067fa1467017643cf",
+    "animals_04.png": "f9ea5bb64ccd8de294e0f90cf82774ce892e060f98ee1ecd7730910521c850eb",
+    "animals_05.png": "7a5efd2bff4bfd589d373ac862b4064e4af5d311771c6cedf153c7cbf35fdf3c",
+    "animals_06.png": "6b0119c2ea2f2dae089624680fd49392ff73f7928ad2e4736c1c6fc34aab8af0",
+    "animals_07.png": "4a7cd0c62b2ed7d8623040af928271404da9f7510d8dcf3e9487d9c6f7b04bbd",
+    "animals_08.png": "959cff6461edbcecd2083c8d7a052fa49d3335c373f349b160df78def7660d74",
+    "animals_09.png": "0b9b8e637070fedbd884e378e99b9894a94a77af9c3025a27fde46624fe65a18",
+    "animals_10.png": "fe0e7c2932aa40ce3a5cafe09143a61e7a321e81995c4e1759c5e065163d5722"
+  },
+  "candidate_art_sha256": {
+    "boar_r6_00.png": "31abcd73476b609c84d4359bb04a8951711ed5378d7c7341f70c7a3502ea12a9",
+    "boar_r6_01.png": "711c027cf2ba8e36ed9727d9c6f4df5d4b0c6ef22673f690f030742a425a2b07",
+    "export.json": "a0eef5506d89a7a1a1b655c8cabf5f022cade7969f9dd0cfac75b8fd18b3b2ab",
+    "frames.tsv": "c9b91168956e9f4c99c43bd281c2db460ad0f011959e1347a2617bae7e77c73e"
+  },
+  "remaining": [
+    "Unity Mono producer execution",
+    "native contact/retaliation and group pursuit",
+    "native halt occupancy branch",
+    "hook teardown",
+    "same-victim arbitrary direct HP writes in callbacks",
+    "composite save snapshot coherence",
+    "author gameplay acceptance"
+  ]
+}
