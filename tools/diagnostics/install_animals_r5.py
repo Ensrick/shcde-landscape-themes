@@ -15,7 +15,7 @@ SHARED = ROOT.parent / 'shcde-byzantine-mod'
 RELEASE = 'runtime/releases/animals_r5'
 OWNED = [RELEASE, 'runtime/releases/animals_r4', 'runtime/releases/animals_r3',
          'runtime/releases/animals_r2', 'tools/animal_tone_r5.py',
-         'tools/diagnostics/install_animals_r5.py']
+         'tools/diagnostics/install_animals_r5.py', 'tools/.gitattributes']
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 
 def run(args, cwd, log=None):

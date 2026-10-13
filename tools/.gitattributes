@@ -1,0 +1,2 @@
+# R5 tone recipe SHA must match both working and committed/exported source.
+animal_tone_r5.py text eol=lf
