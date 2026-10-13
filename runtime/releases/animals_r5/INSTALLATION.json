@@ -1,0 +1,164 @@
+{
+  "state": "INSTALLED; startup/log/author QA pending",
+  "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+  "version": "0.2.3",
+  "files": [
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/LandscapeAnimals.dll",
+      "source": "LandscapeAnimals.dll",
+      "sha256": "AA2B3CDBE8C8875E98B37A9E138C5A8BF4C741EC24DF48AA7A2C68CD5C94BD9E",
+      "replaces": "101069831CEA3BFE6EE9FD961746D7E25E25E8930D468A7A6A366CA0FD2C8F08",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/info.json",
+      "source": "info.json",
+      "sha256": "4624E4F0BD784ABA170971EB5548AF423FAE72709FC5A86C34246B77550192D3",
+      "replaces": "6A648156A5CDC3C1D9CF0F35A989BF99B55C90E082BE7D43A9394CCD09D6B688",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/README.md",
+      "source": "README.md",
+      "sha256": "3968CBC4AAD696A7E7F4CF58558013BCF41B318792CA343E32B3312712467EB1",
+      "replaces": "5435211523DC8741B342E3EA85BFCC943670AA955FFF6D75CD6DC3178B3AE89A",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/CHANGELOG.md",
+      "source": "CHANGELOG.md",
+      "sha256": "05E69B920866404D3911982709D052FF9A2342087FE87B618A2388EBFEAF7CFB",
+      "replaces": "08AF47E159CB03023A0A8BDE78373AB71330C41395F0EBCDE1522D32C6D6F9F0",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_00.png",
+      "source": "animals/animals_00.png",
+      "sha256": "18B866DA6B8BAFC452461934B26C50AF4CE0FA8564298E06CA2D856509366751",
+      "replaces": "A7D0B3CEDD2660193D03D25445941D758C67210F1A7FF02A28C15EB25B8BA31F",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_01.png",
+      "source": "animals/animals_01.png",
+      "sha256": "2973C2434C5B85DC73FDE2C29B656803367C2C4715F94ECADC7441B9913C8989",
+      "replaces": "FCCEFDC1CBF9C2E8D447B7713884FEFB71F66A8FA9FCE1CF06CB35FEA230969C",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_02.png",
+      "source": "animals/animals_02.png",
+      "sha256": "6546AEA40242111E3A23F97D110E739968845EBBE86B7EC3DBA052D215806B5B",
+      "replaces": "3B881FBA32B33BEF064BB26786A6AEA5C097743D7265D0D0473EE5977EC9FECC",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_03.png",
+      "source": "animals/animals_03.png",
+      "sha256": "BB64E6B2B08CDD1D4C5D01DF07E616CE54CADA5A5D2828E067FA1467017643CF",
+      "replaces": "6DB97C0718B67FF506E86AC961125E8EAB818DA44A582627DEE8D41E03A1A3A5",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_04.png",
+      "source": "animals/animals_04.png",
+      "sha256": "F9EA5BB64CCD8DE294E0F90CF82774CE892E060F98EE1ECD7730910521C850EB",
+      "replaces": "284AA2EB1A4C032CCCA820745BCBF6D8C972E0D0849BF68223B8F745B9C476D5",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_05.png",
+      "source": "animals/animals_05.png",
+      "sha256": "7A5EFD2BFF4BFD589D373AC862B4064E4AF5D311771C6CEDF153C7CBF35FDF3C",
+      "replaces": "5AC474CA4CA742C162A4BFAF35982E7E16F7DFCB24A7A8F841EA7C429B9F8B01",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_06.png",
+      "source": "animals/animals_06.png",
+      "sha256": "6B0119C2EA2F2DAE089624680FD49392FF73F7928AD2E4736C1C6FC34AAB8AF0",
+      "replaces": "0E46D7E549D6035DB95A6D64CFB05373CB0C279E1CBDA914FF45FDB9CF1A85CA",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_07.png",
+      "source": "animals/animals_07.png",
+      "sha256": "4A7CD0C62B2ED7D8623040AF928271404DA9F7510D8DCF3E9487D9C6F7B04BBD",
+      "replaces": "50DE6DA48568844C5DA9AE881CC1CA00871A2B5CC570B96885F03C4D3CA59616",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_08.png",
+      "source": "animals/animals_08.png",
+      "sha256": "959CFF6461EDBCECD2083C8D7A052FA49D3335C373F349B160DF78DEF7660D74",
+      "replaces": "BD2DBE9188769A90B59388C252DF60AA234BEA4BDF0CB5F35E93D8BFFF772A07",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_09.png",
+      "source": "animals/animals_09.png",
+      "sha256": "0B9B8E637070FEDBD884E378E99B9894A94A77AF9C3025A27FDE46624FE65A18",
+      "replaces": "7E4C88A1929C26CC6C916ED9976CCA99FD4B860B40BF55E505E9C35A4FF51518",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/animals_10.png",
+      "source": "animals/animals_10.png",
+      "sha256": "FE0E7C2932AA40CE3A5CAFE09143A61E7A321E81995C4E1759C5E065163D5722",
+      "replaces": "677BFF741CC5496ED3A286099383C98F4904B456F3C7FD7279BE5506743DAB73",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/frames.tsv",
+      "source": "animals/frames.tsv",
+      "sha256": "5787C26477B25B09B8B25D30303B42EF2157CBD28F4766FD927B8BB789DC8DBB",
+      "replaces": "5787C26477B25B09B8B25D30303B42EF2157CBD28F4766FD927B8BB789DC8DBB",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/animals/export.json",
+      "source": "animals/export.json",
+      "sha256": "65E3B2F936D5A04ADC8D6DF67F36A891793CA5701D3B22F9530E10A115DF30DB",
+      "replaces": "19D1AF3C134AEEF4BF429DA8B9275961354F04E46B8892241C12E27125BA2A54",
+      "sourceCommit": "abfb7d063e1fec54e92667874089870f6b0d8337",
+      "version": "0.2.3"
+    }
+  ],
+  "pixelsPerUnit": 80,
+  "relativeLinearScale": 0.8,
+  "saturation": 1.1,
+  "contrast": 1.06,
+  "alphaDimensionsPivotsFacingsActionsPreserved": true,
+  "gameStarted": false,
+  "baselineEvidence": "baseline.json",
+  "boar": "still disabled",
+  "liveAcceptance": "pending",
+  "sharedReceipt": "../shcde-byzantine-mod/runtime/abi/receipts/20261013-155247.json",
+  "abicheck": "PASS: 29 assemblies link against SE 2.14.1.0; 8 warnings.",
+  "otherFilesPreserved": 4950,
+  "rollbackDryRun": "PASS17files",
+  "baselineSha256": {
+    "BepInEx/LogOutput.log": "0adbc14bc6f3cb78b5b0fbe3d6052d0c995f2b61803c78eda2f0ffbaabac6413",
+    "BepInEx/config/LandscapeAnimals.cfg": "49457b02f08ae0b0784946214beecd8efa5a115c62e132c084c05e08a0bd816c",
+    "BepInEx/plugins/LandscapeAnimals/LandscapeAnimals.dll": "101069831cea3bfe6ee9fd961746d7e25e25e8930d468a7a6a366ca0fd2c8f08",
+    "BepInEx/plugins/LandscapeAnimals/animals/export.json": "19d1af3c134aeef4bf429da8b9275961354f04e46b8892241c12e27125ba2a54"
+  },
+  "authorRequest": "20% smaller; slightly more color and contrast",
+  "priorRefusals": "Two prewrite recipe hash guards rejected Windows line-ending mismatches; preserved original proposals; explicit recipe LF attributes and actual git-archive hash reproduction now pass. No game writes on refused attempts."
+}
