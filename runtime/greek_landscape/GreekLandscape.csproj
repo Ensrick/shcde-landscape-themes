@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net481</TargetFramework><LangVersion>10.0</LangVersion><Nullable>enable</Nullable>
+    <AssemblyName>GreekLandscape</AssemblyName><Version>0.1.0</Version>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors><Deterministic>true</Deterministic>
+    <ManagedDir>$(GameDir)/Stronghold Crusader Definitive Edition_Data/Managed</ManagedDir>
+    <FrameworkDir Condition="'$(FrameworkDir)' == ''">$(GameDir)/BepInEx/plugins/LandscapeFramework</FrameworkDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx"><HintPath>$(GameDir)/BepInEx/core/BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="LandscapeFramework.Game"><HintPath>$(FrameworkDir)/LandscapeFramework.Game.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="LandscapeFramework.Core"><HintPath>$(FrameworkDir)/LandscapeFramework.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(ManagedDir)/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(ManagedDir)/UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Text.Json"><HintPath>$(GameDir)/BepInEx/plugins/000shcdese/System.Text.Json.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Memory"><HintPath>$(GameDir)/BepInEx/plugins/000shcdese/System.Memory.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="ValidateReferences" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(GameDir)' == '' Or !Exists('$(GameDir)/BepInEx/core/BepInEx.dll')" Text="Supply GameDir for the installed SHCDE game and BepInEx." />
+    <Error Condition="!Exists('$(FrameworkDir)/LandscapeFramework.Game.dll') Or !Exists('$(FrameworkDir)/LandscapeFramework.Core.dll')" Text="Supply FrameworkDir containing installed Landscape Framework 0.3.1 or newer assemblies." />
+  </Target>
+</Project>

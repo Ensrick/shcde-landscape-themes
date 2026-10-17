@@ -1,0 +1,17 @@
+{
+  "schema": "GreekLandscape.Setup/1",
+  "plugin_guid": "Ensrick.GreekLandscape",
+  "display_name": "Greek",
+  "template_id": "ensrick:greek",
+  "plugin_version": "0.1.0",
+  "framework_guid": "Ensrick.LandscapeFramework",
+  "framework_minimum_version": "0.3.1",
+  "world_provider_ready": false,
+  "legacy_theme_id": "byzantine",
+  "legacy_plugin_guid": "LandscapeThemes",
+  "legacy_save_policy": "Preserve original identifiers and metadata; migration is separate and explicit.",
+  "content_families": ["ground", "transitions", "elevation", "rocks", "trees"],
+  "separate_migrations": ["landscape animal placement bridge", "building variants"],
+  "registration_api": "LandscapeFramework.Game.LandscapeFrameworkApi.TryRegisterEditorPack",
+  "registration_scope": "editor presentation only in0.3.1; no public generic world provider yet"
+}

@@ -397,3 +397,6 @@ configs. The remaining SH1 wolf/bear behavior requirements are unchanged.
 Recorded preset runtime/presets/hyena_wolf_balance_r1; L-28-HYENA stays open
 until runtime installation and verification.
 
+## Separate Greek landscape consumer — confirmed2026-10-17
+
+Author: “We are going to make the Byzantine landscape a separate plugin that uses a framework I am making for adding new terrains to the editor”; “Call it Greek, set it up for the new3.1 plugin.” Display name Greek; dependency is the current Landscape Framework0.3.1. Greek owns its content and consumes public framework services. The framework owns the generic editor menu, accepted placements, render routing and persistent landscape identities. Selection still changes future placements only; mixed landscapes remain required. Preserve existing source art and old byzantine save identities until explicit migration. This decision does not rename Byzantine units or imply framework world-provider support is already implemented. docs/GREEK_FRAMEWORK_031.md.
