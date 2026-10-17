@@ -1,0 +1,34 @@
+{
+  "status": "INSTALLED; author acceptance pending",
+  "version": "0.4.2.1",
+  "sourceCommit": "86903deab81da0d5d2072e1a32898eb8869c76b1",
+  "installedAt": "2026-10-17T06:04:33.561211-05:00",
+  "receipt": "../shcde-byzantine-mod/runtime/abi/receipts/20261017-060415.json",
+  "ownedFiles": [
+    {
+      "target": "BepInEx/plugins/LandscapeThemes/LandscapeThemes.dll",
+      "sha256": "0A954BE0F417C9E438E571F26904268BB50AF3797E158344088AB17FA3E07557",
+      "inputSha256": "A944C7C400C04D14F1BD95138F29158351C27502E1C6A0BF187A7A4099C5D017",
+      "sourceCommit": "86903deab81da0d5d2072e1a32898eb8869c76b1",
+      "version": "0.4.2.1",
+      "abicheck": "PASS: 1 assemblies link against SE 2.14.1.0; 0 warnings."
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeThemes/info.json",
+      "sha256": "40AC1E67684BACAB2D4869340F6FA7D49384F63FAF6D1FB7E4D9536BF3039945",
+      "inputSha256": "3943F226424AD478AFE800F68AFBF83E7688D0B270C100C5BFDA22419A5E3F9E",
+      "sourceCommit": "86903deab81da0d5d2072e1a32898eb8869c76b1",
+      "version": "0.4.2.1",
+      "abicheck": null
+    }
+  ],
+  "otherFilesPreserved": 5001,
+  "wholeInstallAbi": "PASS: 32 assemblies link against SE 2.14.1.0; 14 warnings.",
+  "frameworkConfigAndDllsUnchanged": true,
+  "baselineLogUnchanged": true,
+  "rollback": "Exact backup hashes and guarded rollback dry-run verified for two leaves; no rollback executed",
+  "gameStarted": false,
+  "liveAcceptance": "OPEN: author next launch; one Framework selector and existing mixed appearances",
+  "migration": "OPEN: complete Greek world provider, legacy identities/selection/animal bridge; UI retirement alone does not migrate content",
+  "priorAttempt": "Shared installer refused before writes because transient Git diff command matched installer heuristic; baseline preserved, no guard bypass; retry passed"
+}
