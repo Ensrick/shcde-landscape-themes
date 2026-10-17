@@ -1,5 +1,7 @@
 # Landscape themes for Stronghold Crusader: Definitive Edition (companion to shcde-byzantine-mod)
 
+**Current direction,2026-10-17:** the separate landscape consumer is named **Greek**, targeting Landscape Framework0.3.1. Its own plugin/GUID and metadata-only asset catalogue are prepared; full world-provider migration is pending a public framework capability. Existing installed content and saved IDs are preserved. See [Greek setup](docs/GREEK_FRAMEWORK_031.md). The older installation/history sections below are not the new consumer.
+
 **Tree placement failure, 2026-10-07:** author reports ground seems working,
 but new trees remain desert in0.4.1. [Tree audit](docs/engineering/L18_TREE_041_FAILURE_REVIEW.md)
 reproduces native-slot versus public-API indexing. Separate0.4.2 correction is
