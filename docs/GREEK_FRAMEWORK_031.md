@@ -1,5 +1,12 @@
 # Greek landscape and Framework0.3.1
 
+**Author rejected the scaffold-only result on2026-10-17. Full migration is OPEN.**
+Do not treat the consumer build below as a working Greek landscape. The installed
+legacy menu is being retired separately as0.4.2.1; Framework must be the only
+selector. See `docs/engineering/GREEK_DUPLICATE_SELECTOR_2026-10-17.md` and
+`runtime/releases/legacy_menu_retirement_r1/` for actual deployment state.
+The Framework owner is investigating a freeze; do not compete with that work.
+
 Confirmed2026-10-17: the former Byzantine landscape becomes a **separate Greek
 plugin** consuming the author's general Landscape Framework. Target “3.1” is
 the currently installed **0.3.1**, verified against its plugin metadata/source.

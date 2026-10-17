@@ -1,4 +1,11 @@
 # Instructions for agents working in shcde-landscape-themes
+2026-10-17: Framework owns the ONLY landscape dropdown. Never reinstall legacy
+ThemeButton UI or add a parallel Greek selector. Read
+`docs/engineering/GREEK_DUPLICATE_SELECTOR_2026-10-17.md` and
+`runtime/releases/legacy_menu_retirement_r1/` before any runtime deployment.
+Framework freeze work belongs to its active chat; do not modify it here.
+The Greek scaffold is not the completed provider migration.
+
 
 Mandatory failed-change review (author, 2026-10-07): read
 `../shcde-byzantine-mod/FAILED_CHANGE_REVIEW.md` before investigating a failed

@@ -1,0 +1,62 @@
+{
+  "schema": "legacy_menu_retirement/1",
+  "version": "0.4.2.1",
+  "inputSha256": "A944C7C400C04D14F1BD95138F29158351C27502E1C6A0BF187A7A4099C5D017",
+  "outputSha256": "0A954BE0F417C9E438E571F26904268BB50AF3797E158344088AB17FA3E07557",
+  "result": {
+    "status": "PASS",
+    "baselineMenuReproduced": true,
+    "retiredMethods": 2,
+    "boundedStartupNotice": true,
+    "preservedMethods": 293,
+    "preservedMetadataEntries": 634,
+    "frameworkModified": false,
+    "nativeAndSaveCodePreserved": true,
+    "liveAcceptance": "pending author review"
+  },
+  "injectedPreservationDriftRejected": true,
+  "tests": {
+    "status": "PASS",
+    "tests": [
+      {
+        "name": "corrected-production-assembly",
+        "status": "PASS",
+        "observedExit": 0,
+        "output": "PASS: legacy selector retired; all other executable methods and metadata preserved; injected drift rejected."
+      },
+      {
+        "name": "unmodified-production-menu-is-red",
+        "status": "PASS",
+        "observedExit": 1,
+        "output": "REFUSED: Legacy UI entry points still execute"
+      },
+      {
+        "name": "unrecognized-baseline-refused-before-output",
+        "status": "PASS",
+        "observedExit": 1,
+        "output": "REFUSED: Wrong baseline SHA-256; refuse to modify another version"
+      },
+      {
+        "name": "fresh-build-reproduces-candidate",
+        "status": "PASS",
+        "observedExit": 0,
+        "output": "PASS: legacy selector retired; all other executable methods and metadata preserved; injected drift rejected."
+      },
+      {
+        "name": "existing-candidate-is-not-overwritten",
+        "status": "PASS",
+        "observedExit": 1,
+        "output": "REFUSED: Output already exists; do not overwrite prior candidate"
+      }
+    ],
+    "boundary": "Real IL and metadata; no Unity/Noesis execution or live GUI verdict"
+  },
+  "candidateAbi": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 1,
+    "nativeSites": 2,
+    "warning": "pre-existing BepInEx declared/reference version difference"
+  },
+  "installation": "not yet installed; see INSTALLATION.json when present"
+}

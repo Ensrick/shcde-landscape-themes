@@ -5,3 +5,6 @@ __pycache__/
 # Animal candidate test build outputs are local evidence only.
 /tests/animals_r1/bin/
 /tests/animals_r1/obj/
+# Offline legacy-menu recipe build products.
+/tools/legacy_menu_retirement/bin/
+/tools/legacy_menu_retirement/obj/
