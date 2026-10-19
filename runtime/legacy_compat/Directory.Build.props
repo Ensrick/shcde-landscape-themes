@@ -1,0 +1,7 @@
+<Project>
+  <!-- Same isolated-output convention as tests/landscape_failure; global runner properties can override. -->
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)../../work/legacy_compat/obj/$(MSBuildProjectName)/</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)../../work/legacy_compat/bin/$(MSBuildProjectName)/</BaseOutputPath>
+  </PropertyGroup>
+</Project>

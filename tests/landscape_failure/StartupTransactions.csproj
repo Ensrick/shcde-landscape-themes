@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework><StartupObject>StartupProgram</StartupObject>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems><AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors><NoWarn>$(NoWarn);0649</NoWarn>
+    <StartupSource Condition="'$(StartupSource)' == ''">$(MSBuildThisFileDirectory)../../runtime/legacy_compat/src</StartupSource>
+    <FrozenSource Condition="'$(FrozenSource)' == ''">$(MSBuildThisFileDirectory)../../runtime/releases/tree_identity_r5/src</FrozenSource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(StartupSource)/ThemeMapLifecycle.cs" />
+    <Compile Include="$(StartupSource)/ThemeState.cs" />
+    <Compile Include="$(StartupSource)/PlacementPalettes.cs" />
+    <Compile Include="$(StartupSource)/TileSwap.cs" />
+    <Compile Include="$(StartupSource)/TreeSwap.cs" />
+    <Compile Include="$(StartupSource)/ThemePlugin.cs" />
+    <Compile Include="$(StartupSource)/ThemeRuntime.cs" />
+    <Compile Include="$(FrozenSource)/PaletteMap.cs" />
+    <Compile Include="$(FrozenSource)/VegetationIdentity.cs" />
+    <Compile Include="$(FrozenSource)/FallPlayback.cs" />
+    <Compile Include="StartupBoundaries.cs" /><Compile Include="StartupChecks.cs" /><Compile Include="StartupProgram.cs" />
+  </ItemGroup>
+</Project>
