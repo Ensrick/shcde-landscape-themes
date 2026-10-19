@@ -72,3 +72,34 @@ unobservable API commit, general concurrent disposal or native-backend failure a
 Deferred art assets after successful frames are outside startup rollback. Failed private
 fixture preparations remain preserved in local engineering evidence; no failure was
 reconstructed into an accepted runtime receipt.
+
+## Committed-source qualification —2026-10-19
+
+Source `45d174766dae75a2de03a9d7aa1fc7200a24f653` builds against the genuine
+official2.14.3 cohort with zero compiler warnings/errors. Its0.4.2.2 artifact is
+86,016 bytes, SHA-256 `f9dcf1dd2f3a310dc71bdb75604b04c4fbf3a35a463c5f3adf42eab261cb005f`.
+Actual Csc readback contains18 selected production files plus2 generated files.
+
+The committed managed startup controls pass100/100; the post-guard observer controls
+pass11/11. These execute declared .NET hook/API/Unity/backend models. They do not
+execute native callbacks. Built-image inspection passes: the retained InEditor body
+matches the previous getter, Update/Attach are inert, and startup has no legacy menu
+construction/update calls. The source-visible retirement survives compilation.
+
+The explicit32-plugin static ABI/native-signature check substitutes this Landscape
+artifact and the separately qualified Mounted0.1.5 candidate. It reports zero broken
+plugins/errors and15 retained warnings. It does not qualify the future five-provider
+DDS source bundle or live native coexistence.
+
+All owned jobs closed and input bookends remained stable. Two collector failures
+remain preserved: missing predeclared Framework references and a canonical-path alias.
+Neither production nor startup Csc was repeated to fix those collectors. Eleven .NET
+Framework reference assemblies have only post-build identities for the initial
+production compilation; genuine game/official dependency/source/compiler inputs were
+preheld. This is an explicit provenance limit, not a complete prelocked-build claim.
+
+The exact local qualification record has SHA-256
+`1517686e059c19f6af11b019095b363545ea4b280229bf772e58579649403720`;
+Root independently read back30 named files/33 references. No game/installation or
+author acceptance occurred. Further promotion needs the complete dependency bundle,
+all compiler references pinned before that build, and the held native/runtime tests.
