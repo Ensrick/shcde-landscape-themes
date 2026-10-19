@@ -1,0 +1,269 @@
+{
+  "schema": "landscape_historical_result_bundle/1",
+  "collection_date": "2026-10-19",
+  "purpose": "Clone-readable historical result texts; not current terrain/native/author acceptance.",
+  "results": [
+    {
+      "identifier_from_directory_name": "tree-audit-20261002-173007",
+      "original": {
+        "path": "runtime/out/tree-audit-20261002-173007/result.txt",
+        "bytes": 284,
+        "sha256": "6ed1a9a85d24ef73fbd9d889b1517a1fb5012a9075fa4087d4171b61dbef5d30",
+        "base64": "UEFTUzogc2l4IHNoYXBlczsgMzU1MiBsb2FkZWQgc3ByaXRlczsgbmF0aXZlIHRyZWUgcGxhY2VtZW50czsgZm91ciBtYXAgcm90YXRpb25zOyBzdGFibGUgdmFyaWFudHM7IGFsbCAxNDggbGlmZWN5Y2xlIGZyYW1lcyB0aHJvdWdoIGJvdGggZHJhdyBob29rczsgdHJhbnNwYXJlbmN5OyBEZXNlcnQvQnl6YW50aW5lIHJlc3RvcmF0aW9uOyBuYXRpdmUgR00gc3ByaXRlcyB1bmNoYW5nZWQuClZpc3VhbCB3b29kY3V0dGVyIGFuZCBzYXZlL2xvYWQgcGxheXRocm91Z2ggcmVtYWluIHVzZXIgUUEuDQo=",
+        "line_endings": {
+          "CRLF": 1,
+          "bare_LF": 1
+        },
+        "tracked_at_collection": false
+      },
+      "portable": {
+        "file": "tree-audit-20261002-173007-result.lf.txt",
+        "classification": "derived portable transcription",
+        "canonical_lf_bytes": 283,
+        "canonical_lf_sha256": "a8cb464bdcb725420739228ca88561f2b6b9fc9ac6d2ac20cd7d554783a2b381",
+        "transformations": [
+          "CRLF to LF only"
+        ],
+        "redactions": []
+      }
+    },
+    {
+      "identifier_from_directory_name": "tree-audit-20261002-194556",
+      "original": {
+        "path": "runtime/out/tree-audit-20261002-194556/result.txt",
+        "bytes": 333,
+        "sha256": "14489dd7868a6702ed19d293318b4389e8c1b9d110090519ef764ea8b4a260f4",
+        "base64": "UEFTUzogc2l4IHRyZWUgc2hhcGVzOyBhbGwgdmlld3MgYW5kIGxpZmVjeWNsZSBzcHJpdGUgcm91dGVzOyByZXZlcnNpYmxlIHJlbmRlcmluZzsgQnl6YW50aW5lIG1hcCBzYXZlL3JlbG9hZDsgZnJlc2gtbWFwIGRlZmF1bHQ7IGxlZ2FjeSBtYXAgd2l0aG91dCBtZXRhZGF0YTsgZXhwbGljaXQgRGVzZXJ0IG1hcDsgbmF0aXZlIG1hcC10by1wbGF5IGFuZCBzYXZlLWZpbGUgZW50cnkgcG9pbnRzIHJlc3BlY3QgZWFjaCBmaWxlJ3MgdGhlbWUuIFRoaXMgdGVzdCBkb2VzIG5vdCBydW4gZnVsbCBza2lybWlzaCBiYXR0bGVzIG9yIG5hdGl2ZSB0cmVlIGhhcnZlc3RpbmcvZ3Jvd3RoLg0K",
+        "line_endings": {
+          "CRLF": 1,
+          "bare_LF": 0
+        },
+        "tracked_at_collection": false
+      },
+      "portable": {
+        "file": "tree-audit-20261002-194556-result.lf.txt",
+        "classification": "derived portable transcription",
+        "canonical_lf_bytes": 332,
+        "canonical_lf_sha256": "9819007c0307f52b02723838de56bb01b1bfae19847b66e472a714a5be93bd01",
+        "transformations": [
+          "CRLF to LF only"
+        ],
+        "redactions": []
+      }
+    },
+    {
+      "identifier_from_directory_name": "tree-audit-20261003-213431",
+      "original": {
+        "path": "runtime/out/tree-audit-20261003-213431/result.txt",
+        "bytes": 416,
+        "sha256": "89070dec3fc6e335b68534d3a9b00540a826bcd5445d1a0194ff64bd773eb3c0",
+        "base64": "UEFTUzogMTM4MCBzZWxlY3RlZCB0ZXJyYWluIGVudHJpZXMgdGhyb3VnaCBhY3R1YWwgZ3JvdW5kL2NsaWZmIGRyYXcgaG9va3MsIHNvdXJjZSBkaW1lbnNpb25zL3Bpdm90cywgMTY4NCByZXZlcnNpYmxlIG1hcHBpbmdzOyBhbGwgMTQ4IG9saXZlIGZyYW1lcyB0aHJvdWdoIGJvZHkgaG9vayB3aXRoIG9yaWdpbmFsIGZvbGlhZ2UgbWF0ZXJpYWwsIFVWcyBhbmQgb3BhY2l0eTsgRGVzZXJ0IHJlc3RvcmF0aW9uIGFuZCBnbG9iYWwgc3ByaXRlIGlzb2xhdGlvbjsgMzU1MiBmb3Jlc3QgZnJhbWVzIGxvYWRlZC4KU2NvcGU6IG1hbmFnZWQgZHJhdy9hc3NldCBhdWRpdC4gVmlzdWFsIG1hcCBjb21wb3NpdGlvbiwgbmF0aXZlIGJydXNoIHBsYWNlbWVudCBhbmQgbWFwIHNhdmUvcmVsb2FkIHJlcXVpcmUgc2VwYXJhdGUgcmV2aWV3Lgo=",
+        "line_endings": {
+          "CRLF": 0,
+          "bare_LF": 2
+        },
+        "tracked_at_collection": false
+      },
+      "portable": {
+        "file": "tree-audit-20261003-213431-result.lf.txt",
+        "classification": "derived portable transcription",
+        "canonical_lf_bytes": 416,
+        "canonical_lf_sha256": "89070dec3fc6e335b68534d3a9b00540a826bcd5445d1a0194ff64bd773eb3c0",
+        "transformations": [
+          "CRLF to LF only"
+        ],
+        "redactions": []
+      }
+    },
+    {
+      "identifier_from_directory_name": "tree-audit-20261003-235435",
+      "original": {
+        "path": "runtime/out/tree-audit-20261003-235435/result.txt",
+        "bytes": 563,
+        "sha256": "98724e5c213cb45dfdb1b5ff18a6f726b07c12e24b944337d2a112ead255f2d6",
+        "base64": "UEFTUzogMjQwNCBzZWxlY3RlZCB0ZXJyYWluIGVudHJpZXMgYW5kIGFsbCAxMTIgaG91c2UgcGllY2VzIHRocm91Z2ggYWN0dWFsIGdyb3VuZC9zbG9wZS9jbGlmZi9oZWlnaHQtc2lkZS9idWlsZGluZyBob29rcywgcGFja2FnZSBkaW1lbnNpb25zL3Bpdm90cywgMjgyMCByZXZlcnNpYmxlIG1hcHBpbmdzOyB1bnJlbGF0ZWQgR003IGFydCB1bmNoYW5nZWQ7IGNsaWZmIDMyIHJldGFpbnMgZnVsbCBuYXRpdmUgY2xpZmYgZ2VvbWV0cnk7IGFsbCAxNDggb2xpdmUgZnJhbWVzIHRocm91Z2ggYm9keSBob29rIHdpdGggb3JpZ2luYWwgZm9saWFnZSBtYXRlcmlhbCwgVVZzIGFuZCBvcGFjaXR5OyBEZXNlcnQgcmVzdG9yYXRpb24gYW5kIGdsb2JhbCBzcHJpdGUgaXNvbGF0aW9uOyAzNTUyIGZvcmVzdCBmcmFtZXMgbG9hZGVkLgpTY29wZTogbWFuYWdlZCBkcmF3L2Fzc2V0IGF1ZGl0LiBWaXN1YWwgbWFwIGNvbXBvc2l0aW9uLCBob3VzZSBwbGFjZW1lbnQvb3ZlcmxhcCwgbmF0aXZlIGJydXNoIHBsYWNlbWVudCBhbmQgbWFwIHNhdmUvcmVsb2FkIHJlcXVpcmUgc2VwYXJhdGUgcmV2aWV3Lgo=",
+        "line_endings": {
+          "CRLF": 0,
+          "bare_LF": 2
+        },
+        "tracked_at_collection": false
+      },
+      "portable": {
+        "file": "tree-audit-20261003-235435-result.lf.txt",
+        "classification": "derived portable transcription",
+        "canonical_lf_bytes": 563,
+        "canonical_lf_sha256": "98724e5c213cb45dfdb1b5ff18a6f726b07c12e24b944337d2a112ead255f2d6",
+        "transformations": [
+          "CRLF to LF only"
+        ],
+        "redactions": []
+      }
+    }
+  ],
+  "historical_receipt_projection": {
+    "classification": "derived selected-fields projection, not the original receipt or a new execution",
+    "original": {
+      "path": "runtime/installed.json",
+      "bytes": 359496,
+      "sha256": "3c07e325823d969036f33d9db2d9ea5c5ab73254d6164ca2545d7e0a412317a4"
+    },
+    "selection_rule": "Only the exact JSON pointers listed in selections are included; values are unchanged.",
+    "selections": [
+      {
+        "json_pointer": "/schema",
+        "value": "landscape_themes_installed/1"
+      },
+      {
+        "json_pointer": "/installed",
+        "value": true
+      },
+      {
+        "json_pointer": "/name",
+        "value": "Landscape themes"
+      },
+      {
+        "json_pointer": "/version",
+        "value": "0.2.6"
+      },
+      {
+        "json_pointer": "/installedAt",
+        "value": "2026-10-03T23:54:05-05:00"
+      },
+      {
+        "json_pointer": "/scriptExtender",
+        "value": "2.12.0"
+      },
+      {
+        "json_pointer": "/sourceCommit",
+        "value": "77fc0d2abca817e5b7cb11955ba09f8879b0f5aa"
+      },
+      {
+        "json_pointer": "/uncommittedSourceChanges",
+        "value": [
+          " M runtime/CHANGELOG.md",
+          " M runtime/LandscapeThemes.csproj",
+          " M runtime/TEST.md",
+          " M runtime/info.json",
+          " M runtime/install.ps1",
+          " M runtime/src/ThemeApplier.cs",
+          " M runtime/src/ThemeArt.cs",
+          " M runtime/src/ThemePlugin.cs",
+          " M runtime/src/ThemeState.cs",
+          " M runtime/src/TileSwap.cs",
+          "?? runtime/READINESS.md",
+          "?? runtime/src/OliveArt.cs",
+          "?? runtime/src/TerrainArt.cs",
+          "?? runtime/src/TerrainHeadlessAudit.cs",
+          "?? runtime/src/ThemeMapLifecycle.cs",
+          "?? runtime/src/ThemePersistenceProbe.cs",
+          "?? runtime/src/TreeArt.cs",
+          "?? runtime/src/TreeHeadlessAudit.cs",
+          "?? runtime/src/TreeLifecycleProbe.cs",
+          "?? runtime/src/TreeSwap.cs",
+          "?? runtime/test-trees-headless.ps1"
+        ]
+      },
+      {
+        "json_pointer": "/validation",
+        "value": {
+          "build": "0 warnings, 0 errors (--no-incremental)",
+          "otherFilesCompared": 1273,
+          "otherFilesChanged": []
+        }
+      },
+      {
+        "json_pointer": "/gameStarted",
+        "value": false
+      },
+      {
+        "json_pointer": "/files/2",
+        "value": {
+          "path": "LandscapeThemes.dll",
+          "sha256": "C54937A38FADB83E88027B65512301FB210EABDA9806CFE0126B01F5AF63EEFC",
+          "bytes": 78336
+        }
+      },
+      {
+        "json_pointer": "/files/3",
+        "value": {
+          "path": "info.json",
+          "sha256": "CD02913EA877EDE86F3A74FF6E482E54A6E523CDAD07026FFE40A370F84F49A4",
+          "bytes": 279
+        }
+      },
+      {
+        "json_pointer": "/theme/name",
+        "value": "byzantine"
+      },
+      {
+        "json_pointer": "/theme/frames",
+        "value": 760
+      },
+      {
+        "json_pointer": "/theme/treeFrames",
+        "value": 3552
+      },
+      {
+        "json_pointer": "/theme/treeVariants",
+        "value": 6
+      },
+      {
+        "json_pointer": "/theme/supplementalTerrainFrames",
+        "value": 2404
+      },
+      {
+        "json_pointer": "/theme/oliveFrames",
+        "value": 148
+      },
+      {
+        "json_pointer": "/theme/houseFrames",
+        "value": 112
+      }
+    ],
+    "omissions": {
+      "/game": "Personal absolute installation path omitted.",
+      "/theme/source": "Personal absolute source path omitted.",
+      "all_other_unselected_fields": "Omitted, including all unselected files/frameFiles inventories, backup and config metadata; no replacement values invented."
+    },
+    "limits": [
+      "Dirty/untracked source was recorded; sourceCommit is recorded HEAD, not exact compiled-source proof.",
+      "File hashes are receipt assertions, not a fresh hash check of historical binaries.",
+      "No independently verified receipt-to-result execution join is claimed.",
+      "gameStarted false is an installer-action record, not an audit result."
+    ]
+  },
+  "secondary_context": {
+    "path": "runtime/READINESS.md",
+    "bytes": 8799,
+    "sha256": "41ae6733834725245ac72a22b36e4aa827fc2332eaccab509798570372729f65",
+    "tracked_at_collection": false,
+    "classification": "Local historical narrative, not a producer execution receipt; not bundled.",
+    "reported_prior_unsuccessful_runs": [
+      {
+        "identifier": "tree-audit-20261002-194008",
+        "reported_outcome": "Fixed-delay packet-wait failure before assertions."
+      },
+      {
+        "identifier": "tree-audit-20261003-161452",
+        "reported_outcome": "Startup exit without result; cause unestablished."
+      },
+      {
+        "identifier": "tree-audit-20261003-162114",
+        "reported_outcome": "Zero native tree draw packets fixture failure; unresolved."
+      }
+    ],
+    "reported_author_feedback": "2026-10-04 house perspective/fit rejected in game; technical route/assets do not establish artistic acceptance."
+  },
+  "canonical_documents": [
+    {
+      "file": "README.md",
+      "canonical_lf_bytes": 5613,
+      "canonical_lf_sha256": "25ea2653e687e5346010f2fa63656e06b90c127355c27321cdb9d47a5c63a529"
+    }
+  ],
+  "acceptance": {
+    "historical_texts_available": true,
+    "new_execution_performed": false,
+    "current_installed_native_visual_author_acceptance": "Not established; L-05/L-18/L-25 remain open for their current acceptance scopes."
+  }
+}

@@ -1,0 +1,2 @@
+PASS: six shapes; 3552 loaded sprites; native tree placements; four map rotations; stable variants; all 148 lifecycle frames through both draw hooks; transparency; Desert/Byzantine restoration; native GM sprites unchanged.
+Visual woodcutter and save/load playthrough remain user QA.

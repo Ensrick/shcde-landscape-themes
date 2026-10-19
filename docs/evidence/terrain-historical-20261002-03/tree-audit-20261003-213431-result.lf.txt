@@ -1,0 +1,2 @@
+PASS: 1380 selected terrain entries through actual ground/cliff draw hooks, source dimensions/pivots, 1684 reversible mappings; all 148 olive frames through body hook with original foliage material, UVs and opacity; Desert restoration and global sprite isolation; 3552 forest frames loaded.
+Scope: managed draw/asset audit. Visual map composition, native brush placement and map save/reload require separate review.

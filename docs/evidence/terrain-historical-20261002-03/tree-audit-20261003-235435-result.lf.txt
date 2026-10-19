@@ -1,0 +1,2 @@
+PASS: 2404 selected terrain entries and all 112 house pieces through actual ground/slope/cliff/height-side/building hooks, package dimensions/pivots, 2820 reversible mappings; unrelated GM7 art unchanged; cliff 32 retains full native cliff geometry; all 148 olive frames through body hook with original foliage material, UVs and opacity; Desert restoration and global sprite isolation; 3552 forest frames loaded.
+Scope: managed draw/asset audit. Visual map composition, house placement/overlap, native brush placement and map save/reload require separate review.

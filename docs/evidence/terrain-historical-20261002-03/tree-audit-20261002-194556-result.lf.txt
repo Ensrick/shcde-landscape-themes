@@ -1,0 +1,1 @@
+PASS: six tree shapes; all views and lifecycle sprite routes; reversible rendering; Byzantine map save/reload; fresh-map default; legacy map without metadata; explicit Desert map; native map-to-play and save-file entry points respect each file's theme. This test does not run full skirmish battles or native tree harvesting/growth.
