@@ -23,8 +23,11 @@ author picks them.
 - **Trees and objects are 3D models** rendered to the game's sprite frames (author, 2026-09-27).
 - **Creatures:** one themed variant per existing creature, as needed, functionally the same as the
   original (author, 2026-09-26).
-- **No Firefly art is shipped, modified or not.** Firefly refused permission (support ticket
+- **No Firefly art is redistributed, modified or not.** Firefly refused permission (support ticket
   #47882, 2026-09-24). Stock art may be used as reference for scale, frame counts and layout.
+  Native and SH1 DE frames, including recoloured derivatives, are local-only
+  comparison/installation material and must not be included in distributable
+  theme payloads; see `CREDITS.md`.
 
 ## Replacements
 
