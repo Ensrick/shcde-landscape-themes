@@ -103,3 +103,58 @@ The exact local qualification record has SHA-256
 Root independently read back30 named files/33 references. No game/installation or
 author acceptance occurred. Further promotion needs the complete dependency bundle,
 all compiler references pinned before that build, and the held native/runtime tests.
+## Controlled building and map wrappers —2026-10-19
+
+The existing StartupTransactions fixture now has143 passing controlled checks:
+the previous100 result rows are unchanged, with18 building callback and25 map
+lifecycle rows added in StartupBoundaries.cs/StartupChecks.cs. No production source,
+project, frozen R5 release or dirty runtime/src file changed for this extension.
+
+The building controls traverse the actual subscribed Postspawn/Predelete callbacks.
+They cover valid global/type/origin records, supplied multi-tile lookup results,
+mismatched/absent identities, neighbour preservation, rebuilt IDs, inherited ground
+and Loading/EndMap gates. The out-of-int32 fixture result records the existing
+checked-cast exception only: the native/public input range remains unproved, so this
+is not a diagnosed game defect or a new refusal requirement.
+
+All four ThemeMapLifecycle wrappers forward the exact original arguments/result,
+reset map A before the original, preserve its exception identity and execute EndMap
+in finally. Actual registered ThemeState/PaletteMap callbacks are invoked with
+controlled map B, missing/corrupt payload and unload data. These are managed boundary
+models; no native archive, save-game or Skirmish operation ran.
+
+Qualification occurred before admitting the two fixture files. The physical inputs
+remain explicitly partitioned:13 exact Git files from44196d4d358188f40910395fc64709a9b17c7af5
+(11 C# files plus project/props), and two private proposed C# files. They were not
+represented as one committed export. SourceRevisionId carries a private-fixture143
+suffix. Actual Csc used13 manual sources plus2 generated files,164 references,
+8 analyzers,2 analyzer configs and97 physical project/import/task files. All four
+serial commands (offline restore, warnings-as-errors build, existing binlog reader,
+and fixture execution) exited0; build warnings/errors were zero.
+
+The shared polled deadline was240 seconds through observed child exit, with the
+unchanged cleanup/metadata tail recorded separately; each command retained its180
+second polled bound. Actual subject time was24.555 seconds and total closed time
+41.379 seconds. OS commit limits were2 GiB per process/3 GiB per Job; observed owned
+process/Job peaks were90,238,976/154,636,288 bytes. All5,365 input hash/identity
+bookends matched, all5,367 outer and4 inner typed closes returned integer1, and the
+owned Job reached zero with no cleanup error. An earlier dispatch failed the outer
+Python-version preflight before output creation, SDK or child execution; it remains
+a separate failed attempt, not an extra compile or fixture run.
+
+The local closed readback is SHA-256
+`9a161af292bf285278b975af91a0033b3c1e63fc22d837f697fc9d0dc38358d1`.
+Actual RESULT is `6d06138c7b711507d5ebb6c3e3e2db904ca6b544b069ede69f4e507113663c19`;
+outer EXECUTION is `4b347eeeb558012c66014f0add45bd0f8f9e73df0fd51b123af958a7e3daec3a`.
+The private90,624-byte fixture DLL is
+`c49d9c57d51a7d47d40e31a7b86a453ea401f440f7e8ba6b1bd3e5542c8c27de`.
+The source-bound files are StartupBoundaries.cs
+`2b10c5ecf227712dc77900f3277da2012991bee5226c93e87167df093c681e41`
+and StartupChecks.cs
+`684dbbab9079142a8a58134637127bc80b170a941970003126291e08d3b9498c`.
+
+This qualifies controlled fixture content. It adds no runtime correction or install.
+Native building allocation/footprints/event ordering and renderer cache behavior,
+real archives/save reload/Skirmish, asynchronous or reentrant map ownership, and L-24
+hot-path/frame performance remain unverified. L-18/L-20/L-22/L-23/L-24/L-25 remain
+open; no current installed or author in-game acceptance is inferred.

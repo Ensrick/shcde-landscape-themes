@@ -53,15 +53,32 @@ namespace SHCDESE.API {
     public class GameTileManagerAPI {
         public const int MAX_WIDTH=800,MAX_HEIGHT=800;public static readonly GameTileManagerAPI Instance=new();
         public int GetTileXFromTileIdAndY(int id,int y)=>id-y*800;public int GetTileId(int x,int y)=>y*800+x;
-        public int GetTileBuildingId(int id)=>0;
+        // Controlled API results only: no native tile/building layout or allocator is emulated.
+        internal static readonly Dictionary<int,int> BuildingIds=new();
+        public int GetTileBuildingId(int id)=>BuildingIds.TryGetValue(id,out int building)?building:0;
     }
-    public unsafe class GameBuildingManagerAPI { public static readonly GameBuildingManagerAPI Instance=new();public bool TryGetBuildingById(int id,out GameBuilding* b){b=null;return false;} }
+    public unsafe class GameBuildingManagerAPI {
+        public static readonly GameBuildingManagerAPI Instance=new();
+        private static readonly GameBuilding[] entries=new GameBuilding[8];
+        private static readonly GCHandle pin=GCHandle.Alloc(entries,GCHandleType.Pinned);
+        private static readonly HashSet<int> available=new();
+        internal static void Reset(){Array.Clear(entries,0,entries.Length);available.Clear();}
+        internal static void Put(int id,GameBuilding value){if(id<=0||id>=entries.Length)throw new ArgumentOutOfRangeException(nameof(id));entries[id]=value;available.Add(id);}
+        public bool TryGetBuildingById(int id,out GameBuilding* b){b=null;if(!available.Contains(id))return false;b=(GameBuilding*)pin.AddrOfPinnedObject()+id;return true;}
+    }
     public sealed class SaveContext { public bool IsMapEditorSave;public string FilePath="fixture"; }
     public sealed class LoadContext { public string FilePath="fixture"; }
     public class ModSaveDataAPI {
       public static readonly ModSaveDataAPI Instance=new();public readonly Dictionary<string,object> Handlers=new();public int Calls;
-      public bool RegisterModDataHandler(string k,Func<SaveContext,byte[]> save,Action<byte[],LoadContext> load,Action unload){Probe.Hit("registration"+(++Calls));if(Handlers.ContainsKey(k))return false;Handlers.Add(k,new object());Probe.Trace.Add("register:"+k);return true;}
+      public bool RegisterModDataHandler(string k,Func<SaveContext,byte[]> save,Action<byte[],LoadContext> load,Action unload){Probe.Hit("registration"+(++Calls));if(Handlers.ContainsKey(k))return false;Handlers.Add(k,new Handler(save,load,unload));Probe.Trace.Add("register:"+k);return true;}
       public bool UnregisterModDataHandler(string k){Probe.Trace.Add("unregister:"+k);if(Probe.FailUnregister==k)throw Probe.CleanupError;return Handlers.Remove(k);}
+      private sealed class Handler {
+        internal readonly Func<SaveContext,byte[]> Save;internal readonly Action<byte[],LoadContext> Load;internal readonly Action Unload;
+        internal Handler(Func<SaveContext,byte[]> save,Action<byte[],LoadContext> load,Action unload){Save=save;Load=load;Unload=unload;}
+      }
+      internal byte[] Save(string key)=>((Handler)Handlers[key]).Save(new SaveContext());
+      internal void Load(string key,byte[] bytes)=>((Handler)Handlers[key]).Load(bytes,new LoadContext());
+      internal void Unload(string key)=>((Handler)Handlers[key]).Unload();
     }
 
 }
@@ -199,8 +216,8 @@ namespace UnityEngine {
 }
 public static class EngineInterface {
  public struct LoadMapReturnData {public int errorCode;}
- public static LoadMapReturnData LoadMapFile(string p,bool e){Probe.NativeLoads++;return new(){errorCode=17};}
- public static LoadMapReturnData LoadSaveFile(string p){Probe.NativeLoads++;return new(){errorCode=17};}
- private static LoadMapReturnData loadMap(int c,string p,bool d,bool m,int t,int id,bool b){Probe.NativeLoads++;return new(){errorCode=17};}
- public static LoadMapReturnData newMapEditor(int s,int t,bool b,bool m){Probe.NativeLoads++;return new(){errorCode=17};}
+ public static LoadMapReturnData LoadMapFile(string p,bool e)=>Probe.MapOriginal("LoadMapFile",new object[]{p,e});
+ public static LoadMapReturnData LoadSaveFile(string p)=>Probe.MapOriginal("LoadSaveFile",new object[]{p});
+ private static LoadMapReturnData loadMap(int c,string p,bool d,bool m,int t,int id,bool b)=>Probe.MapOriginal("loadMap",new object[]{c,p,d,m,t,id,b});
+ public static LoadMapReturnData newMapEditor(int s,int t,bool b,bool m)=>Probe.MapOriginal("newMapEditor",new object[]{s,t,b,m});
 }
