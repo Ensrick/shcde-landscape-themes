@@ -2,13 +2,24 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems><TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RuntimePoll Condition="'$(RuntimePoll)' == ''">false</RuntimePoll>
+    <AllowUnsafeBlocks Condition="'$(RuntimePoll)' == 'true'">true</AllowUnsafeBlocks>
+    <AnimalCommonSourceRoot Condition="'$(AnimalCommonSourceRoot)' == ''">$(MSBuildThisFileDirectory)../../runtime/releases/animals_r2/src</AnimalCommonSourceRoot>
+    <AnimalRuntimeSource Condition="'$(AnimalRuntimeSource)' == ''">$(MSBuildThisFileDirectory)../../runtime/releases/animals_r5/src/AnimalRuntime.cs</AnimalRuntimeSource>
     <Baseline Condition="'$(Baseline)' == ''">false</Baseline>
     <DefineConstants Condition="'$(Baseline)' == 'true'">$(DefineConstants);BASELINE</DefineConstants>
     <OutputPath Condition="'$(Baseline)' == 'true'">bin/baseline/</OutputPath>
   </PropertyGroup>
-  <ItemGroup>
+  <ItemGroup Condition="'$(RuntimePoll)' != 'true'">
     <Compile Include="Lifecycle.cs" /><Compile Include="Boundaries.cs" />
     <Compile Condition="'$(Baseline)' == 'true'" Include="../../runtime/releases/animals_r2/src/AnimalPlugin.cs" />
     <Compile Condition="'$(Baseline)' != 'true'" Include="../../runtime/releases/animals_r3/src/AnimalPlugin.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(RuntimePoll)' == 'true'">
+    <Compile Include="RuntimePoll.cs"/><Compile Include="RuntimePollBoundaries.cs"/>
+    <Compile Include="$(AnimalRuntimeSource)"/>
+    <Compile Include="$(AnimalCommonSourceRoot)/AnimalRecords.cs"/>
+    <Compile Include="$(AnimalCommonSourceRoot)/AnimalPlacementScope.cs"/>
+    <Compile Include="$(AnimalCommonSourceRoot)/HyenaDefaults.cs"/>
   </ItemGroup>
 </Project>

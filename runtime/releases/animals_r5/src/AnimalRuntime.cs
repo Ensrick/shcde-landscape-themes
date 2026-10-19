@@ -178,15 +178,16 @@ namespace LandscapeAnimals
         }
         internal unsafe void Tick()
         {
-            if (disposed || Volatile.Read(ref loading) != 0 || !bridge.Ready || Time.unscaledTime < nextScan) return;
+            if (disposed || Volatile.Read(ref loading) != 0 || Time.unscaledTime < nextScan || !bridge.Ready) return;
             nextScan = Time.unscaledTime + .5f;
             var api = GameUnitManagerAPI.Instance;
             // Apply only untouched native defaults. Explicit custom configs retain authority.
             if (api.GetDefaultHealth(eChimps.CHIMP_TYPE_HYENA) == 12000) api.SetDefaultHealth(eChimps.CHIMP_TYPE_HYENA, 5000);
-            foreach (eChimps target in Enum.GetValues(typeof(eChimps)))
+            foreach (KeyValuePair<int, int> entry in HyenaDefaults.Values)
             {
-                int n=(int)target; if (n < 0 || n >= 90) continue;
-                if (HyenaDefaults.Values.TryGetValue(n, out int baseline) && api.GetMeleeDamageFromTo(eChimps.CHIMP_TYPE_HYENA, target) == baseline && baseline > 0)
+                int n = entry.Key; if (n < 0 || n >= 90) continue;
+                int baseline = entry.Value; var target = (eChimps)n;
+                if (api.GetMeleeDamageFromTo(eChimps.CHIMP_TYPE_HYENA, target) == baseline && baseline > 0)
                     api.SetMeleeDamageFromTo(eChimps.CHIMP_TYPE_HYENA, target, baseline / 2);
             }
             var units=api.GetUnitsAsSpan();
