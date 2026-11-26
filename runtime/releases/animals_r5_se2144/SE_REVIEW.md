@@ -1,0 +1,47 @@
+# Script Extender review for LandscapeAnimals 0.2.3.1
+
+Date: 2026-11-26. Reviewer: Claude (Opus 5.5). Scope: the Script Extender members this
+plugin binds to, compared between the reviewed baseline v2.14.1 and v2.14.4 (installed) and
+v2.14.6 (latest official, staged, not installed).
+
+## Why the plugin pins exact binaries
+
+`AnimalRuntime` hooks the Extender's private wrapper
+`SHCDESE.Detours.BulkMapEditorDetours.c_game_editor_place_animal_hook_impl` and reads
+`GameUnit`/`GameProjectile` fields through offsets compiled into the plugin. A layout change
+would read the wrong memory without any load error, so the plugin refuses any unreviewed
+Extender build. On SE 2.14.4 the 0.2.3 build refused (`ANIMALS_REFUSED unreviewed SE binary`,
+silent background launch of 2026-11-26 11:35, run `byz-20261126-113511-4c0bc5`).
+
+## What was compared
+
+Source: upstream tags in `../shcde-script-extender` (`git diff v2.14.1 v2.14.6 -- src`).
+
+| Member used by the plugin | Source file | Change 2.14.1 -> 2.14.6 |
+|---|---|---|
+| `BulkMapEditorDetours.c_game_editor_place_animal_hook_impl` (hooked) | Detours/BulkMapEditorDetours.cs | none |
+| `GameUnitManagerAPI.IsValidId`, `TryGetUnitById` | API/GameUnitManagerAPI.cs | none |
+| `GameProjectileManagerAPI.TryGetProjectileById` | API/GameProjectileManagerAPI.cs | none |
+| `ModSaveDataAPI.RegisterModDataHandler` / `UnregisterModDataHandler` | API/ModSaveDataAPI.cs | none |
+| `CrusaderLibrary.LibraryLoaded` | API/LowLevel/CrusaderLibrary.cs | none |
+| `UnitR3EventHooks` create, delete, projectile damage, visual spawn/remove, and their event args | EventAPI/ | none |
+| `GameProjectile.r_ProjectileType` | Interop/GameProjectile.cs | none |
+| `GameUnit` fields read: `r_AliveState`, `r_GlobalId`, `r_UnitChimp`, `r_CurrentHealth`, `r_MaxHealth`, `r_TribeLeaderUnitId`, `r_Direction`, `r_SpriteAnimationGroup`, `r_CurrentSpriteAnimationFrame`, `r_AIState` | Interop/GameUnit.cs | none to these fields. The only edits rename two unnamed fields with the same type and offset (`N000001A6` -> `r_CanAutoEngageInMelee` at 0x2CC, `N000001C2` -> `r_AttackingUnitGlobalId` at 0x33C), so the struct layout is unchanged |
+| `GameTribeManager` (only passed through as `NativePointer<GameTribeManager>`) | Interop/GameTribe.cs | `GameTribe` field types were split/merged at 0x5CC and 0x628-0x64E with the same total size; the plugin reads no `GameTribe` field |
+
+Other 2.14.2-2.14.6 changes (map archive, mod manager, asset manager, map loader "original once"
+fix, audio hooks, main menu, deployment paths) are outside the members above. The map loader fix
+runs below the managed `EngineInterface` methods the plugin wraps, and does not change their
+signatures.
+
+## Binaries admitted
+
+| Version | SHA-256 of official `SHCDESE.dll` | Source of the hash |
+|---|---|---|
+| 2.14.1.0 | `b170f163...c80d780` | carried over from 0.2.0-0.2.3 |
+| 2.14.4.0 | `e1b73d1e...283e7d37` | installed `BepInEx/plugins/000shcdese/SHCDESE.dll`, 1,587,200 bytes |
+| 2.14.6.0 | `904f735a...a3f61d` (full values in `src/AnimalDependencies.cs`) | official 2.14.6 bundle staged by the SE update gate, 1,587,712 bytes |
+
+Limits: this is a source review against the upstream tags plus the AbiCheck member check of the
+installed plugin set. It assumes each official binary was built from its tag. It is not live
+proof that animals render or behave correctly; that needs a game session and the author's eye.
