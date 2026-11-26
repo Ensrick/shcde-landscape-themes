@@ -1,0 +1,52 @@
+{
+  "state": "INSTALLED 2026-11-26 16:10 America/Chicago as the dependent bundle of the official SE 2.14.6 update; startup log checked by silent G0, author visual QA pending",
+  "version": "0.2.3.1",
+  "sourceCommit": "c697421f2cd21423ea8637401768ffb6a96aa9cf",
+  "files": [
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/LandscapeAnimals.dll",
+      "sha256": "692BB8AAC3D235D69617D523E0B2F72015C5099BAD0212DB86F032C8C09D82CA",
+      "inputSha256": "AA2B3CDBE8C8875E98B37A9E138C5A8BF4C741EC24DF48AA7A2C68CD5C94BD9E",
+      "sourceCommit": "c697421f2cd21423ea8637401768ffb6a96aa9cf",
+      "version": "0.2.3.1",
+      "abicheck": "PASS: 1 assemblies link against SE 2.14.6.0; 0 warnings."
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/info.json",
+      "sha256": "9C7345E042706CA92E2427FE3D38A67F32200D7CE425FD6AC17698192EA17030",
+      "inputSha256": "4624E4F0BD784ABA170971EB5548AF423FAE72709FC5A86C34246B77550192D3",
+      "sourceCommit": "c697421f2cd21423ea8637401768ffb6a96aa9cf",
+      "version": "0.2.3.1",
+      "abicheck": null
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/README.md",
+      "sha256": "030B6E1DE294E11F09DC44B60BCEFC94B8BC989DA7F951EFD4889B4905FA1663",
+      "inputSha256": "3968CBC4AAD696A7E7F4CF58558013BCF41B318792CA343E32B3312712467EB1",
+      "sourceCommit": "c697421f2cd21423ea8637401768ffb6a96aa9cf",
+      "version": "0.2.3.1",
+      "abicheck": null
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/CHANGELOG.md",
+      "sha256": "C7E8FCFC7871B51A671A14CD5CF0D298777B9D8FF9EF114B1BA6DE62CF5802D7",
+      "inputSha256": "05E69B920866404D3911982709D052FF9A2342087FE87B618A2388EBFEAF7CFB",
+      "sourceCommit": "c697421f2cd21423ea8637401768ffb6a96aa9cf",
+      "version": "0.2.3.1",
+      "abicheck": null
+    }
+  ],
+  "artReplaced": false,
+  "scriptExtender": {
+    "version": "2.14.6",
+    "sha256": "904F735ABAE1843D2FAA2C0229F060C129F0C4C455DB0EB5E9503019DAA3F61D"
+  },
+  "transaction": {
+    "seUpdateReceipt": "shcde-framework-plan/evidence/contributions/byz-se2146-update-20261126-claude/UPDATE.json",
+    "dependentReceipt": "shcde-framework-plan/.local/se2146-rollback-20261126-claude-1/dependent-receipts/20261126-160939.json",
+    "backupInGame": "BepInEx/plugins_archive/abi-migration-20261126-160939"
+  },
+  "abicheckAfter": "PASS: 34 assemblies link against SE 2.14.6.0; 14 warnings.",
+  "gameStarted": false,
+  "liveAcceptance": "pending: the author judges the animals in game (L-28/C-LAND-03 stay OPEN)"
+}
