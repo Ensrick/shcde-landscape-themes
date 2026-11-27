@@ -1,0 +1,81 @@
+{
+  "state": "INSTALLED 2026-11-27 13:46 America/Chicago by the shared lead through install_abi_migration; startup gate line checked by silent G0; in-skirmish S5 proof pending; two-player multiplayer test pending; author visual QA pending",
+  "version": "0.2.3.3",
+  "sourceCommit": "998cab00d1f0bb55e88c0aee30106ac260c9a061",
+  "issue": "FWP-U-36a (0.2.3.2 single-player skirmish regression)",
+  "replaces": {
+    "version": "0.2.3.2",
+    "dllSha256": "21CD8DC5039619061DA8775C84229044EA73215C34092A79E74E584C82F04B89",
+    "sourceCommit": "2c713c00d7d2dd46b3bbb847dc5941a8ae6720e5",
+    "receipt": "shcde-byzantine-mod/runtime/abi/receipts/20261127-125944.json"
+  },
+  "files": [
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/LandscapeAnimals.dll",
+      "sha256": "E6B8E4F1BB7E84E5923E673AF5EF6877BC8AF4738B049A1593871D6888957745",
+      "inputSha256": "21CD8DC5039619061DA8775C84229044EA73215C34092A79E74E584C82F04B89",
+      "sourceCommit": "998cab00d1f0bb55e88c0aee30106ac260c9a061",
+      "version": "0.2.3.3",
+      "abicheck": "PASS: 1 assemblies link against SE 2.14.6.0; 0 warnings."
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/info.json",
+      "sha256": "5A6461FF1DBCFDD1D52CBAAA0C32B954B250A27275757B062AA0D5F4CE35CF53",
+      "inputSha256": "0912752ACF3CE4E18126735191F85653A6C8C2B269163B8F4D0990AA4FFF2C05",
+      "sourceCommit": "998cab00d1f0bb55e88c0aee30106ac260c9a061",
+      "version": "0.2.3.3",
+      "abicheck": null
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/README.md",
+      "sha256": "AA20BC1A2CDC99849672A11EE606AB41B72267D4EC3223452F745A2BC63CDD26",
+      "inputSha256": "39482F6718E082320CB4DD28B501A4C9714FCE9BF29BAF6B5AB8F74E1CAD49EB",
+      "sourceCommit": "998cab00d1f0bb55e88c0aee30106ac260c9a061",
+      "version": "0.2.3.3",
+      "abicheck": null
+    },
+    {
+      "target": "BepInEx/plugins/LandscapeAnimals/CHANGELOG.md",
+      "sha256": "3C7FC9B42EDE7845597ADAB7B9308CB0B04C66E5060E37E361818DBDE6A83B2F",
+      "inputSha256": "D5F7529A1224BA5BA4BE70CB7939372344ABF221A0A960C398A7B7BF1B42DDE0",
+      "sourceCommit": "998cab00d1f0bb55e88c0aee30106ac260c9a061",
+      "version": "0.2.3.3",
+      "abicheck": null
+    }
+  ],
+  "artReplaced": false,
+  "scriptExtender": {
+    "version": "2.14.6",
+    "sha256": "904F735ABAE1843D2FAA2C0229F060C129F0C4C455DB0EB5E9503019DAA3F61D"
+  },
+  "gameAssemblyCSharp": "BC8B6A395F01D48557DB413600C8DD8D1FDFD3ABDF97BFBBB68A3C56B04FD789",
+  "transaction": {
+    "receipt": "shcde-byzantine-mod/runtime/abi/receipts/20261127-134614.json",
+    "toolsCommit": "a65bfdf6bff2ffd51316feeb0cb7e64dad2604c4",
+    "backupInGame": "BepInEx/plugins_archive/abi-migration-20261127-134614",
+    "rollback": "py -3 tools/abi/rollback_abi_migration.py --receipt runtime/abi/receipts/20261127-134614.json (from shcde-byzantine-mod)"
+  },
+  "abicheckAfter": "PASS: 34 assemblies link against SE 2.14.6.0; 34 warnings.",
+  "staging": {
+    "bundle": "work/animal_install_r5_mpgate2/20261127-194310Z/bundle (ignored work area)",
+    "sourceGate": "RED on animals_r5_se2144 and animals_r5_mpgate, GREEN on animals_r5_mpgate2",
+    "offlineTests": "PASS 48/48 FWP-U-36a gate checks (0.2.3.3)",
+    "mutant0232LobbyRule": "FAIL 40/48 (expected: the skirmish cases fail with the 0.2.3.2 lobby rule)",
+    "installerDryRun": "PASS"
+  },
+  "liveEvidence": {
+    "G0": {
+      "run": "shcde-byzantine-mod/_work/selftest/run-20261127-134657",
+      "lines": {
+        "1375": "ABI guard: all 35 plugin assemblies link against Script Extender 2.14.6.0 (402 ms).",
+        "2731": "ANIMALS_READY version=0.2.3.3 art_frames=7792; Byzantine future placements: deer/stag, wolf, bear; author game QA pending",
+        "2733": "ANIMALS_MP_GATE stage=scan mode=SinglePlayer balance=on applied_default_hp=1 applied_melee=88 restored_default_hp=0 restored_melee=0 melee_entries=88 mp_game=False sim_running=False lobby=False lobby_counts=False mp_latched=False unreadable=False"
+      },
+      "overall": "OVERALL FAIL from an unrelated plugin: Cataphract first art test startup refused (LogOutput.log line 2589); no Error, Fatal or Warning line from Landscape animal palettes"
+    },
+    "S5": "pending (the lead's next S5 run). Expected after the stage=world-change line: ANIMALS_MP_GATE stage=scan mode=SinglePlayer balance=on applied_default_hp=1 applied_melee=88 ... mp_game=False sim_running=True lobby=True lobby_counts=False mp_latched=False unreadable=False, and no later mode=Multiplayer line in the skirmish",
+    "multiplayer": "pending: two-player session not exercised"
+  },
+  "gameStarted": false,
+  "liveAcceptance": "pending: S5 in-skirmish proof, two-player multiplayer test, and the author's in-game judgement of the animals (L-28/C-LAND-03 stay OPEN)"
+}
