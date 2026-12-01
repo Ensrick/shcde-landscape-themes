@@ -30,14 +30,23 @@ static class Bindings
     }
     static void Main(string[] args)
     {
-        string game = args.Single(), se = Path.Combine(game,"BepInEx/plugins/000shcdese/SHCDESE.dll");
+        // One argument preserves the original frozen baseline check. Six arguments qualify an
+        // explicitly pinned update cohort; this remains metadata-only, without loading its code.
+        if (args.Length != 1 && args.Length != 6)
+            throw new ArgumentException("Expected game directory, or game + SE path/version/SHA256 + Landscape path/version");
+        string game = args[0];
+        string se = args.Length == 6 ? args[1] : Path.Combine(game,"BepInEx/plugins/000shcdese/SHCDESE.dll");
+        string seVersion = args.Length == 6 ? args[2] : "2.14.1.0";
+        string seSha256 = args.Length == 6 ? args[3] : "b170f163e69f7e8f64bda5874d282f4eb5ae5d9d1852e985ed6bef194c80d780";
+        string landscape = args.Length == 6 ? args[4] : Directory.GetFiles(Path.Combine(game,"BepInEx/plugins"),"LandscapeThemes.dll",SearchOption.AllDirectories).Single();
+        string landscapeVersion = args.Length == 6 ? args[5] : "0.4.2.0";
+        Check(seSha256.Length == 64 && seSha256.All(c => (c >= '0' && c <= '9') || (c >= 'a' && c <= 'f')), "explicit lowercase SHA256");
         using var s = ModuleDefinition.ReadModule(se);
         Console.WriteLine("READ_ONLY_SE " + s.Assembly.Name.Version + " sha256=" + Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(se))).ToLowerInvariant());
-        Check(s.Assembly.Name.Version == new Version("2.14.1.0"), "reviewed installed SE2.14.1");
-        Check(Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(se))).ToLowerInvariant() == "b170f163e69f7e8f64bda5874d282f4eb5ae5d9d1852e985ed6bef194c80d780", "reviewed SE binary hash");
-        string landscape = Directory.GetFiles(Path.Combine(game,"BepInEx/plugins"),"LandscapeThemes.dll",SearchOption.AllDirectories).Single();
+        Check(s.Assembly.Name.Version == new Version(seVersion), "reviewed explicit SE version");
+        Check(Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(se))).ToLowerInvariant() == seSha256, "reviewed SE binary hash");
         using var l = ModuleDefinition.ReadModule(landscape);
-        Check(l.Assembly.Name.Version == new Version("0.4.2.0"), "installed LandscapeThemes0.4.2 contract");
+        Check(l.Assembly.Name.Version == new Version(landscapeVersion), "explicit LandscapeThemes version contract");
         var p = Type(l,"LandscapeThemes.PlacementPalettes");
         Property(p,"Current",p.FullName,true); Property(p,"Ready","System.Boolean",false); Property(p,"Loading","System.Boolean",false);
         var map = p.Fields.Single(f => f.Name == "Map"); Check(map.IsInitOnly && map.FieldType.FullName == "LandscapeThemes.PaletteMap" && !map.IsStatic, "read-only palette-map field");

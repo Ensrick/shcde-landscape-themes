@@ -1,5 +1,17 @@
 # LandscapeAnimals changelog
 
+## 0.2.3.4 (2026-12-01; PROPOSED source candidate, not built or installed)
+
+- Admit only the reviewed official Script Extender 2.15.0.0 DLL with SHA-256
+  `e4e4694d948eee7b6704cf9ed7a45c52239d03b63fdde5924e4a111279c5f132`.
+  Existing exact 2.14.1/2.14.4/2.14.6 pairs remain admitted; every other version/hash
+  remains refused before the persistent driver is constructed. See [SE_REVIEW.md](SE_REVIEW.md).
+- Preserve the installed 0.2.3.3 source behavior from `998cab00d1f0bb55e88c0aee30106ac260c9a061`:
+  multiplayer/session gate, HP/default-health/melee/projectile/speed rules, boar disabled,
+  art and save metadata, placement scope and lifecycle. Only release metadata/log versions change.
+- Offline product compilation, binding tests, coherent dependency deployment and silent installed
+  launch remain required. This source review is not native gameplay or visual acceptance.
+
 ## 0.2.3.3 (2026-11-27; PROPOSED, staged, not installed)
 
 - Fix 0.2.3.2 switching the animal balance off in single-player skirmishes. Its networked test was

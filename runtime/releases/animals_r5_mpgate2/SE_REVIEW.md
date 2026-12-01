@@ -75,3 +75,36 @@ The skirmish evidence matches this: in S5 run `run-20261127-131804` the Byzantin
 logs `multiplayer=False, networked=True` (`IsMultiplayerGame` false, `IsNetworkedEnvironment` true)
 and the self-test line 7619 logs `multiplayerGame=False` (`Director.MultiplayerGame`), so the
 0.2.3.2 `mode=Multiplayer` at line 3263 came from the lobby test alone.
+
+## 0.2.3.4 proposed addition: official SE 2.15.0 (2026-12-01)
+
+Candidate state: source only. The reviewed binary tuple is assembly version `2.15.0.0`
+and SHA-256 `e4e4694d948eee7b6704cf9ed7a45c52239d03b63fdde5924e4a111279c5f132`
+(1,602,560 bytes), from the official 2.15.0 bundle, source commit
+[`40cf03c117abe9f89b07afb2d9040fd5c365b522`](https://gitlab.com/rawra-stronghold-crusader/shcde-script-extender/-/tree/40cf03c117abe9f89b07afb2d9040fd5c365b522).
+The exact tuple is appended; the version/hash comparison algorithm and prior tuples are unchanged.
+No wildcard, configuration bypass or speculative future version is introduced.
+
+The consumer baseline is the installed Animals 0.2.3.3 source
+`998cab00d1f0bb55e88c0aee30106ac260c9a061`, not the separate unfinished health-owner draft.
+The reviewed private editor wrapper still has the five original parameters and Int64 return.
+SE 2.15 changes the mirrored placement route: each copy gets fresh unit-create Pre/Post dispatch
+inside the enclosing editor placement call. Animals' existing AnimalPlacementScope already encloses
+the whole editor wrapper,
+so those copies remain inside the same bounded ThreadStatic placement context and are independently
+validated through the Post-create ID/type/global-identity checks. No consumer placement rewrite is added.
+
+The new pooled projectile/visual event arguments are borrowed callback data. The current Animals
+handlers use them synchronously: Create/Delete copy scalar identity data; visual handlers retain
+only renderer-instance/unit IDs; projectile adjustment reads and writes the current callback only.
+They retain no event-args object, Chimp callback payload or native pointer across callback return.
+The reviewed GameUnit/GameProjectile fields and named API/layout contracts used by this baseline
+have no identified source incompatibility in the compared cohort. The multiplayer/lobby/SimRunning
+rule remains unchanged and its unreadable-state refusal remains in force.
+
+Limits: source review plus the staged official consumer/SDK linkage gate does not prove native
+hook forwarding, mirror gameplay, pooled dispatch under the actual game, complete animal balance,
+rendering, save/load or multiplayer peer behavior. Exact source/binary cohort verification,
+production compilation and the relevant existing tests precede any coherent dependency install.
+A silent launch of the actual installed candidate precedes author testing. L-28/C-LAND-03 remain
+open, and visual/feel acceptance stays with the author. No private SE binary is built or installed.

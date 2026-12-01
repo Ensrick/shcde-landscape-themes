@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace LandscapeAnimals
 {
-    [BepInPlugin("LandscapeAnimals", "Landscape animal palettes", "0.2.3.3")]
+    [BepInPlugin("LandscapeAnimals", "Landscape animal palettes", "0.2.3.4")]
     [BepInDependency("000shcdese", "2.14.1")]
     [BepInDependency("LandscapeThemes", "0.4.2")]
     public sealed class AnimalPlugin : BaseUnityPlugin
@@ -42,10 +42,10 @@ namespace LandscapeAnimals
                 {
                     if (stopping || nativeReady) return;
                     nativeReady = true;
-                    log.LogInfo("ANIMALS_LIBRARY_READY version=0.2.3.3; Unity driver will initialize hooks");
+                    log.LogInfo("ANIMALS_LIBRARY_READY version=0.2.3.4; Unity driver will initialize hooks");
                 };
                 CrusaderLibrary.Instance.LibraryLoaded += loaded;
-                log.LogInfo("ANIMALS_SUBSCRIBED version=0.2.3.3; persistent main-thread driver active");
+                log.LogInfo("ANIMALS_SUBSCRIBED version=0.2.3.4; persistent main-thread driver active");
             }
             catch (Exception ex)
             {
@@ -68,7 +68,7 @@ namespace LandscapeAnimals
                 if (bridge == null) bridge = new LandscapeBridge();
                 if (!bridge.Ready) { if (!waitingLogged) { waitingLogged = true; log.LogInfo("ANIMALS_WAIT palette startup pending"); } return; }
                 runtime = new AnimalRuntime(log, bridge, directory, trace);
-                log.LogInfo("ANIMALS_DRIVER_READY version=0.2.3.3; runtime constructed; output observations pending");
+                log.LogInfo("ANIMALS_DRIVER_READY version=0.2.3.4; runtime constructed; output observations pending");
             }
             catch (Exception ex) { failed = true; log.LogError("Animal extension could not start; existing landscape/native animals retained. " + ex); }
         }
@@ -76,7 +76,7 @@ namespace LandscapeAnimals
         internal static void UpdateAnimals()
         {
             if (!initialized || stopping) return;
-            if (!driverLogged) { driverLogged = true; log.LogInfo("ANIMALS_DRIVER_TICK version=0.2.3.3; persistent owner alive"); }
+            if (!driverLogged) { driverLogged = true; log.LogInfo("ANIMALS_DRIVER_TICK version=0.2.3.4; persistent owner alive"); }
             Tick();
             if (balanceFault || runtime == null) return;
             try { runtime.Tick(); }

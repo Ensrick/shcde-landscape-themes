@@ -123,7 +123,7 @@ namespace LandscapeAnimals
                 playLoad = Install(pl, (PlayLoad)LoadPlay);
                 newEditor = Install(ne, (NewEditor)CreateMap);
                 if (art.Count == 0) throw new InvalidOperationException("Approved animal frame table missing");
-                log.LogInfo("ANIMALS_READY version=0.2.3.3 art_frames=" + art.Count + "; Byzantine future placements: deer/stag, wolf, bear; author game QA pending");
+                log.LogInfo("ANIMALS_READY version=0.2.3.4 art_frames=" + art.Count + "; Byzantine future placements: deer/stag, wolf, bear; author game QA pending");
             }
             catch { Dispose(); throw; }
         }

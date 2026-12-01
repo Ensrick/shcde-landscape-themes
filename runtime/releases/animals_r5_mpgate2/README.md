@@ -1,4 +1,16 @@
-# LandscapeAnimals 0.2.3.3
+# LandscapeAnimals 0.2.3.4 — proposed SE 2.15 compatibility
+
+Source-only compatibility candidate based on the installed 0.2.3.3 source `998cab00`.
+It appends one reviewed official SE 2.15.0.0/version-hash pair; all existing animal behavior
+and multiplayer/native eligibility protections remain unchanged. The exact tuple, callback
+lifetime review and remaining qualification are in [SE_REVIEW.md](SE_REVIEW.md).
+No product build, installation or live acceptance is claimed by this candidate.
+
+The previous 0.2.3.3 installer deliberately checks its old source/installed cohort and is not an
+installer for this proposal. A committed candidate and coherent dependency bundle need their
+own reviewed staging/rollback receipt. Art/config bytes must remain unchanged.
+
+## Preserved 0.2.3.3 behavior and historical verification
 
 Skirmish fix for the 0.2.3.2 multiplayer gate (FWP-U-36a). Same art, sizes, tone, placements, save
 data and singleplayer gameplay as 0.2.3.1; boar stays disabled; same reviewed Script Extender builds
