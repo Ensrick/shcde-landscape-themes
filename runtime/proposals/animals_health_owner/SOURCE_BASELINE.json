@@ -1,0 +1,60 @@
+{
+  "schema": "animals-health-owner-held-baseline/1",
+  "state": "DRAFT_NOT_FOR_INSTALL",
+  "sourceCommit": "998cab00d1f0bb55e88c0aee30106ac260c9a061",
+  "newPathsOnly": true,
+  "existingReleaseModified": false,
+  "publicFrameworkChanges": false,
+  "sources": [
+    {
+      "path": "runtime/releases/animals_r5_mpgate2/src/AnimalRuntime.cs",
+      "bytes": 20085,
+      "sha256": "46cc6e1f996faa109ab69d62879ae1a07bf9cfe80c0c77f8bb7b41a1ec59bc65"
+    },
+    {
+      "path": "runtime/releases/animals_r5_mpgate2/src/AnimalPlugin.cs",
+      "bytes": 5282,
+      "sha256": "4413163c942845a9e7edb5ff54ff9a5ff36272fab2bf3443a50fa82b8afc2f49"
+    },
+    {
+      "path": "runtime/releases/animals_r5_mpgate2/src/AnimalSessionGate.cs",
+      "bytes": 9668,
+      "sha256": "74a07a7b0c6e6c49e545595a83ca839a322a5528deb18b5bcfedb5b5fcf170f7"
+    },
+    {
+      "path": "runtime/releases/animals_r5_mpgate2/src/AnimalDependencies.cs",
+      "bytes": 1832,
+      "sha256": "b4cbb313239c05b564f2d12580d7e5c44c40014cb5a3a977a4b794a33bfc149e"
+    },
+    {
+      "path": "runtime/releases/animals_r5_mpgate2/src/AnimalArt.cs",
+      "bytes": 3091,
+      "sha256": "d3c17b802d3a0e8e6d755d87e5b6bdbfd396405e85f4f75909adffeabcdc37bc"
+    },
+    {
+      "path": "runtime/releases/animals_r2/src/AnimalRecords.cs",
+      "bytes": 6649,
+      "sha256": "db8fab9d7fd7b2e615f909560e2e5efe121ed083a6fa115a76c3a5aa08df4f89"
+    },
+    {
+      "path": "runtime/releases/animals_r2/src/AnimalFrameTable.cs",
+      "bytes": 3702,
+      "sha256": "7795da99b97e8976119a165bcb8347d48d6bed4d33b25eba75951c4356c23e33"
+    },
+    {
+      "path": "runtime/releases/animals_r2/src/AnimalPlacementScope.cs",
+      "bytes": 1030,
+      "sha256": "ceb8c545fd3dd9a4deb94342cc255ce0d3183b1a11069b7cecf526a0bf0f944e"
+    },
+    {
+      "path": "runtime/releases/animals_r2/src/HyenaDefaults.cs",
+      "bytes": 4342,
+      "sha256": "30b484c6387dc02593d0ef22e728478e3d71bab4c3baa94d17cfb66613465e45"
+    },
+    {
+      "path": "runtime/releases/animals_r2/src/LandscapeBridge.cs",
+      "bytes": 2572,
+      "sha256": "5997ed9171ca679bbbb4e0b585da25085dbce55ac2d3e17cb1d7f24299098f2c"
+    }
+  ]
+}
