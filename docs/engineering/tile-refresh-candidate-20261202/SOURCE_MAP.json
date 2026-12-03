@@ -1,0 +1,200 @@
+{
+  "baseCommit": "7a16019979ba1f573a4cf5b6e9e08a96c88f1e4f",
+  "files": [
+    {
+      "path": "runtime/legacy_compat/LandscapeThemes.csproj",
+      "bytes": 5388,
+      "sha256": "64a2bfe749cdb0fd3f9ed44c179cfe3f6986b2fd0138b5482c235b45506d0ef3",
+      "baselineGitBlob": "c35be8d336e272747d359c15acadb6e31b971de1",
+      "changed": true,
+      "normalizedLfSha256": "c1cf4602725453419378bd4831996f9ae7c3ed55e90a9ef77f8ae661caacbf9f"
+    },
+    {
+      "path": "runtime/legacy_compat/Directory.Build.props",
+      "bytes": 431,
+      "sha256": "845c893ee850776ef67d2a8ee686effd216567c48d247f0941a877a5db9a8616",
+      "baselineGitBlob": "cffe8209d1f69a25cbb01629a210b88a45237681",
+      "changed": false,
+      "normalizedLfSha256": "5194a6d0dba2c27371f0f17fc7f286991b7fcc724acbffef02e626cef555f4af"
+    },
+    {
+      "path": "runtime/legacy_compat/README.md",
+      "bytes": 4501,
+      "sha256": "82d86f6fdf82295c5429012a72184e295f86a7eafcb1d3503320b2991b451265",
+      "baselineGitBlob": "e4e41b7b5199bf65464032746b1d732ba0c06ea1",
+      "changed": true,
+      "normalizedLfSha256": "fddb197b9aee027879dfa2253545bccd58c27e1a5d6c7b94455917daeed06c44"
+    },
+    {
+      "path": "runtime/legacy_compat/src/PlacementPalettes.cs",
+      "bytes": 15305,
+      "sha256": "7b113a79abd9bcd43883f202616997cb15fddb7be67faadf7314c3690c5f1c99",
+      "baselineGitBlob": "7873f376cd1fd87696cedacdc0e5b7b01cb044d3",
+      "changed": true,
+      "normalizedLfSha256": "f2b89ac40cd53d134db2a6e6a62881086e2a302348230bba8239ccbddd90d6cf"
+    },
+    {
+      "path": "runtime/legacy_compat/src/TerrainPlacementObserver.cs",
+      "bytes": 7652,
+      "sha256": "41ab5f52a89021c931f28313b39a6424f8cf4dbf85bf548f11e3b72b98913b9c",
+      "baselineGitBlob": "dcbcf8f3052b4c88132f919ab4b2fb18f4346b01",
+      "changed": true,
+      "normalizedLfSha256": "06bc454d6cc258719579067f71a226c8732d60280b63a08f96870918dff41945"
+    },
+    {
+      "path": "runtime/legacy_compat/src/ThemeButton.cs",
+      "bytes": 981,
+      "sha256": "764c8457dbfa1c196d2f2fe71df6e39284b13ee9fed875d68fab3db8aeafa4ef",
+      "baselineGitBlob": "0057c08dcf0d6a468e813f328530e289403eaa1c",
+      "changed": false,
+      "normalizedLfSha256": "6f5c56477b44f75acf80fef19236eecec755455c6a2de7ba70d0449a720ea309"
+    },
+    {
+      "path": "runtime/legacy_compat/src/ThemeMapLifecycle.cs",
+      "bytes": 4908,
+      "sha256": "c426928fe7ba71ec71150b892b05f49341c5996735cb2dfde307f5d36a6b78e6",
+      "baselineGitBlob": "aad896e00e1044956e778c3f0c82810338fe2bb3",
+      "changed": false,
+      "normalizedLfSha256": "720478be7b56f93299a7ef27c5fef0ec6505a905bb8ef2736700032bf885d948"
+    },
+    {
+      "path": "runtime/legacy_compat/src/ThemePlugin.cs",
+      "bytes": 5475,
+      "sha256": "de4495947f3dbcc71f88ea022214ccc5a9713907097ea9f72564d821ea73edfd",
+      "baselineGitBlob": "a4a83ae63f1ea7c4510da8ec6f60ce454b338cc3",
+      "changed": true,
+      "normalizedLfSha256": "6cd1537abb0dc029c4586fa8c5c8eea56e98d56ae0de940907a8cfa69e91cfad"
+    },
+    {
+      "path": "runtime/legacy_compat/src/ThemeRuntime.cs",
+      "bytes": 4232,
+      "sha256": "40f8babbbb62298364fe349b6500b8110a38bb62c86e9f35ab9c49c4c5152abb",
+      "baselineGitBlob": "a5ab886fa4c77b2ddfee18be1158a604b1574aa9",
+      "changed": false,
+      "normalizedLfSha256": "646e0b81a552f3b7ed666738568885f3c00e904431da6146794d29ee4be0c123"
+    },
+    {
+      "path": "runtime/legacy_compat/src/ThemeState.cs",
+      "bytes": 6242,
+      "sha256": "4c20d85e3a2e9ee0810b42122f0d226d86601ebd57613a4e53792a91713570ee",
+      "baselineGitBlob": "386e126ca430a734a7cba6c2b8d74bf2bcf0b823",
+      "changed": false,
+      "normalizedLfSha256": "d55a7ef1ac5411b555496ceb887b1f83cc49bf9f967e1cd2647ef11fde0b0cad"
+    },
+    {
+      "path": "runtime/legacy_compat/src/TileSwap.cs",
+      "bytes": 5504,
+      "sha256": "09764553f94726f815898c31c68efa103be0d0f66ce7f5fd329d041ccd0f51f7",
+      "baselineGitBlob": "53431199d8069d3fa375a2181f9b81a31cf40d5f",
+      "changed": false,
+      "normalizedLfSha256": "5a535cd5831dc7876a60ac1f5f9459ed45a36a2b3175c9ea370d098822e6673a"
+    },
+    {
+      "path": "runtime/legacy_compat/src/TreeSwap.cs",
+      "bytes": 16798,
+      "sha256": "7a00bcc94d79f0252e98399ade892c74d3f21550c93263968bae84f72d8a14df",
+      "baselineGitBlob": "2df29844018d085f96f4c32887fefcbe78a60f96",
+      "changed": false,
+      "normalizedLfSha256": "e08e1d2199a889e9df57f2a1dd54f308f769f97697b22d2b8f74b211dc851754"
+    },
+    {
+      "path": "runtime/releases/tree_identity_r5/src/FallPlayback.cs",
+      "bytes": 2491,
+      "sha256": "45dccb573939e0d995e2b56445a4604eb37b3ef11b72c56ae01174ff7eb076f4",
+      "baselineGitBlob": "d4bec34b69d0df707892bed21ce4bf63baaaf95e",
+      "changed": false,
+      "normalizedLfSha256": "d0b5d3b6754c96ab0b2127c5ca24659688a42f28fef9767fbf03f155a0b4c1d2"
+    },
+    {
+      "path": "runtime/releases/tree_identity_r5/src/OliveArt.cs",
+      "bytes": 2818,
+      "sha256": "16183f2e334ebde60597f1855157e9b97a6e3a1df57261f934bd0ea41e1da6be",
+      "baselineGitBlob": "39b833ed551ea98e05e1dfe0b37662dd2ddb9707",
+      "changed": false,
+      "normalizedLfSha256": "8d62494108443f2c1e31e2f003aa5345e57265b37ca849014e47b3579a6ace90"
+    },
+    {
+      "path": "runtime/releases/tree_identity_r5/src/PaletteMap.cs",
+      "bytes": 5762,
+      "sha256": "800700276fea842e7b477104a13fabe1a416d67094052b523ffdb11594ead63a",
+      "baselineGitBlob": "6b4c213e50f0b607796826b737187b552f361281",
+      "changed": false,
+      "normalizedLfSha256": "7c0c767e051ef5f4853085c55ba139a6759a3ca7d754ad5cca6ed80be9398113"
+    },
+    {
+      "path": "runtime/releases/tree_identity_r5/src/RuntimeDiagnostics.cs",
+      "bytes": 3203,
+      "sha256": "4bc088b931f31628c038ce802eda5fb5702ba4946cf55fd35da6bdbff7caf214",
+      "baselineGitBlob": "db33d2aeab32ff03a53f56b356caa10c11c32977",
+      "changed": false,
+      "normalizedLfSha256": "a54f9b9ab9ba7519c9e6a60cb5f11d0f9c0c8c134fdff6fdf64badca7d7ad9c6"
+    },
+    {
+      "path": "runtime/releases/tree_identity_r5/src/TerrainArt.cs",
+      "bytes": 7427,
+      "sha256": "bf8421db795acb1ff0120ebbcb02d72a2347bf035c7c7f42fa4e7e340084ee16",
+      "baselineGitBlob": "3e7b3972a7b42465aef30a6a2f4dd5df296eebd9",
+      "changed": false,
+      "normalizedLfSha256": "f81ca990d89c1a1929a0250c4baafc71380ebb19ca2d2b77a085443ca4f41379"
+    },
+    {
+      "path": "runtime/releases/tree_identity_r5/src/ThemeApplier.cs",
+      "bytes": 3290,
+      "sha256": "fd617fac6f882a03e74a6ffba8c294483cd20378065050a45c1ba1b12558dea4",
+      "baselineGitBlob": "2021a75c2a6a24387ecb2972485ea7041bdef148",
+      "changed": false,
+      "normalizedLfSha256": "02c547105191f4ec517d2a9635d569c0a0de41700a02405f2dea2a2c0b2fac73"
+    },
+    {
+      "path": "runtime/releases/tree_identity_r5/src/ThemeArt.cs",
+      "bytes": 12501,
+      "sha256": "2c818b799c56c7f6f1149f8d094bda8df2ab50d29fa4d8a392abcc1cd6754bdb",
+      "baselineGitBlob": "4751c1daf33e5adc1fb8b5e97c650159a7c8c0d0",
+      "changed": false,
+      "normalizedLfSha256": "bf3602c94570ae084690f57d2e0d26a48bc7260f1e6c52c85b05ca5b33eef9fb"
+    },
+    {
+      "path": "runtime/releases/tree_identity_r5/src/TreeArt.cs",
+      "bytes": 11041,
+      "sha256": "b4b24a095b9fa578b595c9635faec321697385d616743cbee86fbd2cd0b45479",
+      "baselineGitBlob": "f93058bbc1e500ac3195a2bef07d6b10f312ec3c",
+      "changed": false,
+      "normalizedLfSha256": "07374fb451e20c8d64dd30022a8e6f9f29543a0fdc3d026683582c28ef61b1da"
+    },
+    {
+      "path": "runtime/releases/tree_identity_r5/src/VegetationIdentity.cs",
+      "bytes": 2120,
+      "sha256": "c565d799267c8aeb8d40761368410583a737c9e47ca2d926f93e4f0510a4cc5f",
+      "baselineGitBlob": "309ac8f56ec77057a10030e3ec2f8c0263191cf3",
+      "changed": false,
+      "normalizedLfSha256": "218168ad121991cb5586d46194446439eba8bd1b5d56ecf5a10da8dc238a2e42"
+    },
+    {
+      "path": "runtime/legacy_compat/src/SharedTileRefresh.cs",
+      "bytes": 5351,
+      "sha256": "80d6e294e8f8736bc8a8152fd95587b2973e8b6698f144fea60e903f8d7e0cab",
+      "baselineGitBlob": null,
+      "changed": true,
+      "normalizedLfSha256": "778518b878afec8e9e1e97fa1d301a958c40e1c71f403262d2bdffd974a7f242"
+    }
+  ],
+  "sourceOnly": true,
+  "compiled": false,
+  "canonicalChanged": false,
+  "schema": "landscape-shared-tile-refresh-consumer-source/1",
+  "status": "PRIVATE_SOURCE_ONLY_NOT_COMPILED",
+  "maintainedLane": "runtime/legacy_compat; ten maintained and nine unchanged frozen R5 production sources",
+  "normalProductionManualSources": 19,
+  "apiCommit": "4a56669b701d04d5c61e1b5ca7e39a9dd796396f",
+  "apiImplementationCopied": false,
+  "saveFormatAndPaletteSchemaChanged": false,
+  "normalGreekProviderAndFrameworkUntouched": true,
+  "compatibility": [
+    "Old API feature absent preserves guarded legacy Pre-Original path.",
+    "Present exact API uses initially disabled Post observation; no competing fallback on refusal.",
+    "Explicit soft-dependency load-order additions favor older entry owners before this optional shared registration.",
+    "707DB zero-paint observation remains separate; a refresh is not a general accepted-placement event.",
+    "Captured callbacks refer to the concrete faulted owner, never the successor through Current.",
+    "Synchronous startup/exclusive-key scope remains; no generic concurrent lifecycle or opaque provider-commit atomicity claim."
+  ]
+}

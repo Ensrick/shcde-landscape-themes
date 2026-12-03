@@ -1,0 +1,32 @@
+{
+  "schema": "landscape-shared-tile-refresh-public-binding/1",
+  "apiCommit": "4a56669b701d04d5c61e1b5ca7e39a9dd796396f",
+  "path": "src/Pathfinding/Reachability/TileRefreshBroker.cs",
+  "gitBlobSha1": "d448f47ba22a28dad89ac12c6274f6661d3b6bda",
+  "bytes": 8523,
+  "sha256": "c48acf664b206cbe44d3eff872801c949e63934508747e6237bf6df1ba667fb0",
+  "providerPluginGuid": "APIShared_Serp",
+  "surface": {
+    "broker": "APIShared.Pathfinding.TileRefreshBroker",
+    "handler": "APIShared.Pathfinding.TileRefreshHandler",
+    "handlerInvoke": "void(int tileY, int tileId)",
+    "registration": "APIShared.Pathfinding.TileRefreshRegistration : IDisposable",
+    "register": "static bool TryRegister(string ownerGuid,string registrationId,int order,TileRefreshHandler post,out TileRefreshRegistration registration,out string reason)",
+    "activation": "void SetEnabled(bool enabled)"
+  },
+  "compatibility": {
+    "apiAbsent": "Keep the original guarded legacy D90 detour and before-Original observation.",
+    "oldApiFeatureAbsent": "All three feature types absent preserves the same legacy fallback. No minimum API release is invented for an unreleased develop feature.",
+    "exactFeaturePresent": "Prepare disabled shared observation, never a competing D90 detour.",
+    "partialOrMalformedFeature": "Refuse startup, with no shared entry fallback.",
+    "registrationRefusedOrUnavailable": "Refuse startup; do not claim D90 and do not retry later through WhenReady.",
+    "futureCompatibleFeature": "Exact stable public surface may bind without arbitrary version equality.",
+    "activation": "Only after own palette persistence/hooks/subscriptions finish; failed later parent startup retires it.",
+    "disposal": "Fault concrete observer first; independent shared/zero-hook cleanup. Captured snapshots may invoke faulted callbacks but cannot find a successor through Current."
+  },
+  "scope": [
+    "Managed surface double fixtures are controlled provider boundaries, not a copied broker implementation or proof of native hook installation.",
+    "No permanent user environment, canonical source, native bytes, art, selector or save format changes.",
+    "Existing synchronous startup/exclusive-key compatibility contract retained; general concurrent lifecycle or unobservable provider-commit exceptions remain unqualified."
+  ]
+}
