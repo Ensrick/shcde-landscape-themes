@@ -11,6 +11,8 @@
   art and save metadata, placement scope and lifecycle. Only release metadata/log versions change.
 - Offline product compilation, binding tests, coherent dependency deployment and silent installed
   launch remain required. This source review is not native gameplay or visual acceptance.
+- info.json Version is 0.2.3.4 (7a16019 bumped the assembly and log lines but left info.json at
+  0.2.3.3). Metadata only; no code change.
 
 ## 0.2.3.3 (2026-11-27; PROPOSED, staged, not installed)
 
