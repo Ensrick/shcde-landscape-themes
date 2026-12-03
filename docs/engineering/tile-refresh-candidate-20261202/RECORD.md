@@ -1,7 +1,7 @@
 # LandscapeThemes shared tile refresh: recorded Codex source candidate (2026-12-02)
 
 Recorded 2026-12-03 by Claude (byz-issues agent) at the lead's request; source only, not built,
-tested, installed or published. The four files here are byte copies of Codex's packet
+tested, installed or published. The four files here are copies of Codex's packet (stored with LF line endings by this repo's text attributes; the original files use CRLF)
 `D:/CodexOwnedWork/2026-12-02/landscape-tile-refresh-consumer-source-1/` (CANDIDATE.diff SHA-256
 `08b5ee4bd56faa8a70f379b95bf00853f30dfb6cf9456776c0b8460dcce630bf`), kept here because that folder is
 machine-local working storage.
