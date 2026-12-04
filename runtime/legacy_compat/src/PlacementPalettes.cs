@@ -107,6 +107,7 @@ namespace LandscapeThemes
             foreach (Hook hook in hooks) hook.Apply();
             log.LogInfo("LANDSCAPE_PALETTES: one placement choice; persistent ground, object and building styles. No whole-map selector.");
             Ready=true; Current=this;
+            terrainObserver.Activate(); // All palette hooks, subscriptions and persistence are now prepared.
             }
             catch (Exception startup)
             {

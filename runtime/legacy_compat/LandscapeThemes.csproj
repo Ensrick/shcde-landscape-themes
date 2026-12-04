@@ -4,7 +4,7 @@
   <PropertyGroup>
     <TargetFramework>net481</TargetFramework><LangVersion>latest</LangVersion>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks><AssemblyName>LandscapeThemes</AssemblyName>
-    <RootNamespace>LandscapeThemes</RootNamespace><Version>0.4.2.2</Version>
+    <RootNamespace>LandscapeThemes</RootNamespace><Version>0.4.2.3</Version>
     <Deterministic>true</Deterministic><TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <WarningLevel>4</WarningLevel><EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
@@ -14,6 +14,7 @@
   <ItemGroup>
     <Compile Include="src/PlacementPalettes.cs" />
     <Compile Include="src/TerrainPlacementObserver.cs" />
+    <Compile Include="src/SharedTileRefresh.cs" />
     <Compile Include="src/ThemeButton.cs" />
     <Compile Include="src/ThemeMapLifecycle.cs" />
     <Compile Include="src/ThemePlugin.cs" />

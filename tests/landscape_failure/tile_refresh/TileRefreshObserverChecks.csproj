@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Shared tile-refresh consumer checks (LandscapeThemes 0.4.2.3): the actual SharedTileRefresh adapter and the
+       observer with exactly two pinned test-only native-guard substitutions (TerrainPlacementObserver.TestOnlyGuardAdapter.cs),
+       11 retained observer checks plus 17 consumer checks. No native guard, detour, provider or game runs.
+       Outputs: ../Directory.Build.props (work/landscape_regressions). Run: dotnet <dll> <fresh absolute result.json>. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework><StartupObject>TileRefreshObserverProgram</StartupObject>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems><AllowUnsafeBlocks>true</AllowUnsafeBlocks><Nullable>disable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors><NoWarn>$(NoWarn);0649</NoWarn><UseAppHost>false</UseAppHost>
+    <StartupSource Condition="'$(StartupSource)' == ''">$(MSBuildThisFileDirectory)../../../runtime/legacy_compat/src</StartupSource>
+    <FrozenSource Condition="'$(FrozenSource)' == ''">$(MSBuildThisFileDirectory)../../../runtime/releases/tree_identity_r5/src</FrozenSource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(StartupSource)/ThemeMapLifecycle.cs" /><Compile Include="$(StartupSource)/ThemeState.cs" />
+    <Compile Include="$(StartupSource)/PlacementPalettes.cs" /><Compile Include="$(StartupSource)/TileSwap.cs" />
+    <Compile Include="$(StartupSource)/TreeSwap.cs" /><Compile Include="$(StartupSource)/ThemePlugin.cs" />
+    <Compile Include="$(StartupSource)/ThemeRuntime.cs" /><Compile Include="$(StartupSource)/SharedTileRefresh.cs" />
+    <Compile Include="$(FrozenSource)/PaletteMap.cs" /><Compile Include="$(FrozenSource)/VegetationIdentity.cs" /><Compile Include="$(FrozenSource)/FallPlayback.cs" />
+    <Compile Include="ObserverBoundaries.cs" /><Compile Include="../StartupChecks.cs" /><Compile Include="StartupObserverChecks.cs" />
+    <Compile Include="TerrainPlacementObserver.TestOnlyGuardAdapter.cs" /><Compile Include="TileRefreshProviderBoundary.cs" />
+    <Compile Include="TileRefreshConsumerChecks.cs" /><Compile Include="TileRefreshObserverProgram.cs" />
+  </ItemGroup>
+</Project>

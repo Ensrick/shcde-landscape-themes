@@ -15,11 +15,15 @@ namespace LandscapeThemes
     [BepInPlugin(Guid, Name, Version)]
     [BepInDependency(ScriptExtenderGuid, "2.0.0")]
     [BepInDependency("StrongholdStaticPreview", BepInDependency.DependencyFlags.SoftDependency)]
+    // Shared observation binds after APIShared; older entry owners must install first.
+    [BepInDependency("APIShared_Serp", BepInDependency.DependencyFlags.SoftDependency)]
+    [BepInDependency("Pathfinding_Serp", BepInDependency.DependencyFlags.SoftDependency)]
+    [BepInDependency("BugfixesAndQoL_Serp", BepInDependency.DependencyFlags.SoftDependency)]
     public sealed class ThemePlugin : BaseUnityPlugin
     {
         public const string Guid = "LandscapeThemes";
         public const string Name = "Landscape themes";
-        public const string Version = "0.4.2.2";
+        public const string Version = "0.4.2.3";
         private const string ScriptExtenderGuid = "000shcdese";
 
         // The game destroys the plugin's own object during startup, so everything the plugin

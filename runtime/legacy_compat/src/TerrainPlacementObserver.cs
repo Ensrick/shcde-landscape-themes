@@ -37,6 +37,7 @@ namespace LandscapeThemes
         private readonly PlacementPalettes palettes;
         private readonly ManualLogSource log;
         private bool warned, faulted;
+        private SharedTileRefresh sharedRefresh;
         internal TerrainPlacementObserver(ManualLogSource log, PlacementPalettes palettes, CrusaderLibraryLoadContext context)
         {
             this.log = log; this.palettes = palettes;
@@ -45,7 +46,7 @@ namespace LandscapeThemes
             using (var file = File.OpenRead(path.ToString())) using (var sha = SHA256.Create())
                 if (BitConverter.ToString(sha.ComputeHash(file)).Replace("-", "").ToLowerInvariant()!=NativeHash)
                     throw new InvalidOperationException("Unverified game DLL: terrain placement observer not installed");
-            Guard(context, RefreshRva, RefreshBytes); Guard(context, ZeroPaintRva, ZeroPaintBytes);
+            Guard(context, ZeroPaintRva, ZeroPaintBytes);
             refreshCallback = OnRefresh; zeroCallback = OnZeroPaint;
             transaction = new HookTransaction(context.Region, null, new HookTransactionOptions
             {
@@ -54,11 +55,17 @@ namespace LandscapeThemes
             });
             try
             {
-                transaction.AddDetour(refresh, HookTarget.FromRva(RefreshRva), refreshCallback);
+                sharedRefresh = SharedTileRefresh.TryPrepare(SharedTileRefresh.FindProvider(), ObserveRefresh);
+                if (sharedRefresh == null)
+                {
+                    // APIShared absent or predating this surface: retain the exact old guarded path.
+                    Guard(context, RefreshRva, RefreshBytes);
+                    transaction.AddDetour(refresh, HookTarget.FromRva(RefreshRva), refreshCallback);
+                }
                 transaction.AddContextHook(zero, HookTarget.FromRva(ZeroPaintRva), zeroCallback,
                     new ContextHookOptions { Registers = X64SmartCPUContextRegs.All, ErrorMode = CallbackErrorMode.LogAndContinue });
                 RuntimeDiagnostics.Event("native", "guarded", "hash="+NativeHash);
-                if (!transaction.Commit().IsCompleteSuccess || !refresh.IsInstalled || !zero.IsInstalled)
+                if (!transaction.Commit().IsCompleteSuccess || (sharedRefresh == null && !refresh.IsInstalled) || !zero.IsInstalled)
                     throw new InvalidOperationException("Accepted-cell observers did not install");
             }
             catch (Exception startup)
@@ -75,9 +82,20 @@ namespace LandscapeThemes
             var live = new byte[bytes.Length]; Marshal.Copy(IntPtr.Add(context.ModuleHandle,rva),live,0,live.Length);
             if (!live.SequenceEqual(bytes)) throw new InvalidOperationException("Native terrain observer site already patched");
         }
+        internal void Activate()
+        {
+            if (faulted) throw new InvalidOperationException("The terrain observer is retired.");
+            sharedRefresh?.Enable();
+        }
+        private void ObserveRefresh(int y, int id)
+        {
+            // A captured APIShared snapshot may outlive disposal. The concrete owner,
+            // not PlacementPalettes.Current, controls this callback's lifetime.
+            if (!faulted) try { RuntimeDiagnostics.Count("native_refresh"); palettes.AcceptTerrainCell(y,id); } catch (Exception ex) { Warn(ex); }
+        }
         private void OnRefresh(IntPtr context, int y, int id)
         {
-            if (!faulted) try { RuntimeDiagnostics.Count("native_refresh"); palettes.AcceptTerrainCell(y,id); } catch (Exception ex) { Warn(ex); }
+            ObserveRefresh(y,id); // Preserve legacy pre-refresh behavior when the broker is absent.
             refresh.Original(context,y,id);
         }
         private void OnZeroPaint(NativePointer<X64SmartCPUContext> context)
@@ -97,8 +115,16 @@ namespace LandscapeThemes
         public void Dispose()
         {
             faulted=true;
-            try { transaction?.Dispose(); }
-            catch { ThemeRuntime.RetainFailedPart(this); throw; }
+            Exception nativeFailure = null, sharedFailure = null;
+            try { transaction?.Dispose(); } catch (Exception error) { nativeFailure = error; }
+            try { sharedRefresh?.Dispose(); sharedRefresh = null; } catch (Exception error) { sharedFailure = error; }
+            if (nativeFailure != null || sharedFailure != null)
+            {
+                ThemeRuntime.RetainFailedPart(this);
+                if (nativeFailure == null) throw sharedFailure;
+                if (sharedFailure == null) throw nativeFailure;
+                throw new AggregateException("Terrain observer retirement failed.", nativeFailure, sharedFailure);
+            }
             ThemeRuntime.ForgetFailedPart(this);
         }
     }
