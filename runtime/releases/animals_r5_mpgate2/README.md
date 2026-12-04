@@ -1,4 +1,10 @@
-# LandscapeAnimals 0.2.3.4 — proposed SE 2.15 compatibility
+# LandscapeAnimals 0.2.3.5: SE 2.15.0 and 2.15.2 compatibility
+
+0.2.3.5 (2026-12-04) appends the official SE 2.15.2.0 version/hash pair to the 0.2.3.4 list; nothing
+else changes. SE 2.15.1 and 2.15.2 were released on 2026-12-04, and 0.2.3.4 admits only 2.15.0.
+Review in [SE_REVIEW.md](SE_REVIEW.md) ("0.2.3.5 addition").
+
+## 0.2.3.4
 
 Source-only compatibility candidate based on the installed 0.2.3.3 source `998cab00`.
 It appends one reviewed official SE 2.15.0.0/version-hash pair; all existing animal behavior

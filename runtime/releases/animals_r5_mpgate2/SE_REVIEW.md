@@ -76,6 +76,22 @@ logs `multiplayer=False, networked=True` (`IsMultiplayerGame` false, `IsNetworke
 and the self-test line 7619 logs `multiplayerGame=False` (`Director.MultiplayerGame`), so the
 0.2.3.2 `mode=Multiplayer` at line 3263 came from the lobby test alone.
 
+## 0.2.3.5 addition: official SE 2.15.2 (2026-12-04)
+
+Reviewer: Claude (Opus 5.5). Tuple appended: assembly version `2.15.2.0`, SHA-256
+`56c2c172284dc8401298cb4bee81cb7969c6970183cbb0d751b9ca5749bab5b6`, from the official package 79262103
+(`SHCDESE.zip` sha256 `81d65702d56db8e300a792cd7615ce8da0a954b84da8ebbe6accecd8b5020568`, equal to the
+GitLab registry digest), release v2.15.2.
+
+Source compared: the public GitLab compare `v2.15.0...v2.15.2` (9 commits, 8 files; saved in
+`shcde-framework-plan/.local/se215-api084-txn-20261203/se-2.15.2/SOURCE_COMPARE_2.15.0_2.15.2.json`).
+The only C# changes are `API/GameAIManagerAPI.cs` (a new `TryGetCurrentSpeechText` overload keyed by
+message type; the old overload stays, marked obsolete), `IO/DeploymentPathSafety.cs` (`RequireNoLinks`
+skips unreadable ancestor folders) and `ManagedHooks/ILHooks/OnScreenText_ILHooks.cs` (uses the new
+overload). None of the members in the table above, the editor placement wrapper, the unit/projectile
+event args or the `GameUnit`/`GameProjectile` layouts changed. The comparison algorithm and earlier
+tuples are unchanged. Same limits as the 0.2.3.4 review: no native, gameplay or multiplayer proof.
+
 ## 0.2.3.4 proposed addition: official SE 2.15.0 (2026-12-01)
 
 Candidate state: source only. The reviewed binary tuple is assembly version `2.15.0.0`

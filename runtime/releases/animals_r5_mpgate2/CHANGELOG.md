@@ -1,5 +1,13 @@
 # LandscapeAnimals changelog
 
+## 0.2.3.5 (2026-12-04; PROPOSED, built from this commit, not installed)
+
+- Admit the official Script Extender 2.15.2.0 `SHCDESE.dll` with SHA-256
+  `56c2c172284dc8401298cb4bee81cb7969c6970183cbb0d751b9ca5749bab5b6` (package 79262103, release v2.15.2).
+  The 2.14.1/2.14.4/2.14.6/2.15.0 pairs stay admitted; every other build is still refused before the
+  driver is constructed. No member the plugin uses changed between 2.15.0 and 2.15.2 (SE_REVIEW.md).
+- Version 0.2.3.5 in the assembly, BepInPlugin, info.json and log lines. No behavior change.
+
 ## 0.2.3.4 (2026-12-01; PROPOSED source candidate, not built or installed)
 
 - Admit only the reviewed official Script Extender 2.15.0.0 DLL with SHA-256
