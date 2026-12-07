@@ -17,6 +17,6 @@
     <Compile Include="$(FrozenSource)/PaletteMap.cs" />
     <Compile Include="$(FrozenSource)/VegetationIdentity.cs" />
     <Compile Include="$(FrozenSource)/FallPlayback.cs" />
-    <Compile Include="StartupBoundaries.cs" /><Compile Include="StartupChecks.cs" /><Compile Include="StartupProgram.cs" />
+    <Compile Include="tile_refresh/StartupBoundaries.cs" /><Compile Include="tile_refresh/TileRefreshProviderBoundary.cs" /><Compile Include="StartupChecks.cs" /><Compile Include="StartupProgram.cs" />
   </ItemGroup>
 </Project>
