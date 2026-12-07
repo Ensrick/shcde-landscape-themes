@@ -1,0 +1,15 @@
+<Project>
+  <!-- Project-local defaults, imported before SDK reference/output evaluation.
+       Command-line properties can select an owned build output/reference cohort.
+       Never persist these settings in the user environment. -->
+  <PropertyGroup>
+    <AnimalCommonSourceRoot Condition="'$(AnimalCommonSourceRoot)' == ''">$(MSBuildThisFileDirectory)..\..\releases\animals_r2\src</AnimalCommonSourceRoot>
+    <AnimalArtSource Condition="'$(AnimalArtSource)' == ''">$(MSBuildThisFileDirectory)..\..\releases\animals_r5_mpgate2\src\AnimalArt.cs</AnimalArtSource>
+    <ManagedDir Condition="'$(ManagedDir)' == ''">$(GameDir)\Stronghold Crusader Definitive Edition_Data\Managed</ManagedDir>
+    <ExtenderDir Condition="'$(ExtenderDir)' == ''">$(GameDir)\BepInEx\plugins\000shcdese</ExtenderDir>
+    <ApiSharedAssembly Condition="'$(ApiSharedAssembly)' == ''">$(GameDir)\BepInEx\plugins\APIShared_Serp\APIShared.dll</ApiSharedAssembly>
+    <BaseIntermediateOutputPath Condition="'$(BaseIntermediateOutputPath)' == ''">$(MSBuildThisFileDirectory)..\..\out\animals_health_owner\obj\</BaseIntermediateOutputPath>
+    <BaseOutputPath Condition="'$(BaseOutputPath)' == ''">$(MSBuildThisFileDirectory)..\..\out\animals_health_owner\bin\</BaseOutputPath>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>
