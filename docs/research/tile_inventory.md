@@ -2,6 +2,11 @@
 
 Read-only research, 2026-09-27. Nothing launched or installed; the Ghidra runs were `-readOnly`.
 
+**2026-10-03 correction:** the final two macro blocks visually match terrain in
+the installed Stronghold 1 DE. The old blanket "No SH1 tiles" conclusion was
+incorrect. See [retained high-terrain comparison](retained_high_terrain.md) for
+the pixel comparison, dimensions, native-layout checks and preview-only mappings.
+
 Tags: **[code]** = read in decompiled native `CrusaderDE.dll` (Ghidra project `C:\Tools\ghidra_projects\shcde`) or managed ACS. **[text]** = the game's own text (`Assets\Text\crusader.txt`, `StreamingAssets\Help\*.html`). **[SE]** = SHCDE-SE source. **[px]** = I looked at the pixels. **[unverified]** = not found in source.
 
 ## Evidence files (all in `scratchpad\`)
@@ -106,15 +111,15 @@ The macro selection tables are at `DAT_1802d4900/4a00/4b00`. Visually, the first
 
 ### Boulders = stone deposit (HasStone)
 - **Rules.** The quarry is placed "where you see a group of sandstone boulders" [text st20]. Passable and buildable [SE].
-- **Look [px], `tile_land3`.** Cream sandstone boulder piles (41-60, 81-96, 239-256) and dark brown piles (61-80, 97-112), which are likely a size or depletion sequence.
+- **Look [px], `tile_land3`, corrected 2026-10-03.** Frames 33–96 include cream/dark stone piles and larger boulders. The earlier classification of 97–112 and 239–256 as boulder piles was wrong: sampled 97/105 show paving, 239/247 show ore-like clumps. Exact gameplay/depletion mapping remains unverified; see [rock research](rock_terrain.md).
 - **Frame mapping.** `FUN_180065830` uses GM12 bases `0xc0020/30/40/50` and `0xc00ee`. Exact id -> state [unverified].
 
 ### Iron (HasIron)
 - **Rules.** The iron mine sits on "rust colored rock on the tops of hills" [text st05]; "Iron mine must be built on Iron ore." [text].
-- **Look [px].** `tile_land3` 291-306: rust-brown and black ore rock clumps.
+- **Look [px], corrected 2026-10-03.** Sampled `tile_land3` 239/247 show rust-brown ore-like clumps. The earlier 291–306 iron range was incorrect: sampled 291/299 show stakes/logs. Confirm exact native IDs before modifying resource sprites.
 
 ### Big rocks / crags (MAPPER_BIGROCK1-5)
-- **Look [px].** `tile_land3` 1-40: dark grey-olive jagged crags.
+- **Look [px], corrected 2026-10-03.** `tile_land3` 1–32: dark grey-olive jagged crags already present in Crusader; 33 onward starts small stone piles.
 
 ### Hills and slopes (GM_LAND, `tile_land8` 512)
 - **Rules.** Used by height: `(rand&3) + shade*4 + ((h>>3)*32 - 32)` [code FUN_180065830 `0x20000`], i.e. 16 height bands x 32.
@@ -125,7 +130,7 @@ The macro selection tables are at `DAT_1802d4900/4a00/4b00`. Visually, the first
 - **Use.** Only one native reference was found (`0x3c886c` in FUN_1800de7a0). **Where it is drawn is [unverified]**; it may be a big-rock base.
 
 ### Cliffs and pillars
-- **`tile_cliffs` (GM 9, 65).** Very tall frames of streaked grey-white faces; not described per frame.
+- **`tile_cliffs` (GM 9, 65), corrected 2026-10-03.** Early frames are tall sandstone rock faces in Crusader and grey fractured faces in SH1 DE. Later sampled frames are grey-white waterfall-like strips, not ordinary rock. Frame 65 differs in dimensions/anchor between games; do not bulk-remap the family. See [rock research](rock_terrain.md).
 - **`tile_chevrons` (GM_PILLARS, 512).** The side faces of raised terrain; not inspected.
 
 ### Water [moats RESEARCH 1.5]
@@ -139,15 +144,18 @@ The macro selection tables are at `DAT_1802d4900/4a00/4b00`. Visually, the first
 - `tile_flatties` 46: building floors (stone slab, paving, planks, dug earth).
 - `rock_chips` 32: debris particles.
 
-## 2. What does not exist [px + code]
+## 2. Inventory limits and retained blocks [px + code]
 
 - No green European ground: the "grass" is desert oasis grass.
-- No SH1 tiles.
+- Retained SH1-style dry grass and rough earth are present in the last two macro
+  blocks; comparison against the installed SH1 DE confirmed matching art/layout
+  on 2026-10-03 (small pixel differences; not identical files).
 - No land transition sets.
 - Two unreferenced 152-frame macro blocks, 1345-1648:
   - 1345-1496: yellow straw/dry tall grass on dark soil.
-  - 1497-1548: tall brown reeds.
-  - 1549-1648: dark brown rocky earth.
+  - 1497-1648: one rough-earth family. Its single/slope pieces have tall dry tufts;
+    later macro pieces show dark rocky ground. Do not treat these as separate
+    reed and earth terrain types.
 
 ## 3. Frame count for a full replacement
 

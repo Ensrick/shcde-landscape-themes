@@ -1,0 +1,29 @@
+{
+  "pine_wind_normal_all_views.gif": {
+    "frames_after_hold_coalescing": 48,
+    "duration_ms": 5900,
+    "size": [
+      1200,
+      1142
+    ],
+    "bytes": 4833273
+  },
+  "pine_wind_gust_all_views.gif": {
+    "frames_after_hold_coalescing": 25,
+    "duration_ms": 2500,
+    "size": [
+      1200,
+      1142
+    ],
+    "bytes": 2526268
+  },
+  "pine_fall_all_views.gif": {
+    "frames_after_hold_coalescing": 24,
+    "duration_ms": 3860,
+    "size": [
+      1200,
+      1430
+    ],
+    "bytes": 2397154
+  }
+}

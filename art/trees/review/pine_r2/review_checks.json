@@ -1,0 +1,26 @@
+{
+  "raw_wind_frames": 100,
+  "raw_fall_frames": 96,
+  "view_angles": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "wind_crop": [
+    0,
+    96,
+    1536,
+    396
+  ],
+  "fall_crop": [
+    0,
+    50,
+    1536,
+    442
+  ],
+  "outer_frame_clipping": false,
+  "wind_preview_step_ms": 100,
+  "fall_pose_step_ms": 80,
+  "native_fall_sampled": false
+}

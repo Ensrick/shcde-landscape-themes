@@ -1,0 +1,93 @@
+{
+  "preview_only": true,
+  "round": "contrast_r7",
+  "recipe": {
+    "sun_energy": 6.38,
+    "world_strength_multiplier": 1.218,
+    "fills": [
+      {
+        "name": "soft_front",
+        "position": [
+          7,
+          -9,
+          12
+        ],
+        "energy": 754.0,
+        "size": 9
+      },
+      {
+        "name": "soft_rear",
+        "position": [
+          -7,
+          9,
+          10
+        ],
+        "energy": 115.99999999999999,
+        "size": 10
+      }
+    ],
+    "materials_unchanged": true,
+    "fixed_world_lights": true,
+    "brightness_compensation": 1.16
+  },
+  "sources": {
+    "pine02": {
+      "source": "C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\art\\trees\\candidates\\forest_r3\\pine02\\lifecycle.blend",
+      "source_sha256": "98fceb77830f80f26d18e07ff4bdc2aaeb3b3e072ecba17725e381ebbaa76cb7",
+      "material_sha256_unchanged": "55f82f6632d5b046f3a7e0ca34ee8ad56b7eb12d6ea4ce63cbe649761439f6a4",
+      "before": {
+        "lights": {
+          "SUN_screen_upper_left": {
+            "energy": 0.8999999761581421,
+            "type": "SUN"
+          }
+        },
+        "world_strengths": {
+          "Background": 1.399999976158142
+        }
+      },
+      "pine_size_factor": 1.3
+    },
+    "cypress01": {
+      "source": "C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\art\\trees\\candidates\\forest_r3\\cypress01\\lifecycle.blend",
+      "source_sha256": "cc2009d6b554b18fec9de338572c5543a7bbe026eb49421a1b4ecb6ba7e28ae9",
+      "material_sha256_unchanged": "2ac0a2bd63bb3e3b718fac743a0703b6a8e5a7b9518ca26dd6136b4986018367",
+      "before": {
+        "lights": {
+          "SUN_screen_upper_left": {
+            "energy": 0.8999999761581421,
+            "type": "SUN"
+          }
+        },
+        "world_strengths": {
+          "Background": 1.399999976158142
+        }
+      },
+      "pine_size_factor": 1.0
+    },
+    "cypress03": {
+      "source": "C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\art\\trees\\candidates\\forest_r3\\cypress03\\lifecycle.blend",
+      "source_sha256": "f2509b51f29403e17da9b6d2afee3d113b7353a263a49e86ce34848a1c4c9515",
+      "material_sha256_unchanged": "2ac0a2bd63bb3e3b718fac743a0703b6a8e5a7b9518ca26dd6136b4986018367",
+      "before": {
+        "lights": {
+          "SUN_screen_upper_left": {
+            "energy": 0.8999999761581421,
+            "type": "SUN"
+          }
+        },
+        "world_strengths": {
+          "Background": 1.399999976158142
+        }
+      },
+      "pine_size_factor": 1.0
+    }
+  },
+  "angles": [
+    45,
+    225
+  ],
+  "native_pixel_scale": 45.25966850828729,
+  "elevation": 30,
+  "frame": 13
+}

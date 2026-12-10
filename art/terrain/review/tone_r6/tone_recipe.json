@@ -1,0 +1,29 @@
+{
+  "preview_only": true,
+  "thin_gains_srgb": [
+    1.045,
+    1.018,
+    0.925
+  ],
+  "thick_linear_tone_gain": 2.145974498358555,
+  "thick_curve": "linear(gain*x/(1+(gain-1)*x)), converted back to sRGB",
+  "olive_gains_srgb": [
+    0.628,
+    0.66,
+    0.644
+  ],
+  "rough_linear_tone_gain": 1.9559556184103712,
+  "metrics_8bit_srgb_luma": {
+    "thin_current_luma": 130.90894160212073,
+    "thin_proposed_luma": 133.64593481000915,
+    "thick_current_luma": 102.7633693069632,
+    "thick_proposed_luma": 135.49075455112344,
+    "thick_vs_current_thin_ratio": 1.035,
+    "rough_current_luma": 86.6167122290442,
+    "rough_proposed_luma": 112.6017259038988,
+    "rough_brightness_ratio": 1.3
+  },
+  "alpha_unchanged": true,
+  "native_geometry_unchanged": true,
+  "installed_files_modified": false
+}

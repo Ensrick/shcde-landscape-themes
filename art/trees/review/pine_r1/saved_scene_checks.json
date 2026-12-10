@@ -1,0 +1,22 @@
+{
+  "scene": "C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\art\\trees\\candidates\\pine_r1\\pine_growth_wind.blend",
+  "frames_sampled": 25,
+  "stages": {
+    "sapling": {
+      "pinned_base_max_drift_m": 0.0,
+      "meshes": 6
+    },
+    "young": {
+      "pinned_base_max_drift_m": 0.0,
+      "meshes": 6
+    },
+    "medium": {
+      "pinned_base_max_drift_m": 0.0,
+      "meshes": 6
+    },
+    "mature": {
+      "pinned_base_max_drift_m": 0.0,
+      "meshes": 6
+    }
+  }
+}

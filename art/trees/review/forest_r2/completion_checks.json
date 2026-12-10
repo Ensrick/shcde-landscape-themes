@@ -1,0 +1,77 @@
+{
+  "round": "forest_r2",
+  "variants": {
+    "pine01": {
+      "scene_sha256": "8561ee51aaaa1b448c2bd76a1e814e6bf369b17ccd88fd5dcfe037099329f9e0",
+      "native_frames": 592,
+      "height_m": 6.599999904632568,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "pine02": {
+      "scene_sha256": "29b187e0615bf1d76080e8c89bbed6ef51c69eddeeb6c391bfea18e1e5bb5371",
+      "native_frames": 592,
+      "height_m": 6.599999904632568,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "pine03": {
+      "scene_sha256": "11e7d72052721bad5f7bd96a6abcd20a5cacb0d336247ffbccbea0dafd00ce18",
+      "native_frames": 592,
+      "height_m": 6.599999904632568,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "cypress01": {
+      "scene_sha256": "d25d066b0cc632522475fbdf8c35130d2e5b384a264eda94d91eaa58a6b55fba",
+      "native_frames": 592,
+      "height_m": 6.852393627166748,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "cypress02": {
+      "scene_sha256": "d53d834465f3da68fcf52a8e53a3bd1616ffd50f1af795ff3284d348e2623570",
+      "native_frames": 592,
+      "height_m": 5.952644348144531,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "cypress03": {
+      "scene_sha256": "a6da2c31ba85b6c832f516ca0494c0c133a027469d05359833f585732f541437",
+      "native_frames": 592,
+      "height_m": 9.135679244995117,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    }
+  },
+  "total_native_frames": 3552,
+  "deployment_record": "../../../../runtime/installed.json",
+  "known_gaps": [
+    "Native foliage palette conversion (Plain material used intentionally)",
+    "In-game visual woodcutter and save/load QA"
+  ]
+}

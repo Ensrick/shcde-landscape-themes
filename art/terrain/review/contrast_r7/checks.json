@@ -1,0 +1,49 @@
+{
+  "preview_only": true,
+  "resized": false,
+  "baseline": "approved R6 brightness",
+  "views": {
+    "pine02/45": {
+      "old_mean": 89.94415828804348,
+      "new_mean": 89.58376599864131,
+      "brightness_ratio": 0.995993155128007,
+      "normalized_contrast_ratio": 1.3443649484497986,
+      "alpha_identical": true
+    },
+    "cypress01/45": {
+      "old_mean": 91.8997485244011,
+      "new_mean": 87.65070235361954,
+      "brightness_ratio": 0.9537643329932142,
+      "normalized_contrast_ratio": 1.052903895150219,
+      "alpha_identical": true
+    },
+    "cypress03/45": {
+      "old_mean": 102.5432805574333,
+      "new_mean": 99.84006560241276,
+      "brightness_ratio": 0.9736383023799741,
+      "normalized_contrast_ratio": 1.196119183164764,
+      "alpha_identical": true
+    },
+    "pine02/225": {
+      "old_mean": 92.3066765706586,
+      "new_mean": 95.51326255684688,
+      "brightness_ratio": 1.0347383971053679,
+      "normalized_contrast_ratio": 1.294184543686183,
+      "alpha_identical": true
+    },
+    "cypress01/225": {
+      "old_mean": 89.59307003558717,
+      "new_mean": 86.38670664972038,
+      "brightness_ratio": 0.9642119263845608,
+      "normalized_contrast_ratio": 1.2476962884993765,
+      "alpha_identical": true
+    },
+    "cypress03/225": {
+      "old_mean": 105.14293831756478,
+      "new_mean": 107.24432738584945,
+      "brightness_ratio": 1.0199860219041796,
+      "normalized_contrast_ratio": 1.3151561375084724,
+      "alpha_identical": true
+    }
+  }
+}
