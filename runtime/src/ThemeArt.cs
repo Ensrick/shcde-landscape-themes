@@ -28,12 +28,16 @@ namespace LandscapeThemes
         private readonly List<Frame> frames = new List<Frame>();
         private Sprite firstStock;
         private bool loadFailed;
+        internal readonly TerrainArt Terrain;
+        internal readonly TerrainArt Buildings;
 
         internal ThemeArt(ManualLogSource log, string name, string directory)
         {
             this.log = log ?? throw new ArgumentNullException(nameof(log));
             Name = name;
             this.directory = directory;
+            Terrain = new TerrainArt(Path.Combine(directory, "terrain"));
+            Buildings = new TerrainArt(Path.Combine(directory, "buildings"), true);
             ArtKind = "none";
             string table = Path.Combine(directory, "frames.tsv");
             if (!File.Exists(table))
@@ -95,6 +99,9 @@ namespace LandscapeThemes
             try
             {
                 Build(loader);
+                Terrain.Append(loader, Forward, Reverse);
+                Buildings.Append(loader, Forward, Reverse);
+                log.LogInfo($"Selected terrain: {Terrain.Frames.Count} entries; houses: {Buildings.Frames.Count}; total {Forward.Count} reversible ground/cliff/house mappings.");
                 return Forward.Count > 0;
             }
             catch (Exception ex)

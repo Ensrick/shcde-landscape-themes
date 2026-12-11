@@ -1,0 +1,8 @@
+Tree source credits
+Pine: Trio of Large Pine Trees, philogixstudio
+https://www.cgtrader.com/free-3d-models/plant/conifer/trio-of-large-pine-trees
+Cypress: New Plant Mediterranean Italian Cypress Tree, PANDORA-Land
+https://www.cgtrader.com/free-3d-models/plant/conifer/new-plant-mediterranean-italian-cypress-tree
+Downloaded source models/textures retained privately. This folder contains rendered
+mod sprites, not the source-model pack. Source/license records: art/trees/README.md.
+Growth, wind, felling and harvest preparation: Landscape Themes project.

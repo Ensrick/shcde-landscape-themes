@@ -19,7 +19,7 @@ namespace LandscapeThemes
     {
         public const string Guid = "LandscapeThemes";
         public const string Name = "Landscape themes";
-        public const string Version = "0.1.1";
+        public const string Version = "0.2.6";
         private const string ScriptExtenderGuid = "000shcdese";
 
         // The game destroys the plugin's own object during startup, so everything the plugin
@@ -56,10 +56,19 @@ namespace LandscapeThemes
                 TileSwap.Install(logSource);
                 var button = new ThemeButton(logSource, state, theme);
                 var applier = new ThemeApplier(logSource, state, theme);
+                TreeSwap trees = null;
+                try { trees = new TreeSwap(logSource, state, new TreeArt(logSource, Path.Combine(themesDirectory, "byzantine", "trees")),
+                    new OliveArt(logSource, Path.Combine(themesDirectory, "byzantine", "terrain", "olive_atlas.png"))); }
+                catch (Exception ex) { logSource.LogError("Trees could not start; ground themes remain available. " + ex); }
+                var audit = TreeHeadlessAudit.FromCommandLine(logSource);
+                var terrainAudit = TerrainHeadlessAudit.FromCommandLine(logSource);
                 ThemeDriver.Run(() =>
                 {
                     button.Update();
                     applier.Update();
+                    trees?.Update();
+                    audit?.Update(state, trees, theme);
+                    terrainAudit?.Update(state, trees, theme);
                 });
                 logSource.LogInfo($"{Name} {Version} ready: Map Editor button, per-map save key '{ThemeState.SaveKey}', " +
                     $"theme '{theme.Name}' ({theme.FrameCount} frames listed, art: {theme.ArtKind}).");

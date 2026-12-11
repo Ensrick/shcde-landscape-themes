@@ -19,6 +19,8 @@ namespace LandscapeThemes
         private readonly ManualLogSource log;
         private readonly string themeName;
         private int themed; // 0 = Desert, 1 = the theme. Interlocked: written from native callbacks.
+        private int revision;
+        private ThemeMapLifecycle lifecycle;
 
         internal ThemeState(ManualLogSource log, string themeName)
         {
@@ -27,12 +29,14 @@ namespace LandscapeThemes
         }
 
         internal bool Themed => Volatile.Read(ref themed) == 1;
+        internal int Revision => Volatile.Read(ref revision);
 
         internal string CurrentName => Themed ? themeName : DesertName;
 
         internal void Set(bool value, string reason)
         {
             int next = value ? 1 : 0;
+            Interlocked.Increment(ref revision);
             if (Interlocked.Exchange(ref themed, next) != next)
                 log.LogInfo($"Theme for this map: {CurrentName} ({reason}).");
         }
@@ -40,7 +44,8 @@ namespace LandscapeThemes
         internal void Install()
         {
             // Save always writes a full payload (also for Desert), so an older themed entry in the
-            // file cannot survive. Load is skipped for maps without data, so unload resets to Desert.
+            // file cannot survive. Missing metadata skips Load entirely: lifecycle
+            // hooks reset before every load/new-map entry, not just at unload.
             if (!ModSaveDataAPI.Instance.RegisterModDataHandler(SaveKey,
                 context =>
                 {
@@ -68,6 +73,7 @@ namespace LandscapeThemes
                 },
                 () => Set(false, "map unloaded")))
                 throw new InvalidOperationException($"Save handler '{SaveKey}' is already registered.");
+            lifecycle = new ThemeMapLifecycle(log, this);
         }
     }
 }
