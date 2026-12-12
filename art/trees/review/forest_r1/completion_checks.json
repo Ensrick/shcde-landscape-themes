@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "pine01": {
+      "scene_sha256": "276d43603a2793188f4348091d0912cbaf4d45b13900e9af434aba90a703a5a3",
+      "native_frames": 592,
+      "height_m": 6.599999904632568,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "pine02": {
+      "scene_sha256": "02cd51f75407e7c8ef841550e8f2218edd35e4de41788dcb9018c13b0f56598a",
+      "native_frames": 592,
+      "height_m": 6.599999904632568,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "pine03": {
+      "scene_sha256": "4fad780e32b6e7ff7f824ef1a81a9e98f70feacf39a3407033e44fed738a5e12",
+      "native_frames": 592,
+      "height_m": 6.599999904632568,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "cypress01": {
+      "scene_sha256": "187b5c700c147eff2200bd7bcf942be4e842e56ead8b48f905fae0c5b5db4ce8",
+      "native_frames": 592,
+      "height_m": 6.852393627166748,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "cypress02": {
+      "scene_sha256": "f738cef98a679c4566e9757b9fb408b26a7b11c218f846758786d62802ecb447",
+      "native_frames": 592,
+      "height_m": 5.952644348144531,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    },
+    "cypress03": {
+      "scene_sha256": "dd7ffce21d3a0d70e539795d600e481896f227b5d45046e00c1ba9a1959a1ffc",
+      "native_frames": 592,
+      "height_m": 9.135679244995117,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      }
+    }
+  },
+  "total_native_frames": 3552,
+  "installed": false,
+  "known_gaps": [
+    "Theme-scoped runtime loader and renderer refresh",
+    "Foliage palette mask semantics",
+    "Ground-shadow path",
+    "Four-view selection and persistent shape assignment",
+    "In-game woodcutter/editor/save-load QA"
+  ]
+}

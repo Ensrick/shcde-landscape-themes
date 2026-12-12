@@ -1,0 +1,121 @@
+{
+  "baseline": "forest_r3 geometry; approved R7 lighting previews",
+  "geometry": {
+    "pine01": {
+      "frames": 592,
+      "unchanged_pose_size_pivot": true
+    },
+    "pine02": {
+      "frames": 592,
+      "unchanged_pose_size_pivot": true
+    },
+    "pine03": {
+      "frames": 592,
+      "unchanged_pose_size_pivot": true
+    },
+    "cypress01": {
+      "frames": 592,
+      "unchanged_pose_size_pivot": true
+    },
+    "cypress02": {
+      "frames": 592,
+      "unchanged_pose_size_pivot": true
+    },
+    "cypress03": {
+      "frames": 592,
+      "unchanged_pose_size_pivot": true
+    }
+  },
+  "lighting": {
+    "pine02/45": {
+      "mean_luminance_ratio": 1.0000105993908663,
+      "approved_bbox": [
+        177,
+        122,
+        327,
+        464
+      ],
+      "production_bbox": [
+        176,
+        122,
+        326,
+        463
+      ]
+    },
+    "pine02/225": {
+      "mean_luminance_ratio": 0.9909288659260066,
+      "approved_bbox": [
+        186,
+        118,
+        335,
+        466
+      ],
+      "production_bbox": [
+        186,
+        118,
+        335,
+        466
+      ]
+    },
+    "cypress01/45": {
+      "mean_luminance_ratio": 0.9978197764616884,
+      "approved_bbox": [
+        185,
+        185,
+        324,
+        461
+      ],
+      "production_bbox": [
+        185,
+        185,
+        324,
+        461
+      ]
+    },
+    "cypress01/225": {
+      "mean_luminance_ratio": 1.0025578218388012,
+      "approved_bbox": [
+        187,
+        183,
+        327,
+        460
+      ],
+      "production_bbox": [
+        188,
+        184,
+        327,
+        460
+      ]
+    },
+    "cypress03/45": {
+      "mean_luminance_ratio": 0.9961157120362383,
+      "approved_bbox": [
+        198,
+        97,
+        315,
+        460
+      ],
+      "production_bbox": [
+        198,
+        97,
+        315,
+        460
+      ]
+    },
+    "cypress03/225": {
+      "mean_luminance_ratio": 0.9969809787242773,
+      "approved_bbox": [
+        197,
+        98,
+        314,
+        460
+      ],
+      "production_bbox": [
+        197,
+        98,
+        314,
+        460
+      ]
+    }
+  }
+}

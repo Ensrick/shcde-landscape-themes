@@ -1,0 +1,279 @@
+{
+  "source": "C:\\Users\\danjo\\Downloads\\Pine.blend",
+  "source_sha256": "3d5416692d0970bb9ed2a1d36c0bdfd568df1858d8e4f72e639b6bd898336216",
+  "selected_source": "Pine1 / Pine 01_*",
+  "status": "candidate awaiting visual review; not deployed",
+  "stages": {
+    "sapling": {
+      "height": 0.38,
+      "width": 0.42,
+      "crown_start": 0.18,
+      "wind": 0.075
+    },
+    "young": {
+      "height": 0.6,
+      "width": 0.62,
+      "crown_start": 0.23,
+      "wind": 0.085
+    },
+    "medium": {
+      "height": 0.8,
+      "width": 0.82,
+      "crown_start": 0.28,
+      "wind": 0.095
+    },
+    "mature": {
+      "height": 1.0,
+      "width": 1.0,
+      "crown_start": 0.33,
+      "wind": 0.105
+    }
+  },
+  "measurements": {
+    "sapling": {
+      "bounds_min": [
+        -0.5245475686897112,
+        -0.5066555957947106,
+        0.0
+      ],
+      "bounds_max": [
+        0.5754212454212441,
+        0.5263351100871583,
+        2.508
+      ],
+      "pinned_lower_10_percent_max_drift_m": 0.0,
+      "full_excursion_max_m": 0.095439260789258,
+      "mesh_objects": 6,
+      "polygons": 191117
+    },
+    "young": {
+      "bounds_min": [
+        -0.7743321252086214,
+        -0.7479201652207633,
+        0.0
+      ],
+      "bounds_max": [
+        0.8494313622885032,
+        0.7769708767953288,
+        3.959999999999999
+      ],
+      "pinned_lower_10_percent_max_drift_m": 0.0,
+      "full_excursion_max_m": 0.10816449556115908,
+      "mesh_objects": 6,
+      "polygons": 191117
+    },
+    "medium": {
+      "bounds_min": [
+        -1.0241166817275316,
+        -0.989184734646816,
+        0.0
+      ],
+      "bounds_max": [
+        1.1234414791557623,
+        1.0276066435034996,
+        5.28
+      ],
+      "pinned_lower_10_percent_max_drift_m": 0.0,
+      "full_excursion_max_m": 0.12088973033306012,
+      "mesh_objects": 6,
+      "polygons": 191117
+    },
+    "mature": {
+      "bounds_min": [
+        -1.2489227825945506,
+        -1.2063228471302634,
+        0.0
+      ],
+      "bounds_max": [
+        1.3700505843362956,
+        1.2531788335408531,
+        6.6
+      ],
+      "pinned_lower_10_percent_max_drift_m": 0.0,
+      "full_excursion_max_m": 0.13361496510496115,
+      "mesh_objects": 6,
+      "polygons": 191117
+    }
+  },
+  "source_root": [
+    -1.4462558262096081e-08,
+    -0.0011525411391630769,
+    -0.0001327937497990206
+  ],
+  "source_height": 0.9573461359395878,
+  "full_height_world_m": 6.6,
+  "images": [
+    {
+      "name": "Pine_Bark_Albedo.jpg",
+      "original_size": [
+        4096,
+        4096
+      ]
+    },
+    {
+      "name": "Pine_Bark_Normal.jpg",
+      "original_size": [
+        4096,
+        4096
+      ]
+    },
+    {
+      "name": "Pine_Bark_Roughness.jpg",
+      "original_size": [
+        4096,
+        4096
+      ]
+    },
+    {
+      "name": "Pine_Cap_Diffuse.jpg",
+      "original_size": [
+        512,
+        541
+      ]
+    },
+    {
+      "name": "Pine_Cap_Gloss.jpg",
+      "original_size": [
+        512,
+        541
+      ]
+    },
+    {
+      "name": "Pine_Cap_Normal.jpg",
+      "original_size": [
+        512,
+        541
+      ]
+    },
+    {
+      "name": "Pine_Cap_Opacity.jpg",
+      "original_size": [
+        512,
+        541
+      ]
+    },
+    {
+      "name": "Pine_Leaf_Albedo.jpg",
+      "original_size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "Pine_Leaf_Normal.jpg",
+      "original_size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "Pine_Leaf_Opacity.jpg",
+      "original_size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "Pine_Leaf_Roughness.jpg",
+      "original_size": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "materials": {
+    "Pine_Bark_Mlt": [
+      "Principled BSDF.BSDF -> Material Output.Surface",
+      "Normal Map.Normal -> Principled BSDF.Normal",
+      "Image Texture.002.Color -> Normal Map.Color",
+      "Image Texture.Color -> Hue Saturation Value.Color",
+      "Hue Saturation Value.Color -> Principled BSDF.Base Color",
+      "Image Texture.003.Color -> Principled BSDF.Roughness"
+    ],
+    "Pine_Cap_Mlt": [
+      "Principled BSDF.BSDF -> Material Output.Surface",
+      "Normal Map.Normal -> Principled BSDF.Normal",
+      "Image Texture.Color -> Principled BSDF.Alpha",
+      "Image Texture.001.Color -> Normal Map.Color",
+      "Image Texture.002.Color -> Hue Saturation Value.Color",
+      "Hue Saturation Value.Color -> Principled BSDF.Base Color",
+      "Image Texture.003.Color -> Gloss_to_Roughness.Value",
+      "Gloss_to_Roughness.Value -> Principled BSDF.Roughness"
+    ],
+    "Pine_Leaf 01_Mlt": [
+      "Principled BSDF.BSDF -> Material Output.Surface",
+      "Normal Map.Normal -> Principled BSDF.Normal",
+      "Image Texture.003.Color -> Principled BSDF.Roughness",
+      "Image Texture.002.Color -> Principled BSDF.Alpha",
+      "Image Texture.001.Color -> Normal Map.Color",
+      "Image Texture.Color -> Hue Saturation Value.Color",
+      "Hue Saturation Value.Color -> Mix.A",
+      "Mix.Result -> Principled BSDF.Base Color"
+    ],
+    "Pine_Leaf 02_Mlt": [
+      "Normal Map.Normal -> Principled BSDF.Normal",
+      "Principled BSDF.BSDF -> Material Output.Surface",
+      "Image Texture.Color -> Hue Saturation Value.Color",
+      "Image Texture.001.Color -> Normal Map.Color",
+      "Image Texture.003.Color -> Principled BSDF.Roughness",
+      "Image Texture.002.Color -> Principled BSDF.Alpha",
+      "Hue Saturation Value.Color -> Mix.A",
+      "Mix.Result -> Principled BSDF.Base Color"
+    ],
+    "Pine_Leaf 03_Mlt": [
+      "Normal Map.Normal -> Principled BSDF.Normal",
+      "Principled BSDF.BSDF -> Material Output.Surface",
+      "Image Texture.Color -> Hue Saturation Value.Color",
+      "Image Texture.001.Color -> Normal Map.Color",
+      "Image Texture.003.Color -> Principled BSDF.Roughness",
+      "Image Texture.002.Color -> Principled BSDF.Alpha",
+      "Hue Saturation Value.Color -> Mix.A",
+      "Mix.Result -> Principled BSDF.Base Color"
+    ],
+    "Pine_Leaf 04_Mlt": [
+      "Normal Map.Normal -> Principled BSDF.Normal",
+      "Principled BSDF.BSDF -> Material Output.Surface",
+      "Image Texture.Color -> Hue Saturation Value.Color",
+      "Image Texture.001.Color -> Normal Map.Color",
+      "Image Texture.003.Color -> Principled BSDF.Roughness",
+      "Image Texture.002.Color -> Principled BSDF.Alpha",
+      "Hue Saturation Value.Color -> Mix.A",
+      "Mix.Result -> Principled BSDF.Base Color"
+    ]
+  },
+  "material_tuning": {
+    "Pine_Bark_Mlt": {
+      "source_value": 0.25,
+      "review_value": 0.6200000047683716
+    },
+    "Pine_Cap_Mlt": {
+      "source_value": 0.25,
+      "review_value": 0.6200000047683716
+    },
+    "Pine_Leaf 01_Mlt": {
+      "source_value": 0.75,
+      "review_value": 0.949999988079071
+    },
+    "Pine_Leaf 02_Mlt": {
+      "source_value": 0.75,
+      "review_value": 0.949999988079071
+    },
+    "Pine_Leaf 03_Mlt": {
+      "source_value": 0.75,
+      "review_value": 0.949999988079071
+    },
+    "Pine_Leaf 04_Mlt": {
+      "source_value": 0.75,
+      "review_value": 0.949999988079071
+    }
+  },
+  "wind": "25 linear excursion poses; normal/gust playback comes from native_tables.json",
+  "review_timing": "100 ms per native playback step for review only; engine duration unmeasured",
+  "camera": {
+    "type": "ORTHO",
+    "elevation_deg": 30,
+    "azimuth_deg": 45,
+    "scale": 8.100000381469727
+  },
+  "protected": "Downloaded model and maps unchanged; no game files touched"
+}

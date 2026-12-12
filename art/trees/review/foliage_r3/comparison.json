@@ -1,0 +1,16 @@
+{
+  "images": [
+    "pine02_installed",
+    "pine02_candidate",
+    "cypress01_installed",
+    "cypress01_candidate"
+  ],
+  "crop": [
+    169,
+    142,
+    340,
+    451
+  ],
+  "resized": false,
+  "candidate_installed": false
+}

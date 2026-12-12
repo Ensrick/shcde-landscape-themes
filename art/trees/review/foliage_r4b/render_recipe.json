@@ -1,0 +1,57 @@
+{
+  "installed": false,
+  "recipe": {
+    "roughness_min": 0.16,
+    "roughness_max": 0.32,
+    "roughness_default": 0.24,
+    "specular": 0.7,
+    "coat": 0.35,
+    "coat_roughness": 0.17,
+    "sun_energy": 3.6,
+    "fill_energy": 700,
+    "fill_size": 9
+  },
+  "sources": {
+    "pine02": {
+      "source": "C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\art\\trees\\candidates\\forest_r3\\pine02\\lifecycle.blend",
+      "sha256": "98fceb77830f80f26d18e07ff4bdc2aaeb3b3e072ecba17725e381ebbaa76cb7",
+      "uniform_size_factor_from_r2": 1.3,
+      "lights_before": {
+        "SUN_screen_upper_left": {
+          "energy": 0.8999999761581421,
+          "type": "SUN"
+        }
+      }
+    },
+    "cypress01": {
+      "source": "C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\art\\trees\\candidates\\forest_r3\\cypress01\\lifecycle.blend",
+      "sha256": "cc2009d6b554b18fec9de338572c5543a7bbe026eb49421a1b4ecb6ba7e28ae9",
+      "uniform_size_factor_from_r2": 1.0,
+      "lights_before": {
+        "SUN_screen_upper_left": {
+          "energy": 0.8999999761581421,
+          "type": "SUN"
+        }
+      }
+    },
+    "cypress03": {
+      "source": "C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\art\\trees\\candidates\\forest_r3\\cypress03\\lifecycle.blend",
+      "sha256": "f2509b51f29403e17da9b6d2afee3d113b7353a263a49e86ce34848a1c4c9515",
+      "uniform_size_factor_from_r2": 1.0,
+      "lights_before": {
+        "SUN_screen_upper_left": {
+          "energy": 0.8999999761581421,
+          "type": "SUN"
+        }
+      }
+    }
+  },
+  "scale_pixels_per_blender_unit": 45.25966850828729,
+  "elevation_degrees": 30,
+  "azimuths": [
+    45,
+    225
+  ],
+  "pose": 13,
+  "source_scenes_modified": false
+}
