@@ -1,0 +1,215 @@
+Blender 4.4.0 (hash 05377985c527 built 2025-03-18 03:22:03)
+Read blend: "C:\Users\danjo\source\repos\shcde-landscape-themes\art\trees\candidates\forest_r2\pine02\lifecycle.blend"
+Fra:13 Mem:366.96M (Peak 367.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, View Layer | Synchronizing object | mature_TRUNK_BRANCHES
+Fra:13 Mem:369.20M (Peak 369.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, View Layer | Synchronizing object | mature_LEAVES_04
+Fra:13 Mem:378.53M (Peak 378.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, View Layer | Synchronizing object | mature_LEAVES_03
+Fra:13 Mem:378.95M (Peak 378.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, View Layer | Synchronizing object | mature_LEAVES_02
+Fra:13 Mem:379.39M (Peak 379.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, View Layer | Synchronizing object | mature_LEAVES_01
+Fra:13 Mem:381.65M (Peak 381.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, View Layer | Synchronizing object | mature_BRANCH_CAPS
+Fra:13 Mem:401.98M (Peak 409.30M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, View Layer | Initializing
+Fra:13 Mem:401.98M (Peak 409.30M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, View Layer | Updating Images | Loading Pine_Leaf_Roughness.jpg
+Fra:13 Mem:433.99M (Peak 449.99M) | Time:00:00.16 | Mem:16.00M, Peak:16.00M | Scene, View Layer | Updating Images | Loading Pine_Leaf_Albedo.jpg
+Fra:13 Mem:449.99M (Peak 466.00M) | Time:00:00.21 | Mem:32.00M, Peak:32.00M | Scene, View Layer | Updating Images | Loading Pine_Leaf_Normal.jpg
+Fra:13 Mem:465.99M (Peak 482.00M) | Time:00:00.25 | Mem:48.00M, Peak:48.00M | Scene, View Layer | Updating Images | Loading Pine_Bark_Albedo.jpg
+Fra:13 Mem:481.99M (Peak 498.00M) | Time:00:00.26 | Mem:64.00M, Peak:64.00M | Scene, View Layer | Updating Images | Loading Pine_Leaf_Opacity.jpg
+Fra:13 Mem:497.99M (Peak 514.00M) | Time:00:00.31 | Mem:80.00M, Peak:80.00M | Scene, View Layer | Updating Images | Loading Pine_Cap_Gloss.jpg
+Fra:13 Mem:499.05M (Peak 514.00M) | Time:00:00.31 | Mem:81.06M, Peak:81.06M | Scene, View Layer | Updating Images | Loading Pine_Cap_Diffuse.jpg
+Fra:13 Mem:500.11M (Peak 514.00M) | Time:00:00.31 | Mem:82.11M, Peak:82.11M | Scene, View Layer | Updating Images | Loading Pine_Cap_Normal.jpg
+Fra:13 Mem:501.16M (Peak 514.00M) | Time:00:00.32 | Mem:83.17M, Peak:83.17M | Scene, View Layer | Updating Images | Loading Pine_Cap_Opacity.jpg
+Fra:13 Mem:502.22M (Peak 514.00M) | Time:00:00.32 | Mem:84.23M, Peak:84.23M | Scene, View Layer | Updating Images | Loading Pine_Bark_Roughness.jpg
+Fra:13 Mem:518.22M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Waiting for render to start
+Fra:13 Mem:518.22M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Loading render kernels (may take a few minutes the first time)
+Fra:13 Mem:518.22M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Scene
+Fra:13 Mem:518.22M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Shaders
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Procedurals
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Background
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Camera
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Meshes Flags
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Objects
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Objects | Copying Transformations to device
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Objects | Applying Static Transformations
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Particle Systems
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Particle Systems | Copying Particles to device
+Fra:13 Mem:518.31M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Meshes
+Fra:13 Mem:520.89M (Peak 534.23M) | Time:00:00.38 | Mem:116.23M, Peak:116.23M | Scene, View Layer | Updating Mesh | Computing attributes
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.38 | Mem:116.24M, Peak:116.24M | Scene, View Layer | Updating Mesh | Copying Attributes to device
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.38 | Mem:128.97M, Peak:128.97M | Scene, View Layer | Updating Geometry BVH Needles_1_v4_Mat.007 4/4 | Building BVH
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.38 | Mem:128.97M, Peak:128.97M | Scene, View Layer | Updating Geometry BVH Needles_1_Mat.007 1/4 | Building BVH
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.39 | Mem:129.08M, Peak:129.08M | Scene, View Layer | Updating Geometry BVH Needles_1_Mat.007 1/4 | Building BVH 0%
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.39 | Mem:129.23M, Peak:129.35M | Scene, View Layer | Updating Geometry BVH Needles_1_v2_Mat.007 2/4 | Building BVH
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.39 | Mem:129.23M, Peak:129.35M | Scene, View Layer | Updating Geometry BVH Needles_1_v3_Mat.007 3/4 | Building BVH
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.39 | Mem:129.52M, Peak:129.62M | Scene, View Layer | Updating Scene BVH | Building
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.39 | Mem:129.52M, Peak:129.62M | Scene, View Layer | Updating Scene BVH | Building BVH
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.42 | Mem:139.81M, Peak:144.74M | Scene, View Layer | Updating Scene BVH | Copying BVH to device
+Fra:13 Mem:533.62M (Peak 534.23M) | Time:00:00.42 | Mem:139.81M, Peak:144.74M | Scene, View Layer | Updating Mesh | Computing normals
+Fra:13 Mem:539.83M (Peak 539.83M) | Time:00:00.42 | Mem:139.81M, Peak:144.74M | Scene, View Layer | Updating Mesh | Copying Mesh to device
+Fra:13 Mem:539.83M (Peak 539.83M) | Time:00:00.42 | Mem:146.02M, Peak:146.02M | Scene, View Layer | Updating Objects Flags
+Fra:13 Mem:539.83M (Peak 539.83M) | Time:00:00.42 | Mem:146.02M, Peak:146.02M | Scene, View Layer | Updating Primitive Offsets
+Fra:13 Mem:539.83M (Peak 539.83M) | Time:00:00.42 | Mem:146.02M, Peak:146.02M | Scene, View Layer | Updating Images
+Fra:13 Mem:539.83M (Peak 539.83M) | Time:00:00.42 | Mem:146.02M, Peak:146.02M | Scene, View Layer | Updating Camera Volume
+Fra:13 Mem:539.83M (Peak 539.83M) | Time:00:00.42 | Mem:146.02M, Peak:146.02M | Scene, View Layer | Updating Lookup Tables
+Fra:13 Mem:539.83M (Peak 539.83M) | Time:00:00.42 | Mem:146.10M, Peak:146.10M | Scene, View Layer | Updating Lights
+Fra:13 Mem:539.83M (Peak 539.83M) | Time:00:00.42 | Mem:146.10M, Peak:146.10M | Scene, View Layer | Updating Lights | Computing distribution
+Fra:13 Mem:539.83M (Peak 539.83M) | Time:00:00.42 | Mem:146.10M, Peak:146.10M | Scene, View Layer | Updating Integrator
+Fra:13 Mem:540.83M (Peak 540.83M) | Time:00:00.42 | Mem:147.10M, Peak:147.10M | Scene, View Layer | Updating Film
+Fra:13 Mem:540.83M (Peak 540.83M) | Time:00:00.42 | Mem:147.02M, Peak:147.10M | Scene, View Layer | Updating Lookup Tables
+Fra:13 Mem:540.83M (Peak 540.83M) | Time:00:00.42 | Mem:147.10M, Peak:147.10M | Scene, View Layer | Updating Baking
+Fra:13 Mem:540.83M (Peak 540.83M) | Time:00:00.42 | Mem:147.10M, Peak:147.10M | Scene, View Layer | Updating Device | Writing constant memory
+Fra:13 Mem:540.83M (Peak 540.83M) | Time:00:00.42 | Mem:147.10M, Peak:147.10M | Scene, View Layer | Loading denoising kernels (may take a few minutes the first time)
+Fra:13 Mem:540.83M (Peak 540.83M) | Time:00:00.42 | Mem:147.10M, Peak:147.10M | Scene, View Layer | Sample 0/32
+Fra:13 Mem:558.43M (Peak 558.43M) | Time:00:00.51 | Remaining:00:02.64 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 1/32
+Fra:13 Mem:568.98M (Peak 584.22M) | Time:00:06.53 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 32/32
+Fra:13 Mem:568.98M (Peak 584.22M) | Time:00:06.53 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Finished
+Saved: 'C:\Users\danjo\source\repos\shcde-landscape-themes\art\trees\review\foliage_r3\pine02_installed.png'
+Time: 00:06.56 (Saving: 00:00.03)
+
+Fra:13 Mem:549.00M (Peak 558.53M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_TRUNK_BRANCHES
+Fra:13 Mem:549.00M (Peak 558.53M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_04
+Fra:13 Mem:550.91M (Peak 558.53M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_03
+Fra:13 Mem:558.32M (Peak 558.53M) | Time:00:00.01 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_02
+Fra:13 Mem:558.40M (Peak 558.53M) | Time:00:00.01 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_01
+Fra:13 Mem:558.48M (Peak 558.53M) | Time:00:00.01 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_BRANCH_CAPS
+Fra:13 Mem:556.10M (Peak 577.97M) | Time:00:00.13 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Initializing
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Waiting for render to start
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Scene
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Shaders
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Background
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Camera
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Meshes Flags
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Objects
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Objects | Copying Transformations to device
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Objects | Applying Static Transformations
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Particle Systems
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.13 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Meshes
+Fra:13 Mem:539.74M (Peak 577.97M) | Time:00:00.14 | Mem:135.46M, Peak:164.69M | Scene, View Layer | Updating Mesh | Computing attributes
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.14 | Mem:135.46M, Peak:164.69M | Scene, View Layer | Updating Mesh | Copying Attributes to device
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.14 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v4_Mat.007 4/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.14 | Mem:148.12M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v4_Mat.007 4/4 | Building BVH 0%
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.14 | Mem:148.12M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_Mat.007 1/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.14 | Mem:148.16M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v3_Mat.007 3/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.14 | Mem:148.20M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v2_Mat.007 2/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.14 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Scene BVH | Building
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.14 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Scene BVH | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.17 | Mem:158.49M, Peak:164.69M | Scene, View Layer | Updating Scene BVH | Copying BVH to device
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.17 | Mem:158.49M, Peak:164.69M | Scene, View Layer | Updating Mesh | Computing normals
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:158.49M, Peak:164.69M | Scene, View Layer | Updating Mesh | Copying Mesh to device
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Objects Flags
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Primitive Offsets
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Images
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Camera Volume
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lookup Tables
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lights
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lights | Computing distribution
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Integrator
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Film
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lookup Tables
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Baking
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Device | Writing constant memory
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.17 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 0/32
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.30 | Remaining:00:04.14 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 1/32
+Fra:13 Mem:569.23M (Peak 584.46M) | Time:00:07.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 32/32
+Fra:13 Mem:569.23M (Peak 584.46M) | Time:00:07.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Finished
+Saved: 'C:\Users\danjo\source\repos\shcde-landscape-themes\art\trees\review\foliage_r3\pine02_candidate.png'
+Time: 00:07.28 (Saving: 00:00.03)
+
+Fra:13 Mem:549.00M (Peak 558.61M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_TRUNK_BRANCHES
+Fra:13 Mem:549.24M (Peak 558.61M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_04
+Fra:13 Mem:558.24M (Peak 558.61M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_03
+Fra:13 Mem:558.32M (Peak 558.61M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_02
+Fra:13 Mem:558.40M (Peak 558.61M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_01
+Fra:13 Mem:560.37M (Peak 560.69M) | Time:00:00.01 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_BRANCH_CAPS
+Fra:13 Mem:556.10M (Peak 577.97M) | Time:00:00.11 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Initializing
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Waiting for render to start
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Scene
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Shaders
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Background
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Camera
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Meshes Flags
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Objects
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Objects | Copying Transformations to device
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Objects | Applying Static Transformations
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Particle Systems
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.11 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Meshes
+Fra:13 Mem:539.74M (Peak 577.97M) | Time:00:00.11 | Mem:135.46M, Peak:164.69M | Scene, View Layer | Updating Mesh | Computing attributes
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.12 | Mem:135.46M, Peak:164.69M | Scene, View Layer | Updating Mesh | Copying Attributes to device
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.12 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v4_Mat.007 4/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.12 | Mem:148.12M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v4_Mat.007 4/4 | Building BVH 0%
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.12 | Mem:148.15M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_Mat.007 1/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.12 | Mem:148.17M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v3_Mat.007 3/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.12 | Mem:148.17M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v2_Mat.007 2/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.12 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Scene BVH | Building
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.12 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Scene BVH | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.15 | Mem:158.49M, Peak:164.69M | Scene, View Layer | Updating Scene BVH | Copying BVH to device
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.15 | Mem:158.49M, Peak:164.69M | Scene, View Layer | Updating Mesh | Computing normals
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:158.49M, Peak:164.69M | Scene, View Layer | Updating Mesh | Copying Mesh to device
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Objects Flags
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Primitive Offsets
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Images
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Camera Volume
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lookup Tables
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lights
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lights | Computing distribution
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Integrator
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Film
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lookup Tables
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Baking
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Device | Writing constant memory
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.15 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 0/32
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.30 | Remaining:00:04.68 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 1/32
+Fra:13 Mem:569.23M (Peak 584.46M) | Time:00:08.01 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 32/32
+Fra:13 Mem:569.23M (Peak 584.46M) | Time:00:08.01 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Finished
+Saved: 'C:\Users\danjo\source\repos\shcde-landscape-themes\art\trees\review\foliage_r3\pine02_candidate_120.png'
+Time: 00:08.06 (Saving: 00:00.05)
+
+Fra:13 Mem:549.00M (Peak 558.61M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_04
+Fra:13 Mem:549.08M (Peak 558.61M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_03
+Fra:13 Mem:549.16M (Peak 558.61M) | Time:00:00.00 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_02
+Fra:13 Mem:549.24M (Peak 558.61M) | Time:00:00.01 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_LEAVES_01
+Fra:13 Mem:549.32M (Peak 558.61M) | Time:00:00.01 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_BRANCH_CAPS
+Fra:13 Mem:549.34M (Peak 558.61M) | Time:00:00.01 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Synchronizing object | mature_TRUNK_BRANCHES
+Fra:13 Mem:556.10M (Peak 577.97M) | Time:00:00.19 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Initializing
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Waiting for render to start
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Scene
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Shaders
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Background
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Camera
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Meshes Flags
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Objects
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Objects | Copying Transformations to device
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Objects | Applying Static Transformations
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Particle Systems
+Fra:13 Mem:556.09M (Peak 577.97M) | Time:00:00.19 | Mem:154.40M, Peak:164.69M | Scene, View Layer | Updating Meshes
+Fra:13 Mem:539.74M (Peak 577.97M) | Time:00:00.20 | Mem:135.46M, Peak:164.69M | Scene, View Layer | Updating Mesh | Computing attributes
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.20 | Mem:135.46M, Peak:164.69M | Scene, View Layer | Updating Mesh | Copying Attributes to device
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.20 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v4_Mat.007 4/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.20 | Mem:148.12M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v4_Mat.007 4/4 | Building BVH 0%
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.20 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v3_Mat.007 3/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.20 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_v2_Mat.007 2/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.20 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Geometry BVH Needles_1_Mat.007 1/4 | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.20 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Scene BVH | Building
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.20 | Mem:148.19M, Peak:164.69M | Scene, View Layer | Updating Scene BVH | Building BVH
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.24 | Mem:158.49M, Peak:164.69M | Scene, View Layer | Updating Scene BVH | Copying BVH to device
+Fra:13 Mem:552.47M (Peak 577.97M) | Time:00:00.24 | Mem:158.49M, Peak:164.69M | Scene, View Layer | Updating Mesh | Computing normals
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:158.49M, Peak:164.69M | Scene, View Layer | Updating Mesh | Copying Mesh to device
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Objects Flags
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Primitive Offsets
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Images
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Camera Volume
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lookup Tables
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lights
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lights | Computing distribution
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Integrator
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Film
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Lookup Tables
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Baking
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Updating Device | Writing constant memory
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.24 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 0/32
+Fra:13 Mem:558.67M (Peak 577.97M) | Time:00:00.42 | Remaining:00:05.28 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 1/32
+Fra:13 Mem:569.23M (Peak 584.46M) | Time:00:08.65 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Sample 32/32
+Fra:13 Mem:569.23M (Peak 584.46M) | Time:00:08.65 | Mem:164.69M, Peak:164.69M | Scene, View Layer | Finished
+Saved: 'C:\Users\danjo\source\repos\shcde-landscape-themes\art\trees\review\foliage_r3\pine02_candidate_130.png'
+Time: 00:08.69 (Saving: 00:00.03)
+
+FOLIAGE_PREVIEW_DONE pine02
+
+Blender quit

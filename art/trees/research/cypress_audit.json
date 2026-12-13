@@ -1,0 +1,376 @@
+{
+  "source_name": "New_Plant Mediterranean_Italian Cypress Tree corona.FBX",
+  "source_bytes": 84602384,
+  "source_sha256": "53f3feb2e8b0802ceb72ed1df244d94e7f9494382155432f78f3cb66d6b9c7a0",
+  "blender_version": "4.4.0",
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1.0
+  },
+  "frame_range": [
+    1,
+    250
+  ],
+  "actions": [
+    {
+      "name": "Italian-Cypress_High2|Take 001|BaseLayer",
+      "frames": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Italian-Cypress_High3|Take 001|BaseLayer",
+      "frames": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Mediterranean Cypress2|Take 001|BaseLayer",
+      "frames": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "name": "Italian-Cypress_High2",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -0.922259509563446,
+        0.10159505903720856,
+        0.0
+      ],
+      "dimensions": [
+        3.1754417419433594,
+        2.8734827041625977,
+        6.852393627166748
+      ],
+      "scale": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "modifiers": [],
+      "action": "Italian-Cypress_High2|Take 001|BaseLayer",
+      "vertices": 649636,
+      "polygons": 377180,
+      "material_slots": [
+        "Trunk_Italian_Cypress_Mat",
+        "Leave_Italian_Cypress_Mat",
+        "Leave_Italian_Cypress_Mat",
+        "Leave_Italian_Cypress_Mat"
+      ],
+      "bounds_min": [
+        -2.3672947883605957,
+        -1.3714016675949097,
+        -0.0001182115011033602
+      ],
+      "bounds_max": [
+        0.8081474900245667,
+        1.5020817518234253,
+        6.852275371551514
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Italian-Cypress_High3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        3.8389339447021484,
+        -0.1653796285390854,
+        0.0
+      ],
+      "dimensions": [
+        2.7537524700164795,
+        2.641794443130493,
+        5.952643871307373
+      ],
+      "scale": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "modifiers": [],
+      "action": "Italian-Cypress_High3|Take 001|BaseLayer",
+      "vertices": 515175,
+      "polygons": 300501,
+      "material_slots": [
+        "Trunk_Italian_Cypress_Mat",
+        "Leave_Italian_Cypress_Mat",
+        "Leave_Italian_Cypress_Mat",
+        "Leave_Italian_Cypress_Mat"
+      ],
+      "bounds_min": [
+        2.6270973682403564,
+        -1.5301603078842163,
+        -3.633957385318354e-05
+      ],
+      "bounds_max": [
+        5.380849838256836,
+        1.111634373664856,
+        5.952608108520508
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Mediterranean Cypress2",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        1.6038769483566284,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        2.4212753772735596,
+        2.547107696533203,
+        9.135679244995117
+      ],
+      "scale": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "modifiers": [],
+      "action": "Mediterranean Cypress2|Take 001|BaseLayer",
+      "vertices": 648744,
+      "polygons": 352760,
+      "material_slots": [
+        "Trunk_Italian_Cypress_Mat.001",
+        "Leave_Italian_Cypress_Mat.001",
+        "Leave_Italian_Cypress_Mat.001"
+      ],
+      "bounds_min": [
+        0.3688390254974365,
+        -1.2589396238327026,
+        -5.630761279462604e-08
+      ],
+      "bounds_max": [
+        2.790114402770996,
+        1.2881683111190796,
+        9.135679244995117
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    }
+  ],
+  "images": [
+    {
+      "name": "Bitmaptexture",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Trunk_Italian_Cypress.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Bitmaptexture.001",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Trunk_Italian_Cypress_Gloss.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Bitmaptexture.002",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Trunk_Italian_Cypress_Normal.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Bitmaptexture.003",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Leave_Italian_CypressA.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Bitmaptexture.004",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Leave_Italian_CypressA_Gloss.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Bitmaptexture.005",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Leave_Italian_CypressA_Opacity.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Bitmaptexture.006",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Leave_Italian_CypressA_Normal.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Bitmaptexture.007",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Leave_Italian_CypressA_SubsurfaceColor.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "CoronaNormal",
+      "path": "CoronaNormal",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Map #198",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Trunk_Italian_Cypress_AO.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Map #199",
+      "path": "C:\\Users\\danjo\\source\\repos\\shcde-byzantine-mod\\art\\landscape\\trees\\_work\\cypress\\Map\\Trunk_Italian_Cypress_Displacement.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Map #200",
+      "path": "Map #200",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Map #201",
+      "path": "Map #201",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Map #202",
+      "path": "Map #202",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    }
+  ],
+  "materials": [
+    {
+      "name": "Leave_Italian_Cypress_Mat",
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        }
+      ]
+    },
+    {
+      "name": "Leave_Italian_Cypress_Mat.001",
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        }
+      ]
+    },
+    {
+      "name": "Trunk_Italian_Cypress_Mat",
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        }
+      ]
+    },
+    {
+      "name": "Trunk_Italian_Cypress_Mat.001",
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        }
+      ]
+    }
+  ]
+}

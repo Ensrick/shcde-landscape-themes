@@ -1,0 +1,68 @@
+{
+  "wind_a45_13.png": {
+    "azimuth": 45,
+    "modes": {
+      "sapling": "standing",
+      "young": "standing",
+      "medium": "standing",
+      "mature": "standing"
+    },
+    "poses": {
+      "sapling": 13,
+      "young": 13,
+      "medium": 13,
+      "mature": 13
+    },
+    "roots_in_512px_cell": {
+      "sapling": [
+        255.99990844726562,
+        540.7839660644531
+      ],
+      "young": [
+        256.0,
+        540.7839660644531
+      ],
+      "medium": [
+        256.0,
+        540.7839660644531
+      ],
+      "mature": [
+        256.0,
+        540.7839660644531
+      ]
+    }
+  },
+  "wind_a225_13.png": {
+    "azimuth": 225,
+    "modes": {
+      "sapling": "standing",
+      "young": "standing",
+      "medium": "standing",
+      "mature": "standing"
+    },
+    "poses": {
+      "sapling": 13,
+      "young": 13,
+      "medium": 13,
+      "mature": 13
+    },
+    "roots_in_512px_cell": {
+      "sapling": [
+        256.0,
+        540.7841262817383
+      ],
+      "young": [
+        256.0,
+        540.7841033935547
+      ],
+      "medium": [
+        256.0,
+        540.7841033935547
+      ],
+      "mature": [
+        255.9998779296875,
+        540.7840805053711
+      ]
+    }
+  }
+}

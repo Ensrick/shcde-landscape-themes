@@ -1,0 +1,15 @@
+{
+  "installed": false,
+  "resized": false,
+  "tree_views": [
+    45,
+    225
+  ],
+  "olive_frames": [
+    12,
+    62,
+    112
+  ],
+  "trees": "Identical model, pose, camera and pixel scale; material and lighting changed.",
+  "olives": "Native source pixels with fixed RGB gain LUT; alpha unchanged."
+}

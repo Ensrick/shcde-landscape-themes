@@ -1,0 +1,433 @@
+{
+  "schema": "landscape_theme_trees/1",
+  "render_round": "forest_r7",
+  "views": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "native_frames": 3552,
+  "variants": [
+    {
+      "name": "pine01",
+      "gm": 29,
+      "frames": 592,
+      "scene_sha256": "5ab34193f3791e38ccaa72103afd4b81102557cee33580276d3f2f16c9c2a964",
+      "uniform_size_factor_from_r2": 1.3,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    {
+      "name": "pine02",
+      "gm": 29,
+      "frames": 592,
+      "scene_sha256": "16e5fe45098ea1e548d29389e07db1685c688d5f0b953640c4ddf57fea33164c",
+      "uniform_size_factor_from_r2": 1.3,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    {
+      "name": "pine03",
+      "gm": 29,
+      "frames": 592,
+      "scene_sha256": "46a28576a39121ef92cfc7f864d685f9908c9bf5dd7e51d524139fac488baa3e",
+      "uniform_size_factor_from_r2": 1.3,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    {
+      "name": "cypress01",
+      "gm": 30,
+      "frames": 592,
+      "scene_sha256": "e0af9abb527f356b3a8d0bd2cfa8bb939f7a4fdda93f9be280274db0184a77fe",
+      "uniform_size_factor_from_r2": 1.0,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    {
+      "name": "cypress02",
+      "gm": 30,
+      "frames": 592,
+      "scene_sha256": "ec58da0e5f1499287137c07d5717b2d0801eaff5a970acd10d71ece38ea28b3b",
+      "uniform_size_factor_from_r2": 1.0,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    {
+      "name": "cypress03",
+      "gm": 30,
+      "frames": 592,
+      "scene_sha256": "a930053ddf7baf06be161846e3817a6386ad634ba2c660c5ab072627dd4307be",
+      "uniform_size_factor_from_r2": 1.0,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "trees.tsv",
+      "bytes": 386954,
+      "sha256": "872f8b2862914e0b7623de8d3c1a4ec38a7a5b28d6da9a86a9cc8bc75689e784"
+    },
+    {
+      "path": "CREDITS.txt",
+      "bytes": 563,
+      "sha256": "61aad24fe8885929499504b7dbe1598e25d5086efbc5a1f68087ca134ce13910"
+    },
+    {
+      "path": "pine01/view45/atlas.png",
+      "bytes": 7487006,
+      "sha256": "15abbcfb4d4044a84fe3671f3f8568285118eeaea6dd5e5f8bcecb4921564118"
+    },
+    {
+      "path": "pine01/view135/atlas.png",
+      "bytes": 6515515,
+      "sha256": "433e8f79157389473fb63e68891dd8ef43e4f57efdf752f3733072b5e19f678e"
+    },
+    {
+      "path": "pine01/view225/atlas.png",
+      "bytes": 7399780,
+      "sha256": "d63fb74f728970b758efa99e7ec886352d7d6e60045bdf4ef6a96d4f93fca409"
+    },
+    {
+      "path": "pine01/view315/atlas.png",
+      "bytes": 7315429,
+      "sha256": "60235cff3c6430d704e28b5cbd0a84ef9f48c3725d895b9731ad2416fd833234"
+    },
+    {
+      "path": "pine02/view45/atlas.png",
+      "bytes": 7495231,
+      "sha256": "af1621a98c87d79085503be988675c6f28710d549c853ea23d82c846e1d41a81"
+    },
+    {
+      "path": "pine02/view135/atlas.png",
+      "bytes": 6889107,
+      "sha256": "74fc3af1784053d58912770d0bce36336a617490361ff0abc534031fa80fd035"
+    },
+    {
+      "path": "pine02/view225/atlas.png",
+      "bytes": 7618320,
+      "sha256": "1231e238ca0359f4966e358479e171770b5a76798900a6833b3f5f17685d3d83"
+    },
+    {
+      "path": "pine02/view315/atlas.png",
+      "bytes": 7319042,
+      "sha256": "4804c40cb379baa351af781be517772a4bb5e4262fd1fc0082646710757ae458"
+    },
+    {
+      "path": "pine03/view45/atlas.png",
+      "bytes": 8010455,
+      "sha256": "3e48db637eb08d188d73be12d95274468edb34a7c8b9dac5bd53d8b3618a18fc"
+    },
+    {
+      "path": "pine03/view135/atlas.png",
+      "bytes": 7178631,
+      "sha256": "f49aab8acdcc66a3c49afb6dca400dd9e10d5852e6d54eb2cdefb23d44f6861c"
+    },
+    {
+      "path": "pine03/view225/atlas.png",
+      "bytes": 8274771,
+      "sha256": "ff123e2cd11b1191b32f52c656cd2c66b14bc9420aa934c05501a5e6681cffe2"
+    },
+    {
+      "path": "pine03/view315/atlas.png",
+      "bytes": 7752425,
+      "sha256": "dbb7cec764ddb963fc7492a27283c6bdcafd444b264f26c2926f7fea4554c1d9"
+    },
+    {
+      "path": "cypress01/view45/atlas.png",
+      "bytes": 4995720,
+      "sha256": "ffe7e72d80528ef14356426a57a14d5c375ca26dbf7c0fb54d6d1ac0b60c24c0"
+    },
+    {
+      "path": "cypress01/view135/atlas.png",
+      "bytes": 4382595,
+      "sha256": "c96ee9f4f5ddc9309f34128e1f2dec5703fe1336b499e472cf8ee486cee3f5e4"
+    },
+    {
+      "path": "cypress01/view225/atlas.png",
+      "bytes": 5246812,
+      "sha256": "c98bf19d94780a389c5bd6551a6027cc75e00ecc441734bcd0cd80fe97ae7f6f"
+    },
+    {
+      "path": "cypress01/view315/atlas.png",
+      "bytes": 5118176,
+      "sha256": "98e6fff4b6ed95e48759fdee0b28681be2832c4ec4af74d78dd5f6ed2411bc3c"
+    },
+    {
+      "path": "cypress02/view45/atlas.png",
+      "bytes": 4092816,
+      "sha256": "57226376b8d31f87e919e5883107f503a8420615b04b2a1f8b0ed7be3801f23a"
+    },
+    {
+      "path": "cypress02/view135/atlas.png",
+      "bytes": 3561061,
+      "sha256": "484a7e8ee62299f3c949a5647f6009d6dfb60d0283edbb8a3253e4c2888b6f67"
+    },
+    {
+      "path": "cypress02/view225/atlas.png",
+      "bytes": 4350615,
+      "sha256": "b3cca3c52d877c64b52618f7329c7fd9e7f3247557b03e225840d5fdc0246f66"
+    },
+    {
+      "path": "cypress02/view315/atlas.png",
+      "bytes": 4103739,
+      "sha256": "f32c22226bbcdef7f37b57491fa3a2539c35c7eec52ac4b76d390a9bb631d25a"
+    },
+    {
+      "path": "cypress03/view45/atlas.png",
+      "bytes": 5610406,
+      "sha256": "86dd790de625be577bd82721ca05ce0f98a56ff2e9ff280df2d5497902856eca"
+    },
+    {
+      "path": "cypress03/view135/atlas.png",
+      "bytes": 4996389,
+      "sha256": "bcbf3bcd3d1e7031851d6b50f5c0df693d79b170b4cfcf1f0380452dac9b71fd"
+    },
+    {
+      "path": "cypress03/view225/atlas.png",
+      "bytes": 6069569,
+      "sha256": "defcf47a3eca0b87d1f41f32ff9d2ef6447ef8afd9cc8a40ff58d75fa1d0f13b"
+    },
+    {
+      "path": "cypress03/view315/atlas.png",
+      "bytes": 5976611,
+      "sha256": "b7c94d0ead5f544e07e99814dcc8906b2f1e278d09d3de13212793c94f3c6db9"
+    }
+  ]
+}

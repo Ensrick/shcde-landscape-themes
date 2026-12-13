@@ -102,5 +102,5 @@ Blockers / risks:
 ## 6. Seasons / SH1 green tile sets
 
 - No season/climate system found: no `season`/`winter`/`climate` identifiers in ACS render code; `SNOW` in `Enums.cs:331` is a colour-name enum entry.
-- `resources.assets` sprite groups (221 total, `scratchpad/theme/sprite_groups.json`) contain no SH1 European tile or tree sets; only desert/oasis art under legacy names. One stray reference `GetSprite("XXXSH1 Big Tile")` (`SpriteMapping.cs:18`) has no matching sprite group in `resources.assets` [sharedassets1.assets not scanned].
+  - **Corrected 2026-10-03:** the earlier conclusion that `resources.assets` contains no SH1 terrain was too broad. The final two `tile_land_macros` blocks visually match SH1 DE dry grass and rough earth, with matching frame geometry. See [retained terrain research](retained_high_terrain.md). This does not establish retained SH1 tree sets. One stray reference `GetSprite("XXXSH1 Big Tile")` (`SpriteMapping.cs:18`) has no matching sprite group in `resources.assets` [sharedassets1.assets not scanned].
 - The DE ships only Crusader maps; Stronghold 1 DE is a separate game/install (not present here) [unverified whether its art could be referenced; licensing would be the same Firefly issue anyway].
