@@ -1,0 +1,28 @@
+{
+  "installed": true,
+  "only_group": "Tree_Chestnut / GM31",
+  "source_recipe": "../foliage_r4/olive_recipe.json",
+  "rgb_gains_srgb": [
+    0.546,
+    0.574,
+    0.56
+  ],
+  "first_adjustment_gains": [
+    0.78,
+    0.82,
+    0.8
+  ],
+  "relative_to_first": 0.7,
+  "alpha_unchanged": true,
+  "resized": false,
+  "frames": [
+    "Tree_Chestnut-12",
+    "Tree_Chestnut-62",
+    "Tree_Chestnut-112"
+  ],
+  "frame_states": "Only frame 12 used for the intact-tree review. Frames 62 and 112 have no verified growth/harvest semantics.",
+  "note": "Native texture reference. Per-tree runtime foliage tint variants not simulated.",
+  "installed_version": "0.2.3",
+  "runtime_frames": 148,
+  "runtime_method": "Duplicate full native atlas, original foliage UVs/material/palette, per-map GM31 sprite replacement"
+}

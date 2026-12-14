@@ -15,9 +15,12 @@ namespace LandscapeThemes
     internal static class TileSwap
     {
         private delegate void SetTileDelegate(GameMapTile tile, int file, int image, int light);
+        private delegate Sprite ChevronDelegate(GameMapTile tile, int file, int image);
         private static ManualLogSource log;
         private static Hook hook;
         private static SetTileDelegate original;
+        private static Hook chevronHook;
+        private static ChevronDelegate originalChevron;
         private static Dictionary<Sprite, Sprite> active;
         private static bool loggedError;
 
@@ -33,6 +36,8 @@ namespace LandscapeThemes
                 ?? throw new MissingMethodException(nameof(SpriteMapping), "setGenericBuildingTileGraphic");
             hook = new Hook(method, (SetTileDelegate)Draw);
             original = hook.GenerateTrampoline<SetTileDelegate>();
+            chevronHook = new Hook(typeof(SpriteMapping).GetMethod("getChevronImage", BindingFlags.Public | BindingFlags.Static), (ChevronDelegate)DrawChevron);
+            originalChevron = chevronHook.GenerateTrampoline<ChevronDelegate>();
         }
 
         /// <summary>The stock-to-theme table newly drawn tiles use, or null for stock Desert.</summary>
@@ -46,8 +51,10 @@ namespace LandscapeThemes
         {
             original(tile, file, image, light);
             Dictionary<Sprite, Sprite> table = active;
-            // 55 = GM_MACRO_LAND; 15 shares its switch case in the game.
-            if (table == null || tile == null || (file != 55 && file != 15)) return;
+            // 2 = slope tops; 55 = macro flats; 15 shares the macro switch case.
+            // Raised terrain side faces (GM 3) use DrawChevron below instead.
+            // GM7 is limited to the 112 hovel pieces present in the private table.
+            if (table == null || tile == null || (file != 55 && file != 15 && file != 56 && file != 2 && file != 7)) return;
             try
             {
                 Sprite stock = tile.tileImage;
@@ -63,6 +70,12 @@ namespace LandscapeThemes
                 loggedError = true;
                 log.LogError("Theme tile swap failed; the stock tile was kept. " + ex);
             }
+        }
+        private static Sprite DrawChevron(GameMapTile tile, int file, int image)
+        {
+            Sprite stock = originalChevron(tile, file, image);
+            if (stock != null && active != null && active.TryGetValue(stock, out Sprite themed)) return themed;
+            return stock;
         }
     }
 }

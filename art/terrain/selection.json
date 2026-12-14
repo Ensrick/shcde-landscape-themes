@@ -1,0 +1,46 @@
+{
+  "schema": "landscape_terrain_selection/1",
+  "selected_on": "2026-10-03",
+  "theme": "byzantine",
+  "status": "installed_local_0.2.4",
+  "tone_round": "approved_r7",
+  "tree_render_round": "forest_r7",
+  "group": "tile_land_macros",
+  "frame_count_per_block": 152,
+  "mapping": "source_first + offset -> target_first + offset",
+  "preserve_source_rect_and_pivot": true,
+  "preserve_native_gameplay_and_fertility": true,
+  "automatic_height_selection": false,
+  "native_pixels_in_recipe": false,
+  "blocks": [
+    {
+      "target_brush": "Scrub (thin/light)",
+      "appearance": "pale straw grass",
+      "source_game": "stronghold",
+      "source_first": 761,
+      "target_first": 761
+    },
+    {
+      "target_brush": "Thick Scrub",
+      "appearance": "golden grass",
+      "source_game": "stronghold",
+      "source_first": 609,
+      "target_first": 1193
+    },
+    {
+      "target_brush": "Oasis Grass",
+      "appearance": "full green grass",
+      "source_game": "stronghold",
+      "source_first": 305,
+      "target_first": 457
+    },
+    {
+      "target_brush": "Driven Sand",
+      "appearance": "rough / rocky earth",
+      "source_game": "crusader",
+      "source_first": 1497,
+      "target_first": 609
+    }
+  ],
+  "installation_details": "docs/research/selected_terrain_install.md"
+}

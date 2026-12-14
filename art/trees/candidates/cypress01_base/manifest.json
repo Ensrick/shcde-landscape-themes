@@ -1,0 +1,35 @@
+{
+  "source": "C:\\Users\\danjo\\source\\repos\\shcde-landscape-themes\\art\\trees\\_work\\cypress\\New_Plant Mediterranean_Italian Cypress Tree corona.FBX",
+  "sha256": "53f3feb2e8b0802ceb72ed1df244d94e7f9494382155432f78f3cb66d6b9c7a0",
+  "variant": "Italian-Cypress_High2",
+  "height_m": 6.8523935230550705,
+  "stages": {
+    "sapling": {
+      "height_m": 2.603909538760927,
+      "polygons": 377180
+    },
+    "young": {
+      "height_m": 4.111436113833042,
+      "polygons": 377180
+    },
+    "medium": {
+      "height_m": 5.481914818444057,
+      "polygons": 377180
+    },
+    "mature": {
+      "height_m": 6.8523935230550705,
+      "polygons": 377180
+    }
+  },
+  "textures": [
+    "Trunk_Italian_Cypress.jpg",
+    "Trunk_Italian_Cypress_Gloss.jpg",
+    "Trunk_Italian_Cypress_Normal.jpg",
+    "Leave_Italian_CypressA.jpg",
+    "Leave_Italian_CypressA_Gloss.jpg",
+    "Leave_Italian_CypressA_Normal.jpg",
+    "Leave_Italian_CypressA_Opacity.jpg"
+  ],
+  "materials": "source diffuse/normal/opacity; gloss inverted to roughness; no generated textures",
+  "juvenile_method": "nonuniform age scaling, denser low crown inherited from source; no botanical reconstruction"
+}

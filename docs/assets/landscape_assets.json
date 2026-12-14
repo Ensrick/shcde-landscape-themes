@@ -2,37 +2,618 @@
   "schema_version": 1,
   "scope": "All local assets_src ground models/materials plus original R13 stone source. Trees tracked separately in art/trees/README.md; native game assets excluded from distribution.",
   "assets": [
-    {"id": "animal_native_actions_r2_finalize", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Final immutable native-action evidence assembly: full first-to-last source ranges, original approved scene preservation, all PNG hashes/alpha crop, decoded GIF counts/timing and actual reopened audit coverage. No issue closure or game-ready promotion.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r2_finalize.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r2_finalize.py", "sha256": "6bbb026b00d8d8abd5f6910c4d57ae87ed984bb00ca0f6d67828b33d9da460ad", "bytes": 8297}]},
-    {"id": "animal_native_actions_r3_package", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "R2 full native-time review packaging plus required explicit preparation receipt, exact first-to-last source frame range including terminal pose, hashes and decoded duration/frame coverage.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r3_package.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r3_package.py", "sha256": "aa2d9fa4a437439a9212945fd5e45f37db0028854dff7e79c4ace84002a792a3", "bytes": 6747}]},
-    {"id": "animal_native_actions_r6_audit", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "R5 reopened audit plus exact donor rotation-mode preservation and explicit non-overwriting audit destination; all displayed geometry/projection/floor and original curve/skin protection.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r6_audit.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r6_audit.py", "sha256": "9e858ab032f2fc2c79a0c1eefaafa003704eff942597abe3100ac5db7f962463", "bytes": 6460}]},
-    {"id": "animal_native_actions_r3_boar_death_probe", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Successor full-body Pig Death retarget probe preserves every original target rotation mode and keys the active Euler/quaternion/axis-angle property. Candidate-only R2 rotation-mode conversion retained as diagnostic; approved original scene always untouched.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r3_boar_death_probe.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r3_boar_death_probe.py", "sha256": "104ac8b2f5a1ac503c2f4a5bdd85807dd3d51098633542b45ea4f3e9d5785e65", "bytes": 8281}]},
-    {"id": "animal_native_actions_r7_render", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "R6 full-action framing; explicitly include terminal source frame when 60-to-30fps sampling does not divide the final interval. Complete corpse pose never truncated. Preview only, no source keys edited.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r7_render.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r7_render.py", "sha256": "1ad2083935aae01ca7dc336856a772a9f0d8a64a95adb46f8614a4dd105d95ad", "bytes": 7599}]},
-    {"id": "animal_native_actions_r5_audit", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Reopened saved native/donor candidates with per-action frozen framing and complete rendered views; all original geometry/action hashes exact. Candidate type and source-bound failures retained.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r5_audit.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r5_audit.py", "sha256": "5c0962e60a960ff17aad2d367c2d6b2a437fca9820245301bdd99420e8df107c", "bytes": 6136}]},
-    {"id": "animal_native_actions_r6_render", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "R5 complete-action framing on separate full-body donor prototype; explicit preparation receipt and original registered inputs. Review only.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r6_render.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r6_render.py", "sha256": "b89c7a858ede7552ac0df498cb5747701e6d01bf4b0c28200ed3380bd55b22f3", "bytes": 7539}]},
-    {"id": "animal_native_actions_r2_boar_death_probe", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Separate whole-body original CC0 farm-pig Death evaluated with native IK then mapped by world-pose deltas; original boar rig/mesh/UV/rest/native actions unchanged; scaled root translation and measured floor only. Unreviewed candidate, never approved rest replacement.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r2_boar_death_probe.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r2_boar_death_probe.py", "sha256": "5af78de21f4b0020f8e1282c878103cf18741607f11dc80d9bdc474152ca4041", "bytes": 7805}]},
-    {"id": "animal_native_actions_r5_render", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "R4 camera evaluation order retained; full-clip four-direction envelope measured before render, uniform per-action review-camera framing only. Same crop/floor thresholds, all native actions/geometry untouched. Prior attack crop retained.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r5_render.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r5_render.py", "sha256": "87239da158e6338f310628ec89cd311ef1a4d1bf86788eec905f28fe545b44a6", "bytes": 7429}]},
-    {"id": "animal_native_actions_r4_audit", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Reopened exact saved candidates; all displayed source frames and view projection/floor, geometry/UV/rig/native curve preservation. Correct freshly evaluated camera; source-bound failures retained.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r4_audit.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r4_audit.py", "sha256": "cd01783fa79df4b24174961854da5f648ded6ce923e5c2e00e81376e8c639f79", "bytes": 5598}]},
-    {"id": "animal_native_actions_r2_package", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Complete two-view GIF packaging from frozen rendered native frames, native-time display, full phase sheets and decoded frame/duration checks; no action editing.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r2_package.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r2_package.py", "sha256": "1e94a558e523313e3eebbcd187ce34aabb143b356999411b43cdf20d95ca97da", "bytes": 6080}]},
-    {"id": "animal_native_actions_r3_camera_regression", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Frozen correction: explicitly evaluate changed review camera before projection guard; same source/floor/crop thresholds, actual renderer expressions. Prior stale-matrix diagnostic retained.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r3_camera_regression.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r3_camera_regression.py", "sha256": "50ffb29174ea1dd898078f811983747238308405e9a1bcb3ae407c96e2d1e65e", "bytes": 3281}]},
-    {"id": "animal_native_actions_r4_render", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Frozen correction: explicitly evaluate changed review camera before projection guard; same source/floor/crop thresholds, actual renderer expressions. Prior stale-matrix diagnostic retained.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r4_render.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r4_render.py", "sha256": "67f6c93e61b174a67e88c28235eda5e2ba8486c281027daf1250313b94994210", "bytes": 5747}]},
-    {"id": "animal_native_actions_r2_camera_regression", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Read-only actual old/new renderer camera-expression RED/GREEN witness, strict original crop threshold, all four witness views; no source pose alteration.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r2_camera_regression.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r2_camera_regression.py", "sha256": "8696d50cd082ba8812d424f25a9cf19b54a798d73b019286d795d3f9fdc56c47", "bytes": 3246}]},
-    {"id": "animal_native_actions_r3_render", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Narrow correction of R2 native-walk crop: review camera follows horizontal native pelvis displacement for locomotion only; same crop/floor thresholds and source curves, all other poses static camera. Failed R2 preserved.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r3_render.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r3_render.py", "sha256": "b1ba1df832eba036eed83b8cb4e5402acacd5446d6b7d9742f69a8c2c072b23a", "bytes": 5715}]},
-    {"id": "animal_native_actions_r2_pig_inventory", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Read-only original CC0 farm pig FBX and native Blender action/rig inventory. No assumed donor clip/retarget compatibility.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r2_pig_inventory.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r2_pig_inventory.py", "sha256": "855ce42b943951c7393bb46b6f999264feab120f127eeab83e2e37497392de16", "bytes": 2085}]},
-    {"source": "https://quaternius.com/packs/farmanimal.html", "license": "CC0-1.0", "verified_on": "2026-10-09", "id": "pig_quaternius_r1", "kind": "imported", "status": "VERIFIED", "author": "Quaternius", "evidence": ["art/animals/native_actions_r2/PIG_INTAKE.json", "assets_src/pig_quaternius_r1/LICENSE.txt"], "files": [{"path": "assets_src/pig_quaternius_r1/Pig.fbx", "sha256": "bdf5e149a974ffc2431546f30ea568d7c41f916d7bd87187f1532c45778a9a23", "bytes": 360156}, {"path": "assets_src/pig_quaternius_r1/Pig.blend", "sha256": "8aec801123f31ca475000c738287dcd075dda6be4c5650c03b5657d801a847ef", "bytes": 904380}, {"path": "assets_src/pig_quaternius_r1/LICENSE.txt", "sha256": "551ec32f604f57be7eca26fc6e6331b3c6d765804726ac259bc7891276634353", "bytes": 581}]},
-    {"id": "animal_native_actions_r2_render", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Complete original animal library actions with strict crop/floor checks, original maps, native-source-time display and same R4 review camera/light. No source motion edits or export.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r2_render.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r2_render.py", "sha256": "49bbd92459ed69d180ae6cf42f849f4e1827f724882d772210a2827721a4f864", "bytes": 5158}]},
-    {"id": "animal_native_actions_r2_prepare", "kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Preserve approved rest scenes and all original animal body/skin/UV/rig/action curves. Exact complete human-authored library copies with measured root-only floor contact. Boar personal local review only.", "license": "UNDECIDED", "evidence": ["tools/animal_native_actions_r2_prepare.py"], "verified_on": "2026-10-09", "files": [{"path": "tools/animal_native_actions_r2_prepare.py", "sha256": "63350cc159b8f8f87189185f1caac90d43eece17784f03515097f55525d1e238", "bytes": 5013}]},
-    {"id": "boar_personal_review_r1", "kind": "imported", "status": "VERIFIED", "author": "AnimalMesh 3D", "source": "https://sketchfab.com/3d-models/f672a7fd93e84997b80a54ba30956111", "license": "PERSONAL-USE-ONLY page terms; CC-BY-4.0 metadata conflict UNRESOLVED", "evidence": ["art/animals/bear_boar_r1/BOAR_PERSONAL_INTAKE.json"], "verified_on": "2026-10-09", "release_allowed": false, "intended_use": "Local personal model/animation review in this chat only; no public sharing, shipping atlas or mod distribution", "files": [{"path": "assets_src/boar_personal_review_r1/Boar.fbx", "sha256": "15a982a23c736b13b914d11e3c613c63543a9c96cb321f567b59fc52398bc9ca", "bytes": 17325692}, {"path": "assets_src/boar_personal_review_r1/Boar_Hair.png", "sha256": "97dc88fedd52a15ad4dc383bf1512e5c1519651dc41eeab2141284343abe4a1e", "bytes": 4935154}, {"path": "assets_src/boar_personal_review_r1/Boar.png", "sha256": "d711fdea7f5733789484efc00fa59983930a408948de5299329c0724ee8d5e69", "bytes": 7244900}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_inspect_r1", "evidence": ["tools/bear_boar_inspect_r1.py"], "files": [{"path": "tools/bear_boar_inspect_r1.py", "sha256": "36d461665e58b93b815312da5a7e8b844af6bd84b208d7a2ea5fcd762f5b6633", "bytes": 3326}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_prepare_r1", "evidence": ["tools/bear_boar_prepare_r1.py"], "files": [{"path": "tools/bear_boar_prepare_r1.py", "sha256": "f451f371a27f60442c872d24040eab9d681e36d2e08adec5871f00e190bbfe9a", "bytes": 6594}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_render_r1", "evidence": ["tools/bear_boar_render_r1.py"], "files": [{"path": "tools/bear_boar_render_r1.py", "sha256": "76fe8c4c0182f2e38d235e9375b4a826ddfc8e4f70af06ba5b81a93a2234b918", "bytes": 4940}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_render_r2", "evidence": ["tools/bear_boar_render_r2.py"], "files": [{"path": "tools/bear_boar_render_r2.py", "sha256": "1ea4a83b2086155e40198ef469891c5ec5d229502ecb2eaf7e4722fc15f4a22d", "bytes": 4940}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_render_r3", "evidence": ["tools/bear_boar_render_r3.py"], "files": [{"path": "tools/bear_boar_render_r3.py", "sha256": "0047bf85d607b7658f5e3546ada69f10c406509cc78a3787247b29cfb8c3f76d", "bytes": 5075}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_render_r4", "evidence": ["tools/bear_boar_render_r4.py"], "files": [{"path": "tools/bear_boar_render_r4.py", "sha256": "696b73900d42fd3a48733ab59549a80a440226b436abac52671d2c23b135e587", "bytes": 5422}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_audit_r1", "evidence": ["tools/bear_boar_audit_r1.py"], "files": [{"path": "tools/bear_boar_audit_r1.py", "sha256": "11013e0faf9442e7fd93d6f9e7a552400c99e9fee4abbf3dfc780fe4b88cfb81", "bytes": 2912}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_audit_r2", "evidence": ["tools/bear_boar_audit_r2.py"], "files": [{"path": "tools/bear_boar_audit_r2.py", "sha256": "14fabc6d4e2d7ba7722844e24b2ac7da9f4e7d3f3cf6ee8c2ebe068048851291", "bytes": 2945}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_preview_r1", "evidence": ["tools/bear_boar_preview_r1.py"], "files": [{"path": "tools/bear_boar_preview_r1.py", "sha256": "1902b2a02e98474d0a85a4379d09e551e26ec34461585559977e58f0d29d1259", "bytes": 3416}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "bear_boar_cycle_joins_r1", "evidence": ["tools/bear_boar_cycle_joins_r1.py"], "files": [{"path": "tools/bear_boar_cycle_joins_r1.py", "sha256": "e3093fa843c98c45d4f61d0da0223d479bc37471b38e352022e58ac9f65eae0b", "bytes": 2019}]},
-    {"kind": "original", "status": "VERIFIED", "author": "Astra (ChatGPT Codex), directed by project author", "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.", "license": "UNDECIDED", "verified_on": "2026-10-09", "id": "check_bear_boar_commit_r1", "evidence": ["tools/check_bear_boar_commit_r1.py"], "files": [{"path": "tools/check_bear_boar_commit_r1.py", "sha256": "b0bec4bc3c707ed77dfc6ac6d21e8654cdfb3cd08d51de4f6dde01955815ab78", "bytes": 1771}]},
+    {
+      "id": "animal_native_actions_r2_finalize",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Final immutable native-action evidence assembly: full first-to-last source ranges, original approved scene preservation, all PNG hashes/alpha crop, decoded GIF counts/timing and actual reopened audit coverage. No issue closure or game-ready promotion.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r2_finalize.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r2_finalize.py",
+          "sha256": "6bbb026b00d8d8abd5f6910c4d57ae87ed984bb00ca0f6d67828b33d9da460ad",
+          "bytes": 8297
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r3_package",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R2 full native-time review packaging plus required explicit preparation receipt, exact first-to-last source frame range including terminal pose, hashes and decoded duration/frame coverage.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r3_package.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r3_package.py",
+          "sha256": "aa2d9fa4a437439a9212945fd5e45f37db0028854dff7e79c4ace84002a792a3",
+          "bytes": 6747
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r6_audit",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R5 reopened audit plus exact donor rotation-mode preservation and explicit non-overwriting audit destination; all displayed geometry/projection/floor and original curve/skin protection.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r6_audit.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r6_audit.py",
+          "sha256": "9e858ab032f2fc2c79a0c1eefaafa003704eff942597abe3100ac5db7f962463",
+          "bytes": 6460
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r3_boar_death_probe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Successor full-body Pig Death retarget probe preserves every original target rotation mode and keys the active Euler/quaternion/axis-angle property. Candidate-only R2 rotation-mode conversion retained as diagnostic; approved original scene always untouched.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r3_boar_death_probe.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r3_boar_death_probe.py",
+          "sha256": "104ac8b2f5a1ac503c2f4a5bdd85807dd3d51098633542b45ea4f3e9d5785e65",
+          "bytes": 8281
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r7_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R6 full-action framing; explicitly include terminal source frame when 60-to-30fps sampling does not divide the final interval. Complete corpse pose never truncated. Preview only, no source keys edited.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r7_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r7_render.py",
+          "sha256": "1ad2083935aae01ca7dc336856a772a9f0d8a64a95adb46f8614a4dd105d95ad",
+          "bytes": 7599
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r5_audit",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Reopened saved native/donor candidates with per-action frozen framing and complete rendered views; all original geometry/action hashes exact. Candidate type and source-bound failures retained.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r5_audit.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r5_audit.py",
+          "sha256": "5c0962e60a960ff17aad2d367c2d6b2a437fca9820245301bdd99420e8df107c",
+          "bytes": 6136
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r6_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R5 complete-action framing on separate full-body donor prototype; explicit preparation receipt and original registered inputs. Review only.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r6_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r6_render.py",
+          "sha256": "b89c7a858ede7552ac0df498cb5747701e6d01bf4b0c28200ed3380bd55b22f3",
+          "bytes": 7539
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r2_boar_death_probe",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Separate whole-body original CC0 farm-pig Death evaluated with native IK then mapped by world-pose deltas; original boar rig/mesh/UV/rest/native actions unchanged; scaled root translation and measured floor only. Unreviewed candidate, never approved rest replacement.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r2_boar_death_probe.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r2_boar_death_probe.py",
+          "sha256": "5af78de21f4b0020f8e1282c878103cf18741607f11dc80d9bdc474152ca4041",
+          "bytes": 7805
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r5_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "R4 camera evaluation order retained; full-clip four-direction envelope measured before render, uniform per-action review-camera framing only. Same crop/floor thresholds, all native actions/geometry untouched. Prior attack crop retained.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r5_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r5_render.py",
+          "sha256": "87239da158e6338f310628ec89cd311ef1a4d1bf86788eec905f28fe545b44a6",
+          "bytes": 7429
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r4_audit",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Reopened exact saved candidates; all displayed source frames and view projection/floor, geometry/UV/rig/native curve preservation. Correct freshly evaluated camera; source-bound failures retained.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r4_audit.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r4_audit.py",
+          "sha256": "cd01783fa79df4b24174961854da5f648ded6ce923e5c2e00e81376e8c639f79",
+          "bytes": 5598
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r2_package",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Complete two-view GIF packaging from frozen rendered native frames, native-time display, full phase sheets and decoded frame/duration checks; no action editing.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r2_package.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r2_package.py",
+          "sha256": "1e94a558e523313e3eebbcd187ce34aabb143b356999411b43cdf20d95ca97da",
+          "bytes": 6080
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r3_camera_regression",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Frozen correction: explicitly evaluate changed review camera before projection guard; same source/floor/crop thresholds, actual renderer expressions. Prior stale-matrix diagnostic retained.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r3_camera_regression.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r3_camera_regression.py",
+          "sha256": "50ffb29174ea1dd898078f811983747238308405e9a1bcb3ae407c96e2d1e65e",
+          "bytes": 3281
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r4_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Frozen correction: explicitly evaluate changed review camera before projection guard; same source/floor/crop thresholds, actual renderer expressions. Prior stale-matrix diagnostic retained.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r4_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r4_render.py",
+          "sha256": "67f6c93e61b174a67e88c28235eda5e2ba8486c281027daf1250313b94994210",
+          "bytes": 5747
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r2_camera_regression",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Read-only actual old/new renderer camera-expression RED/GREEN witness, strict original crop threshold, all four witness views; no source pose alteration.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r2_camera_regression.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r2_camera_regression.py",
+          "sha256": "8696d50cd082ba8812d424f25a9cf19b54a798d73b019286d795d3f9fdc56c47",
+          "bytes": 3246
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r3_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Narrow correction of R2 native-walk crop: review camera follows horizontal native pelvis displacement for locomotion only; same crop/floor thresholds and source curves, all other poses static camera. Failed R2 preserved.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r3_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r3_render.py",
+          "sha256": "b1ba1df832eba036eed83b8cb4e5402acacd5446d6b7d9742f69a8c2c072b23a",
+          "bytes": 5715
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r2_pig_inventory",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Read-only original CC0 farm pig FBX and native Blender action/rig inventory. No assumed donor clip/retarget compatibility.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r2_pig_inventory.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r2_pig_inventory.py",
+          "sha256": "855ce42b943951c7393bb46b6f999264feab120f127eeab83e2e37497392de16",
+          "bytes": 2085
+        }
+      ]
+    },
+    {
+      "source": "https://quaternius.com/packs/farmanimal.html",
+      "license": "CC0-1.0",
+      "verified_on": "2026-10-09",
+      "id": "pig_quaternius_r1",
+      "kind": "imported",
+      "status": "VERIFIED",
+      "author": "Quaternius",
+      "evidence": [
+        "art/animals/native_actions_r2/PIG_INTAKE.json",
+        "assets_src/pig_quaternius_r1/LICENSE.txt"
+      ],
+      "files": [
+        {
+          "path": "assets_src/pig_quaternius_r1/Pig.fbx",
+          "sha256": "bdf5e149a974ffc2431546f30ea568d7c41f916d7bd87187f1532c45778a9a23",
+          "bytes": 360156
+        },
+        {
+          "path": "assets_src/pig_quaternius_r1/Pig.blend",
+          "sha256": "8aec801123f31ca475000c738287dcd075dda6be4c5650c03b5657d801a847ef",
+          "bytes": 904380
+        },
+        {
+          "path": "assets_src/pig_quaternius_r1/LICENSE.txt",
+          "sha256": "551ec32f604f57be7eca26fc6e6331b3c6d765804726ac259bc7891276634353",
+          "bytes": 581
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r2_render",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Complete original animal library actions with strict crop/floor checks, original maps, native-source-time display and same R4 review camera/light. No source motion edits or export.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r2_render.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r2_render.py",
+          "sha256": "49bbd92459ed69d180ae6cf42f849f4e1827f724882d772210a2827721a4f864",
+          "bytes": 5158
+        }
+      ]
+    },
+    {
+      "id": "animal_native_actions_r2_prepare",
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Preserve approved rest scenes and all original animal body/skin/UV/rig/action curves. Exact complete human-authored library copies with measured root-only floor contact. Boar personal local review only.",
+      "license": "UNDECIDED",
+      "evidence": [
+        "tools/animal_native_actions_r2_prepare.py"
+      ],
+      "verified_on": "2026-10-09",
+      "files": [
+        {
+          "path": "tools/animal_native_actions_r2_prepare.py",
+          "sha256": "63350cc159b8f8f87189185f1caac90d43eece17784f03515097f55525d1e238",
+          "bytes": 5013
+        }
+      ]
+    },
+    {
+      "id": "boar_personal_review_r1",
+      "kind": "imported",
+      "status": "VERIFIED",
+      "author": "AnimalMesh 3D",
+      "source": "https://sketchfab.com/3d-models/f672a7fd93e84997b80a54ba30956111",
+      "license": "PERSONAL-USE-ONLY page terms; CC-BY-4.0 metadata conflict UNRESOLVED",
+      "evidence": [
+        "art/animals/bear_boar_r1/BOAR_PERSONAL_INTAKE.json"
+      ],
+      "verified_on": "2026-10-09",
+      "release_allowed": false,
+      "intended_use": "Local personal model/animation review in this chat only; no public sharing, shipping atlas or mod distribution",
+      "files": [
+        {
+          "path": "assets_src/boar_personal_review_r1/Boar.fbx",
+          "sha256": "15a982a23c736b13b914d11e3c613c63543a9c96cb321f567b59fc52398bc9ca",
+          "bytes": 17325692
+        },
+        {
+          "path": "assets_src/boar_personal_review_r1/Boar_Hair.png",
+          "sha256": "97dc88fedd52a15ad4dc383bf1512e5c1519651dc41eeab2141284343abe4a1e",
+          "bytes": 4935154
+        },
+        {
+          "path": "assets_src/boar_personal_review_r1/Boar.png",
+          "sha256": "d711fdea7f5733789484efc00fa59983930a408948de5299329c0724ee8d5e69",
+          "bytes": 7244900
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_inspect_r1",
+      "evidence": [
+        "tools/bear_boar_inspect_r1.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_inspect_r1.py",
+          "sha256": "36d461665e58b93b815312da5a7e8b844af6bd84b208d7a2ea5fcd762f5b6633",
+          "bytes": 3326
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_prepare_r1",
+      "evidence": [
+        "tools/bear_boar_prepare_r1.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_prepare_r1.py",
+          "sha256": "f451f371a27f60442c872d24040eab9d681e36d2e08adec5871f00e190bbfe9a",
+          "bytes": 6594
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_render_r1",
+      "evidence": [
+        "tools/bear_boar_render_r1.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_render_r1.py",
+          "sha256": "76fe8c4c0182f2e38d235e9375b4a826ddfc8e4f70af06ba5b81a93a2234b918",
+          "bytes": 4940
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_render_r2",
+      "evidence": [
+        "tools/bear_boar_render_r2.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_render_r2.py",
+          "sha256": "1ea4a83b2086155e40198ef469891c5ec5d229502ecb2eaf7e4722fc15f4a22d",
+          "bytes": 4940
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_render_r3",
+      "evidence": [
+        "tools/bear_boar_render_r3.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_render_r3.py",
+          "sha256": "0047bf85d607b7658f5e3546ada69f10c406509cc78a3787247b29cfb8c3f76d",
+          "bytes": 5075
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_render_r4",
+      "evidence": [
+        "tools/bear_boar_render_r4.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_render_r4.py",
+          "sha256": "696b73900d42fd3a48733ab59549a80a440226b436abac52671d2c23b135e587",
+          "bytes": 5422
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_audit_r1",
+      "evidence": [
+        "tools/bear_boar_audit_r1.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_audit_r1.py",
+          "sha256": "11013e0faf9442e7fd93d6f9e7a552400c99e9fee4abbf3dfc780fe4b88cfb81",
+          "bytes": 2912
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_audit_r2",
+      "evidence": [
+        "tools/bear_boar_audit_r2.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_audit_r2.py",
+          "sha256": "14fabc6d4e2d7ba7722844e24b2ac7da9f4e7d3f3cf6ee8c2ebe068048851291",
+          "bytes": 2945
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_preview_r1",
+      "evidence": [
+        "tools/bear_boar_preview_r1.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_preview_r1.py",
+          "sha256": "1902b2a02e98474d0a85a4379d09e551e26ec34461585559977e58f0d29d1259",
+          "bytes": 3416
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "bear_boar_cycle_joins_r1",
+      "evidence": [
+        "tools/bear_boar_cycle_joins_r1.py"
+      ],
+      "files": [
+        {
+          "path": "tools/bear_boar_cycle_joins_r1.py",
+          "sha256": "e3093fa843c98c45d4f61d0da0223d479bc37471b38e352022e58ac9f65eae0b",
+          "bytes": 2019
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "status": "VERIFIED",
+      "author": "Astra (ChatGPT Codex), directed by project author",
+      "source": "Original frozen native animation-review recipe; exact scope and failed probes in art/animals/bear_boar_r1/README.md. Local review only.",
+      "license": "UNDECIDED",
+      "verified_on": "2026-10-09",
+      "id": "check_bear_boar_commit_r1",
+      "evidence": [
+        "tools/check_bear_boar_commit_r1.py"
+      ],
+      "files": [
+        {
+          "path": "tools/check_bear_boar_commit_r1.py",
+          "sha256": "b0bec4bc3c707ed77dfc6ac6d21e8654cdfb3cd08d51de4f6dde01955815ab78",
+          "bytes": 1771
+        }
+      ]
+    },
     {
       "id": "native_animal_facings_r3_recipe",
       "kind": "original",

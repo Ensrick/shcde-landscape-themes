@@ -117,6 +117,69 @@ Add-ToPlan $manifestPath "themes\$theme\manifest.json"
 Add-ToPlan (Join-Path $runtime 'bin\Release\net481\LandscapeThemes.dll') 'LandscapeThemes.dll'
 Add-ToPlan (Join-Path $runtime 'info.json') 'info.json'
 
+# Trees are private per-map theme resources, not Script Extender global overrides.
+$treeDir = Join-Path $artDir 'trees'
+$treeManifestPath = Join-Path $treeDir 'manifest.json'
+if (-not (Test-Path -LiteralPath $treeManifestPath)) { throw 'Tree package missing. Run art/trees/package_theme_trees.py --round <approved round> after its export completes.' }
+$treeManifest = Get-Content -LiteralPath $treeManifestPath -Raw | ConvertFrom-Json
+if ($treeManifest.schema -cne 'landscape_theme_trees/1' -or $treeManifest.native_frames -ne 3552 -or @($treeManifest.variants).Count -ne 6) {
+    throw 'The tree package must contain all six variants, four views and 3552 native frames.'
+}
+$treeRoot = [IO.Path]::GetFullPath($treeDir).TrimEnd('\') + '\'
+foreach ($entry in $treeManifest.files) {
+    $source = [IO.Path]::GetFullPath((Join-Path $treeDir $entry.path))
+    if (-not $source.StartsWith($treeRoot, [StringComparison]::OrdinalIgnoreCase)) { throw "Tree resource outside package: $($entry.path)" }
+    if ((Get-Sha $source) -ine $entry.sha256) { throw "Tree resource changed after packaging: $($entry.path)" }
+    Add-ToPlan $source ("themes\$theme\trees\" + ([string]$entry.path).Replace('/', '\'))
+}
+Add-ToPlan $treeManifestPath "themes\$theme\trees\manifest.json"
+
+# Locally imported SH1 terrain and approved olive LUT, isolated from source assets.
+$terrainDir = Join-Path $artDir 'terrain'
+$terrainManifestPath = Join-Path $terrainDir 'manifest.json'
+$terrainManifest = Get-Content -LiteralPath $terrainManifestPath -Raw | ConvertFrom-Json
+if ($terrainManifest.schema -cne 'landscape_selected_terrain/1' -or $terrainManifest.entries -ne 2404 -or $terrainManifest.olive_frames -ne 148 -or $terrainManifest.height_frames.tile_land8 -ne 512 -or $terrainManifest.height_frames.tile_chevrons -ne 512) {
+    throw 'Selected terrain package is incomplete. Run tools/package_selected_terrain.py first.'
+}
+$terrainRoot = [IO.Path]::GetFullPath($terrainDir).TrimEnd('\') + '\'
+foreach ($entry in $terrainManifest.files) {
+    $source = [IO.Path]::GetFullPath((Join-Path $terrainDir $entry.path))
+    if (-not $source.StartsWith($terrainRoot, [StringComparison]::OrdinalIgnoreCase)) { throw "Terrain resource outside package: $($entry.path)" }
+    if ((Get-Sha $source) -ine $entry.sha256) { throw "Terrain resource changed after packaging: $($entry.path)" }
+    Add-ToPlan $source ("themes\$theme\terrain\" + ([string]$entry.path).Replace('/', '\'))
+}
+Add-ToPlan $terrainManifestPath "themes\$theme\terrain\manifest.json"
+
+# Approved hovel frames use the existing reversible per-map table, not global replacements.
+$buildingDir = Join-Path $artDir 'buildings'
+$buildingManifestPath = Join-Path $buildingDir 'manifest.json'
+$buildingManifest = Get-Content -LiteralPath $buildingManifestPath -Raw | ConvertFrom-Json
+if ($buildingManifest.schema -cne 'landscape_byzantine_hovels/1' -or $buildingManifest.entries -ne 112 -or @($buildingManifest.variants).Count -ne 7) {
+    throw 'Seven complete hovel variants are required. Run tools/package_byzantine_hovels.py first.'
+}
+$houseKeys = New-Object 'System.Collections.Generic.HashSet[int]'
+$expectedHouseKeys = New-Object 'System.Collections.Generic.HashSet[int]'
+foreach ($first in @(765,781,797,813,1192,1208,1224)) {
+    foreach ($offset in 0..15) { [void]$expectedHouseKeys.Add($first + $offset) }
+}
+foreach ($line in Get-Content -LiteralPath (Join-Path $buildingDir 'frames.tsv')) {
+    if (-not $line -or $line.StartsWith('#')) { continue }
+    $cells = $line.Split("`t")
+    if ($cells.Count -ne 10 -or $cells[0] -ne '7' -or $cells[2] -ne '0' -or $cells[3] -ne '0' -or
+        $cells[5] -ne '64' -or $cells[9] -ne '64' -or -not $houseKeys.Add([int]$cells[1])) {
+        throw "Invalid or duplicate hovel tile row: $line"
+    }
+}
+if (-not $houseKeys.SetEquals($expectedHouseKeys)) { throw 'Hovel tile ID coverage is incomplete or includes another building.' }
+$buildingRoot = [IO.Path]::GetFullPath($buildingDir).TrimEnd('\') + '\'
+foreach ($entry in $buildingManifest.files) {
+    $source = [IO.Path]::GetFullPath((Join-Path $buildingDir $entry.path))
+    if (-not $source.StartsWith($buildingRoot, [StringComparison]::OrdinalIgnoreCase)) { throw "Hovel resource outside package: $($entry.path)" }
+    if ((Get-Sha $source) -ine $entry.sha256) { throw "Hovel resource changed after packaging: $($entry.path)" }
+    Add-ToPlan $source ("themes\$theme\buildings\" + ([string]$entry.path).Replace('/', '\'))
+}
+Add-ToPlan $buildingManifestPath "themes\$theme\buildings\manifest.json"
+
 # 3. Swap the plugin folder ---------------------------------------------------------------------
 $previous = Read-Record
 $hadInstall = Test-Path -LiteralPath $paths.Target
@@ -126,6 +189,7 @@ $git = Invoke-Native 'git' @('-C', $repo, 'rev-parse', 'HEAD')
 $gitDirty = Invoke-Native 'git' @('-C', $repo, 'status', '--porcelain', '--', 'runtime', ':!runtime/installed.json')
 
 $before = Get-OthersFingerprint $paths
+Assert-GameClosed
 $backup = New-BackupFolder 'install'
 $moved = $null
 if ($hadInstall) {
@@ -172,7 +236,7 @@ Write-Json $RecordPath ([ordered]@{
     sourceCommit = $git.Output.Trim()
     uncommittedSourceChanges = @($gitDirty.Output -split "`r?`n" | Where-Object { $_ })
     pluginFolder = 'BepInEx\plugins\LandscapeThemes'
-    theme = [ordered]@{ name = $theme; art = $artKind; source = $artDir; frames = $frameCount; notInstalledGroups = $skippedGroups }
+    theme = [ordered]@{ name = $theme; art = $artKind; source = $artDir; frames = $frameCount; treeFrames = 3552; treeVariants = 6; treeRenderRound = $treeManifest.render_round; terrainToneRound = $terrainManifest.tone_round; supplementalTerrainFrames = $terrainManifest.entries; oliveFrames = $terrainManifest.olive_frames; houseFrames = $buildingManifest.entries; houseVariants = @($buildingManifest.variants).Count; notInstalledGroups = $skippedGroups }
     files = @($plan | Where-Object { $_.path -notlike 'themes\*\tile_land_macros\*' } |
         ForEach-Object { [ordered]@{ path = $_.path; sha256 = $_.sha256; bytes = $_.bytes } })
     frameFiles = [ordered]@{ count = $frameCount; bytes = (($plan | Where-Object { $_.path -like 'themes\*\tile_land_macros\*' } | Measure-Object -Property bytes -Sum).Sum) }

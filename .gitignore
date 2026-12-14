@@ -2,6 +2,7 @@ assets_src/
 build/
 work/
 __pycache__/
+art/trees/review/pine_r2/_frames/
 # Animal candidate test build outputs are local evidence only.
 /tests/animals_r1/bin/
 /tests/animals_r1/obj/

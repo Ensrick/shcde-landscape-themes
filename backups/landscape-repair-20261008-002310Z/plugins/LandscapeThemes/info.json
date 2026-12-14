@@ -1,0 +1,8 @@
+{
+  "GUID": "LandscapeThemes",
+  "Author": "Ensrick",
+  "Name": "Landscape themes",
+  "Description": "Unified landscape placement palette for mixed terrain, trees, objects and available building variants. Switching the editor dropdown leaves existing placements unchanged.",
+  "Version": "0.4.1",
+  "Manifest": 1
+}

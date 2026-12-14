@@ -1,0 +1,1326 @@
+{
+  "source_name": "Pine.blend",
+  "source_bytes": 83851128,
+  "source_sha256": "3d5416692d0970bb9ed2a1d36c0bdfd568df1858d8e4f72e639b6bd898336216",
+  "blender_version": "4.4.0",
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1.0
+  },
+  "frame_range": [
+    1,
+    250
+  ],
+  "actions": [],
+  "objects": [
+    {
+      "name": "Camera 01",
+      "type": "CAMERA",
+      "parent": null,
+      "location": [
+        -1.041843295097351,
+        -1.9799096584320068,
+        1.1562269926071167
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null
+    },
+    {
+      "name": "Camera 02",
+      "type": "CAMERA",
+      "parent": null,
+      "location": [
+        0.571855902671814,
+        -2.510335922241211,
+        0.33210957050323486
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null
+    },
+    {
+      "name": "Pine",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 0,
+      "polygons": 0,
+      "material_slots": [],
+      "bounds_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 01_Bark",
+      "type": "MESH",
+      "parent": "Pine",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.33484381437301636,
+        0.3167518079280853,
+        0.925348162651062
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 97901,
+      "polygons": 179486,
+      "material_slots": [
+        "Pine_Bark_Mlt"
+      ],
+      "bounds_min": [
+        -0.15802687406539917,
+        -0.1569773405790329,
+        -0.0001327937497990206
+      ],
+      "bounds_max": [
+        0.17681695520877838,
+        0.15977449715137482,
+        0.9252153635025024
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 01_Cap",
+      "type": "MESH",
+      "parent": "Pine",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.2884204387664795,
+        0.257881224155426,
+        0.6764295697212219
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 1170,
+      "polygons": 1683,
+      "material_slots": [
+        "Pine_Cap_Mlt"
+      ],
+      "bounds_min": [
+        -0.13579554855823517,
+        -0.12552309036254883,
+        0.22785544395446777
+      ],
+      "bounds_max": [
+        0.15262490510940552,
+        0.1323581486940384,
+        0.9042850136756897
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 01_Leaf 01",
+      "type": "MESH",
+      "parent": "Pine",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.3202868700027466,
+        0.353433221578598,
+        0.6340187788009644
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 3024,
+      "polygons": 2592,
+      "material_slots": [
+        "Pine_Leaf 01_Mlt"
+      ],
+      "bounds_min": [
+        -0.1545148640871048,
+        -0.17613261938095093,
+        0.3085015118122101
+      ],
+      "bounds_max": [
+        0.16577202081680298,
+        0.1773005872964859,
+        0.942520260810852
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 01_Leaf 02",
+      "type": "MESH",
+      "parent": "Pine",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.3795931041240692,
+        0.35170698165893555,
+        0.6168970465660095
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 2821,
+      "polygons": 2418,
+      "material_slots": [
+        "Pine_Leaf 02_Mlt"
+      ],
+      "bounds_min": [
+        -0.18086396157741547,
+        -0.17108289897441864,
+        0.30946749448776245
+      ],
+      "bounds_max": [
+        0.19872917234897614,
+        0.1806241124868393,
+        0.9263646006584167
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 01_Leaf 03",
+      "type": "MESH",
+      "parent": "Pine",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.37904834747314453,
+        0.3547615110874176,
+        0.6571200489997864
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 3003,
+      "polygons": 2574,
+      "material_slots": [
+        "Pine_Leaf 03_Mlt"
+      ],
+      "bounds_min": [
+        -0.18115931749343872,
+        -0.17469148337841034,
+        0.3000933527946472
+      ],
+      "bounds_max": [
+        0.19788901507854462,
+        0.18007002770900726,
+        0.9572133421897888
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 01_Leaf 04",
+      "type": "MESH",
+      "parent": "Pine",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.33514028787612915,
+        0.33809715509414673,
+        0.6259629130363464
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 2758,
+      "polygons": 2364,
+      "material_slots": [
+        "Pine_Leaf 04_Mlt"
+      ],
+      "bounds_min": [
+        -0.18078888952732086,
+        -0.17056608200073242,
+        0.31445345282554626
+      ],
+      "bounds_max": [
+        0.1543513834476471,
+        0.16753104329109192,
+        0.9404163360595703
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 02_Bark",
+      "type": "MESH",
+      "parent": "Pine2",
+      "location": [
+        41.56595993041992,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.3210633099079132,
+        0.3466627299785614,
+        0.8490728735923767
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 87742,
+      "polygons": 159949,
+      "material_slots": [
+        "Pine_Bark_Mlt"
+      ],
+      "bounds_min": [
+        0.2510107755661011,
+        -0.16795440018177032,
+        -7.305831968551502e-05
+      ],
+      "bounds_max": [
+        0.5720740556716919,
+        0.17870832979679108,
+        0.8489997386932373
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 02_Cap",
+      "type": "MESH",
+      "parent": "Pine2",
+      "location": [
+        41.56595993041992,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.28150102496147156,
+        0.2793765068054199,
+        0.71501225233078
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 1063,
+      "polygons": 1530,
+      "material_slots": [
+        "Pine_Cap_Mlt"
+      ],
+      "bounds_min": [
+        0.27820831537246704,
+        -0.13585716485977173,
+        0.12225975096225739
+      ],
+      "bounds_max": [
+        0.559709370136261,
+        0.1435193419456482,
+        0.8372719883918762
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 02_Leaf 01",
+      "type": "MESH",
+      "parent": "Pine2",
+      "location": [
+        41.56595993041992,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.3587237596511841,
+        0.38198843598365784,
+        0.5803833603858948
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 2226,
+      "polygons": 1908,
+      "material_slots": [
+        "Pine_Leaf 01_Mlt"
+      ],
+      "bounds_min": [
+        0.23184314370155334,
+        -0.18763655424118042,
+        0.29748180508613586
+      ],
+      "bounds_max": [
+        0.590566873550415,
+        0.19435186684131622,
+        0.877865195274353
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 02_Leaf 02",
+      "type": "MESH",
+      "parent": "Pine2",
+      "location": [
+        41.56595993041992,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.36652839183807373,
+        0.38214385509490967,
+        0.5381535887718201
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 2296,
+      "polygons": 1968,
+      "material_slots": [
+        "Pine_Leaf 02_Mlt"
+      ],
+      "bounds_min": [
+        0.22963571548461914,
+        -0.1814926117658615,
+        0.31765270233154297
+      ],
+      "bounds_max": [
+        0.5961641073226929,
+        0.20065124332904816,
+        0.8558062314987183
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 02_Leaf 03",
+      "type": "MESH",
+      "parent": "Pine2",
+      "location": [
+        41.56595993041992,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.3439900875091553,
+        0.38511765003204346,
+        0.566315770149231
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 2254,
+      "polygons": 1932,
+      "material_slots": [
+        "Pine_Leaf 03_Mlt"
+      ],
+      "bounds_min": [
+        0.2472376674413681,
+        -0.18800413608551025,
+        0.2987098693847656
+      ],
+      "bounds_max": [
+        0.5912277698516846,
+        0.19711346924304962,
+        0.8650256395339966
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 02_Leaf 04",
+      "type": "MESH",
+      "parent": "Pine2",
+      "location": [
+        41.56595993041992,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.34434744715690613,
+        0.35196173191070557,
+        0.56817227602005
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 2135,
+      "polygons": 1830,
+      "material_slots": [
+        "Pine_Leaf 04_Mlt"
+      ],
+      "bounds_min": [
+        0.25190091133117676,
+        -0.177416130900383,
+        0.2845436930656433
+      ],
+      "bounds_max": [
+        0.5962483882904053,
+        0.17454558610916138,
+        0.8527159690856934
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 03_Bark",
+      "type": "MESH",
+      "parent": "Pine3",
+      "location": [
+        80.24583435058594,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.3065178692340851,
+        0.24072948098182678,
+        0.7237238883972168
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 67901,
+      "polygons": 123111,
+      "material_slots": [
+        "Pine_Bark_Mlt"
+      ],
+      "bounds_min": [
+        0.6507672071456909,
+        -0.12815164029598236,
+        -8.701124170329422e-05
+      ],
+      "bounds_max": [
+        0.9572850465774536,
+        0.11257783323526382,
+        0.7236369252204895
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 03_Cap",
+      "type": "MESH",
+      "parent": "Pine3",
+      "location": [
+        80.24583435058594,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.265175461769104,
+        0.20500905811786652,
+        0.6160430312156677
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 924,
+      "polygons": 1326,
+      "material_slots": [
+        "Pine_Cap_Mlt"
+      ],
+      "bounds_min": [
+        0.6687219142913818,
+        -0.10643904656171799,
+        0.10706470161676407
+      ],
+      "bounds_max": [
+        0.9338973760604858,
+        0.09857000410556793,
+        0.7231077551841736
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 03_Leaf 01",
+      "type": "MESH",
+      "parent": "Pine3",
+      "location": [
+        80.24583435058594,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.3485836386680603,
+        0.26642027497291565,
+        0.506466805934906
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 1974,
+      "polygons": 1692,
+      "material_slots": [
+        "Pine_Leaf 01_Mlt"
+      ],
+      "bounds_min": [
+        0.6298243403434753,
+        -0.13308094441890717,
+        0.22728994488716125
+      ],
+      "bounds_max": [
+        0.9784079790115356,
+        0.13333934545516968,
+        0.7337567806243896
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 03_Leaf 02",
+      "type": "MESH",
+      "parent": "Pine3",
+      "location": [
+        80.24583435058594,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.31211480498313904,
+        0.2806600332260132,
+        0.5226415991783142
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 2023,
+      "polygons": 1734,
+      "material_slots": [
+        "Pine_Leaf 02_Mlt"
+      ],
+      "bounds_min": [
+        0.6432769298553467,
+        -0.1470680683851242,
+        0.224009171128273
+      ],
+      "bounds_max": [
+        0.9553917050361633,
+        0.13359196484088898,
+        0.746650755405426
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 03_Leaf 03",
+      "type": "MESH",
+      "parent": "Pine3",
+      "location": [
+        80.24583435058594,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.29383406043052673,
+        0.2644079625606537,
+        0.5267847180366516
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 1848,
+      "polygons": 1584,
+      "material_slots": [
+        "Pine_Leaf 03_Mlt"
+      ],
+      "bounds_min": [
+        0.6501666307449341,
+        -0.13555409014225006,
+        0.21803611516952515
+      ],
+      "bounds_max": [
+        0.9440007209777832,
+        0.12885387241840363,
+        0.7448208332061768
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine 03_Leaf 04",
+      "type": "MESH",
+      "parent": "Pine3",
+      "location": [
+        80.24583435058594,
+        0.7838099002838135,
+        0.0
+      ],
+      "dimensions": [
+        0.347467839717865,
+        0.249490424990654,
+        0.5218018293380737
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 1890,
+      "polygons": 1620,
+      "material_slots": [
+        "Pine_Leaf 04_Mlt"
+      ],
+      "bounds_min": [
+        0.6267011165618896,
+        -0.12198877334594727,
+        0.22363173961639404
+      ],
+      "bounds_max": [
+        0.9741690158843994,
+        0.12750165164470673,
+        0.7454335689544678
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine2",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 0,
+      "polygons": 0,
+      "material_slots": [],
+      "bounds_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Pine3",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 0,
+      "polygons": 0,
+      "material_slots": [],
+      "bounds_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    },
+    {
+      "name": "Plane",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.4327116310596466,
+        0.0,
+        0.0
+      ],
+      "dimensions": [
+        21.914329528808594,
+        21.914329528808594,
+        9.70035457611084
+      ],
+      "scale": [
+        10.957164764404297,
+        10.957164764404297,
+        10.957164764404297
+      ],
+      "modifiers": [],
+      "action": null,
+      "vertices": 18,
+      "polygons": 8,
+      "material_slots": [
+        "BG",
+        "White"
+      ],
+      "bounds_min": [
+        -10.524453163146973,
+        -10.957164764404297,
+        0.0
+      ],
+      "bounds_max": [
+        11.389876365661621,
+        10.957164764404297,
+        9.70035457611084
+      ],
+      "vertex_groups": [],
+      "shape_keys": []
+    }
+  ],
+  "images": [
+    {
+      "name": "Pine_Bark_Albedo.jpg",
+      "path": "//..\\Texture\\Pine_Bark_Albedo.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Bark_Normal.jpg",
+      "path": "//..\\Texture\\Pine_Bark_Normal.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Bark_Roughness.jpg",
+      "path": "//..\\Texture\\Pine_Bark_Roughness.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Cap_Diffuse.jpg",
+      "path": "//..\\Texture\\Pine_Cap_Diffuse.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Cap_Gloss.jpg",
+      "path": "//..\\Texture\\Pine_Cap_Gloss.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Cap_Normal.jpg",
+      "path": "//..\\Texture\\Pine_Cap_Normal.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Cap_Opacity.jpg",
+      "path": "//..\\Texture\\Pine_Cap_Opacity.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Leaf_Albedo.jpg",
+      "path": "//..\\Texture\\Pine_Leaf_Albedo.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Leaf_Normal.jpg",
+      "path": "//..\\Texture\\Pine_Leaf_Normal.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Leaf_Opacity.jpg",
+      "path": "//..\\Texture\\Pine_Leaf_Opacity.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Pine_Leaf_Roughness.jpg",
+      "path": "//..\\Texture\\Pine_Leaf_Roughness.jpg",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    },
+    {
+      "name": "Render Result",
+      "path": "",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ],
+      "external_exists": false
+    }
+  ],
+  "materials": [
+    {
+      "name": "BG",
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        }
+      ]
+    },
+    {
+      "name": "Pine_Bark_Mlt",
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        },
+        {
+          "name": "Image Texture.001",
+          "type": "TEX_IMAGE",
+          "image": null
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Image Texture.002",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Bark_Normal.jpg"
+        },
+        {
+          "name": "Image Texture",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Bark_Albedo.jpg"
+        },
+        {
+          "name": "Hue Saturation Value",
+          "type": "HUE_SAT"
+        },
+        {
+          "name": "Image Texture.003",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Bark_Roughness.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Pine_Cap_Mlt",
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Image Texture",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Cap_Opacity.jpg"
+        },
+        {
+          "name": "Image Texture.001",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Cap_Normal.jpg"
+        },
+        {
+          "name": "Image Texture.002",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Cap_Diffuse.jpg"
+        },
+        {
+          "name": "Image Texture.003",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Cap_Gloss.jpg"
+        },
+        {
+          "name": "Hue Saturation Value",
+          "type": "HUE_SAT"
+        }
+      ]
+    },
+    {
+      "name": "Pine_Leaf 01_Mlt",
+      "nodes": [
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        },
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Image Texture.002",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Opacity.jpg"
+        },
+        {
+          "name": "Image Texture.001",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Normal.jpg"
+        },
+        {
+          "name": "Image Texture",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Albedo.jpg"
+        },
+        {
+          "name": "Image Texture.003",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Roughness.jpg"
+        },
+        {
+          "name": "Hue Saturation Value",
+          "type": "HUE_SAT"
+        },
+        {
+          "name": "Mix",
+          "type": "MIX"
+        }
+      ]
+    },
+    {
+      "name": "Pine_Leaf 02_Mlt",
+      "nodes": [
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Image Texture.002",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Opacity.jpg"
+        },
+        {
+          "name": "Hue Saturation Value",
+          "type": "HUE_SAT"
+        },
+        {
+          "name": "Image Texture",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Albedo.jpg"
+        },
+        {
+          "name": "Image Texture.001",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Normal.jpg"
+        },
+        {
+          "name": "Image Texture.003",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Roughness.jpg"
+        },
+        {
+          "name": "Mix",
+          "type": "MIX"
+        }
+      ]
+    },
+    {
+      "name": "Pine_Leaf 03_Mlt",
+      "nodes": [
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        },
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Image Texture.002",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Opacity.jpg"
+        },
+        {
+          "name": "Image Texture.003",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Roughness.jpg"
+        },
+        {
+          "name": "Hue Saturation Value",
+          "type": "HUE_SAT"
+        },
+        {
+          "name": "Image Texture",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Albedo.jpg"
+        },
+        {
+          "name": "Image Texture.001",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Normal.jpg"
+        },
+        {
+          "name": "Mix",
+          "type": "MIX"
+        }
+      ]
+    },
+    {
+      "name": "Pine_Leaf 04_Mlt",
+      "nodes": [
+        {
+          "name": "Normal Map",
+          "type": "NORMAL_MAP"
+        },
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        },
+        {
+          "name": "Image Texture.001",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Normal.jpg"
+        },
+        {
+          "name": "Image Texture.003",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Roughness.jpg"
+        },
+        {
+          "name": "Image Texture",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Albedo.jpg"
+        },
+        {
+          "name": "Image Texture.002",
+          "type": "TEX_IMAGE",
+          "image": "Pine_Leaf_Opacity.jpg"
+        },
+        {
+          "name": "Hue Saturation Value",
+          "type": "HUE_SAT"
+        },
+        {
+          "name": "Mix",
+          "type": "MIX"
+        }
+      ]
+    },
+    {
+      "name": "White",
+      "nodes": [
+        {
+          "name": "Principled BSDF",
+          "type": "BSDF_PRINCIPLED"
+        },
+        {
+          "name": "Material Output",
+          "type": "OUTPUT_MATERIAL"
+        }
+      ]
+    }
+  ]
+}
