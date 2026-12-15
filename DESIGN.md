@@ -20,6 +20,14 @@ author picks them.
   grass and thick scrub must remain the farm-suitable ground.
 - **Full new ground tileset** (author, 2026-09-27): the stock scrub, grass and rocks are all
   desert-themed, so every ground type needs new art, not a remap to other stock tiles.
+  **Updated direction, 2026-10-03:** the author requested investigating the retained
+  SH1 DE dry grass and rough high-terrain art as alternatives to current dry grass
+  and desert sand. Offline comparisons are ready; selected replacements are listed below.
+  This supersedes the earlier exclusion of stock-to-stock remaps for these candidates.
+  Follow-up: rough/rocky appearance approved; the first grass preview was identified
+  as dirt grass and is not the requested separate grass. The author subsequently
+  selected pale straw grass for thin scrub, golden grass for thick scrub, and full
+  green grass for fertile Oasis ground. See `docs/research/retained_high_terrain.md`.
 - **Trees and objects are 3D models** rendered to the game's sprite frames (author, 2026-09-27).
 - **Creatures:** one themed variant per existing creature, as needed, functionally the same as the
   original (author, 2026-09-26).
@@ -35,7 +43,7 @@ author picks them.
 
 | Stock | Byzantine theme | Status |
 |---|---|---|
-| Olive tree | Keep stock | Confirmed 2026-09-27 |
+| Olive tree | Native tree with approved darker LUT | Installed 0.2.3, 2026-10-03 |
 | Date palm | Keep stock | Confirmed 2026-09-27 |
 | Shrubs | Keep stock | Confirmed 2026-09-27 |
 | Coconut palm | Aleppo pine | Confirmed 2026-09-27 |
@@ -56,14 +64,18 @@ picks it.
 |---|---|---|---|
 | Earth | Withered grass, with a dry recolour of the medium grass scattered on it | `withered_grass_4k.blend` + `grass_medium_*` recoloured | Confirmed 2026-09-27 |
 | Earth and Stones | The Earth dry grass with stones on top | `withered_grass_4k.blend` + `stone_small_a/b/c` (models_blend.zip, textures.zip) | Confirmed 2026-09-27 |
-| Scrub (light scrub) | Sparse grassy path | `grass_path_2_4k.blend` | Confirmed 2026-09-27 |
-| Thick Scrub | Leafy grass with medium grass scattered on it | `leafy_grass_4k.blend` + `grass_medium_01/02_4k.blend` | Confirmed 2026-09-27 |
-| Oasis Grass (the only farm-fertile ground) | Leafy grass with the heavier grass on top | `leafy_grass_4k.blend` + heavier grass | Confirmed 2026-09-27 |
-| Rocks (bumpy, cover a full tile, `tile_rocks8`) | New rocky surface | to find | Confirmed 2026-09-27 |
+| Scrub (light/thin scrub) | Pale straw-colored grass | SH1 DE `tile_land_macros` 761–912 -> SHCDE 761–912 | Installed 0.2.3; supersedes grassy path |
+| Thick Scrub | Golden grass | SH1 DE `tile_land_macros` 609–760 -> SHCDE 1193–1344 | Installed 0.2.3; supersedes custom leafy grass |
+| Driven Sand | Rough / rocky earth | Retained SHCDE `tile_land_macros` 1497–1648 -> 609–760 | Installed 0.2.3 |
+| Oasis Grass (the only farm-fertile ground) | Full green grass | SH1 DE `tile_land_macros` 305–456 -> SHCDE 457–608 | Installed 0.2.3; supersedes custom leafy grass |
+| Rocks (bumpy, cover a full tile, `tile_rocks8`) | Grey SH1-style rocks and cliff faces | Native crag reuse, local SH1 imports, grey-treated Crusader-only large shapes; see `docs/research/selected_terrain_install.md` | Installed 0.2.3 |
 | Stone deposits (quarry), iron | Keep stock | - | Confirmed 2026-09-27 |
 | Gravel (the small stones, not Earth and Stones) | Keep stock | - | Confirmed 2026-09-27 |
 
-All textures above are author downloads; source and license to record in `CREDITS.md`.
+Custom 3D ground textures above are author downloads; source and license to record
+in `CREDITS.md`. Selected native terrain is a separate local-source path; no native
+pixel files have been added to the distributable theme. The selected terrain and darker olives are now installed locally in 0.2.3;
+see runtime/READINESS.md for current verification and visual QA.
 
 **3D grass scattered on the ground textures** (author, 2026-09-27): grass models
 (`grass_medium_01_4k.blend`, `grass_medium_02_4k.blend`) are spread over the ground surfaces.
@@ -288,6 +300,7 @@ macro terrain is established as retained inside Crusader; preserve these
 source blocks. No new object/building/tree work belongs to this assignment.
 Implementation/review status: docs/research/ground_tiles_r1.md, backlog L-17.
 
+
 ## Terrain in-game R1 feedback — 2026-10-07 (Astra)
 
 Author endorses the shared-soil method: “Having our own earth and then building
@@ -324,6 +337,7 @@ idea; the broader palette selector is preferred for multiple future landscapes.
 Keep existing assets/install intact while developing that feature separately.
 Implementation plan and gaps: docs/research/mixed_landscape_palettes_plan.md;
 backlog L-18/L-19. This is a decision, not implemented or accepted runtime behaviour.
+
 
 ## Oak variants and authored wind — 2026-10-08 (Astra)
 

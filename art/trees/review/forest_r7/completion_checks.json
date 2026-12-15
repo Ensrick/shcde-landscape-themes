@@ -1,0 +1,329 @@
+{
+  "round": "forest_r7",
+  "variants": {
+    "pine01": {
+      "scene_sha256": "5ab34193f3791e38ccaa72103afd4b81102557cee33580276d3f2f16c9c2a964",
+      "native_frames": 592,
+      "height_m": 8.57999987602234,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      },
+      "uniform_size_factor_from_r2": 1.3,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    "pine02": {
+      "scene_sha256": "16e5fe45098ea1e548d29389e07db1685c688d5f0b953640c4ddf57fea33164c",
+      "native_frames": 592,
+      "height_m": 8.57999987602234,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      },
+      "uniform_size_factor_from_r2": 1.3,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    "pine03": {
+      "scene_sha256": "46a28576a39121ef92cfc7f864d685f9908c9bf5dd7e51d524139fac488baa3e",
+      "native_frames": 592,
+      "height_m": 8.57999987602234,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      },
+      "uniform_size_factor_from_r2": 1.3,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    "cypress01": {
+      "scene_sha256": "e0af9abb527f356b3a8d0bd2cfa8bb939f7a4fdda93f9be280274db0184a77fe",
+      "native_frames": 592,
+      "height_m": 6.852393627166748,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      },
+      "uniform_size_factor_from_r2": 1.0,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    "cypress02": {
+      "scene_sha256": "ec58da0e5f1499287137c07d5717b2d0801eaff5a970acd10d71ece38ea28b3b",
+      "native_frames": 592,
+      "height_m": 5.952644348144531,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      },
+      "uniform_size_factor_from_r2": 1.0,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    },
+    "cypress03": {
+      "scene_sha256": "a930053ddf7baf06be161846e3817a6386ad634ba2c660c5ab072627dd4307be",
+      "native_frames": 592,
+      "height_m": 9.135679244995117,
+      "harvest_states": {
+        "sapling": 1,
+        "young": 2,
+        "medium": 4,
+        "mature": 9
+      },
+      "uniform_size_factor_from_r2": 1.0,
+      "foliage_material_preset": {
+        "saturation": 1.3,
+        "value": 1.5,
+        "roughness_min": 0.3,
+        "roughness_max": 0.55,
+        "roughness_default": 0.42,
+        "specular": 0.45,
+        "coat": 0.08,
+        "coat_roughness": 0.4,
+        "subsurface": 0.05
+      },
+      "lighting_round": "contrast_r7",
+      "lighting_recipe": {
+        "sun_energy": 6.38,
+        "world_strength_multiplier": 1.218,
+        "fills": [
+          {
+            "name": "soft_front",
+            "position": [
+              7,
+              -9,
+              12
+            ],
+            "energy": 754.0,
+            "size": 9
+          },
+          {
+            "name": "soft_rear",
+            "position": [
+              -7,
+              9,
+              10
+            ],
+            "energy": 115.99999999999999,
+            "size": 10
+          }
+        ],
+        "materials_unchanged": true,
+        "fixed_world_lights": true,
+        "brightness_compensation": 1.16
+      }
+    }
+  },
+  "total_native_frames": 3552,
+  "deployment_record": "../../../../runtime/installed.json",
+  "known_gaps": [
+    "Native foliage palette conversion (Plain material used intentionally)",
+    "In-game visual woodcutter and save/load QA"
+  ]
+}

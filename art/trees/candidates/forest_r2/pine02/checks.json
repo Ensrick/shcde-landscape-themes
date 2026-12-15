@@ -1,0 +1,123 @@
+{
+  "tree": "pine02",
+  "scene_sha256": "29b187e0615bf1d76080e8c89bbed6ef51c69eddeeb6c391bfea18e1e5bb5371",
+  "frame_ids": 148,
+  "stages": {
+    "sapling": {
+      "wind_poses": 25,
+      "fall_poses": 24,
+      "root_max_drift": 0,
+      "stump_max_drift": 0,
+      "fall_min_z": 0.004559970379641953,
+      "harvest": [
+        {
+          "mode": "harvest00",
+          "minimum_world_z": 0.004559999809812643,
+          "meshes": 1
+        }
+      ]
+    },
+    "young": {
+      "wind_poses": 25,
+      "fall_poses": 24,
+      "root_max_drift": 0,
+      "stump_max_drift": 0,
+      "fall_min_z": 0.007200628680795518,
+      "harvest": [
+        {
+          "mode": "harvest00",
+          "minimum_world_z": 0.007200579613421354,
+          "meshes": 6
+        },
+        {
+          "mode": "harvest01",
+          "minimum_world_z": 0.007200000445072366,
+          "meshes": 1
+        }
+      ]
+    },
+    "medium": {
+      "wind_poses": 25,
+      "fall_poses": 24,
+      "root_max_drift": 0,
+      "stump_max_drift": 0,
+      "fall_min_z": 0.009600114351840716,
+      "harvest": [
+        {
+          "mode": "fall",
+          "minimum_world_z": 0.009600114351840716,
+          "meshes": 6
+        },
+        {
+          "mode": "harvest01",
+          "minimum_world_z": 0.00960029768669024,
+          "meshes": 6
+        },
+        {
+          "mode": "harvest02",
+          "minimum_world_z": 0.009600009169914075,
+          "meshes": 1
+        },
+        {
+          "mode": "harvest03",
+          "minimum_world_z": 0.009600009169914075,
+          "meshes": 1
+        }
+      ]
+    },
+    "mature": {
+      "wind_poses": 25,
+      "fall_poses": 24,
+      "root_max_drift": 0,
+      "stump_max_drift": 0,
+      "fall_min_z": 0.01200151819681139,
+      "harvest": [
+        {
+          "mode": "fall",
+          "minimum_world_z": 0.01200151819681139,
+          "meshes": 6
+        },
+        {
+          "mode": "harvest01",
+          "minimum_world_z": 0.012001530777968838,
+          "meshes": 6
+        },
+        {
+          "mode": "harvest02",
+          "minimum_world_z": 0.012001530777968838,
+          "meshes": 6
+        },
+        {
+          "mode": "harvest03",
+          "minimum_world_z": 0.012001530777968838,
+          "meshes": 6
+        },
+        {
+          "mode": "harvest04",
+          "minimum_world_z": 0.012000009679582396,
+          "meshes": 1
+        },
+        {
+          "mode": "harvest05",
+          "minimum_world_z": 0.012000009679582396,
+          "meshes": 1
+        },
+        {
+          "mode": "harvest06",
+          "minimum_world_z": 0.012000009679582396,
+          "meshes": 1
+        },
+        {
+          "mode": "harvest07",
+          "minimum_world_z": 0.012000009679582396,
+          "meshes": 1
+        },
+        {
+          "mode": "stump",
+          "minimum_world_z": 0.0,
+          "meshes": 1
+        }
+      ]
+    }
+  }
+}

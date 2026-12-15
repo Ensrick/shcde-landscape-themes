@@ -1,0 +1,22 @@
+{
+  "wind_normal.gif": {
+    "frames": 48,
+    "duration_ms": 5900,
+    "bytes": 3551789
+  },
+  "wind_gust.gif": {
+    "frames": 25,
+    "duration_ms": 2500,
+    "bytes": 1856919
+  },
+  "fall.gif": {
+    "frames": 8,
+    "duration_ms": 3000,
+    "bytes": 582438
+  },
+  "harvest.gif": {
+    "frames": 9,
+    "duration_ms": 7800,
+    "bytes": 289872
+  }
+}

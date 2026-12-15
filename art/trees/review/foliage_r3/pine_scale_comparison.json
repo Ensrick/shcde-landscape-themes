@@ -1,0 +1,12 @@
+{
+  "source": "pine02",
+  "scale_options": [
+    1,
+    1.2,
+    1.3
+  ],
+  "scale_changes": "mature_ROOT_GROUND uniform XYZ scale about the fixed ground anchor",
+  "resized_images": false,
+  "all_have_candidate_material": true,
+  "installed": false
+}

@@ -1,0 +1,124 @@
+{
+  "resized": false,
+  "installed": false,
+  "tree_comparisons": {
+    "pine02/45": {
+      "old_luma": 66.76128753396738,
+      "new_luma": 89.94415828804348,
+      "brightness_ratio": 1.3472502045782284,
+      "alpha_difference_max": 0,
+      "alpha_difference_mean": 0.0,
+      "old_bbox": [
+        177,
+        122,
+        327,
+        464
+      ],
+      "new_bbox": [
+        177,
+        122,
+        327,
+        464
+      ]
+    },
+    "cypress01/45": {
+      "old_luma": 67.03051745033287,
+      "new_luma": 91.8997485244011,
+      "brightness_ratio": 1.3710135624791413,
+      "alpha_difference_max": 0,
+      "alpha_difference_mean": 0.0,
+      "old_bbox": [
+        185,
+        185,
+        324,
+        461
+      ],
+      "new_bbox": [
+        185,
+        185,
+        324,
+        461
+      ]
+    },
+    "cypress03/45": {
+      "old_luma": 74.536483417399,
+      "new_luma": 102.5432805574333,
+      "brightness_ratio": 1.3757461561903617,
+      "alpha_difference_max": 0,
+      "alpha_difference_mean": 0.0,
+      "old_bbox": [
+        198,
+        97,
+        315,
+        460
+      ],
+      "new_bbox": [
+        198,
+        97,
+        315,
+        460
+      ]
+    },
+    "pine02/225": {
+      "old_luma": 68.48769617652013,
+      "new_luma": 92.3066765706586,
+      "brightness_ratio": 1.347784809883916,
+      "alpha_difference_max": 0,
+      "alpha_difference_mean": 0.0,
+      "old_bbox": [
+        186,
+        118,
+        335,
+        466
+      ],
+      "new_bbox": [
+        186,
+        118,
+        335,
+        466
+      ]
+    },
+    "cypress01/225": {
+      "old_luma": 66.57293993899339,
+      "new_luma": 89.59307003558717,
+      "brightness_ratio": 1.3457880952484471,
+      "alpha_difference_max": 0,
+      "alpha_difference_mean": 0.0,
+      "old_bbox": [
+        187,
+        183,
+        327,
+        460
+      ],
+      "new_bbox": [
+        187,
+        183,
+        327,
+        460
+      ]
+    },
+    "cypress03/225": {
+      "old_luma": 77.75920847387906,
+      "new_luma": 105.14293831756478,
+      "brightness_ratio": 1.352160604269583,
+      "alpha_difference_max": 0,
+      "alpha_difference_mean": 0.0,
+      "old_bbox": [
+        197,
+        98,
+        314,
+        460
+      ],
+      "new_bbox": [
+        197,
+        98,
+        314,
+        460
+      ]
+    }
+  },
+  "recipes": [
+    "tone_recipe.json",
+    "trees/recipe.json"
+  ]
+}
