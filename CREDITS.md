@@ -1,5 +1,7 @@
 # Credits and provenance
 
+> **Licence decided 2026-12-16:** original project art and code, including AI-assisted art, are MIT (see `LICENSE`). Where an entry below says the public licence is "undecided", read MIT. Third-party entries keep the licence listed for them.
+
 Third-party materials used by the landscape themes. A material is used only after its licence is
 verified and recorded here (../shcde-byzantine-mod/CONVENTIONS.md section 5). Rows marked TO FILL
 need the author's source pages; until then the material stays local.
@@ -220,15 +222,22 @@ public original project recipe licence undecided. Sources remain private.
 ## Deer/stag rest prototype R4 — 2026-10-09
 
 No new imported assets. Existing WildMesh3D deer demo CC BY-NC4.0 body/maps/rig/antlers and Quaternius CC0 Deer/Stag full Idle remain exactly credited above. Original full-body folding/contact/audit/review recipes by Astra (ChatGPT Codex), directed by project author; public recipe licence undecided. No bear lying motion or photo pixels reused. Source signatures, final native hashes and retained failures in art/animals/deer_rest_r1/REVIEW_RECEIPT.json; local previews, no public asset publication/game installation.
+
+## Boar local personal preview only — 2026-10-09
+
+Animated Realistic Boar – 3D Animal Model by AnimalMesh 3D, https://sketchfab.com/3d-models/f672a7fd93e84997b80a54ba30956111. Exact original archive/FBX/2maps verified; primary description explicitly permits personal use. Metadata says CC BY4.0 but conflicts with page. Use limited to local personal animation previews; NO public release, sharing or shipped sprites. art/animals/bear_boar_r1/BOAR_PERSONAL_INTAKE.json retains both statements and hashes. No permission to redistribute inferred. Bear remains WildMesh3D CC BY4.0 as credited above.
 ## Boar local personal preview only â€” 2026-10-09
 
 Animated Realistic Boar â€“ 3D Animal Model by AnimalMesh 3D, https://sketchfab.com/3d-models/f672a7fd93e84997b80a54ba30956111. Exact original archive/FBX/2maps verified; primary description explicitly permits personal use. Metadata says CC BY4.0 but conflicts with page. Use limited to local personal animation previews; NO public release, sharing or shipped sprites. art/animals/bear_boar_r1/BOAR_PERSONAL_INTAKE.json retains both statements and hashes. No permission to redistribute inferred. Bear remains WildMesh3D CC BY4.0 as credited above.
+
 ## Quaternius farm pig animation donor inspection2026-10-09
 
 Farm Animal Pack - Pig by Quaternius, CC0-1.0, https://quaternius.com/packs/farmanimal.html. Primary author page and included original licence verified before import. Exact archive/FBX/Blender/licence hashes in art/animals/native_actions_r2/PIG_INTAKE.json. Read-only donor inventory first; no asserted attack/death availability or rig compatibility. Pig geometry is not a replacement for the current boar.
 ## Original wildlife death effects R1 — 2026-10-09
 
 Procedural wooden arrow/feather fins and grounded blood splatter: Astra (ChatGPT Codex), directed by the project author; exact original recipes tools/animal_death_effects_r1_prepare.py and frozen review helpers, hashes/provenance in art/animals/death_effects_r1/REVIEW_RECEIPT.json. No imported arrow/blood texture. Bear tint preserves credited WildMesh3D maps; Quaternius Pig Death donor and all five original animal licences/restrictions remain unchanged. Original project art public licensing UNDECIDED; AnimalMesh3D boar remains local personal preview only, public release BLOCKED.
+
+
 ## Wolf upright sit R1 recipe — 2026-10-09
 
 Original adaptation recipe tools/wolf_sit_r1_prepare.py by Astra (ChatGPT Codex), directed by project author; public licence undecided. Uses already-credited WildMesh bear whole-body sit clips (CC BY 4.0) and protected WildMesh wolf model (CC BY-NC 4.0), with Quaternius CC0 standing pose. No new third-party sources. Donor bear anatomy is not canine acceptance; full candidate review required.
@@ -237,6 +246,7 @@ R4/R5/R6 preparation and R6 finalization are original successor recipes under th
 
 R7 frozen successor recipes correct the R6 seated-loop endpoint and retime the complete get-up. Original authoring remains UNDECIDED; no new third-party assets or changed source licences. R6 failed continuity evidence remains preserved.
 R6/R7 real-frame board assembly and continuity diagnostics are original recipes under the same authorship and undecided public licensing.
+
 ## Animal completion R1 — 2026-10-10
 
 Original fawn juvenile-scale/head overlay/torso shader and whole-native-pose boar composite recipes by Astra (ChatGPT Codex), directed by project author. Existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 motion source retained. AnimalMesh boar remains local personal preview only; public release BLOCKED. No new third-party sources. Original public art licence UNDECIDED. Exact frozen recipes registered before use.
@@ -258,6 +268,38 @@ Original deer_leg_timing_r1_render recipe by Astra (ChatGPT Codex), directed by 
 Original deer_leg_timing_r1_render_v2 recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 sources only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/deer_leg_timing_r1_render_v2.py.
 Original deer_leg_timing_r1_render_v3 recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 sources only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/deer_leg_timing_r1_render_v3.py.
 Original deer_leg_timing_r1_verify recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 sources only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/deer_leg_timing_r1_verify.py.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Original deer_leg_timing_r2_inspect recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 sources only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/deer_leg_timing_r2_inspect.py.
 Original deer_leg_timing_r2_build recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 sources only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/deer_leg_timing_r2_build.py.
 Original deer_leg_timing_r2_death recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 sources only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/deer_leg_timing_r2_death.py.
@@ -274,6 +316,17 @@ Original deer_leg_timing_r2_package_v2 recipe by Astra (ChatGPT Codex), directed
 Original deer_leg_timing_r2_verify recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 sources only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/deer_leg_timing_r2_verify.py.
 Original deer_leg_timing_r2_package_v3 recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 sources only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/deer_leg_timing_r2_package_v3.py.
 Original deer_leg_timing_r2_verify_v2 recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh deer CC BY-NC4.0 and Quaternius CC0 sources only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/deer_leg_timing_r2_verify_v2.py.
+
+
+
+
+
+
+
+
+
+
+
 Original bear_inplace_r1_inspect recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh3D Bear CC BY4.0 source only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/bear_inplace_r1_inspect.py.
 Original bear_inplace_r1_build recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh3D Bear CC BY4.0 source only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/bear_inplace_r1_build.py.
 Original bear_inplace_r1_render recipe by Astra (ChatGPT Codex), directed by project author; existing WildMesh3D Bear CC BY4.0 source only; public recipe licence UNDECIDED. Exact recipe registered before execution: tools/bear_inplace_r1_render.py.
