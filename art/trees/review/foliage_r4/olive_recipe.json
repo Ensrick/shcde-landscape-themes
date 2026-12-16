@@ -1,0 +1,50 @@
+{
+  "preview_only": true,
+  "gm": 31,
+  "rgb_gains_srgb": [
+    0.78,
+    0.82,
+    0.8
+  ],
+  "alpha_unchanged": true,
+  "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Stronghold Crusader Definitive Edition\\Stronghold Crusader Definitive Edition_Data\\resources.assets",
+  "frames": {
+    "Tree_Chestnut-112": {
+      "size": [
+        160,
+        135
+      ],
+      "pivot": [
+        0.5250004529953003,
+        0.03703688830137253
+      ],
+      "ppu": 64.0,
+      "source_pixels_sha256": "118343d81789947e90eb11f6f6307b0d9a8f3140c99e91d43afbd224c05187d9"
+    },
+    "Tree_Chestnut-12": {
+      "size": [
+        303,
+        211
+      ],
+      "pivot": [
+        0.4785480797290802,
+        0.02369658835232258
+      ],
+      "ppu": 64.0,
+      "source_pixels_sha256": "59405e99ba021b87ccdb1eaa0cb6057e23f6753131668050e1487a29e7393cc5"
+    },
+    "Tree_Chestnut-62": {
+      "size": [
+        210,
+        170
+      ],
+      "pivot": [
+        0.44761937856674194,
+        0.017646940425038338
+      ],
+      "ppu": 64.0,
+      "source_pixels_sha256": "9f90838fb31928dcd53705c2b17dca7dd50828d61d346b2efc5718c894bc67f9"
+    }
+  },
+  "note": "Native texture reference; in-game per-tree foliage tint variants are not simulated here. No global palette changes."
+}

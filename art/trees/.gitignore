@@ -1,0 +1,22 @@
+_work/
+research/native_reference/
+# These local comparison sheets include extracted native olive pixels.
+review/foliage_r4/Tree_Chestnut-*.png
+review/foliage_r4/olives_side_by_side.png
+review/foliage_r4b/olives_side_by_side.png
+review/olive_r5/*.png
+*.blend
+*.fbx
+*.obj
+*.rar
+*.zip
+__pycache__/
+# Intermediate Cycles poses can be reproduced; keep compact review sheets/GIFs.
+review/*/wind_*.png
+candidates/*/material_check_background.jpg
+candidates/*/mature_material_check.png
+review/forest_r1/*/_frames/
+review/forest_r2/*/_frames/
+review/forest_r1/_pilot/
+staging/
+review/forest_r7/*/_frames/

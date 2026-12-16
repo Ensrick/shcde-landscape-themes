@@ -18,6 +18,7 @@ namespace LandscapeThemes
         private bool applied; // true = the theme is what the tiles show
         private bool reportedNoArt;
         private int lastSwapReport;
+        private int appliedRevision = -1;
 
         internal ThemeApplier(ManualLogSource log, ThemeState state, ThemeArt art)
         {
@@ -31,7 +32,8 @@ namespace LandscapeThemes
             try
             {
                 bool wanted = state.Themed;
-                if (wanted == applied)
+                int revision = state.Revision;
+                if (wanted == applied && revision == appliedRevision)
                 {
                     ReportSwaps();
                     return;
@@ -50,6 +52,7 @@ namespace LandscapeThemes
                     TileSwap.SetActive(art.Forward);
                     int repainted = Repaint(art.Forward, out int tiles);
                     applied = true;
+                    appliedRevision = revision;
                     lastSwapReport = 0;
                     log.LogInfo($"Theme '{art.Name}' ON: {art.Forward.Count} frame swaps active; {repainted} of {tiles} drawn tiles repainted now, full tile refresh {Refresh()}.");
                 }
@@ -58,6 +61,7 @@ namespace LandscapeThemes
                     TileSwap.SetActive(null);
                     int repainted = Repaint(art.Reverse, out int tiles);
                     applied = false;
+                    appliedRevision = revision;
                     log.LogInfo($"Theme OFF (stock Desert): {repainted} of {tiles} drawn tiles restored, full tile refresh {Refresh()}.");
                 }
             }
@@ -90,6 +94,11 @@ namespace LandscapeThemes
                     // The game restores this sprite when a building under construction is removed.
                     if (tile.constructionOrigImage != null && table.TryGetValue(tile.constructionOrigImage, out Sprite orig))
                         tile.constructionOrigImage = orig;
+                    if (tile.chevronImage != null && table.TryGetValue(tile.chevronImage, out Sprite cliff))
+                    {
+                        tile.chevronImage = cliff;
+                        tile.chevronChanged = true;
+                    }
                 }
             }
             return changed;
